@@ -3116,7 +3116,7 @@
 "계측"
 ],
 "en": "Metrology",
-"d_ko": "선폭·두께·정렬을 재는 일. 재지 못하는 것은 수율을 관리할 수 없다.",
+"d_ko": "선폭·두께·정렬을 재는 일. 재지 못하면 수율을 관리할 수 없다.",
 "d_en": "Measuring line width, thickness and alignment. What cannot be measured cannot be yield-managed.",
 "topic": "process",
 "issues": [

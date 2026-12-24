@@ -49,7 +49,7 @@ GLOSSARY = [
  ('식각', ['식각'], 'Etch', '노광으로 그린 무늬대로 막을 깎아 내는 공정. 깊고 좁은 구멍을 고르게 파는 것이 3D 메모리의 관문이다.', 'Cutting away film along the exposed pattern. Drilling deep, narrow holes evenly is the gate for 3D memory.', 'process'),
  ('증착', ['증착', 'ALD'], 'Deposition (incl. ALD)', '웨이퍼 위에 얇은 막을 입히는 공정. ALD는 원자 한 층씩 쌓아 깊은 구멍 안쪽까지 고르게 덮는다.', 'Laying thin films on the wafer. ALD builds one atomic layer at a time, coating even deep holes evenly.', 'process'),
  ('CMP', ['CMP'], 'CMP (chemical mechanical polishing)', '약액과 패드로 웨이퍼 표면을 평평하게 가는 공정. 하이브리드 본딩에서는 표면 높낮이가 접합을 좌우한다.', 'Polishing the wafer flat with slurry and pads. In hybrid bonding, surface height decides whether the bond holds.', 'process'),
- ('계측', ['계측'], 'Metrology', '선폭·두께·정렬을 재는 일. 재지 못하는 것은 수율을 관리할 수 없다.', 'Measuring line width, thickness and alignment. What cannot be measured cannot be yield-managed.', 'process'),
+ ('계측', ['계측'], 'Metrology', '선폭·두께·정렬을 재는 일. 재지 못하면 수율을 관리할 수 없다.', 'Measuring line width, thickness and alignment. What cannot be measured cannot be yield-managed.', 'process'),
  ('오버레이', ['오버레이'], 'Overlay', '앞 층과 뒤 층 무늬가 얼마나 정확히 겹치는지. 나노미터 단위 어긋남이 불량이 된다.', 'How precisely one layer\'s pattern lands on the last. Nanometer misalignment becomes a defect.', 'process'),
  ('웨이퍼 본딩', ['웨이퍼 본딩'], 'Wafer bonding', '따로 만든 두 웨이퍼를 통째로 붙이는 공정. 셀과 주변 회로를 나눠 만들 때 쓴다.', 'Joining two separately built wafers whole, used to make memory cells and periphery circuits apart.', 'process'),
  ('레티클 한도', ['레티클'], 'Reticle limit', '노광 한 번에 찍을 수 있는 최대 면적(26×33mm, 약 858mm²). 이보다 큰 칩은 나눠 찍어 잇는다.', 'The largest area one exposure can print (26×33mm, about 858mm²). Bigger chips are stitched.', 'process'),
