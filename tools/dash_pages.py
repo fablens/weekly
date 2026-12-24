@@ -42,7 +42,9 @@ def line_svg(s, lang):
     out.append(f'<path d="{path}" fill="none" stroke="var(--ink)" stroke-width="2"/>')
     for i, p in enumerate(pts):
         last = i == len(pts) - 1
-        out.append(f'<circle cx="{X(i):.1f}" cy="{Y(p[2]):.1f}" r="{4.5 if last else 3}" fill="{"#ffc400" if last else "var(--bg)"}" stroke="var(--ink)" stroke-width="1.5"/>')
+        tip = (f'{p[0]} {fmt(p[2])} · {p[3]}호에 실림 (눌러서 보기)' if lang == 'ko' else f'{p[1]} {fmt(p[2])} · from Issue {p[3]} (tap to open)')
+        out.append(f'<a href="gongjeong-{p[3]:02d}.html" class="pt"><title>{e(tip)}</title><circle cx="{X(i):.1f}" cy="{Y(p[2]):.1f}" r="13" fill="transparent"/>'
+                   f'<circle class="dot" cx="{X(i):.1f}" cy="{Y(p[2]):.1f}" r="{4.5 if last else 3}" fill="{"#ffc400" if last else "var(--bg)"}" stroke="var(--ink)" stroke-width="1.5"/></a>')
         anc = 'end' if last else ('start' if i == 0 else 'middle')
         out.append(f'<text x="{X(i):.1f}" y="{Y(p[2]) - 8:.1f}" text-anchor="{anc}" font-size="11" font-weight="700" fill="var(--ink)">{fmt(p[2])}</text>')
         out.append(f'<text x="{X(i):.1f}" y="{H - 8}" text-anchor="{anc}" font-size="10.5" fill="var(--mut)">{e(p[0] if lang == "ko" else p[1])}</text>')
@@ -157,18 +159,27 @@ def scorecard(lang):
     rows = ''
     for p in PRED:
         v = VERD[p[8]]
-        rows += (f'<tr style="border-bottom:1px solid var(--line)"><td style="padding:8px 6px;white-space:nowrap">{ilink(p[0], lang)}</td>'
+        rows += (f'<tr data-v="{p[8]}" style="border-bottom:1px solid var(--line)"><td style="padding:8px 6px;white-space:nowrap">{ilink(p[0], lang)}</td>'
                  f'<td style="padding:8px 6px;color:var(--mut);font-size:13px">{e(p[1] if lang == "ko" else p[2])}</td>'
                  f'<td style="padding:8px 6px">{e(p[3] if lang == "ko" else p[4])}</td>'
                  f'<td style="padding:8px 6px">{e(p[6] if lang == "ko" else p[7])} · {ilink(p[5], lang)}</td>'
                  f'<td style="padding:8px 6px"><span style="display:inline-block;padding:1px 8px;font-weight:700;font-size:13px;background:{v[2]};color:#111;border:1px solid #111">{v[li]}</span></td></tr>')
+    cnt = {k: sum(1 for p in PRED if p[8] == k) for k in VERD}
+    lab_all = '전체' if lang == 'ko' else 'All'
+    chips = (f'<div class="vchips" role="group"><button type="button" data-f="" aria-pressed="true">{lab_all} {len(PRED)}</button>'
+             + ''.join(f'<button type="button" data-f="{k}" aria-pressed="false">{VERD[k][li]} {cnt[k]}</button>' for k in VERD) + '</div>')
+    js = ('<style>.vchips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.vchips button{font:700 14px/1 inherit;padding:9px 14px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}'
+          '.vchips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}tr[hidden]{display:none}</style>'
+          '<script>document.querySelectorAll(".vchips button").forEach(function(b){b.onclick=function(){var f=b.dataset.f;'
+          'document.querySelectorAll(".vchips button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});'
+          'document.querySelectorAll("tr[data-v]").forEach(function(r){r.hidden=!!f&&r.dataset.v!==f})}})</script>')
     head = ('전망 호', '누구의 전망', '전망', '결과', '판정') if lang == 'ko' else ('Issue', 'Whose', 'Forecast', 'Outcome', 'Verdict')
     summ = (f'판정이 끝난 {len(done)}건 중 {hit}건 적중, {len(done) - hit}건 빗나감, 진행 중 {len(PRED) - len(done)}건.' if lang == 'ko'
             else f'Of {len(done)} settled, {hit} hit and {len(done) - hit} missed; {len(PRED) - len(done)} still open.')
     body = (f'<div class="box" style="font-size:18px;font-weight:700;color:var(--ink)">{summ}</div>'
             f'<p class="refs">{"이 브리핑이 직접 한 예측만이 아니라, 본문에 기록한 회사 가이던스·컨센서스·시장 전망을 나중 호의 결과와 맞춰 봅니다. 맞은 것만 고르지 않도록 기록한 전망을 모두 올립니다." if lang == "ko" else "This tracks not only this brief\'s own calls but the company guidance, consensus and market expectations it recorded, matched against later issues. Every recorded forecast is listed, not just the hits."}</p>'
-            f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14.5px;min-width:720px"><thead><tr style="border-bottom:2px solid var(--ink);text-align:left">'
-            + ''.join(f'<th style="padding:6px">{h}</th>' for h in head) + f'</tr></thead><tbody>{rows}</tbody></table></div>')
+            + chips + f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14.5px;min-width:720px"><thead><tr style="border-bottom:2px solid var(--ink);text-align:left">'
+            + ''.join(f'<th style="padding:6px">{h}</th>' for h in head) + f'</tr></thead><tbody>{rows}</tbody></table></div>' + js)
     t = ('예측 성적표', '지난 호에 적어 둔 전망이 나중에 맞았는지 채점합니다.') if lang == 'ko' else ('Prediction scorecard', 'Grading the forecasts recorded in past issues against what happened.')
     write(lang, 'scorecard.html', page(lang, 'scorecard.html', t[0], t[1], body))
 

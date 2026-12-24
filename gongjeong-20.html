@@ -227,6 +227,36 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
 @media print{.helper details{display:block}.helper details p{display:block}}
 </style>
+<style id="related-css">
+.related .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.related .rc{display:block;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--body);background:var(--bg)}
+.related .rc:hover{border-color:var(--ink)}.related .rc small{display:block;font-size:12px;color:var(--mut);margin-bottom:6px}
+.related .rc b{display:block;font-size:17px;color:var(--ink);line-height:1.4}
+.related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
+.related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
+@media print{.related{display:none}}
+</style>
+<style id="guess-css">
+.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
+.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
+.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
+.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.guess input[type=range]{width:100%;accent-color:#111;height:34px}
+.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.guess button.s{background:transparent;color:var(--ink)}
+.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
+.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
+.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
+.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
+.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
+.figs td.flip{cursor:pointer;position:relative}.figs td.flip:not(.open){color:transparent;background:repeating-linear-gradient(45deg,var(--panel),var(--panel) 6px,var(--soft,#fff8d6) 6px,var(--soft,#fff8d6) 12px)}
+.figs td.flip:not(.open)::after{content:'?';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink);font-weight:800}
+.figs td.flip.open{background:#fff3b0;color:#111;transition:background .4s}
+@media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
+.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
+@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
 html[lang=en] .printbtn{right:84px}
@@ -296,7 +326,7 @@ html[lang=en] .printbtn{right:84px}
     </div>
   </div>
 </section>
-<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">숫자로 보기</div><div class="sec-desc">이번 호 본문에 나온 숫자로만 그렸습니다. 노란 막대가 이번 호의 숫자입니다.</div><div class="fgrid"><figure class="fig"><h4>TSMC ADR, 3D D램 보도 전후 이틀</h4><div class="frow"><span>보도 전날</span><div class="track"><span class="zero" style="left:58.50%"></span><span class="bar" style="left:17.95%;width:40.55%"></span><span class="val" style="right:82.05%">-10.78%</span></div></div><div class="frow"><span>보도 당일(11/6)</span><div class="track"><span class="zero" style="left:58.50%"></span><span class="bar hl" style="left:58.50%;width:23.55%"></span><span class="val" style="right:17.95%">+6.26%</span></div></div><div class="fnote">출처: 보도 기준</div></figure><figure class="fig"><h4>IEDM 2026 논문 중 한국</h4><div class="frow"><span>한국 59편 / 전체 280편</span><div class="track"><span class="bar hl" style="left:0.00%;width:21.00%"></span><span class="val" style="left:21.00%">21%</span></div></div><div class="fnote">출처: 단일 2차 출처 집계 · 공식 확인 필요</div></figure></div></div></section><!--/figs-->
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">숫자로 보기</div><div class="sec-desc">이번 호 본문에 나온 숫자로만 그렸습니다. 노란 막대가 이번 호의 숫자입니다.</div><!--guess--><div class="guess"><h4>먼저 맞혀 보기</h4><p class="gq">TSMC ADR, 3D D램 보도 전후 이틀</p><p class="gq2">보도 당일(11/6) — 얼마였을까요?</p><p class="gt">막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.</p><div class="gv" aria-live="polite"></div><input type="range" min="0" max="10" step="0.01" value="5" aria-label="내 예상"><div class="gb"><button type="button" class="p">정답 보기</button><button type="button" class="s p">맞히지 않고 보기</button></div><div class="gr"><div class="gl"><span>내 예상</span><span class="gtrack"><span class="gm"></span></span></div><div class="gl"><span></span><span class="gmv"></span></div><div class="gl"><span>실제</span><span class="gtrack"><span class="ga"></span></span></div><div class="gl"><span></span><b>+6.26%</b></div><p class="gmsg"></p><div class="gb"><button type="button" class="s again">다시 해 보기</button></div></div><script type="application/json">{"n": 20, "fig": 0, "lo": 6.26, "hi": 6.26, "max": 10, "dec": 2, "unit": "%", "pre": "", "lang": "ko", "t": {"h": "먼저 맞혀 보기", "q": "{label} — 얼마였을까요?", "hint": "막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.", "btn": "정답 보기", "skip": "맞히지 않고 보기", "mine": "내 예상", "real": "실제", "again": "다시 해 보기", "exact": "정확합니다. 본문과 같은 숫자예요.", "close": "거의 맞혔어요. 차이 {d}%.", "hi": "실제보다 {d}% 높게 보셨어요.", "lo": "실제보다 {d}% 낮게 보셨어요."}}</script></div><!--/guess--><div class="fgrid"><figure class="fig"><h4>TSMC ADR, 3D D램 보도 전후 이틀</h4><div class="frow"><span>보도 전날</span><div class="track"><span class="zero" style="left:58.50%"></span><span class="bar" style="left:17.95%;width:40.55%"></span><span class="val" style="right:82.05%">-10.78%</span></div></div><div class="frow"><span>보도 당일(11/6)</span><div class="track"><span class="zero" style="left:58.50%"></span><span class="bar hl" style="left:58.50%;width:23.55%"></span><span class="val" style="right:17.95%">+6.26%</span></div></div><div class="fnote">출처: 보도 기준</div></figure><figure class="fig"><h4>IEDM 2026 논문 중 한국</h4><div class="frow"><span>한국 59편 / 전체 280편</span><div class="track"><span class="bar hl" style="left:0.00%;width:21.00%"></span><span class="val" style="left:21.00%">21%</span></div></div><div class="fnote">출처: 단일 2차 출처 집계 · 공식 확인 필요</div></figure></div></div></section><!--/figs-->
 <!-- ================= 글로벌 헤드라인 ================= -->
 <section class="block" id="s-2">
   <div class="wrap">
@@ -469,6 +499,7 @@ html[lang=en] .printbtn{right:84px}
 </section>
 
 <!-- 구독 -->
+<!--related--><section class="block related" id="s-rel"><div class="wrap"><div class="sec-title">같이 읽으면 좋은 호</div><div class="rgrid"><a class="rc" href="gongjeong-25.html"><small>25호 · 2026. 12. 14.</small><b>석 달 전의 네 질문, 12월의 답</b></a><a class="rc" href="gongjeong-18.html"><small>18호 · 2026. 10. 26.</small><b>서버가 폰의 D램까지 가져간다</b></a><a class="rc" href="gongjeong-17.html"><small>17호 · 2026. 10. 19.</small><b>2나노가 먹은 마진</b></a></div><div class="rnav"><a href="gongjeong-19.html">← 이전 호</a><a href="gongjeong-21.html">다음 호 →</a></div></div></section><!--/related-->
 <!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">읽기 도우미</div><div class="sec-desc">처음 오신 분을 위한 읽는 법과, 이번 호에서 나올 법한 질문과 용어를 모았습니다.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>읽는 법</h4><ul><li><b>핵심 3줄</b>만 읽어도 이번 주 흐름은 따라갑니다.</li><li><b>So what?</b>은 뉴스를 팹의 현실로 옮긴 해설, <b>기업 시사점</b>·<b>정책 시사점</b>은 판단에 쓸 결론입니다.</li><li><b>(보도)</b>는 2차 보도 기반, <b>(필자 해석)</b>은 공개 정보에 대한 개인 견해, <b>(필자 계산)</b>은 발표 수치로 직접 계산한 값입니다.</li><li><b>지난 호 후속</b> 배지가 붙은 카드는 앞선 호의 예고나 질문을 이어 받습니다.</li><li><b>공정 한 컷</b>은 용어 하나를 현장 비유로 푸는 코너입니다.</li></ul></div><div class="hbox"><h4><i>2</i>예상 질문</h4><details><summary>TSMC가 D램을 만든다는 보도는 사실인가?</summary><p>엔비디아 요청으로 검토를 시작했다는 보도(디인포메이션 11.6)이며 결정된 사안은 아니다. TSMC는 로직 파운드리에 집중한다고 답했다.</p></details><details><summary>왜 D램이 파운드리에 매력적인가?</summary><p>최신 1b D램의 면적당 가치가 mm²당 0.654달러로 TSMC 2나노 웨이퍼 가격을 50% 넘게 웃돈다는 분석이 있다(현물가 기준 추정).</p></details></div><div class="hbox"><h4><i>3</i>용어 풀이</h4><dl><dt>3D D램</dt><dd>D램 셀을 낸드처럼 여러 층으로 쌓으려는 기술. 커패시터 정렬이 가장 큰 난관이다.</dd><dt>2나노</dt><dd>현재 가장 앞선 양산 로직 공정 세대. 숫자는 실제 치수가 아니라 세대 이름이다.</dd><dt>현물가</dt><dd>유통 시장에서 그때그때 거래되는 가격. 전체 거래의 일부지만 방향을 먼저 보여 준다.</dd><dt>IEDM</dt><dd>매년 12월 열리는 세계 최대 반도체 소자 학회. 양산 2~3년 전 기술이 나온다.</dd><dt>수율</dt><dd>웨이퍼에서 나온 칩 가운데 쓸 수 있는 칩의 비율.</dd><dt>HBM</dt><dd>D램 다이 여러 장을 수직으로 쌓고 구멍(TSV)으로 이어 대역폭을 크게 늘린 메모리. AI 가속기 옆에 붙는다.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">용어 사전 전체 보기 →</a></p></div><div class="hbox"><h4><i>4</i>검수 방식</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">이 호의 출처 링크 7건 · 공식 자료 표기 1곳 · (보도) 표기 4곳 · 필자 해석·계산 표기 9곳.</p><ul><li>모든 수치에 출처를 달고, 확인 못 한 값은 싣지 않고 다음 호 트래킹으로 넘깁니다.</li><li>전망은 확정 로드맵·업계 컨센서스·필자 해석으로 나눠 적습니다.</li><li>발행 전 점검 스크립트로 태그 짝, 링크, 영어판 한글 잔존, 개인 발행 경계를 검사합니다.</li><li>본 브리핑은 투자 권유가 아닙니다.</li></ul></div></div></div></section><!--/corners-->
 <section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
   <div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
@@ -516,6 +547,26 @@ html[lang=en] .printbtn{right:84px}
   const gauge=document.getElementById('gauge');
   if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
 }
+</script>
+<script id="guess-js">
+(function(){var fb=document.querySelector('.flipbox');if(fb){var tb=document.querySelectorAll('.figs .fig')[+fb.dataset.fig];if(!tb)return;var cs=[].map.call(tb.querySelectorAll('tbody tr'),function(r){return r.lastElementChild});
+ cs.forEach(function(c){c.classList.add('flip');c.tabIndex=0;c.setAttribute('role','button');function o(){if(!c.classList.contains('open')){c.classList.add('open');try{gtag('event','flip',{issue:+fb.dataset.n})}catch(e){}}}c.onclick=o;c.onkeydown=function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();o()}}});
+ fb.querySelector('.fall').onclick=function(){cs.forEach(function(c){c.classList.add('open')})};return}
+var b=document.querySelector('.guess');if(!b)return;var G=JSON.parse(b.querySelector('script').textContent),T=G.t;
+var fig=document.querySelectorAll('.figs .fig')[G.fig];if(fig)fig.classList.add('gq-hide');
+var r=b.querySelector('input'),v=b.querySelector('.gv');
+function fmt(x){return G.pre+Number(x).toLocaleString(G.lang==='ko'?'ko-KR':'en-US',{minimumFractionDigits:G.dec,maximumFractionDigits:G.dec})+(G.unit?(G.lang==='ko'&&/^[가-힣]/.test(G.unit)?'':' ')+G.unit:'')}
+function show(){v.textContent=fmt(r.value)}r.addEventListener('input',show);show();
+function reveal(skip){b.classList.add('done');if(fig)fig.classList.remove('gq-hide');var g=+r.value,pc=function(x){return Math.min(100,x/G.max*100)+'%'};
+ b.querySelector('.gm').style.width=skip?'0':pc(g);b.querySelector('.gmv').textContent=skip?'—':fmt(g);
+ setTimeout(function(){b.querySelector('.ga').style.width=pc(G.hi)},30);
+ var m='';if(!skip){var a=g<G.lo?G.lo:g>G.hi?G.hi:g,d=Math.abs(g-a)/((G.lo+G.hi)/2)*100,ds=d<10?d.toFixed(1):Math.round(d);
+  m=d<0.5?T.exact:d<10?T.close.replace('{d}',ds):(g>a?T.hi:T.lo).replace('{d}',ds);
+  try{gtag('event','guess',{issue:G.n,error_pct:Math.round(d)})}catch(e){}}
+ b.querySelector('.gmsg').textContent=m;}
+b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').onclick=function(){reveal(true)};
+b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
+})();
 </script>
 </body>
 </html>
