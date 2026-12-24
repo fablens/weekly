@@ -1909,7 +1909,7 @@
 "date_ko": "2026. 12. 7.",
 "file": "gongjeong-24.html",
 "summary_ko": "11월 반도체 수출 비중 51.8%로 다섯 번째 도전 만에 절반 돌파. 그런데 같은 주 128Gb 낸드 고정거래가가 23개월 만에 처음 내렸고, HBM은 내년 두 배 전망이다. 공정 한 컷: 낸드가 먼저 꺾이는 이유 — 층을 쌓기가 더 쉬워서.",
-"summary_en": "November chip exports hit a 51.8% share, passing half for the first time. Yet NAND fixed prices fell for the first time in 23 months, while HBM is set to double next year.",
+"summary_en": "November chip exports hit a 51.8% share, passing half for the first time. Yet NAND contract prices fell for the first time in 23 months, while HBM is set to double next year.",
 "ko": {
 "title": "절반을 넘은 달, 낸드는 꺾였다",
 "heads": [
@@ -1940,7 +1940,7 @@
 ],
 "three": [
 "November chip exports $62.98 billion (+264.9%), 51.8% of total exports — passing half for the first time.",
-"128Gb MLC NAND fixed prices fell 8.0% in November — the first drop in 23 months.",
+"128Gb MLC NAND contract prices fell 8.0% in November — the first drop in 23 months.",
 "Meanwhile, next year's HBM average selling price is forecast to rise 122% from this year. Samsung Electronics and SK hynix's HBM volume for next year is effectively sold out."
 ],
 "quote": "NAND falls, commodity slows, HBM doubles",
@@ -1976,7 +1976,7 @@
 "q_ko": "낸드 값이 내렸는데 사이클이 꺾인 건가?",
 "a_ko": "128Gb MLC 낸드 고정가가 23개월 만에 처음 8.0% 내렸지만, 한 품목 한 달이다. 이 브리핑은 D램 고정가가 처음 내리는 달을 판단 기준으로 삼는다.",
 "q_en": "NAND fell — has the cycle turned?",
-"a_en": "128Gb MLC NAND fixed prices fell 8.0%, the first drop in 23 months, but it is one item for one month. This brief uses the first month DRAM fixed prices fall as its test."
+"a_en": "128Gb MLC NAND contract prices fell 8.0%, the first drop in 23 months, but it is one item for one month. This brief uses the first month DRAM contract prices fall as its test."
 }
 ]
 },
@@ -2136,7 +2136,7 @@
 ],
 "three": [
 "Micron fiscal Q1 revenue $63.6 billion (+366% YoY), gross margin 87%. 2027 HBM is sold out, and multiyear long-term contracts rose to 29.",
-"16Gb DRAM spot price $52.50 (12/16). The gap over November's $51 fixed price narrowed from $11.50 at the end of October to $1.50 (reported).",
+"16Gb DRAM spot price $52.50 (12/16). The gap over November's $51 contract price narrowed from $11.50 at the end of October to $1.50 (reported).",
 "IEDM memory session presented. SK hynix's capacitorless DRAM retention of 170 seconds at 85°C and 8,000 seconds at 25°C was confirmed by post-presentation reports, while Samsung's 16-layer vertically stacked DRAM focused on design challenges more than figures."
 ],
 "quote": "Next year is sold out, this week, $1.50 is left",
@@ -2193,8 +2193,8 @@
 {
 "q_ko": "현물과 고정가 차이 1.50달러는 무슨 뜻인가?",
 "a_ko": "16Gb D램 현물이 52.50달러로 11월 고정가 51달러에 1.50달러 차이까지 내려왔다(10월 말 11.50달러). 급하게 사려는 쪽이 사라졌다는 신호이고, 현물이 고정가 아래로 가면 장기계약의 시험이 시작된다.",
-"q_en": "What does the $1.50 spot–fixed gap mean?",
-"a_en": "16Gb DRAM spot at $52.50 sits only $1.50 above November's $51 fixed price (it was $11.50 at end-October). Urgent buyers are gone; if spot drops below fixed, long-term contracts face their real test."
+"q_en": "What does the $1.50 spot–contract gap mean?",
+"a_en": "16Gb DRAM spot at $52.50 sits only $1.50 above November's $51 contract price (it was $11.50 at end-October). Urgent buyers are gone; if spot drops below fixed, long-term contracts face their real test."
 }
 ]
 }

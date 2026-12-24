@@ -85,8 +85,8 @@ SIGNALS = [
  dict(ko='현물−고정 차이', en='Spot − fixed gap', score=0, n=26,
       rule_ko='현물이 고정가보다 3달러 넘게 높으면 +1, 0~3달러면 0, 고정가 아래면 -1', rule_en='+1 if spot is more than $3 above fixed, 0 if $0–3, −1 if below fixed',
       now_ko='12/16 현물 52.50달러 − 11월 고정가 51달러 = 1.50달러', now_en='12/16 spot $52.50 − November fixed $51 = $1.50'),
- dict(ko='낸드 고정가 방향', en='NAND fixed price direction', score=-1, n=24,
-      rule_ko='최근 달 고정가가 오르면 +1, 같으면 0, 내리면 -1', rule_en='+1 if the latest monthly fixed price rose, 0 if flat, −1 if it fell',
+ dict(ko='낸드 고정가 방향', en='NAND contract price direction', score=-1, n=24,
+      rule_ko='최근 달 고정가가 오르면 +1, 같으면 0, 내리면 -1', rule_en='+1 if the latest monthly contract price rose, 0 if flat, −1 if it fell',
       now_ko='128Gb MLC 11월 -8.0% (23개월 만의 첫 하락)', now_en='128Gb MLC November −8.0% (first drop in 23 months)'),
  dict(ko='반도체 수출 일평균', en='Daily average chip exports', score=-1, n=25,
       rule_ko='최근 집계 일평균이 직전 달보다 높으면 +1, 비슷하면(±3%) 0, 낮으면 -1', rule_en='+1 if the latest daily average beats the prior month, 0 if within ±3%, −1 if lower',
@@ -149,7 +149,7 @@ PRED = [
  (21, '회사', 'Company', 'TSMC 4분기 가이던스(11·12월 월평균 5,381억~5,699억 대만달러 필요)', 'TSMC Q4 guidance (needs NT$538.1–569.9B monthly in Nov–Dec)', 25, '11월 5,619억 — 구간 안, 12월 확인 남음', 'November NT$561.9B — in range; December pending', 'open'),
  (18, '리서치', 'Research', '내년 HBM 평균판매가 +89%', 'Next-year HBM ASP +89%', 24, '+122%로 상향 — 실제 값은 2027년에 판정', 'Raised to +122% — actual judged in 2027', 'open'),
  (25, '이 브리핑', 'This brief', 'IEDM Session 11 수치(2차 출처)가 발표와 맞을지', 'Whether Session 11 figures (secondary sources) match the talks', 26, 'SK하이닉스 수치 일치, 삼성은 수치 미공개', 'SK hynix figures matched; Samsung gave none', 'hit'),
- (24, '이 브리핑', 'This brief', '기준점: D램 고정거래가가 처음 내리는 달', 'Benchmark: the first month DRAM fixed prices fall', 26, '12월 고정가 발표 대기(27호)', 'Awaiting December fixed prices (Issue 27)', 'open'),
+ (24, '이 브리핑', 'This brief', '기준점: D램 고정거래가가 처음 내리는 달', 'Benchmark: the first month DRAM contract prices fall', 26, '12월 고정가 발표 대기(27호)', 'Awaiting December contract prices (Issue 27)', 'open'),
 ]
 VERD = {'hit': ('적중', 'Hit', '#ffc400'), 'miss': ('빗나감', 'Miss', '#c9c9c9'), 'open': ('진행 중', 'Open', 'transparent')}
 
