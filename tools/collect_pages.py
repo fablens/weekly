@@ -23,9 +23,9 @@ def ino(n, lang):
 
 NAV = {
  'ko': [('index.html', '대문'), ('about.html', '소개'), ('stories.html', '이야기'), ('glossary.html', '용어 사전'), ('topics.html', '주제별'), ('companies.html', '기업별'), ('map.html', '클러스터 지도'),
-        ('graph.html', '관계도'), ('sources.html', '원문 자료실'), ('dashboard.html', '지표'), ('scorecard.html', '성적표')],
+        ('graph.html', '관계도'), ('process-map.html', '공정 지도'), ('sources.html', '원문 자료실'), ('dashboard.html', '지표'), ('scorecard.html', '성적표')],
  'en': [('index.html', 'Home'), ('about.html', 'About'), ('stories.html', 'Stories'), ('glossary.html', 'Glossary'), ('topics.html', 'Topics'), ('companies.html', 'Companies'), ('map.html', 'Cluster map'),
-        ('graph.html', 'Graph'), ('sources.html', 'Sources'), ('dashboard.html', 'Metrics'), ('scorecard.html', 'Scorecard')],
+        ('graph.html', 'Graph'), ('process-map.html', 'Process map'), ('sources.html', 'Sources'), ('dashboard.html', 'Metrics'), ('scorecard.html', 'Scorecard')],
 }
 BRAND = {'ko': '공정한 시선', 'en': 'Lee Changwon'}
 
