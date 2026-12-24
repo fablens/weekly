@@ -101,7 +101,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 20px}
 .tools .cnt{font-size:13px;color:var(--mut);margin:10px 0 0}
 .issue{position:relative}.issue .bmk{position:absolute;right:0;top:20px;font-size:20px;line-height:1;color:var(--mut);cursor:pointer;padding:4px}
 .issue .bmk[aria-pressed=true]{color:#e0a800}
-.issue[hidden]{display:none}
+.issue[hidden],.morebtn[hidden]{display:none}
+.morebtn{display:block;margin:24px auto 0;padding:12px 22px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:700 15px/1 inherit;cursor:pointer}
+.morebtn:hover{background:#ffc400;color:#111}
 @media(max-width:820px){.tools .tgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Fab Lens", "url": "https://fablens.github.io/weekly/en/", "inLanguage": "en"}</script><!--/seo-->
@@ -357,8 +359,10 @@ mc.appendChild(chip('month','',T.all));var ms={};D.issues.forEach(function(i){ms
 Object.keys(ms).sort().forEach(function(m){var mm=+m.slice(5);mc.appendChild(chip('month',m,LANG==='ko'?mm+'월':T.months[mm]))});
 var bb=chip('bm',true,'★ '+T.bm_only);bb.setAttribute('aria-pressed','false');mc.appendChild(bb);
 var cnt=document.getElementById('f-count');
-function apply(){var a=bms(),k=0;cards.forEach(function(c){var ok=(!st.topic||c.dataset.topics.split(' ').indexOf(st.topic)>=0)&&(!st.month||c.dataset.month===st.month)&&(!st.bm||a.indexOf(+c.dataset.n)>=0);c.hidden=!ok;if(ok)k++});
- cnt.textContent=k?T.count.replace('{n}',k):T.none}
+var more=false,LIM=9,mb=document.createElement('button');mb.type='button';mb.className='morebtn';mb.onclick=function(){more=true;apply()};
+cards.length&&cards[cards.length-1].parentNode.after(mb);
+function apply(){var a=bms(),k=0,f=st.topic||st.month||st.bm;cards.forEach(function(c){var ok=(!st.topic||c.dataset.topics.split(' ').indexOf(st.topic)>=0)&&(!st.month||c.dataset.month===st.month)&&(!st.bm||a.indexOf(+c.dataset.n)>=0);if(ok)k++;c.hidden=!ok||(!f&&!more&&k>LIM)});
+ cnt.textContent=k?T.count.replace('{n}',k):T.none;var rest=cards.length-LIM;mb.hidden=f||more||rest<=0;mb.textContent=(LANG==='ko'?'지난 호 '+rest+'편 더 보기':'Show '+rest+' more issues')}
 apply();
 function norm(s){return (s||'').toLowerCase().replace(/[^0-9a-z가-힣²]+/g,' ').trim()}
 var STOP=/(은|는|이|가|을|를|의|에|에서|으로|로|와|과|도|만|까지|이란|란|이야|야|인가|일까|나요|니|냐|뭐|무엇|왜|어떻게|얼마|언제|the|a|an|of|is|are|what|why|how|does|do|mean|in|to|and)$/;

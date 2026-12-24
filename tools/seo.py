@@ -96,6 +96,7 @@ def sitemap():
     urls = []
     for p in sorted(glob.glob(os.path.join(ROOT, '*.html')) + glob.glob(os.path.join(ROOT, 'en/*.html'))):
         rel = os.path.relpath(p, ROOT).replace(os.sep, '/')
+        if rel == '404.html': continue
         loc = BASE + ('' if rel == 'index.html' else 'en/' if rel == 'en/index.html' else rel)
         urls.append(f'<url><loc>{loc}</loc><lastmod>2026-12-25</lastmod></url>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(

@@ -15,7 +15,7 @@ SPEC = [
       cap_ko='삼성전자 평택캠퍼스', cap_en='Samsung Electronics Pyeongtaek campus',
       alt_ko='삼성전자 평택캠퍼스 건물과 연결 통로', alt_en='Samsung Pyeongtaek campus buildings linked by skybridges'),
 ]
-CSS = ('<style id="photo-css">.photo{margin:16px 0 12px}.photo img{display:block;width:100%;height:auto}'
+CSS = ('<style id="photo-css">.photo{margin:16px 0 12px;max-width:640px}.photo img{display:block;width:100%;height:auto}'
        '.photo figcaption{font-size:13px;color:var(--mut);margin-top:6px}.photo figcaption a{color:inherit}'
        '@media print{.photo img{max-height:70mm;width:auto}}</style>')
 

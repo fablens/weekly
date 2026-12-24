@@ -279,7 +279,20 @@ def sources(lang):
         ('Source library', 'Every source cited since Issue 1, in one place — official and primary sources separated from reports and analysis, with the issues that used them.')
     write(lang, 'sources.html', page(lang, 'sources.html', t[0], t[1], body))
 
+
+def build_404():
+    """GitHub Pages 404. 어느 깊이의 주소에서도 뜨므로 링크는 절대 주소로 바꾼다."""
+    B = 'https://fablens.github.io/weekly/'
+    body = ('<p><a href="index.html">대문으로 가기</a> · <a href="index.html#tools">검색·물어보기 상자</a> · <a href="topics.html">주제별 모아보기</a></p>'
+            '<p lang="en">Page not found. <a href="en/index.html">Go to the English edition</a>.</p>')
+    s = page('ko', '404.html', '페이지를 찾을 수 없습니다', '주소가 바뀌었거나 없는 호입니다. 호 파일은 gongjeong-NN.html(두 자리 호수) 형식입니다.', body)
+    s = re.sub(r'(href|src)="(?!https?:|#|mailto:)([^"]+)"', lambda m: f'{m.group(1)}="{B}{m.group(2)}"', s)
+    s = s.replace('<link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/404.html">', '')
+    s = s.replace('<meta name="description"', '<meta name="robots" content="noindex"><meta name="description"', 1)
+    open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(s)
+
 if __name__ == '__main__':
     for lang in ('ko', 'en'):
         glossary(lang); topics(lang); companies(lang); cluster_map(lang); graph(lang); sources(lang)
+    build_404()
     print('collections ok')
