@@ -100,7 +100,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270219
 SUMMARY:ISSCC 2027 (샌프란시스코)
-DESCRIPTION:4F²·HBM 회로 발표\, 양산까지의 거리 판정을 다시 본다 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:4F²·HBM 회로 발표\, 양산까지의 거리 판정을 다시 본다 · 
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
