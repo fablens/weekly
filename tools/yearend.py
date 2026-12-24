@@ -10,7 +10,7 @@ from dash_pages import SERIES, line_svg, PRED
 D = json.load(open(os.path.join(ROOT, 'data/site.json'), encoding='utf-8'))
 
 T = dict(
- ko=dict(title='2026 결산 — 40.3%에서 51.8%까지', lead='스물여섯 번의 월요일을 숫자 다섯 줄, 장면 다섯 개, 채점표 한 장으로 다시 봅니다.',
+ ko=dict(title='2026 결산 — 절반을 넘은 해', lead='스물여섯 번의 월요일을 숫자 다섯 줄, 장면 다섯 개, 채점표 한 장으로 다시 봅니다.',
    three=[('반도체가 수출의 절반을 넘었다.', '7월 40.3%에서 출발해 9월 49.86%, 10월 49.0%로 문턱에서 멈췄다가 11월 51.8%로 처음 넘었다.', [7, 15, 19, 24]),
           ('슈퍼사이클은 손익계산서에 찍혔다.', '삼성전자 3분기 잠정 영업이익 107.4조 원, SK하이닉스 분기 매출 첫 100조(104.6조), 마이크론 회계 1분기 매출 636억 달러.', [16, 19, 26]),
           ('연말, 기울기가 꺾이는 신호가 나왔다.', '128Gb 낸드 고정가가 23개월 만에 처음 내렸고, D램 현물과 고정가의 차이는 1.50달러까지 줄었다.', [24, 26])],
@@ -24,7 +24,7 @@ T = dict(
    watch=[('D램 고정거래가가 처음 내리는 달', 24), ('현물−고정 차이가 0 아래로 내려가는지', 26), ('새 클린룸이 같은 반기에 열리는 2027년 하반기', 26),
           ('ISSCC 2027(2월 14~18일 잠정), VLSI 2027(6월 20~24일, 교토)', None), ('3D D램 양산 시계: 업계 발언 기준 4~5년', 23)],
    ics='2027 일정 캘린더 받기(.ics)', more='지표 대시보드', more2='예측 성적표 전체', note='숫자는 각 호 발행 시점의 잠정치·보도 기준이며 이후 확정치와 다를 수 있습니다. 본 브리핑은 투자 권유가 아닙니다.'),
- en=dict(title='2026 in review — from 40.3% to 51.8%', lead='Twenty-six Mondays, revisited in five numbers, five scenes and one scorecard.',
+ en=dict(title='2026 in review — the year chips passed half', lead='Twenty-six Mondays, revisited in five numbers, five scenes and one scorecard.',
    three=[('Chips passed half of all exports.', 'From 40.3% in July to 49.86% in September and 49.0% in October — stalled at the threshold — then 51.8% in November, the first time over.', [7, 15, 19, 24]),
           ('The supercycle hit the income statement.', "Samsung's Q3 preliminary operating profit ₩107.4 trillion, SK hynix's first ₩100 trillion quarter (₩104.6T), Micron's fiscal Q1 revenue $63.6 billion.", [16, 19, 26]),
           ('By year-end, the slope began to bend.', 'The 128Gb NAND contract price fell for the first time in 23 months, and the DRAM spot premium over contract shrank to $1.50.', [24, 26])],
