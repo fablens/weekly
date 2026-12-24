@@ -1,15 +1,15 @@
 @@ 0
-Rates Went Up, and the Gap Narrowed — Fab Lens, Issue 13
+Rates Went Up, and the Gap Narrowed — Lee Changwon, Issue 13
 @@ 1
-Fab Lens Issue 13. The Fed's first hike in three years, chips that rose anyway, an HBM gap cut in half, and 126 units left over in Yongin.
+Lee Changwon Issue 13. The Fed's first hike in three years, chips that rose anyway, an HBM gap cut in half, and 126 units left over in Yongin.
 @@ 2
-Rates Went Up, and the Gap Narrowed — Fab Lens, Issue 13
+Rates Went Up, and the Gap Narrowed — Lee Changwon, Issue 13
 @@ 3
 Chips rose despite the Fed's first hike in three years, the HBM share gap went from 37pp to 17pp, and 126 Yongin units were re-offered. Fab Note: "customer qual." Korea's chip week through a process engineer's eyes.
 @@ 4
 A dark reliability test room. Inside the open door of a burn-in oven, test boards are slotted rack upon rack with orange indicators lit, while boards not yet in testing wait their turn on a tray in front. (AI-generated image)
 @@ 6
-Fab Lens · Issue 13
+Lee Changwon · Issue 13
 @@ 7
 Rates went up,<br/>and the gap narrowed
 @@ 8
@@ -149,7 +149,7 @@ Uncontracted units, Yongin's first apartments
 @@ 89
 <b>Policy</b>The Semiconductor Special Act enforcement decree (in force since August) lays the legal basis for state support of cluster infrastructure costs — designation of a Gyeonggi-style cluster is being pursued (reported).
 @@ 92
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The exact contract rate for the Yongin apartments had not been announced as of this issue's publication; the 21.4% in the text is the non-ranked re-supply volume divided by the total number of units. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The exact contract rate for the Yongin apartments had not been announced as of this issue's publication; the 21.4% in the text is the non-ranked re-supply volume divided by the total number of units. This brief is not investment advice.
 @@ 94
 Micron's numbers, and 50% of exports
 @@ 95
@@ -164,6 +164,6 @@ Micron's earnings on September 30 and export data on October 1 — we open two p
 <a {A11}>Yongin chip cluster Dongil Highvill non-ranked notice — Wikitree (9.21)</a>
 @@ 101
 
-<span>Fab Lens · Issue 13</span>
+<span>Lee Changwon · Issue 13</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published September 21, 2026 · Signals checked as of September 21, 2026</span>

@@ -1,9 +1,9 @@
 @@ 0
-The World Put a Price on Korean Memory — Fab Lens, Issue 3
+The World Put a Price on Korean Memory — Lee Changwon, Issue 3
 @@ 1
-Fab Lens Issue 3. SK hynix's Nasdaq debut at +14%, Samsung's ₩89.4 trillion operating profit, and new clusters in Honam and Chungcheong made official.
+Lee Changwon Issue 3. SK hynix's Nasdaq debut at +14%, Samsung's ₩89.4 trillion operating profit, and new clusters in Honam and Chungcheong made official.
 @@ 2
-The World Put a Price on Korean Memory — Fab Lens, Issue 3
+The World Put a Price on Korean Memory — Lee Changwon, Issue 3
 @@ 3
 SK hynix's Nasdaq debut at +14%, Samsung's ₩89.4 trillion operating profit, Honam and Chungcheong clusters made official — Korea's chip week through a process engineer's eyes.
 @@ 4
@@ -11,7 +11,7 @@ Dawn at a fab construction site — steel frames, cranes and orange work lights 
 @@ 6
 Timeline of IGZO 2T0C development
 @@ 7
-Fab Lens · Issue 3
+Lee Changwon · Issue 3
 @@ 8
 The world put a price<br/>on Korean memory
 @@ 9
@@ -198,6 +198,6 @@ TSMC on July 16, followed by ASML and the two memory makers — what volumes and
 <a href="https://finance.yahoo.com/quote/%5ESOX/" rel="noopener" target="_blank">Philadelphia Semiconductor Index — Yahoo Finance</a>
 @@ 124
 
-<span>Fab Lens · Issue 3</span>
+<span>Lee Changwon · Issue 3</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published July 13, 2026 · Signals checked as of July 13, 2026</span>

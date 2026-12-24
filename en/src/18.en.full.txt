@@ -1,15 +1,15 @@
 @@ 0
-Servers Are Taking Phones' DRAM Too — Fab Lens, Issue 18
+Servers Are Taking Phones' DRAM Too — Lee Changwon, Issue 18
 @@ 1
-Fab Lens Issue 18. Next year's memory market seen at ₩2,015 trillion, mobile DRAM seen up 30% as servers fight over LPDDR, and demands for 10-year supply contracts through 2035.
+Lee Changwon Issue 18. Next year's memory market seen at ₩2,015 trillion, mobile DRAM seen up 30% as servers fight over LPDDR, and demands for 10-year supply contracts through 2035.
 @@ 2
-Servers Are Taking Phones' DRAM Too — Fab Lens, Issue 18
+Servers Are Taking Phones' DRAM Too — Lee Changwon, Issue 18
 @@ 3
 In Issue 14 we wrote that commodity DRAM was drying up. Now the drought has reached phones. The phase in which the memory boom's bill goes outside the industry. Korea's chip week through a process engineer's eyes.
 @@ 4
 A close-up cross-section of a microstructure in which DRAM capacitor pillars repeat densely like a forest. Orange light glancing in from one side only forms ridges. (AI-generated image)
 @@ 6
-Fab Lens · Issue 18
+Lee Changwon · Issue 18
 @@ 7
 Servers are taking<br/>phones' DRAM too
 @@ 8
@@ -143,7 +143,7 @@ SK hynix Q3 operating profit consensus
 @@ 92
 <b>Earnings</b>Samsung and SK hynix combined Q3 operating profit forecasts in the ₩180–185 trillion range (tallies vary by outlet, reported).
 @@ 95
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The market size and price figures in this issue's headlines are all Daishin Securities forecasts, not established facts. SK hynix and Samsung Electronics' final Q3 results are announced after this issue's publication (October 28–29) and will be graded next issue — the third carry-over since Issue 14, and we're considering adjusting the publication day. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The market size and price figures in this issue's headlines are all Daishin Securities forecasts, not established facts. SK hynix and Samsung Electronics' final Q3 results are announced after this issue's publication (October 28–29) and will be graded next issue — the third carry-over since Issue 14, and we're considering adjusting the publication day. This brief is not investment advice.
 @@ 97
 At last, DS
 @@ 98
@@ -162,6 +162,6 @@ The two companies' conference calls on October 28–29. We'll look at the chip d
 <a href="https://biz.sbs.co.kr/article/20000341950" rel="noopener" target="_blank">Final Q3 results this week, combined operating profit seen at ₩185T — SBS Biz</a>
 @@ 106
 
-<span>Fab Lens · Issue 18</span>
+<span>Lee Changwon · Issue 18</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published October 26, 2026 · Signals checked as of October 26, 2026</span>

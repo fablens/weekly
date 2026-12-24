@@ -1,9 +1,9 @@
 @@ 0
-All Roads Lead to Wednesday — Fab Lens, Issue 5
+All Roads Lead to Wednesday — Lee Changwon, Issue 5
 @@ 1
-Fab Lens Issue 5. The market rebounds within a week, and on July 29 SK hynix's earnings and two-way conversion arrive on the same day.
+Lee Changwon Issue 5. The market rebounds within a week, and on July 29 SK hynix's earnings and two-way conversion arrive on the same day.
 @@ 2
-All Roads Lead to Wednesday — Fab Lens, Issue 5
+All Roads Lead to Wednesday — Lee Changwon, Issue 5
 @@ 3
 SOX rebounds, big tech's $725 billion capex reconfirmed, and SK hynix earnings plus two-way conversion on 7/29 — Korea's chip week through a process engineer's eyes.
 @@ 4
@@ -11,7 +11,7 @@ Night-time equipment line in a long-running fab (AI-generated image)
 @@ 6
 Timeline of hybrid bonding
 @@ 7
-Fab Lens · Issue 5
+Lee Changwon · Issue 5
 @@ 8
 All roads lead<br/>to Wednesday
 @@ 9
@@ -204,6 +204,6 @@ Show all sources (12)
 <a href="https://newsletter.semianalysis.com/p/ectc2026" rel="noopener" target="_blank">ECTC 2026 review — SemiAnalysis</a>
 @@ 125
 
-<span>Fab Lens · Issue 5</span>
+<span>Lee Changwon · Issue 5</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published July 27, 2026 · Signals checked as of July 27, 2026</span>

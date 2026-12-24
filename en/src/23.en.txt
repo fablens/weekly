@@ -1,15 +1,15 @@
 @@ 0
-Overproduction With a 52-Week Wait — Fab Lens, Issue 23
+Overproduction With a 52-Week Wait — Lee Changwon, Issue 23
 @@ 1
-Fab Lens Issue 23. USTR named Korea for chip overproduction — while server DRAM lead times are 52 weeks. And SK hynix's 100-layer 3D DRAM roadmap.
+Lee Changwon Issue 23. USTR named Korea for chip overproduction — while server DRAM lead times are 52 weeks. And SK hynix's 100-layer 3D DRAM roadmap.
 @@ 2
-Overproduction With a 52-Week Wait — Fab Lens, Issue 23
+Overproduction With a 52-Week Wait — Lee Changwon, Issue 23
 @@ 3
 Two words, shortage and overproduction, point at the same industry. Between USTR's logic and the numbers on the ground. Korea's chip week through a process engineer's eyes.
 @@ 4
 A microstructure cross-section contrasting two stacked structures side by side. On the left, bands of electrodes repeat regularly along the wall of a single deep vertical hole; on the right, different blocks and wiring interlock in a complex stack on every layer. (AI-generated image)
 @@ 6
-Fab Lens · Issue 23
+Lee Changwon · Issue 23
 @@ 7
 Overproduction<br/>with a 52-week wait
 @@ 8
@@ -123,7 +123,7 @@ Presented by SK hynix · mentions scaling up to 1,000 layers (11/25 forum)
 @@ 77
 <b>Demand</b>KV cache capacity per token up about 60× this year compared with 2024 (Samsung presentation, reported).
 @@ 80
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All USTR-related content in this issue is secondary material quoting domestic and foreign press reports, and we could not check the original directly — tariff rates, scope and timing vary by report and may change before a final decision. Figures on 3D DRAM and zHBM are company executives' remarks at a public forum, not confirmed roadmaps. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All USTR-related content in this issue is secondary material quoting domestic and foreign press reports, and we could not check the original directly — tariff rates, scope and timing vary by report and may change before a final decision. Figures on 3D DRAM and zHBM are company executives' remarks at a public forum, not confirmed roadmaps. This brief is not investment advice.
 @@ 82
 Before the December stage
 @@ 83
@@ -132,6 +132,6 @@ November's final export figures on December 1 and IEDM 2026 opening on the 12th.
 <a {A7}>SK hynix: "100-layer 3D DRAM in volume within 4–5 years" — Financial News, Newsis (11.25)</a>
 @@ 86
 
-<span>Fab Lens · Issue 23</span>
+<span>Lee Changwon · Issue 23</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published November 30, 2026 · Signals checked as of November 30, 2026</span>

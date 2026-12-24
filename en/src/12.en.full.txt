@@ -1,15 +1,15 @@
 @@ 0
-A ₩1,390 Trillion Order Book, a December Stage — Fab Lens, Issue 12
+A ₩1,390 Trillion Order Book, a December Stage — Lee Changwon, Issue 12
 @@ 1
-Fab Lens Issue 12. Reports of $950 billion in supply contracts for Samsung and SK hynix, plus an IEDM preview special — chips are now in a season of materials change.
+Lee Changwon Issue 12. Reports of $950 billion in supply contracts for Samsung and SK hynix, plus an IEDM preview special — chips are now in a season of materials change.
 @@ 2
-A ₩1,390 Trillion Order Book, a December Stage — Fab Lens, Issue 12
+A ₩1,390 Trillion Order Book, a December Stage — Lee Changwon, Issue 12
 @@ 3
 Reported ₩1,390 trillion in big tech AI chip contracts, a "silicon shield," and from tungsten to molybdenum — a map of the materials changeover. Korea's chip week through a process engineer's eyes.
 @@ 4
 A cleanroom technician lifts a round metal sputter target in front of a deposition chamber, while a new metal disc of a different tint waits in its packaging on the bench beside them. (AI-generated image)
 @@ 6
-Fab Lens · Issue 12
+Lee Changwon · Issue 12
 @@ 7
 A ₩1,390 trillion order book,<br/>a December stage
 @@ 8
@@ -147,7 +147,7 @@ Yongin mayor's remark (reported) — a local government expectation, not committ
 @@ 89
 <b>Macro</b>FOMC week — a week when the real economy's order book and stocks' discount rate move separately (see Headline 3).
 @@ 92
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue's "Signals from papers" is a preview special ahead of the IEDM 2026 program release (November), drawing on a round-up of the last conference. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue's "Signals from papers" is a preview special ahead of the IEDM 2026 program release (November), drawing on a round-up of the last conference. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
 @@ 94
 The answer on rates, and Micron's numbers
 @@ 95
@@ -168,6 +168,6 @@ Wednesday's FOMC decision and Micron's month-end earnings — two scales, the di
 <a href="https://www.apnews.kr/news/articleView.html?idxno=3051090" rel="noopener" target="_blank">Regular contracts after first tier closes — reported</a>
 @@ 104
 
-<span>Fab Lens · Issue 12</span>
+<span>Lee Changwon · Issue 12</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published September 14, 2026 · Signals checked as of September 14, 2026</span>

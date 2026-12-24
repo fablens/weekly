@@ -1,15 +1,15 @@
 @@ 0
-Foundry Eyes Memory — Fab Lens, Issue 20
+Foundry Eyes Memory — Lee Changwon, Issue 20
 @@ 1
-Fab Lens Issue 20. Reports that Nvidia asked TSMC to make 3D DRAM, DRAM whose value per area has overtaken 2nm, and the IEDM 2026 program release.
+Lee Changwon Issue 20. Reports that Nvidia asked TSMC to make 3D DRAM, DRAM whose value per area has overtaken 2nm, and the IEDM 2026 program release.
 @@ 2
-Foundry Eyes Memory — Fab Lens, Issue 20
+Foundry Eyes Memory — Lee Changwon, Issue 20
 @@ 3
 In Issue 15 we wrote of "an era when memory companies choose their foundry." Two months later, the question came from the opposite direction. Korea's chip week through a process engineer's eyes.
 @@ 4
 A microstructure cross-section contrasting a vertical well structure dug deep downward with a horizontal stack layered sideways. (AI-generated image)
 @@ 6
-Fab Lens · Issue 20
+Lee Changwon · Issue 20
 @@ 7
 Foundry<br/>eyes memory
 @@ 8
@@ -159,7 +159,7 @@ Korea 59 (21%) — tallied by a single secondary source, official check needed
 @@ 92
 <b>Landscape</b>SK hynix has outsourced the base die to TSMC since HBM4, so if this review becomes reality, cooperation and competition overlap (see Issue 15).
 @@ 95
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's Headline 1 is based on secondary material citing The Information's report and is not officially confirmed by TSMC or Nvidia. The DRAM value per area ($0.654/mm²) is an estimate based on spot prices, and the IEDM paper count is from a single secondary source and needs checking against the official program. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's Headline 1 is based on secondary material citing The Information's report and is not officially confirmed by TSMC or Nvidia. The DRAM value per area ($0.654/mm²) is an estimate based on spot prices, and the IEDM paper count is from a single secondary source and needs checking against the official program. This brief is not investment advice.
 @@ 97
 Did wafers grow?
 @@ 98
@@ -180,6 +180,6 @@ TSMC's October revenue is disclosed. Was September's −0.6% a seasonal adjustme
 <a {A22}>TSMC revenue disclosure schedule and the Q4 hurdle — GuruFocus</a>
 @@ 107
 
-<span>Fab Lens · Issue 20</span>
+<span>Lee Changwon · Issue 20</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published November 9, 2026 · Signals checked as of November 9, 2026</span>

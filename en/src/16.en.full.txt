@@ -1,15 +1,15 @@
 @@ 0
-It Earned ₩107 Trillion and Fell 2.42% — Fab Lens, Issue 16
+It Earned ₩107 Trillion and Fell 2.42% — Lee Changwon, Issue 16
 @@ 1
-Fab Lens Issue 16. Samsung's Q3 operating profit of ₩107.4 trillion — and the stock fell. Eight straight sessions of foreign selling, doubts about margin durability, and a record quarter for TSMC.
+Lee Changwon Issue 16. Samsung's Q3 operating profit of ₩107.4 trillion — and the stock fell. Eight straight sessions of foreign selling, doubts about margin durability, and a record quarter for TSMC.
 @@ 2
-It Earned ₩107 Trillion and Fell 2.42% — Fab Lens, Issue 16
+It Earned ₩107 Trillion and Fell 2.42% — Lee Changwon, Issue 16
 @@ 3
 ₩100 trillion in quarterly operating profit, a level neither Apple nor Nvidia has reached. Yet the stock fell that day. The market wasn't asking how much it earned but how long this margin will last.
 @@ 4
 A low-angle view looking up at a giant lithography tool with its side panel open. The internal optics module is exposed under orange work lights, and an engineer in a cleanroom suit standing in front looks tiny. (AI-generated image)
 @@ 6
-Fab Lens · Issue 16
+Lee Changwon · Issue 16
 @@ 7
 It earned ₩107 trillion<br/>and fell 2.42%
 @@ 8
@@ -157,7 +157,7 @@ NT$1.49T
 @@ 91
 <b>Electronics</b>Weak LG Electronics results seen as weighing on sentiment the same week (reported).
 @@ 94
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. Samsung Electronics' Q3 results are preliminary figures before external audit, and breakdowns by business were not disclosed. The operating margin of about 55% is the author's calculation from disclosed revenue and operating profit, not an item announced by the company. The High-NA content in "Signals from equipment" is all based on secondary reports and may differ from each company's official roadmap. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. Samsung Electronics' Q3 results are preliminary figures before external audit, and breakdowns by business were not disclosed. The operating margin of about 55% is the author's calculation from disclosed revenue and operating profit, not an item announced by the company. The High-NA content in "Signals from equipment" is all based on secondary reports and may differ from each company's official roadmap. This brief is not investment advice.
 @@ 96
 The day the businesses open up
 @@ 97
@@ -180,6 +180,6 @@ Show all sources (7)
 <a href="https://www.sedaily.com/article/20099787" rel="noopener" target="_blank">TSMC Q3 revenue jumps 51% — Seoul Economic Daily (10.8)</a>
 @@ 106
 
-<span>Fab Lens · Issue 16</span>
+<span>Lee Changwon · Issue 16</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published October 12, 2026 · Signals checked as of October 12, 2026</span>

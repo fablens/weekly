@@ -1,15 +1,15 @@
 @@ 0
-0.14 Points Short of Half — Fab Lens, Issue 15
+0.14 Points Short of Half — Lee Changwon, Issue 15
 @@ 1
-Fab Lens Issue 15. September chip exports at $60.3 billion, a 49.86% share, Micron beats guidance, and the eve of Samsung's ₩100 trillion. Fab Note: bit growth and ASP.
+Lee Changwon Issue 15. September chip exports at $60.3 billion, a 49.86% share, Micron beats guidance, and the eve of Samsung's ₩100 trillion. Fab Note: bit growth and ASP.
 @@ 2
-0.14 Points Short of Half — Fab Lens, Issue 15
+0.14 Points Short of Half — Lee Changwon, Issue 15
 @@ 3
 Chips became the first single item to top $60 billion in monthly exports — 49.86% of the total, 0.14pp short of half. A week when three scorecards came back at once. Korea's chip week through a process engineer's eyes.
 @@ 4
 Close-up of a wafer tilted up under the light. The die grid repeats regularly and glows in rainbow colors from diffracted light. (AI-generated image)
 @@ 6
-Fab Lens · Issue 15
+Lee Changwon · Issue 15
 @@ 7
 0.14 points<br/>short of half
 @@ 8
@@ -155,7 +155,7 @@ Beat guidance of $50B and consensus of $51.07B · gross margin 87%
 @@ 91
 <b>Samsung</b>Q3 HBM revenue estimated up 60% from the previous quarter — to be checked in preliminary results on 10/8 (reported).
 @@ 94
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The 49.86% chip export share is the ministry's $60.3 billion divided by total exports of $120.94 billion and is not an item in the government's official release. All Samsung Electronics Q3 figures are pre-announcement estimates. This issue was published a day late due to the October 5 public holiday. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The 49.86% chip export share is the ministry's $60.3 billion divided by total exports of $120.94 billion and is not an item in the government's official release. All Samsung Electronics Q3 figures are pre-announcement estimates. This issue was published a day late due to the October 5 public holiday. This brief is not investment advice.
 @@ 96
 The day ₩100 trillion prints — where does the stock go?
 @@ 97
@@ -174,6 +174,6 @@ Samsung's preliminary results on October 8. A first-ever ₩100 trillion quarter
 <a {A20}>Yongin chip cluster Dongil Highvill regular contracts October 1 — Financial News (9.29)</a>
 @@ 105
 
-<span>Fab Lens · Issue 15</span>
+<span>Lee Changwon · Issue 15</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published October 6, 2026 · Signals checked as of October 6, 2026</span>

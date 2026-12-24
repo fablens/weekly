@@ -54,7 +54,7 @@ def issue(n):
     if en:
         m2 = re.search(r'<meta (?=[^>]*name="description")[^>]*content="([^"]*)"', en)
         en_sum = clean(m2.group(1)) if m2 else ''
-        en_sum = re.sub(r"^Fab Lens,? Issue \d+[,.]?\s*(Korea's chip week through a process lens\.)?\s*", '', en_sum)
+        en_sum = re.sub(r"^Lee Changwon,? Issue \d+[,.]?\s*(Korea's chip week through a process lens\.)?\s*", '', en_sum)
     return dict(n=n, date=iso, date_ko=date, file=f'gongjeong-{n:02d}.html', summary_ko=summary, summary_en=en_sum,
                 ko=k, en=e, topics=topics, terms=terms,
                 faq=[dict(q_ko=a, a_ko=b, q_en=c, a_en=d) for a, b, c, d in FAQ.get(n, [])])
