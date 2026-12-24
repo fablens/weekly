@@ -569,5 +569,5 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
   if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
 }
 </script>
-</body>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
 </html>

@@ -7,8 +7,23 @@ ICONS = ('<!--icons--><link rel="icon" type="image/svg+xml" href="img/logo.svg">
 LOGO_CSS = ('<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}'
             '</style>')
 
+LANG_JS = ('<script id="langsw-js">addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");if(!a)return;'
+           'const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];'
+           'const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};'
+           'addEventListener("scroll",upd,{passive:true});upd();});</script>')
+SW_CSS = ('<style id="langsw-css">.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;'
+          'font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}'
+          '@media print{.langsw{display:none}}</style>')
+
 def fix(path, og):
     s = open(path, encoding="utf8").read()
+    s = re.sub(r'<script id="langsw-js">.*?</script>|<style id="langsw-css">.*?</style>|<a class="langsw"[^>]*>.*?</a>', '', s, flags=re.S)
+    m = re.match(r"gongjeong-(\d\d)\.html", os.path.basename(path))
+    if m and os.path.exists(f"en/gongjeong-{m.group(1)}.html"):
+        n = m.group(1)
+        s = s.replace('</head>', SW_CSS + LANG_JS + f'<link rel="alternate" hreflang="en" href="{BASE}en/gongjeong-{n}.html">\n</head>', 1)
+        s = re.sub(r'(<body[^>]*>)', r'\1' + f'<a class="langsw" href="en/gongjeong-{n}.html" lang="en" hreflang="en">EN</a>', s, count=1)
+        s = re.sub(r'<link rel="alternate" hreflang="en"[^>]*>\n(?=.*<link rel="alternate" hreflang="en")', '', s, flags=re.S)
     s = re.sub(r'<!--icons-->.*?<!--/icons-->', '', s)
     s = s.replace('<link rel="preconnect" href="https://fonts.googleapis.com">', ICONS + '\n<link rel="preconnect" href="https://fonts.googleapis.com">', 1)
     s = re.sub(r'(<meta property="og:image" content=")[^"]*(")', r'\g<1>' + BASE + og + r'\2', s)

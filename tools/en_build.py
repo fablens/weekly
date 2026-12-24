@@ -45,7 +45,9 @@ def heads(soup):
     return h
 
 def load(n):
-    return BeautifulSoup(open(f"{ROOT}/gongjeong-{n}.html", encoding="utf8").read(), "html.parser")
+    html = open(f"{ROOT}/gongjeong-{n}.html", encoding="utf8").read()
+    html = re.sub(r'<script id="langsw-js">.*?</script>|<style id="langsw-css">.*?</style>|<a class="langsw"[^>]*>.*?</a>|<link rel="alternate" hreflang="en"[^>]*>', '', html, flags=re.S)
+    return BeautifulSoup(html, "html.parser")
 
 def items(soup):
     res = []
@@ -75,10 +77,11 @@ def memory():
     """이미 번역한 호들의 (한국어 조각 → 영어) 대응. 같은 문구는 다시 번역하지 않는다."""
     import glob
     tm = {}
-    for enp in sorted(glob.glob(f"{ROOT}/en/src/*.en.txt")):
+    for enp in sorted(glob.glob(f"{ROOT}/en/src/[0-9][0-9].en.txt")):
         n = os.path.basename(enp)[:2]
         ko = parse(f"{ROOT}/en/src/{n}.ko.txt") if os.path.exists(f"{ROOT}/en/src/{n}.ko.txt") else {}
-        en = parse(enp)
+        full = enp.replace(".en.txt", ".en.full.txt")
+        en = parse(full if os.path.exists(full) else enp)
         for i, t in en.items():
             if i in ko: tm[norm(ko[i])] = t
     return tm
@@ -94,10 +97,23 @@ def main():
             for i, (k, el, v) in enumerate(its):
                 if norm(v) in tm: continue
                 f.write(f"@@ {i}\n{v}\n"); todo += 1
+        # 읽기용 축약본: <a ...> 여는 태그를 {A숫자}로 바꿔 둔다 (번역문에도 같은 표기를 쓰면 빌드 때 복원)
+        txt = open(f"{ROOT}/en/src/{n}.ko.txt", encoding="utf8").read()
+        tags = []
+        def rep(m):
+            tags.append(m.group(0)); return "<a {A%d}>" % (len(tags) - 1)
+        short = re.sub(r"<a [^>]*>", rep, txt)
+        open(f"{ROOT}/en/src/{n}.ko.short.txt", "w", encoding="utf8").write(short)
+        import json; json.dump(tags, open(f"{ROOT}/en/src/{n}.atags.json", "w"))
         print(len(its), "segments,", todo, "to translate")
         return
     tr = {i: tm[norm(v)] for i, (k, el, v) in enumerate(its) if norm(v) in tm}
-    tr.update(parse(f"{ROOT}/en/src/{n}.en.txt"))
+    raw = open(f"{ROOT}/en/src/{n}.en.txt", encoding="utf8").read()
+    if os.path.exists(f"{ROOT}/en/src/{n}.atags.json"):
+        import json; tags = json.load(open(f"{ROOT}/en/src/{n}.atags.json"))
+        raw = re.sub(r"<a \{A(\d+)\}>", lambda m: tags[int(m.group(1))], raw)
+    open(f"{ROOT}/en/src/{n}.en.full.txt", "w", encoding="utf8").write(raw)
+    tr.update(parse(f"{ROOT}/en/src/{n}.en.full.txt"))
     miss = [i for i in range(len(its)) if i not in tr]
     if miss: print("MISSING", miss); sys.exit(2)
     for i, (k, el, v) in enumerate(its):
@@ -117,6 +133,8 @@ def main():
     soup.head.append(css)
     sw = BeautifulSoup(f'<a class="langsw" href="../gongjeong-{n}.html" lang="ko" hreflang="ko">한국어</a>', "html.parser")
     soup.body.insert(0, sw)
+    js = BeautifulSoup('<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script>', "html.parser")
+    soup.body.append(js)
     lk = BeautifulSoup(f'<link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-{n}.html">', "html.parser")
     soup.head.append(lk)
     html = str(soup)
