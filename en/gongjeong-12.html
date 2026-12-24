@@ -207,6 +207,27 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
 @media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
+<style id="guess-css">
+.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
+.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
+.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
+.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.guess input[type=range]{width:100%;accent-color:#111;height:34px}
+.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.guess button.s{background:transparent;color:var(--ink)}
+.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
+.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
+.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
+.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
+.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
+.figs td.flip{cursor:pointer;position:relative}.figs td.flip:not(.open){color:transparent;background:repeating-linear-gradient(45deg,var(--panel),var(--panel) 6px,var(--soft,#fff8d6) 6px,var(--soft,#fff8d6) 12px)}
+.figs td.flip:not(.open)::after{content:'?';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink);font-weight:800}
+.figs td.flip.open{background:#fff3b0;color:#111;transition:background .4s}
+@media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
+.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
+@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
 <style id="corners-css">
 .helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
 .helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
@@ -230,27 +251,6 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
 .related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
 @media print{.related{display:none}}
-</style>
-<style id="guess-css">
-.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
-.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
-.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
-.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
-.guess input[type=range]{width:100%;accent-color:#111;height:34px}
-.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
-.guess button.s{background:transparent;color:var(--ink)}
-.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
-.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
-.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
-.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
-.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
-.figs td.flip{cursor:pointer;position:relative}.figs td.flip:not(.open){color:transparent;background:repeating-linear-gradient(45deg,var(--panel),var(--panel) 6px,var(--soft,#fff8d6) 6px,var(--soft,#fff8d6) 12px)}
-.figs td.flip:not(.open)::after{content:'?';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink);font-weight:800}
-.figs td.flip.open{background:#fff3b0;color:#111;transition:background .4s}
-@media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
-.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
-@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
 </style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
@@ -300,7 +300,7 @@ html[lang=en] .printbtn{right:84px}
 <span><b>Signals checked</b> as of September 14, 2026</span>
 <span><b>Reading time</b> about 10 min</span></div>
 </div>
-<div aria-label="A cleanroom technician lifts a round metal sputter target in front of a deposition chamber, while a new metal disc of a different tint waits in its packaging on the bench beside them. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-a0b1cc6afb9c.jpg);background-image:image-set(url(../img/p-a0b1cc6afb9c.webp) type("image/webp"),url(../img/p-a0b1cc6afb9c.jpg) type("image/jpeg")) type("image/webp"),url(../img/p-a0b1cc6afb9c.jpg) type("image/jpeg"))"></div>
+<div aria-label="A cleanroom technician lifts a round metal sputter target in front of a deposition chamber, while a new metal disc of a different tint waits in its packaging on the bench beside them. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-a0b1cc6afb9c.jpg);background-image:image-set(url(../img/p-a0b1cc6afb9c.webp) type("image/webp"),url(../img/p-a0b1cc6afb9c.jpg) type("image/jpeg"))"></div>
 </header>
 <nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from papers</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a></nav>
 <!-- ================= 핵심 3줄 ================= -->

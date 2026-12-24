@@ -207,31 +207,6 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
 @media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
-<style id="corners-css">
-.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
-.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
-.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
-.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
-.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
-.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
-.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
-.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
-.helper summary::before{content:'Q ';color:var(--accent)}
-.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
-.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
-.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
-@media print{.helper details{display:block}.helper details p{display:block}}
-</style>
-<style id="photo-css">.photo{margin:16px 0 12px;max-width:640px}.photo img{display:block;width:100%;height:auto}.photo figcaption{font-size:13px;color:var(--mut);margin-top:6px}.photo figcaption a{color:inherit}@media print{.photo img{max-height:70mm;width:auto}}</style>
-<style id="related-css">
-.related .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
-.related .rc{display:block;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--body);background:var(--bg)}
-.related .rc:hover{border-color:var(--ink)}.related .rc small{display:block;font-size:12px;color:var(--mut);margin-bottom:6px}
-.related .rc b{display:block;font-size:17px;color:var(--ink);line-height:1.4}
-.related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
-.related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
-@media print{.related{display:none}}
-</style>
 <style id="guess-css">
 .guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
 .guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
@@ -252,6 +227,31 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 @media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
 .figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
 @media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
+<style id="photo-css">.photo{margin:16px 0 12px;max-width:640px}.photo img{display:block;width:100%;height:auto}.photo figcaption{font-size:13px;color:var(--mut);margin-top:6px}.photo figcaption a{color:inherit}@media print{.photo img{max-height:70mm;width:auto}}</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="related-css">
+.related .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.related .rc{display:block;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--body);background:var(--bg)}
+.related .rc:hover{border-color:var(--ink)}.related .rc small{display:block;font-size:12px;color:var(--mut);margin-bottom:6px}
+.related .rc b{display:block;font-size:17px;color:var(--ink);line-height:1.4}
+.related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
+.related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
+@media print{.related{display:none}}
 </style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
@@ -301,7 +301,7 @@ html[lang=en] .printbtn{right:84px}
 <span><b>Signals checked</b> as of December 14, 2026</span>
 <span><b>Reading time</b> about 12 min</span></div>
 </div>
-<div aria-label="An extreme close-up of thin metal lines lined up at nearly equal spacing. The gaps alternate slightly between wide and narrow, orange light gathers in the slits, and focus softens toward the right. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-ea14a7a18edf.jpg);background-image:image-set(url(../img/p-ea14a7a18edf.webp) type("image/webp"),url(../img/p-ea14a7a18edf.jpg) type("image/jpeg")) type("image/webp"),url(../img/p-ea14a7a18edf.jpg) type("image/jpeg"))"></div>
+<div aria-label="An extreme close-up of thin metal lines lined up at nearly equal spacing. The gaps alternate slightly between wide and narrow, orange light gathers in the slits, and focus softens toward the right. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-ea14a7a18edf.jpg);background-image:image-set(url(../img/p-ea14a7a18edf.webp) type("image/webp"),url(../img/p-ea14a7a18edf.jpg) type("image/jpeg"))"></div>
 </header>
 <nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">Signals from papers</a><a href="#s-4">K-Radar</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">Quick hits</a></nav>
 <!-- ================= 핵심 3줄 ================= -->

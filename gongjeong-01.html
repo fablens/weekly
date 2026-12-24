@@ -27,6 +27,9 @@
 
 
 
+
+
+
 <!--icons--><link rel="icon" type="image/svg+xml" href="img/logo.svg"><link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><!--/icons-->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Inter+Tight:wght@800&display=swap" rel="stylesheet">
@@ -212,31 +215,6 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
 @media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
-<style id="corners-css">
-.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
-.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
-.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
-.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
-.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
-.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
-.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
-.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
-.helper summary::before{content:'Q ';color:var(--accent)}
-.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
-.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
-.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
-@media print{.helper details{display:block}.helper details p{display:block}}
-</style>
-<style id="photo-css">.photo{margin:16px 0 12px;max-width:640px}.photo img{display:block;width:100%;height:auto}.photo figcaption{font-size:13px;color:var(--mut);margin-top:6px}.photo figcaption a{color:inherit}@media print{.photo img{max-height:70mm;width:auto}}</style>
-<style id="related-css">
-.related .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
-.related .rc{display:block;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--body);background:var(--bg)}
-.related .rc:hover{border-color:var(--ink)}.related .rc small{display:block;font-size:12px;color:var(--mut);margin-bottom:6px}
-.related .rc b{display:block;font-size:17px;color:var(--ink);line-height:1.4}
-.related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
-.related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
-@media print{.related{display:none}}
-</style>
 <style id="guess-css">
 .guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
 .guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
@@ -257,6 +235,31 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 @media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
 .figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
 @media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
+<style id="photo-css">.photo{margin:16px 0 12px;max-width:640px}.photo img{display:block;width:100%;height:auto}.photo figcaption{font-size:13px;color:var(--mut);margin-top:6px}.photo figcaption a{color:inherit}@media print{.photo img{max-height:70mm;width:auto}}</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="related-css">
+.related .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.related .rc{display:block;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--body);background:var(--bg)}
+.related .rc:hover{border-color:var(--ink)}.related .rc small{display:block;font-size:12px;color:var(--mut);margin-bottom:6px}
+.related .rc b{display:block;font-size:17px;color:var(--ink);line-height:1.4}
+.related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
+.related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
+@media print{.related{display:none}}
 </style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
@@ -293,8 +296,8 @@ html[lang=en] .printbtn{right:84px}
 <!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/gongjeong-01.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-01.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-01.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "돈은 용인으로, 부가가치는 후공정으로", "datePublished": "2026-07-03T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "ko", "image": ["https://fablens.github.io/weekly/img/og-01.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/gongjeong-01.html", "author": {"@type": "Person", "name": "이창원"}, "publisher": {"@type": "Organization", "name": "공정한 시선", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "공정한 시선"}, "issueNumber": "1"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "SK하이닉스는 왜 나스닥에서 돈을 모으나?", "acceptedAnswer": {"@type": "Answer", "text": "ADR로 최대 45.5조 원을 조달해 용인 클러스터 1기 팹과 청주 첨단 패키징 팹(P&T7)에 쓴다. 메모리 다음 경쟁이 패키징에서 갈린다는 판단이다."}}, {"@type": "Question", "name": "삼성과 SK하이닉스의 HBM4 전략은 어떻게 다른가?", "acceptedAnswer": {"@type": "Answer", "text": "삼성은 속도전, SK하이닉스는 수익전이다. 범용 D램 값이 급등하면서 라인을 HBM으로 돌리는 기회비용이 바뀌고 있다는 것이 이 호의 해석이다."}}]}</script><!--/seo-->
 </head>
 <body>
-<button type="button" class="printbtn" onclick="window.print()" aria-label="인쇄·PDF 저장">인쇄·PDF 저장</button>
-<a class="langsw" href="en/gongjeong-01.html" lang="en" hreflang="en">EN</a>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="인쇄·PDF 저장">인쇄·PDF 저장</button><a class="langsw" href="en/gongjeong-01.html" lang="en" hreflang="en">EN</a>
+
 
 <div id="gauge"></div>
 
@@ -311,7 +314,7 @@ html[lang=en] .printbtn{right:84px}
     </div>
     
   </div>
-  <div class="hart" role="img" aria-label="HBM 적층 구조의 매크로 촬영 이미지 (AI 생성 이미지)" style="background-image:url(img/p-b00b1f4294b5.jpg);background-image:image-set(url(img/p-b00b1f4294b5.webp) type("image/webp"),url(img/p-b00b1f4294b5.jpg) type("image/jpeg")) type("image/webp"),url(img/p-b00b1f4294b5.jpg) type("image/jpeg"))"></div>
+  <div class="hart" role="img" aria-label="HBM 적층 구조의 매크로 촬영 이미지 (AI 생성 이미지)" style="background-image:url(img/p-b00b1f4294b5.jpg);background-image:image-set(url(img/p-b00b1f4294b5.webp) type("image/webp"),url(img/p-b00b1f4294b5.jpg) type("image/jpeg"))"></div>
 </header>
 
 <nav class="scroll" aria-label="코너 바로가기"><a href="#s-1">핵심 3줄</a><a href="#s-2">글로벌 헤드라인</a><a href="#s-3">K-레이더</a><a href="#s-4">논문에서 온 신호</a><a href="#s-5">공정 한 컷</a><a href="#s-6">지표</a><a href="#s-7">캘린더</a><a href="#s-8">한 줄 동향</a></nav>
