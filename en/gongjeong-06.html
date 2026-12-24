@@ -189,7 +189,25 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 
 </style>
 <style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
-<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-06.html" hreflang="ko" rel="alternate"/></head>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-06.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
 <body><a class="langsw" href="../gongjeong-06.html" hreflang="ko" lang="ko">한국어</a>
 <div id="gauge"></div>
 <!-- ================= 히어로 ================= -->
@@ -217,6 +235,8 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 </div>
 </div>
 </section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Q2 operating profit: two sides inside one company</h4><div class="frow"><span>Samsung chips (DS)</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar hl" style="left:18.52%;width:63.53%"></span><span class="val" style="right:17.95%">₩89.2T</span></div></div><div class="frow"><span>Samsung devices (DX)</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:17.95%;width:0.57%"></span><span class="val" style="right:82.05%">−₩0.8T</span></div></div><div class="frow"><span>SK hynix</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:18.52%;width:43.09%"></span><span class="val" style="left:61.61%">₩60.5T</span></div></div><div class="frow"><span>SK hynix consensus</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:18.52%;width:45.58%"></span><span class="val" style="left:64.10%">₩64T</span></div></div><div class="fnote">Source: Company results, reports</div></figure></div></div></section><!--/figs-->
+
 <!-- ================= 글로벌 헤드라인 ================= -->
 <section class="block" id="s-2">
 <div class="wrap">
