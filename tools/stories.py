@@ -18,7 +18,7 @@ STORIES = [
  dict(id='half', ko='수출의 절반', en="Half of Korea's exports",
       hk='40.3%에서 51.8%까지. 다섯 번 멈춘 끝에 절반을 넘은 숫자를 따라갑니다.',
       he='From 40.3% to 51.8%: the chip export share that stopped four times before passing half.',
-      ns=[7, 11, 15, 19, 21, 22, 24, 25]),
+      ns=[7, 11, 15, 19, 21, 22, 24, 25, 27]),
  dict(id='yongin', ko='용인 클러스터의 시간표', en="Yongin's timetable",
       hk='착공 목표에서 첫 아파트 청약, 클린룸 개방까지. 산단이 도시가 되는 과정입니다.',
       he='From a groundbreaking target to the first apartments and an earlier cleanroom: a cluster becoming a town.',
@@ -34,11 +34,11 @@ STORIES = [
  dict(id='price', ko='메모리 가격의 기울기', en='The slope of memory prices',
       hk='오르기만 하던 계약가의 기울기가 꺾이고, 처음 내린 품목이 나오기까지.',
       he='How contract prices kept rising but bent, until the first item turned down.',
-      ns=[2, 8, 17, 21, 24, 26]),
+      ns=[2, 8, 17, 21, 24, 26, 27]),
  dict(id='stage', ko='12월의 무대, D램을 눕히는 길', en="December's stage: laying DRAM down",
       hk='석 달 전 적어 둔 네 질문이 IEDM에서 답을 받기까지.',
       he='Four questions written down in September, answered at IEDM in December.',
-      ns=[8, 12, 13, 20, 23, 25, 26]),
+      ns=[8, 12, 13, 20, 23, 25, 26, 27]),
 ]
 for s in STORIES:
     s['ns'] = [n for n in s['ns'] if n in I]
