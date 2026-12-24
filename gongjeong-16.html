@@ -244,6 +244,15 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
 @media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
 </style>
+<style id="related-css">
+.related .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.related .rc{display:block;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--body);background:var(--bg)}
+.related .rc:hover{border-color:var(--ink)}.related .rc small{display:block;font-size:12px;color:var(--mut);margin-bottom:6px}
+.related .rc b{display:block;font-size:17px;color:var(--ink);line-height:1.4}
+.related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
+.related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
+@media print{.related{display:none}}
+</style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
 html[lang=en] .printbtn{right:84px}
@@ -480,6 +489,7 @@ html[lang=en] .printbtn{right:84px}
 </section>
 
 <!-- 구독 -->
+<!--related--><section class="block related" id="s-rel"><div class="wrap"><div class="sec-title">같이 읽으면 좋은 호</div><div class="rgrid"><a class="rc" href="gongjeong-25.html"><small>25호 · 2026. 12. 14.</small><b>석 달 전의 네 질문, 12월의 답</b></a><a class="rc" href="gongjeong-20.html"><small>20호 · 2026. 11. 9.</small><b>파운드리가 메모리를 넘본다</b></a><a class="rc" href="gongjeong-19.html"><small>19호 · 2026. 11. 3.</small><b>삼성전자의 99%</b></a></div><div class="rnav"><a href="gongjeong-15.html">← 이전 호</a><a href="gongjeong-17.html">다음 호 →</a></div></div></section><!--/related-->
 <!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">읽기 도우미</div><div class="sec-desc">처음 오신 분을 위한 읽는 법과, 이번 호에서 나올 법한 질문과 용어를 모았습니다.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>읽는 법</h4><ul><li><b>핵심 3줄</b>만 읽어도 이번 주 흐름은 따라갑니다.</li><li><b>So what?</b>은 뉴스를 팹의 현실로 옮긴 해설, <b>기업 시사점</b>·<b>정책 시사점</b>은 판단에 쓸 결론입니다.</li><li><b>(보도)</b>는 2차 보도 기반, <b>(필자 해석)</b>은 공개 정보에 대한 개인 견해, <b>(필자 계산)</b>은 발표 수치로 직접 계산한 값입니다.</li><li><b>지난 호 후속</b> 배지가 붙은 카드는 앞선 호의 예고나 질문을 이어 받습니다.</li><li><b>공정 한 컷</b>은 용어 하나를 현장 비유로 푸는 코너입니다.</li></ul></div><div class="hbox"><h4><i>2</i>예상 질문</h4><details><summary>삼성 3분기 잠정실적은?</summary><p>영업이익 107.4조 원, 매출 195조 원. 분기 영업이익 100조를 넘은 첫 테크 기업이다.</p></details><details><summary>그런데 주가는 왜 내렸나?</summary><p>그날 2.42% 내린 26만2,000원이었다. 외국인은 8거래일 연속 순매도했고, "높은 마진의 지속성에 대한 의구심"이라는 분석이 나왔다(보도).</p></details></div><div class="hbox"><h4><i>3</i>용어 풀이</h4><dl><dt>컨센서스</dt><dd>증권사 전망치의 평균. 실적이 이보다 높으면 상회, 낮으면 하회라고 한다.</dd><dt>리드타임</dt><dd>주문부터 납품까지 걸리는 시간. 길어질수록 공급이 빠듯하다는 뜻이다.</dd><dt>HBM</dt><dd>D램 다이 여러 장을 수직으로 쌓고 구멍(TSV)으로 이어 대역폭을 크게 늘린 메모리. AI 가속기 옆에 붙는다.</dd><dt>High-NA</dt><dd>렌즈 개구수(NA)를 0.33에서 0.55로 키운 차세대 EUV. 더 가는 선을 한 번에 찍는다.</dd><dt>EUV</dt><dd>파장 13.5나노의 극자외선으로 회로를 찍는 노광 기술. 장비는 ASML만 만든다.</dd><dt>A14</dt><dd>TSMC의 2나노 다음 세대 공정. 2028년 양산 궤도라고 공식 자료에 적었다.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">용어 사전 전체 보기 →</a></p></div><div class="hbox"><h4><i>4</i>검수 방식</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">이 호의 출처 링크 7건 · 공식 자료 표기 0곳 · (보도) 표기 7곳 · 필자 해석·계산 표기 9곳.</p><ul><li>모든 수치에 출처를 달고, 확인 못 한 값은 싣지 않고 다음 호 트래킹으로 넘깁니다.</li><li>전망은 확정 로드맵·업계 컨센서스·필자 해석으로 나눠 적습니다.</li><li>발행 전 점검 스크립트로 태그 짝, 링크, 영어판 한글 잔존, 개인 발행 경계를 검사합니다.</li><li>본 브리핑은 투자 권유가 아닙니다.</li></ul></div></div></div></section><!--/corners-->
 <section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
   <div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
