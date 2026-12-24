@@ -163,7 +163,7 @@ SPEC = {
                  B('24호(11월)', 'Issue 24 (Nov)', 51.8, '51.8%', hl=True)],
            note_ko='산업부·관세청 잠정 · 점선은 절반(50%)', note_en='Trade ministry, Korea Customs Service (preliminary) · dashed line = half (50%)'),
       dict(kind='bar', ko='같은 공장, 다른 방향의 가격', en='Same fabs, prices heading different ways',
-           unit_ko='%', rows=[B('128Gb MLC 낸드 고정가(11월)', '128Gb MLC NAND fixed (Nov)', -8.0, '-8.0%'),
+           unit_ko='%', rows=[B('128Gb MLC 낸드 고정가(11월)', '128Gb MLC NAND contract (Nov)', -8.0, '-8.0%'),
                               B('내년 HBM 평균판매가(전망)', 'Next-year HBM ASP (outlook)', 122, '+122%', hl=True)],
            note_ko='보도·트렌드포스 전망', note_en='Reports, TrendForce outlook')],
  25: [dict(kind='bar', ko='반도체 수출 일평균(달력일 기준)', en='Daily average chip exports (calendar days)',
