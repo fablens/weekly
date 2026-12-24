@@ -22,9 +22,9 @@ def ino(n, lang):
     return f'{n}호' if lang == 'ko' else f'Issue {n}'
 
 NAV = {
- 'ko': [('index.html', '대문'), ('glossary.html', '용어 사전'), ('topics.html', '주제별'), ('companies.html', '기업별'), ('map.html', '클러스터 지도'),
+ 'ko': [('index.html', '대문'), ('about.html', '소개'), ('glossary.html', '용어 사전'), ('topics.html', '주제별'), ('companies.html', '기업별'), ('map.html', '클러스터 지도'),
         ('graph.html', '관계도'), ('sources.html', '원문 자료실'), ('dashboard.html', '지표'), ('scorecard.html', '성적표')],
- 'en': [('index.html', 'Home'), ('glossary.html', 'Glossary'), ('topics.html', 'Topics'), ('companies.html', 'Companies'), ('map.html', 'Cluster map'),
+ 'en': [('index.html', 'Home'), ('about.html', 'About'), ('glossary.html', 'Glossary'), ('topics.html', 'Topics'), ('companies.html', 'Companies'), ('map.html', 'Cluster map'),
         ('graph.html', 'Graph'), ('sources.html', 'Sources'), ('dashboard.html', 'Metrics'), ('scorecard.html', 'Scorecard')],
 }
 BRAND = {'ko': '공정한 시선', 'en': 'Fab Lens'}
