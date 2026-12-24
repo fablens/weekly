@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-issue="10">
 <head>
 <meta charset="UTF-8">
 <!-- Google tag (gtag.js) -->
@@ -21,12 +21,6 @@
 <meta property="og:url" content="https://fablens.github.io/weekly/gongjeong-10.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fablens.github.io/weekly/img/og-10.png">
-
-
-
-
-
-
 <!--icons--><link rel="icon" type="image/svg+xml" href="img/logo.svg"><link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><!--/icons-->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Inter+Tight:wght@800&display=swap" rel="stylesheet">
@@ -212,6 +206,27 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
 @media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
+<style id="guess-css">
+.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
+.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
+.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
+.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.guess input[type=range]{width:100%;accent-color:#111;height:34px}
+.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.guess button.s{background:transparent;color:var(--ink)}
+.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
+.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
+.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
+.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
+.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
+.figs td.flip{cursor:pointer;position:relative}.figs td.flip:not(.open){color:transparent;background:repeating-linear-gradient(45deg,var(--panel),var(--panel) 6px,var(--soft,#fff8d6) 6px,var(--soft,#fff8d6) 12px)}
+.figs td.flip:not(.open)::after{content:'?';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink);font-weight:800}
+.figs td.flip.open{background:#fff3b0;color:#111;transition:background .4s}
+@media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
+.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
+@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
 <style id="corners-css">
 .helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
 .helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
@@ -236,26 +251,21 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
 @media print{.related{display:none}}
 </style>
-<style id="guess-css">
-.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
-.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
-.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
-.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
-.guess input[type=range]{width:100%;accent-color:#111;height:34px}
-.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
-.guess button.s{background:transparent;color:var(--ink)}
-.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
-.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
-.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
-.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
-.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
-.figs td.flip{cursor:pointer;position:relative}.figs td.flip:not(.open){color:transparent;background:repeating-linear-gradient(45deg,var(--panel),var(--panel) 6px,var(--soft,#fff8d6) 6px,var(--soft,#fff8d6) 12px)}
-.figs td.flip:not(.open)::after{content:'?';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink);font-weight:800}
-.figs td.flip.open{background:#fff3b0;color:#111;transition:background .4s}
-@media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
-.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
-@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+<style id="stories-css">
+.stories .st{border-top:1px solid var(--line);padding:16px 0}.stories .st:first-of-type{border-top:0}
+.stories .st h4{margin:0;font-size:18px;color:var(--ink)}.stories .st h4 a{color:inherit;text-decoration:none;border-bottom:2px solid #ffc400}
+.stories .st .meta{font-size:13px;color:var(--mut);margin:2px 0 10px}
+.st-dots{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.st-dots a{display:inline-block;min-width:44px;padding:5px 8px;font-size:13px;font-weight:600;text-align:center;border:1px solid var(--line);color:var(--body);text-decoration:none;background:var(--bg)}
+.st-dots a.rd{background:light-dark(#f1efe8,#26241e);color:var(--mut)}
+.st-dots a.rd::after{content:' ✓'}
+.st-dots a.cur{background:#ffc400;color:#111;border-color:#111}
+.st-next{margin:10px 0 0;font-size:15px}.st-next[hidden]{display:none}.st-next a{font-weight:700;color:var(--ink)}
+.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{margin-top:14px;font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.sharebtn .ok{font-weight:400;margin-left:6px}
+@media print{.stories,.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{display:none}}
 </style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
@@ -292,8 +302,8 @@ html[lang=en] .printbtn{right:84px}
 <!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/gongjeong-10.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-10.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-10.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "훈풍이 국경에서 멈췄다", "datePublished": "2026-08-31T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "ko", "image": ["https://fablens.github.io/weekly/img/og-10.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/gongjeong-10.html", "author": {"@type": "Person", "name": "이창원"}, "publisher": {"@type": "Organization", "name": "공정한 시선", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "공정한 시선"}, "issueNumber": "10"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "엔비디아는 올랐는데 한국 반도체는 왜 내렸나?", "acceptedAnswer": {"@type": "Answer", "text": "엔비디아는 +8.7%였지만 다음 날 코스피 -1.79%, 삼성 -3.4%, SK하이닉스 -4.5%였다. 차익실현에 미국의 반도체 관세 확대 검토 보도가 겹쳤다."}}, {"@type": "Question", "name": "잭슨홀에서 무슨 일이 있었나?", "acceptedAnswer": {"@type": "Answer", "text": "워시 연준 의장의 \"인플레 과열\" 발언에 9월 금리 인상 베팅이 57%로 올랐다."}}]}</script><!--/seo-->
 </head>
 <body>
-<button type="button" class="printbtn" onclick="window.print()" aria-label="인쇄·PDF 저장">인쇄·PDF 저장</button>
-<a class="langsw" href="en/gongjeong-10.html" lang="en" hreflang="en">EN</a>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="인쇄·PDF 저장">인쇄·PDF 저장</button><a class="langsw" href="en/gongjeong-10.html" lang="en" hreflang="en">EN</a>
+
 
 <div id="gauge"></div>
 
@@ -309,7 +319,7 @@ html[lang=en] .printbtn{right:84px}
       <span><b>읽는 시간</b> 약 9분</span>
     </div>
   </div>
-  <div class="hart" role="img" aria-label="야간 항만 세관 검사대의 반도체 운송 케이스 (AI 생성 이미지)" style="background-image:url(img/p-d10940c2b7a4.jpg)"></div>
+  <div class="hart" role="img" aria-label="야간 항만 세관 검사대의 반도체 운송 케이스 (AI 생성 이미지)" style="background-image:url(img/p-d10940c2b7a4.jpg);background-image:image-set(url(img/p-d10940c2b7a4.webp) type("image/webp"),url(img/p-d10940c2b7a4.jpg) type("image/jpeg"))"></div>
 </header>
 
 <nav class="scroll" aria-label="코너 바로가기"><a href="#s-1">핵심 3줄</a><a href="#s-2">글로벌 헤드라인</a><a href="#s-3">K-레이더</a><a href="#s-4">공정 한 컷</a><a href="#s-5">지표</a><a href="#s-6">캘린더</a><a href="#s-7">한 줄 동향</a></nav>
@@ -362,7 +372,7 @@ html[lang=en] .printbtn{right:84px}
 <!-- ================= 인용 ================= -->
 <div class="pull wrap reveal">
   <blockquote>"실적 사이클과 정책 사이클이<br><span>처음으로 반대를 가리켰다</span>"</blockquote>
-  <div class="who">— 이번 주 글로벌 헤드라인의 결론</div>
+  <div class="who">— 이번 주 글로벌 헤드라인의 결론</div><!--share--><button type="button" class="sharebtn" data-text="&quot;실적 사이클과 정책 사이클이 처음으로 반대를 가리켰다&quot;" data-ok="링크를 복사했어요">이번 주 한마디 공유하기<span class="ok" aria-live="polite"></span></button><!--/share-->
 </div>
 
 <!-- ================= K-레이더 ================= -->
@@ -528,5 +538,22 @@ b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').on
 b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
 })();
 </script>
+<script id="stories-js">(function(){var K='gj-read',r=[];try{r=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+var N=+(document.documentElement.dataset.issue||0);
+function save(){try{localStorage.setItem(K,JSON.stringify(r))}catch(e){}}
+function has(n){return r.indexOf(n)>=0}
+function paint(){document.querySelectorAll('[data-rd]').forEach(function(a){if(has(+a.dataset.rd))a.classList.add('rd')});
+document.querySelectorAll('.st[data-ns]').forEach(function(st){var ns=JSON.parse(st.dataset.ns),c=ns.filter(has).length,m=st.querySelector('.cnt');
+if(m)m.textContent=m.dataset.f.replace('{r}',c).replace('{m}',ns.length);
+var nx=st.querySelector('.st-next');if(nx){var i=ns.indexOf(N),t=null;for(var k=1;k<ns.length;k++){var q=ns[(i+k)%ns.length];if(!has(q)&&q!==N){t=q;break}}
+if(t){var a=st.querySelector('[data-rd="'+t+'"]');nx.querySelector('a').href=a.getAttribute('href');nx.querySelector('a').textContent=a.title;nx.hidden=false}else nx.hidden=true}
+var go=st.querySelector('.go');if(go){var u=ns.filter(function(q){return !has(q)})[0];if(c&&u){go.href=st.querySelector('[data-rd="'+u+'"]').getAttribute('href');go.textContent=go.dataset.cont}else if(!u){go.textContent=go.dataset.done}}});
+var tot=document.querySelector('.st-total');if(tot){var ns=JSON.parse(tot.dataset.all),c=ns.filter(has).length;tot.textContent=c?tot.dataset.f.replace('{r}',c).replace('{t}',ns.length):''}}
+function mark(){if(N&&!has(N)){r.push(N);save();paint();if(window.gtag)gtag('event','issue_read',{issue:N})}}
+if(N){setTimeout(mark,40000);addEventListener('scroll',function(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.6)mark()},{passive:true})}
+document.querySelectorAll('.sharebtn').forEach(function(b){b.addEventListener('click',function(){var u=location.href.split('#')[0].split('?')[0]+'?utm_source=share&utm_medium=web&utm_campaign=issue'+(N<10?'0':'')+N,t=b.dataset.text+' — '+document.title;
+if(window.gtag)gtag('event','share',{issue:N});if(navigator.share){navigator.share({title:document.title,text:b.dataset.text,url:u}).catch(function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(t+' '+u).then(function(){b.querySelector('.ok').textContent=b.dataset.ok})}})});
+paint()})();</script>
 </body>
 </html>

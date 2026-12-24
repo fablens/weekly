@@ -53,7 +53,7 @@
 "date_ko": "2026. 7. 3.",
 "file": "gongjeong-01.html",
 "summary_ko": "SK하이닉스의 45조 원 ADR, HBM4를 둘러싼 삼성·SK하이닉스의 상반된 행보, VLSI 2026의 CFET 시연 — 반도체의 부가가치 지도가 다시 그려지고 있다. 공정 한 컷: MR-MUF vs TC-NCF.",
-"summary_en": "Korea's chip week through a process engineer's eyes. Fab Lens explains the \"why\" behind the news from the process and materials side, then translates it into implications for companies and for policy.",
+"summary_en": "Korea's chip week through a process engineer's eyes. This weekly explains the \"why\" behind the news from the process and materials side, then translates it into implications for companies and for policy.",
 "ko": {
 "title": "돈은 용인으로, 부가가치는 후공정으로",
 "heads": [
@@ -126,7 +126,7 @@
 "faq": [
 {
 "q_ko": "SK하이닉스는 왜 나스닥에서 돈을 모으나?",
-"a_ko": "ADR로 최대 45.5조 원을 조달해 용인 클러스터 1기 팹과 청주 첨단 패키징 팹(P&T7)에 쓴다. 메모리 다음 경쟁이 패키징에서 갈린다는 판단이다.",
+"a_ko": "ADR로 최대 45.5조 원을 조달해 용인 클러스터 1기 팹과 청주 첨단 패키징 팹(P&T7)에 쓴다. 이 호는 메모리 다음 경쟁이 패키징에서 갈린다는 판단으로 읽었다.",
 "q_en": "Why is SK hynix raising money on Nasdaq?",
 "a_en": "It is raising up to ₩45.5 trillion through ADRs for Yongin cluster Fab 1 and the Cheongju advanced packaging fab (P&T7), betting that the next contest is in packaging."
 },
@@ -216,7 +216,7 @@
 },
 {
 "q_ko": "\"서남권 대규모 신규 투자\" 발언은 무슨 뜻인가?",
-"a_ko": "대통령이 용인·평택만으로는 한계라며 서남권 투자를 말했다(6.29). K-반도체 지도를 다시 그리는 논쟁의 시작으로 봤다.",
+"a_ko": "대통령이 용인·평택만으로는 한계라며 서남권 투자를 말했다(6.29). 이 호는 K-반도체 지도를 다시 그리는 논쟁의 시작으로 봤다.",
 "q_en": "What did the \"southwest region\" remark mean?",
 "a_en": "The president said Yongin and Pyeongtaek alone have limits and spoke of large new investment in the southwest (6.29) — the start of a debate over redrawing Korea's chip map."
 }
@@ -374,7 +374,7 @@
 "faq": [
 {
 "q_ko": "TSMC 실적은 좋은데 반도체 주가는 왜 내렸나?",
-"a_ko": "TSMC는 분기 매출 402억 달러로 사상 최대였고 연간 성장 전망을 40%+로 올렸다. 그런데 필라델피아 반도체지수는 6월 고점 대비 -20%로 약세장에 들어갔다. 랠리의 피로가 실적을 눌렀다는 해석이다.",
+"a_ko": "TSMC는 분기 매출 402억 달러로 사상 최대였고 연간 성장 전망을 40%+로 올렸다. 그런데 필라델피아 반도체지수는 6월 고점 대비 -20%로 약세장에 들어갔다. 랠리의 피로가 실적을 눌렀다는 것이 이 호의 해석이다.",
 "q_en": "Why did chip stocks fall despite strong TSMC results?",
 "a_en": "TSMC posted record revenue of $40.2B and raised its annual growth outlook to 40%+, yet the SOX fell 20% from its June high into a bear market — rally fatigue outweighed results."
 },
@@ -686,6 +686,7 @@
 "약세장",
 "CFET",
 "낸드",
+"첨단 패키징",
 "IEDM",
 "수출통제"
 ],
@@ -1908,7 +1909,7 @@
 "date_ko": "2026. 12. 7.",
 "file": "gongjeong-24.html",
 "summary_ko": "11월 반도체 수출 비중 51.8%로 다섯 번째 도전 만에 절반 돌파. 그런데 같은 주 128Gb 낸드 고정거래가가 23개월 만에 처음 내렸고, HBM은 내년 두 배 전망이다. 공정 한 컷: 낸드가 먼저 꺾이는 이유 — 층을 쌓기가 더 쉬워서.",
-"summary_en": "November chip exports hit a 51.8% share, passing half for the first time. Yet NAND fixed prices fell for the first time in 23 months, while HBM is set to double next year.",
+"summary_en": "November chip exports hit a 51.8% share, passing half for the first time. Yet NAND contract prices fell for the first time in 23 months, while HBM is set to double next year.",
 "ko": {
 "title": "절반을 넘은 달, 낸드는 꺾였다",
 "heads": [
@@ -1939,7 +1940,7 @@
 ],
 "three": [
 "November chip exports $62.98 billion (+264.9%), 51.8% of total exports — passing half for the first time.",
-"128Gb MLC NAND fixed prices fell 8.0% in November — the first drop in 23 months.",
+"128Gb MLC NAND contract prices fell 8.0% in November — the first drop in 23 months.",
 "Meanwhile, next year's HBM average selling price is forecast to rise 122% from this year. Samsung Electronics and SK hynix's HBM volume for next year is effectively sold out."
 ],
 "quote": "NAND falls, commodity slows, HBM doubles",
@@ -1975,7 +1976,7 @@
 "q_ko": "낸드 값이 내렸는데 사이클이 꺾인 건가?",
 "a_ko": "128Gb MLC 낸드 고정가가 23개월 만에 처음 8.0% 내렸지만, 한 품목 한 달이다. 이 브리핑은 D램 고정가가 처음 내리는 달을 판단 기준으로 삼는다.",
 "q_en": "NAND fell — has the cycle turned?",
-"a_en": "128Gb MLC NAND fixed prices fell 8.0%, the first drop in 23 months, but it is one item for one month. This brief uses the first month DRAM fixed prices fall as its test."
+"a_en": "128Gb MLC NAND contract prices fell 8.0%, the first drop in 23 months, but it is one item for one month. This brief uses the first month DRAM contract prices fall as its test."
 }
 ]
 },
@@ -2135,7 +2136,7 @@
 ],
 "three": [
 "Micron fiscal Q1 revenue $63.6 billion (+366% YoY), gross margin 87%. 2027 HBM is sold out, and multiyear long-term contracts rose to 29.",
-"16Gb DRAM spot price $52.50 (12/16). The gap over November's $51 fixed price narrowed from $11.50 at the end of October to $1.50 (reported).",
+"16Gb DRAM spot price $52.50 (12/16). The gap over November's $51 contract price narrowed from $11.50 at the end of October to $1.50 (reported).",
 "IEDM memory session presented. SK hynix's capacitorless DRAM retention of 170 seconds at 85°C and 8,000 seconds at 25°C was confirmed by post-presentation reports, while Samsung's 16-layer vertically stacked DRAM focused on design challenges more than figures."
 ],
 "quote": "Next year is sold out, this week, $1.50 is left",
@@ -2192,8 +2193,8 @@
 {
 "q_ko": "현물과 고정가 차이 1.50달러는 무슨 뜻인가?",
 "a_ko": "16Gb D램 현물이 52.50달러로 11월 고정가 51달러에 1.50달러 차이까지 내려왔다(10월 말 11.50달러). 급하게 사려는 쪽이 사라졌다는 신호이고, 현물이 고정가 아래로 가면 장기계약의 시험이 시작된다.",
-"q_en": "What does the $1.50 spot–fixed gap mean?",
-"a_en": "16Gb DRAM spot at $52.50 sits only $1.50 above November's $51 fixed price (it was $11.50 at end-October). Urgent buyers are gone; if spot drops below fixed, long-term contracts face their real test."
+"q_en": "What does the $1.50 spot–contract gap mean?",
+"a_en": "16Gb DRAM spot at $52.50 sits only $1.50 above November's $51 contract price (it was $11.50 at end-October). Urgent buyers are gone; if spot drops below contract, long-term contracts face their real test."
 }
 ]
 }
@@ -2676,8 +2677,8 @@
 "N2"
 ],
 "en": "2nm (N2)",
-"d_ko": "현재 가장 앞선 양산 로직 공정 세대. 숫자는 실제 치수가 아니라 세대 이름이다.",
-"d_en": "The most advanced logic generation in production. The number is a generation name, not a real dimension.",
+"d_ko": "2026년 기준 가장 앞선 양산 로직 공정 세대. 숫자는 실제 치수가 아니라 세대 이름이다.",
+"d_en": "The most advanced logic generation in production as of 2026. The number is a generation name, not a real dimension.",
 "topic": "process",
 "issues": [
 14,
@@ -2946,6 +2947,7 @@
 4,
 5,
 7,
+8,
 10,
 11,
 13,

@@ -1,15 +1,15 @@
 @@ 0
-Grading Is Done, the Test Goes On — Fab Lens, Issue 6
+Grading Is Done, the Test Goes On — Lee Changwon, Issue 6
 @@ 1
-Fab Lens Issue 6. The light and shade of SK hynix's ₩60.5 trillion, Samsung's first device-segment loss, big tech capex verified — grading last issue's points to watch.
+Lee Changwon Issue 6. The light and shade of SK hynix's ₩60.5 trillion, Samsung's first device-segment loss, big tech capex verified — grading last issue's points to watch.
 @@ 2
-Grading Is Done, the Test Goes On — Fab Lens, Issue 6
+Grading Is Done, the Test Goes On — Lee Changwon, Issue 6
 @@ 3
 The light and shade of SK hynix's ₩60.5 trillion, Samsung's first device loss, SOX +8.2% — plus a scorecard for last issue's points to watch. Korea's chip week through a process engineer's eyes.
 @@ 4
 A laser inspecting a wafer surface (AI-generated image)
 @@ 6
-Fab Lens · Issue 6
+Lee Changwon · Issue 6
 @@ 7
 Grading is done,<br/>the test goes on
 @@ 8
@@ -163,7 +163,7 @@ In brief
 @@ 86
 <b>Next signal</b>"Signals from papers" takes a week off for this earnings special — it returns next issue with the IEDM preview season.
 @@ 89
-Fab Lens (Korean title: 공정한 시선) is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. As an earnings special, this issue includes a "scorecard for last issue's points to watch," and "Signals from papers" takes a week off. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.
+Lee Changwon\'s semiconductor weekly (Korean title: 공정한 시선) is written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. As an earnings special, this issue includes a "scorecard for last issue's points to watch," and "Signals from papers" takes a week off. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.
 @@ 91
 Q3 price tags and the July export report card — plus the deferred verdicts
 @@ 92
@@ -194,6 +194,6 @@ Show all sources (11)
 <a href="https://www.sedaily.com/article/20069178" rel="noopener" target="_blank">2.5% convertible volume — Seoul Economic Daily</a>
 @@ 105
 
-<span>Fab Lens · Issue 6</span>
+<span>Lee Changwon · Issue 6</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published August 3, 2026 · Signals checked as of August 3, 2026</span>

@@ -1,19 +1,19 @@
 @@ 0
-The Month Chips Passed Half, NAND Turned Down — Fab Lens, Issue 24
+The Month Chips Passed Half, NAND Turned Down — Lee Changwon, Issue 24
 @@ 1
-Fab Lens Issue 24. November chip exports hit a 51.8% share, passing half for the first time. Yet NAND fixed prices fell for the first time in 23 months, while HBM is set to double next year.
+Lee Changwon Issue 24. November chip exports hit a 51.8% share, passing half for the first time. Yet NAND contract prices fell for the first time in 23 months, while HBM is set to double next year.
 @@ 2
-The Month Chips Passed Half, NAND Turned Down — Fab Lens, Issue 24
+The Month Chips Passed Half, NAND Turned Down — Lee Changwon, Issue 24
 @@ 3
 In the month chips passed half of the nation's exports, prices inside chips began splitting in opposite directions. Korea's chip week through a process engineer's eyes.
 @@ 4
 A junction where an automated transport rail splits in two. One rail is packed with wafer carriers in a dense line of orange indicator lights, while on the other, carriers hang sparsely and recede into the dark. (AI-generated image)
 @@ 6
-Fab Lens · Issue 24
+Lee Changwon · Issue 24
 @@ 7
 The month chips passed half,<br/>NAND turned down
 @@ 8
-November's chip export share came in at 51.8%. It took a fifth attempt since we wrote "0.14pp short of half" in Issue 15. But other numbers came out the same week — 128Gb NAND fixed prices fell for the first time in 23 months, and commodity DRAM's rise slowed. Meanwhile, HBM prices next year are expected to more than double. In the month chips passed half of the nation's exports, prices inside chips began splitting in opposite directions.
+November's chip export share came in at 51.8%. It took a fifth attempt since we wrote "0.14pp short of half" in Issue 15. But other numbers came out the same week — 128Gb NAND contract prices fell for the first time in 23 months, and commodity DRAM's rise slowed. Meanwhile, HBM prices next year are expected to more than double. In the month chips passed half of the nation's exports, prices inside chips began splitting in opposite directions.
 @@ 9
 
 <span><b>Published</b> Mon, December 7, 2026</span>
@@ -23,7 +23,7 @@ November's chip export share came in at 51.8%. It took a fifth attempt since we 
 @@ 13
 November chip exports $62.98 billion (+264.9%), 51.8% of total exports — passing half for the first time.<small>Total exports of $121.6 billion (+100.2%) also a monthly record · up 2.8pp from 49.0% in October (preliminary)</small>
 @@ 14
-128Gb MLC NAND fixed prices fell 8.0% in November — the first drop in 23 months.<small>PC DDR4 8Gb at $28, a record for the eighth straight month, but the rise is slowing (reported)</small>
+128Gb MLC NAND contract prices fell 8.0% in November — the first drop in 23 months.<small>PC DDR4 8Gb at $28, a record for the eighth straight month, but the rise is slowing (reported)</small>
 @@ 15
 Meanwhile, next year's HBM average selling price is forecast to rise 122% from this year. Samsung Electronics and SK hynix's HBM volume for next year is effectively sold out.<small>TrendForce forecast — raised from the +89% cited in Issue 18 (reported)</small>
 @@ 18
@@ -41,11 +41,11 @@ The first drop in 23 months — NAND turned first<span class="lastweek">Issues 1
 @@ 24
 ◆ Beyond a slowing rise, the first item to change direction
 @@ 25
-128Gb MLC NAND flash fixed prices fell 8.0% in November, the first drop in 23 months. Over the same period, PC DDR4 8Gb fixed prices rose to $28 for an eighth straight monthly record, but the rate of increase is slowing (reported). Q4 commodity DRAM contract prices are forecast to rise 10–15% from the previous quarter, the same figure recorded in Issue 21. Meanwhile, by TrendForce's tally, Q3 global DRAM revenue rose 24.5% from the previous quarter to $192.6 billion, with Samsung Electronics and SK hynix holding a combined 66.5% share (released December 1, reported).
+128Gb MLC NAND flash contract prices fell 8.0% in November, the first drop in 23 months. Over the same period, PC DDR4 8Gb contract prices rose to $28 for an eighth straight monthly record, but the rate of increase is slowing (reported). Q4 commodity DRAM contract prices are forecast to rise 10–15% from the previous quarter, the same figure recorded in Issue 21. Meanwhile, by TrendForce's tally, Q3 global DRAM revenue rose 24.5% from the previous quarter to $192.6 billion, with Samsung Electronics and SK hynix holding a combined 66.5% share (released December 1, reported).
 @@ 26
-<span class="lab">So what?</span>In Issue 17 we distinguished that "prices falling and the rate of increase shrinking are different events," and this time, for the first time, <b>the former happened</b>. The drop in NAND fixed prices is a change of direction, and the 23-month span also means this cycle's upswing was that long. Through a process lens, there's a structural reason NAND turns first — it's easier to add supply in NAND than in DRAM (see Fab Note). But over-reading should be guarded against. This drop is one month of a single commodity NAND item; over the same period, DRAM was still at record highs, and eSSD demand was a driver lifting November exports (Headline 1). To say the cycle has turned, you need to see <b>a month when DRAM fixed prices fall</b>. From this issue we add that number to our tracking. <i>(Author's interpretation)</i>
+<span class="lab">So what?</span>In Issue 17 we distinguished that "prices falling and the rate of increase shrinking are different events," and this time, for the first time, <b>the former happened</b>. The drop in NAND contract prices is a change of direction, and the 23-month span also means this cycle's upswing was that long. Through a process lens, there's a structural reason NAND turns first — it's easier to add supply in NAND than in DRAM (see Fab Note). But over-reading should be guarded against. This drop is one month of a single commodity NAND item; over the same period, DRAM was still at record highs, and eSSD demand was a driver lifting November exports (Headline 1). To say the cycle has turned, you need to see <b>a month when DRAM contract prices fall</b>. From this issue we add that number to our tracking. <i>(Author's interpretation)</i>
 @@ 27
-Sources: <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-02-ko/" rel="noopener" target="_blank">VLSI.kr — NAND fixed prices fall for the first time in 23 months (12.2)</a> · <a href="https://www.famtimes.co.kr/news/articleView.html?idxno=706186" rel="noopener" target="_blank">FAM Times — Q3 DRAM revenue $192.6B, Samsung and SK 66.5%</a>
+Sources: <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-02-ko/" rel="noopener" target="_blank">VLSI.kr — NAND contract prices fall for the first time in 23 months (12.2)</a> · <a href="https://www.famtimes.co.kr/news/articleView.html?idxno=706186" rel="noopener" target="_blank">FAM Times — Q3 DRAM revenue $192.6B, Samsung and SK 66.5%</a>
 @@ 28
 HBM goes the other way — double next year, volume already sold out<span class="lastweek">Issue 18 follow-up</span>
 @@ 29
@@ -81,7 +81,7 @@ FAB NOTE · Issue 24
 @@ 48
 Why NAND turns first — because stacking layers is easier
 @@ 49
-This isn't the first time NAND prices have sunk before DRAM. It's an order that repeats every cycle, and the reason lies not on the demand side but in <b>how hard it is to add supply</b>.<br/><br/>In Issue 23 we covered why 100 layers and 321 layers aren't the same "layer." In NAND, you drill a hole once and wrap electrodes along its wall so each layer becomes a cell, so adding layers doesn't add process steps proportionally. That's why with each generation, the bits from a single wafer leap ahead — in industry terms, bit growth is high. DRAM, by contrast, is stuck on scaling (Issue 18), and laying it down has only just begun (Issue 23). <b>In the same boom, NAND can add supply quickly and DRAM can't.</b><br/><br/>So even a slight pause in demand tips NAND into oversupply first. On top of that, NAND has one more buffer that DRAM lacks. Storage capacity <b>can be deferred.</b> When expanding servers, SSD capacity can be pushed to next quarter, but for that server to run right now, the DRAM has to be plugged in now. It's clear which orders get canceled first when demand wobbles.<br/><br/>One more thing. NAND and DRAM are priced in different places too. NAND is directly connected to the finished SSD market, so changes in consumer demand get passed through quickly, while server DRAM is tied up in long-term contracts (Issues 18, 21) and reacts slowly. That's why NAND fixed prices are often read as <b>an early warning</b> for the cycle.<br/><br/>But a warning isn't a siren. This drop is one month of a single commodity NAND item, and over the same period eSSD demand actually lifted November exports (Headline 1). Whether the first drop in 23 months is the end of the cycle or an adjustment in a single commodity product can only be told apart in the month DRAM fixed prices first fall. From this issue, we'll watch that number every week.
+This isn't the first time NAND prices have sunk before DRAM. It's an order that repeats every cycle, and the reason lies not on the demand side but in <b>how hard it is to add supply</b>.<br/><br/>In Issue 23 we covered why 100 layers and 321 layers aren't the same "layer." In NAND, you drill a hole once and wrap electrodes along its wall so each layer becomes a cell, so adding layers doesn't add process steps proportionally. That's why with each generation, the bits from a single wafer leap ahead — in industry terms, bit growth is high. DRAM, by contrast, is stuck on scaling (Issue 18), and laying it down has only just begun (Issue 23). <b>In the same boom, NAND can add supply quickly and DRAM can't.</b><br/><br/>So even a slight pause in demand tips NAND into oversupply first. On top of that, NAND has one more buffer that DRAM lacks. Storage capacity <b>can be deferred.</b> When expanding servers, SSD capacity can be pushed to next quarter, but for that server to run right now, the DRAM has to be plugged in now. It's clear which orders get canceled first when demand wobbles.<br/><br/>One more thing. NAND and DRAM are priced in different places too. NAND is directly connected to the finished SSD market, so changes in consumer demand get passed through quickly, while server DRAM is tied up in long-term contracts (Issues 18, 21) and reacts slowly. That's why NAND contract prices are often read as <b>an early warning</b> for the cycle.<br/><br/>But a warning isn't a siren. This drop is one month of a single commodity NAND item, and over the same period eSSD demand actually lifted November exports (Headline 1). Whether the first drop in 23 months is the end of the cycle or an adjustment in a single commodity product can only be told apart in the month DRAM contract prices first fall. From this issue, we'll watch that number every week.
 @@ 50
 — This corner is a conceptual explanation based on the author's process experience and may differ from each product's actual pricing structure and contract practices.
 @@ 53
@@ -89,7 +89,7 @@ November chip export share
 @@ 54
 ▲2.8pp (October 49.0%) — passing half on a monthly basis for the first time (preliminary)
 @@ 55
-128Gb MLC NAND fixed price
+128Gb MLC NAND contract price
 @@ 56
 November, the first drop in 23 months — tracked from this issue (reported)
 @@ 57
@@ -97,7 +97,7 @@ Next year's HBM average selling price outlook
 @@ 58
 Raised from +89% cited in Issue 18 (TrendForce forecast)
 @@ 59
-※ Week 24 of our own time series. The chip export share we've tracked for five months since Issue 7 (40.3%) passed half for the first time in this issue. From this issue we add NAND and DRAM fixed prices to our tracking — because, as noted in the Fab Note, <b>the month DRAM fixed prices first fall</b> becomes the reference point for judging the cycle. Export figures are preliminary customs-clearance numbers; HBM prices are research firm forecasts.
+※ Week 24 of our own time series. The chip export share we've tracked for five months since Issue 7 (40.3%) passed half for the first time in this issue. From this issue we add NAND and DRAM contract prices to our tracking — because, as noted in the Fab Note, <b>the month DRAM contract prices first fall</b> becomes the reference point for judging the cycle. Export figures are preliminary customs-clearance numbers; HBM prices are research firm forecasts.
 @@ 62
 <span class="d hot">12/10 (Thu)</span><span>TSMC November revenue disclosure — monthly tracking round 3. Meeting Q4 guidance requires a November–December monthly average of NT$538.1–569.9B (Issue 21)</span>
 @@ 63
@@ -111,7 +111,7 @@ Raised from +89% cited in Issue 18 (TrendForce forecast)
 @@ 70
 <b>Exports</b>November trade surplus $48.6 billion, cumulative January–November exports $1.0518 trillion (trade ministry).
 @@ 71
-<b>Prices</b>PC DDR4 8Gb fixed price at $28, a record for the eighth straight month of increases — the rise is slowing (reported).
+<b>Prices</b>PC DDR4 8Gb contract price at $28, a record for the eighth straight month of increases — the rise is slowing (reported).
 @@ 72
 <b>Market</b>Q3 global DRAM revenue $192.6 billion (+24.5% QoQ), Samsung and SK hynix combined share 66.5% (TrendForce 12.1).
 @@ 73
@@ -121,7 +121,7 @@ Raised from +89% cited in Issue 18 (TrendForce forecast)
 @@ 75
 <b>Customers</b>Amazon working with Samsung and SK hynix to use their HBM4 and HBM4E in Trainium4 (AWS re:Invent 12.2, reported).
 @@ 78
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. November export figures are preliminary customs-clearance numbers and may be revised until the annual figures are finalized in February 2027. Forecasts for next year's HBM prices vary widely by source — +94% (DigiTimes), +122% (TrendForce), +150% (KB Securities, Samsung basis) — so it's safer not to read them as a single figure. NAND and DRAM fixed prices are based on secondary reports and have not been checked against the original research firms' releases. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. November export figures are preliminary customs-clearance numbers and may be revised until the annual figures are finalized in February 2027. Forecasts for next year's HBM prices vary widely by source — +94% (DigiTimes), +122% (TrendForce), +150% (KB Securities, Samsung basis) — so it's safer not to read them as a single figure. NAND and DRAM contract prices are based on secondary reports and have not been checked against the original research firms' releases. This brief is not investment advice.
 @@ 80
 The December stage opens
 @@ 81
@@ -133,13 +133,13 @@ IEDM 2026 opens December 12. Three months after we wrote "previewing the Decembe
 @@ 85
 <a href="https://www.sisajournal-e.com/news/articleView.html?idxno=425496" rel="noopener" target="_blank">AI chips pass half of exports, led by HBM and eSSD — Sisa Journal-e</a>
 @@ 86
-<a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-02-ko/" rel="noopener" target="_blank">NAND fixed prices fall for the first time in 23 months — VLSI.kr (12.2)</a>
+<a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-02-ko/" rel="noopener" target="_blank">NAND contract prices fall for the first time in 23 months — VLSI.kr (12.2)</a>
 @@ 87
 <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-04-ko/" rel="noopener" target="_blank">HBM prices to double next year, Amazon Trainium4 — VLSI.kr (12.4)</a>
 @@ 88
 <a href="https://m.sedaily.com/article/20121828" rel="noopener" target="_blank">Less than ten days of memory inventory left, Samsung HBM prices up 150% next year — Seoul Economic Daily</a>
 @@ 89
 
-<span>Fab Lens · Issue 24</span>
+<span>Lee Changwon · Issue 24</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published December 7, 2026 · Signals checked as of December 7, 2026</span>

@@ -1,15 +1,15 @@
 @@ 0
-A ₩190 Trillion Quarter, a 52-Week Lead Time — Fab Lens, Issue 14
+A ₩190 Trillion Quarter, a 52-Week Lead Time — Lee Changwon, Issue 14
 @@ 1
-Fab Lens Issue 14. Samsung and SK hynix's Q3 operating profit forecast at ₩190 trillion, server DDR5 lead times of 52 weeks, and tungsten up eightfold. Fab Note: lead times.
+Lee Changwon Issue 14. Samsung and SK hynix's Q3 operating profit forecast at ₩190 trillion, server DDR5 lead times of 52 weeks, and tungsten up eightfold. Fab Note: lead times.
 @@ 2
-A ₩190 Trillion Quarter, a 52-Week Lead Time — Fab Lens, Issue 14
+A ₩190 Trillion Quarter, a 52-Week Lead Time — Lee Changwon, Issue 14
 @@ 3
 Korea's first ₩100 trillion quarterly operating profit is in sight, while server DRAM lead times have stretched to a year. And tungsten prices are up eightfold. Korea's chip week through a process engineer's eyes.
 @@ 4
 Looking up at the OHT transport rail on a fab ceiling. Wafer carriers hang in a line along the rail, stretching endlessly into the distance, while the orange status lights of the tool bays below line up in the dark. (AI-generated image)
 @@ 6
-Fab Lens · Issue 14
+Lee Changwon · Issue 14
 @@ 7
 A ₩190 trillion quarter,<br/>a 52-week lead time
 @@ 8
@@ -151,7 +151,7 @@ From $342.50 in February 2025 → as of 9/18, more than 8× (Fastmarkets)
 @@ 91
 <b>Macro</b>Oil falls on optimism over Hormuz talks, and all three major New York indices rise (9/25 local) — the "oil stability" path flagged in Issue 13 continues.
 @@ 94
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers and standards. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All Q3 earnings figures in this issue are brokerage estimates, not final results, and will be graded here when preliminary results are announced in October. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers and standards. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All Q3 earnings figures in this issue are brokerage estimates, not final results, and will be graded here when preliminary results are announced in October. This brief is not investment advice.
 @@ 96
 Grading week — Micron, exports and ₩100 trillion
 @@ 97
@@ -172,6 +172,6 @@ Show all sources (6)
 <a href="https://www.g-enews.com/article/Global-Biz/2026/09/2026092710535716522bd56fbc3c_1" rel="noopener" target="_blank">"There are no people": Samsung hires locally in the U.S. for 2nm — Global Economic (9.27)</a>
 @@ 105
 
-<span>Fab Lens · Issue 14</span>
+<span>Lee Changwon · Issue 14</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published September 28, 2026 · Signals checked as of September 28, 2026</span>

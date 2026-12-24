@@ -36,7 +36,7 @@ def split_images():
 def jsonld(i, lang):
     n = i['n']; x = i[lang] if i.get(lang) else i['ko']
     url = BASE + ('' if lang == 'ko' else 'en/') + f'gongjeong-{n:02d}.html'
-    name = '공정한 시선' if lang == 'ko' else 'Fab Lens'
+    name = '공정한 시선' if lang == 'ko' else 'Lee Changwon'
     art = {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': re.sub(r'\s+', ' ', x['title'])[:110],
            'datePublished': i['date'] + 'T07:00:00+09:00', 'dateModified': '2026-12-25T10:30:00+09:00', 'inLanguage': lang,
            'image': [BASE + f'img/og-{n:02d}.png'], 'mainEntityOfPage': url,
@@ -68,7 +68,7 @@ def head_tags():
     for lang, p in (('ko', 'index.html'), ('en', 'en/index.html')):
         fp = os.path.join(ROOT, p); s = open(fp, encoding='utf-8').read()
         s = re.sub(r'<!--seo-->[\s\S]*?<!--/seo-->\n?', '', s)
-        site = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': '공정한 시선' if lang == 'ko' else 'Fab Lens', 'url': BASE + ('' if lang == 'ko' else 'en/'), 'inLanguage': lang}
+        site = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': '공정한 시선' if lang == 'ko' else 'Lee Changwon', 'url': BASE + ('' if lang == 'ko' else 'en/'), 'inLanguage': lang}
         tags = (f'<!--seo--><link rel="canonical" href="{BASE}{"" if lang == "ko" else "en/"}">'
                 f'<link rel="alternate" hreflang="ko" href="{BASE}"><link rel="alternate" hreflang="en" href="{BASE}en/">'
                 f'<link rel="alternate" type="application/rss+xml" title="RSS" href="{BASE}{"" if lang == "ko" else "en/"}feed.xml">'
@@ -78,7 +78,7 @@ def head_tags():
 
 def rss(lang):
     x = html.escape
-    title = '공정한 시선 — 工程의 눈으로 읽는 반도체 위클리' if lang == 'ko' else "Fab Lens — Korea's chip week through a process lens"
+    title = '공정한 시선 — 工程의 눈으로 읽는 반도체 위클리' if lang == 'ko' else "Lee Changwon — Korea's chip week through a process lens"
     link = BASE + ('' if lang == 'ko' else 'en/')
     items = []
     for i in reversed(D['issues']):

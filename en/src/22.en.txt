@@ -1,15 +1,15 @@
 @@ 0
-Take Out Chips and It's No. 8 — Fab Lens, Issue 22
+Take Out Chips and It's No. 8 — Lee Changwon, Issue 22
 @@ 1
-Fab Lens Issue 22. Korea becomes the fourth country to reach $1 trillion in exports — but without chips, its rank falls from 5th to 8th. Chips' share for November 1–20: 49.7%.
+Lee Changwon Issue 22. Korea becomes the fourth country to reach $1 trillion in exports — but without chips, its rank falls from 5th to 8th. Chips' share for November 1–20: 49.7%.
 @@ 2
-Take Out Chips and It's No. 8 — Fab Lens, Issue 22
+Take Out Chips and It's No. 8 — Lee Changwon, Issue 22
 @@ 3
 In Issue 21 we wrote that "$1 trillion is the size of exports, not the strength of the industry." This week, the press and the government laid out that nutrition label first. Korea's chip week through a process engineer's eyes.
 @@ 4
 A close-up of finished memory modules neatly lined up on a tray. Identical black packages repeat endlessly in a grid, with orange light reflecting thinly only off the edges of the metal contacts. (AI-generated image)
 @@ 6
-Fab Lens · Issue 22
+Lee Changwon · Issue 22
 @@ 7
 Take out chips<br/>and it's No. 8
 @@ 8
@@ -125,7 +125,7 @@ Three places below 5th overall (January–July, WTO and UN Comtrade)
 @@ 77
 <b>Outlook</b>The trade ministry forecasts annual exports of $1.17 trillion this year — expected to pass the Netherlands for fourth in the world (reported).
 @@ 80
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's country rank comparison is based on January–July WTO and UN Comtrade data, while cumulative exports are customs service preliminary figures as of November 20, so tally dates and agencies differ. The "about 43.5% of total exports is memory" in the text is the author's multiplication of single-month October figures (chip share 49.0% × memory's share of chips 88.8%), not an item announced by the government. The customs service noted that the November 1–20 statistics are short-term figures and may be revised until the annual figures are finalized in February 2027. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's country rank comparison is based on January–July WTO and UN Comtrade data, while cumulative exports are customs service preliminary figures as of November 20, so tally dates and agencies differ. The "about 43.5% of total exports is memory" in the text is the author's multiplication of single-month October figures (chip share 49.0% × memory's share of chips 88.8%), not an item announced by the government. The customs service noted that the November 1–20 statistics are short-term figures and may be revised until the annual figures are finalized in February 2027. This brief is not investment advice.
 @@ 82
 On to the December stage
 @@ 83
@@ -144,6 +144,6 @@ Show all sources (5)
 <a {A11}>Cumulative exports $1.0076 trillion, trade surplus $322.1B — Asia Economy (11.23)</a>
 @@ 90
 
-<span>Fab Lens · Issue 22</span>
+<span>Lee Changwon · Issue 22</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published November 23, 2026 · Signals checked as of November 23, 2026</span>

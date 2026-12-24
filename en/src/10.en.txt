@@ -1,15 +1,15 @@
 @@ 0
-The Tailwind Stopped at the Border — Fab Lens, Issue 10
+The Tailwind Stopped at the Border — Lee Changwon, Issue 10
 @@ 1
-Fab Lens Issue 10. Nvidia's +8.7% tailwind, a new headwind called chip tariffs, and a hawkish Jackson Hole — three winds blew in the same week.
+Lee Changwon Issue 10. Nvidia's +8.7% tailwind, a new headwind called chip tariffs, and a hawkish Jackson Hole — three winds blew in the same week.
 @@ 2
-The Tailwind Stopped at the Border — Fab Lens, Issue 10
+The Tailwind Stopped at the Border — Lee Changwon, Issue 10
 @@ 3
 Nvidia +8.7% vs. Samsung and SK hynix −3–4% — the headwinds of tariff fears and a hawkish Jackson Hole. Korea's chip week through a process engineer's eyes.
 @@ 4
 Chip shipping cases at a night-time port customs inspection bay (AI-generated image)
 @@ 6
-Fab Lens · Issue 10
+Lee Changwon · Issue 10
 @@ 7
 The tailwind stopped<br/>at the border
 @@ 8
@@ -132,6 +132,6 @@ Show all sources (8)
 <a {A14}>What to watch in Warsh's speech — TechTimes (8.21)</a>
 @@ 85
 
-<span>Fab Lens · Issue 10</span>
+<span>Lee Changwon · Issue 10</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published August 31, 2026 · Signals checked as of August 31, 2026</span>

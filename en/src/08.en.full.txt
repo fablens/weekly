@@ -1,9 +1,9 @@
 @@ 0
-The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8
+The Slope Bent, but the Winning Streak Goes On — Lee Changwon, Issue 8
 @@ 1
-Fab Lens Issue 8. The end of the Q3 contract price debate, the SOX's longest-ever 16-day winning streak, and the first Yongin apartment subscription opening today.
+Lee Changwon Issue 8. The end of the Q3 contract price debate, the SOX's longest-ever 16-day winning streak, and the first Yongin apartment subscription opening today.
 @@ 2
-The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8
+The Slope Bent, but the Winning Streak Goes On — Lee Changwon, Issue 8
 @@ 3
 Q3 contract prices settle at +13–18%, the SOX's longest streak in 32 years, Yongin subscriptions open — Korea's chip week through a process engineer's eyes.
 @@ 4
@@ -11,7 +11,7 @@ A wafer resting on contract papers (AI-generated image)
 @@ 6
 IEDM 2026 schedule
 @@ 7
-Fab Lens · Issue 8
+Lee Changwon · Issue 8
 @@ 8
 The slope bent,<br/>but the streak goes on
 @@ 9
@@ -33,7 +33,7 @@ The end of the contract price debate — a ceiling comes into view, and a floor 
 @@ 20
 ◆ Still rising + slope slowing = the cycle's first inflection signal
 @@ 21
-TrendForce forecast Q3 contract prices at +13–18% for conventional DRAM, +8–13% for mobile DRAM and +10–15% for NAND — less than half the slope of Q2 (DRAM +58–63%, NAND +55–60%). Weaker electronics demand and "consumers' price burden reaching its limit" were cited as the background (reported). The "Samsung's +20% notice vs. TrendForce's +13–18%" debate covered in Issue 2 ended up converging on TrendForce's range.
+TrendForce forecast Q3 contract prices at +13–18% for commodity DRAM, +8–13% for mobile DRAM and +10–15% for NAND — less than half the slope of Q2 (DRAM +58–63%, NAND +55–60%). Weaker electronics demand and "consumers' price burden reaching its limit" were cited as the background (reported). The "Samsung's +20% notice vs. TrendForce's +13–18%" debate covered in Issue 2 ended up converging on TrendForce's range.
 @@ 22
 <span class="lab">So what?</span>This is the first week the shape of a ceiling has appeared — the "limit on the demand side" foreshadowed by Issue 6's device losses (Samsung DX −₩0.8 trillion) has begun to show up in price negotiations. But the floor is solid too: 2026 volumes sold out (Issue 3), 10 long-term contracts (Issue 7) and higher big tech CapEx (Issue 6) are holding up the bottom of demand. In short, the cycle is moving from a "vertical climb" to a "plateau" — the length of the plateau will decide the total size of this supercycle, and half the answer is in Nvidia's hands on August 26. <i>(Author's interpretation)</i>
 @@ 23
@@ -174,6 +174,6 @@ Data center revenue, the next platform, China comments — and the Yongin subscr
 <a href="https://spectrum.ieee.org/iedm/complementary-fets-and-3d-circuits" rel="noopener" target="_blank">CFET and 3D circuits — IEEE Spectrum</a>
 @@ 108
 
-<span>Fab Lens · Issue 8</span>
+<span>Lee Changwon · Issue 8</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published August 18, 2026 · Signals checked as of August 18, 2026</span>
