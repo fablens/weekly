@@ -73,7 +73,7 @@ Source: calculated from Issue 19's record (trade ministry October trade data, 11
 @@ 41
 TSMC October revenue tomorrow — the first check on Q4 guidance<span class="lastweek">Issue 16 tracking</span>
 @@ 42
-TSMC's October revenue is scheduled to be disclosed on November 10 at 1:30 p.m. Taiwan time. The Q4 revenue guidance the company gave on October 15 is $52.1–54.3 billion, and the midpoint of $53.3 billion implies an increase of about 14.1% from the previous quarter (see Issue 17). September revenue was NT$511.86 billion, down 0.6% from the previous month.
+TSMC's October revenue is scheduled to be disclosed on November 10 at 1:30 p.m. Taiwan time. The Q4 revenue guidance the company gave on October 15 is $52.3–54.3 billion, and the midpoint of $53.3 billion implies an increase of about 14.1% from the previous quarter (see Issue 17). September revenue was NT$511.86 billion, down 0.6% from the previous month.
 @@ 43
 <b>Business takeaway</b> — This is why we decided in Issue 16 to add TSMC monthly revenue to our tracking. Unlike memory contract prices, foundry monthly revenue moves closer to <b>wafers actually started and shipped</b>, making it a cross-check indicator for telling whether AI demand is a price phenomenon or a volume phenomenon (Issue 16, Headline 3). Whether September's −0.6% was a seasonal adjustment or the start of a trend can only be judged after two more months, October and November. The disclosure comes a day after the publication date, so we couldn't include it this issue either; next issue covers two months together.
 @@ 44
