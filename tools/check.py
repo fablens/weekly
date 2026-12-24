@@ -85,6 +85,7 @@ for p in PAGES:
                 if p == 'gongjeong-20.html' and '521억' in t: continue      # 20호 TSMC fix (exempt)
                 if p == 'gongjeong-05.html' and '열 배' in t: continue      # 05호 연결 밀도 fix (user-approved 12/24)
                 if p == 'gongjeong-06.html' and '약 190조' in t: continue   # 06호 합산 기준 fix (user-approved 12/24)
+                if any(k in t for k in ('현상액(developer) 제조기업', '물량 전량 매진', '세계 최초로 구현해', '의 리텐션이 확인됐다')): continue  # 표기 보강 8건 (user-approved 12/24 22:17)
                 if t not in new_t: bad(8, p, 'changed: ' + t[:60])
 
 # 4b repo
