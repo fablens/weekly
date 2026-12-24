@@ -1,0 +1,203 @@
+@@ 0
+The World Put a Price on Korean Memory — Fab Lens, Issue 3
+@@ 1
+Fab Lens Issue 3. SK hynix's Nasdaq debut at +14%, Samsung's ₩89.4 trillion operating profit, and new clusters in Honam and Chungcheong made official.
+@@ 2
+The World Put a Price on Korean Memory — Fab Lens, Issue 3
+@@ 3
+SK hynix's Nasdaq debut at +14%, Samsung's ₩89.4 trillion operating profit, Honam and Chungcheong clusters made official — Korea's chip week through a process engineer's eyes.
+@@ 4
+Dawn at a fab construction site — steel frames, cranes and orange work lights (AI-generated image)
+@@ 6
+Timeline of IGZO 2T0C development
+@@ 7
+Fab Lens · Issue 3
+@@ 8
+The world put a price<br/>on Korean memory
+@@ 9
+Offer price $149, first trade $170. SK hynix's Nasdaq debut set a new record for the largest U.S. IPO by a foreign company. The same week Samsung Electronics reported a quarterly operating profit of ₩89.4 trillion, and the government made new clusters in Honam and Chungcheong official — a week when the supercycle was confirmed in numbers and on the map.
+@@ 10
+
+<span><b>Published</b> Mon, July 13, 2026</span>
+<span><b>Signals checked</b> as of July 13, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 14
+SK hynix's Nasdaq debut succeeds — offer price $149, first trade $170 (about +14%), more than $26 billion raised.<small>Largest U.S. IPO by a foreign company (beating Alibaba's $25 billion in 2014, reported)</small>
+@@ 15
+Samsung Electronics' preliminary Q2 operating profit hits ₩89.4 trillion — the supercycle shows up in full on the income statement for the first time.<small>Revenue ₩171 trillion · operating profit +56% quarter on quarter · reportedly above Nvidia's quarterly operating profit</small>
+@@ 16
+Government makes new clusters in Honam and Chungcheong official — "Yongin stays as is." Industry urges caution: "expanding existing sites is enough."<small>The "southwest" remark covered in Issue 2 became policy in two weeks</small>
+@@ 19
+Capital markets × debut report card <span class="lastweek">Follow-up</span>
+@@ 20
+SK hynix debuts on Nasdaq — offer price $149, first trade $170
+@@ 21
+◆ The price tag global capital put on Korean memory was a premium
+@@ 22
+SK hynix ADRs listed on Nasdaq on July 10 at an offer price of $149 and began trading around $170 (about +14% over the offer; reports range from +13% to +14%). With more than $26 billion raised, it surpassed Alibaba ($25 billion in 2014) to become the largest U.S. IPO ever by a foreign company (reported). The first day was when-issued trading under a temporary ticker (SKHYV); from today (7.13) it trades under the regular ticker SKHY.
+@@ 23
+<span class="lab">So what?</span>Last issue we wrote that "the offer price is global capital's price tag for Korean memory" — now we have the answer. An offer price that didn't slip during book-building and a first-day gain of up to 14% show the market priced in a lasting AI memory supercycle. The liquidity experiment of the ADR structure, which cut one common share into ten (see Issue 2), also passes for now. The next thing to watch is how fast the money is spent. Funds headed for the Yongin Y1 fab, Cheongju P&amp;T7 packaging and EUV scanners (see Issues 1 and 2) become real capacity around 2028; the question is whether the steepness of the shortage can hold up this valuation until then. <i>(Author's interpretation)</i>
+@@ 24
+Sources: <a href="https://www.sedaily.com/article/20066484" rel="noopener" target="_blank">Seoul Economic Daily (7.10)</a> · <a href="https://www.etnews.com/20260709000291" rel="noopener" target="_blank">Electronic Times (7.9)</a> · <a href="https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262022980-nvda-samsung-skhynix-dram-mu-spcx-sndk-tradingkey" rel="noopener" target="_blank">TradingKey</a>
+@@ 25
+Earnings × supercycle <span class="lastweek">Follow-up</span>
+@@ 26
+Samsung Electronics' preliminary Q2 — revenue ₩171 trillion, operating profit ₩89.4 trillion
+@@ 27
+◆ The profit effect of price increases shows up across a full quarter for the first time
+@@ 28
+Samsung Electronics reported preliminary consolidated Q2 results of ₩171 trillion in revenue and ₩89.4 trillion in operating profit — up 28% and 56% from the previous quarter. Reports noted the operating profit exceeded Nvidia's latest quarterly operating profit and the company's combined operating profit for 2023–2025. Segment details come with the final results at the end of July.
+@@ 29
+<span class="lab">So what?</span>This is the first quarter in which the Q2 contract price surge (up to +63%, see Issue 2) is fully reflected in shipments. What matters is less the size of the profit than where it goes next. Cash generation on this scale becomes ammunition for the second-half capex war (Pyeongtaek P5, Yongin, U.S. fabs), and how fast suppliers pour their earnings back into capacity will set the length of this cycle. Once the final results show how profit splits among memory, foundry and devices, and how much HBM4 contributes (see Issue 2), the second-half picture will come into focus.
+@@ 30
+Sources: <a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-2%EB%B6%84%EA%B8%B0-%EC%9E%A0%EC%A0%95%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">Samsung Newsroom (official)</a> · <a href="https://www.hankookilbo.com/news/article/A2026070707400004305" rel="noopener" target="_blank">Hankook Ilbo (7.7)</a>
+@@ 31
+Geopolitics × HBM <span class="lastweek">Issue 1 follow-up</span>
+@@ 32
+U.S. moves to widen China export controls to HBM — controls are coming for memory
+@@ 33
+◆ After logic (GPUs), the next stage of control is memory — Korea is directly in range
+@@ 34
+Analysts say the U.S. is moving to extend its chip controls on China beyond system chips such as Nvidia GPUs to high-performance memory (HBM) (weekly industry analysis, reported).
+@@ 35
+<span class="lab">Policy takeaway</span>Following the shift from "specification-based to nationality-based" rules noted in Issue 1, the product axis of control is now expanding from logic to memory. Because the two Korean companies effectively split global HBM supply, controls on HBM would make Korea a direct party between the U.S. and China for the first time. The boomerang effect also has to be counted: it would speed up HBM self-sufficiency investment by China's CXMT and others. The dilemma between controlling short-term sales and nurturing a long-term competitor will land on the negotiating table for both Korea's government and its companies. <i>(Author's interpretation)</i>
+@@ 36
+Source: <a href="https://www.sptatimeskorea.com/post/%EC%A0%9C-20260712-ai-01%ED%98%B8-2026%EB%85%84-7%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EC%82%AC-%EB%B6%84%EC%84%9D" rel="noopener" target="_blank">Weekly industry analysis (7.12)</a>
+@@ 37
+"$149 was not a price —<br/><span>it was a vote on the supercycle lasting</span>"
+@@ 38
+— The conclusion of this week's global headlines
+@@ 42
+Government makes new clusters in Honam and Chungcheong official — "Yongin stays as is"
+@@ 43
+◆ A remark became policy in two weeks — now the fight is over what goes where
+@@ 44
+The president's remark about investing in the southwest, covered last issue, has taken shape as policy. The government said it will build new semiconductor clusters in Honam and Chungcheong while keeping existing plans such as Yongin unchanged. In the industry, some urge caution — "expanding Yongin and Pyeongtaek is enough, and decisions should follow market conditions" — while others say power, water and people must be secured first (reported).
+@@ 45
+<span class="lab">Policy takeaway</span>The speed itself is the message: two weeks from remark to policy means this government treats chip siting as a top agenda item. But the conditions for success are the same as in Issue 2: the substance of a new belt is the grid, water and people. The point to watch is the division of roles — front-end (huge power and water needs), back-end and packaging (people and logistics), or a materials and components specialty — because that decides whether the new clusters compete with or complement the existing ones. The industry's caution should be read as a warning that politics, not the market, may end up choosing sites.
+@@ 46
+<span class="lab">Business takeaway</span>New regions are likely to come with tax and subsidy packages. For equipment and materials companies planning expansions, there is option value in holding off on siting until the incentive design is announced (the view from Issue 2 stands). <i>(Author's interpretation)</i>
+@@ 47
+Sources: <a href="https://imnews.imbc.com/replay/2026/nwtoday/article/6832678_37012.html" rel="noopener" target="_blank">MBC (reported)</a> · <a href="https://v.daum.net/v/20260701060202732" rel="noopener" target="_blank">Report on industry caution</a> · <a href="https://v.daum.net/v/20260625020719448" rel="noopener" target="_blank">Prerequisites for a Honam cluster</a>
+@@ 48
+Supply · Capital
+@@ 49
+SK hynix: "2026 DRAM, NAND and HBM volumes completely sold out" — global money piles in
+@@ 50
+◆ A market where "sold out" becomes the basis for valuation
+@@ 51
+Reports said SK hynix's DRAM, NAND and HBM volumes for this year are effectively sold out, and analysts noted that amid the memory shortage global money is flowing into the HBM leader (7.9).
+@@ 52
+<span class="lab">Business takeaway</span>In a sold-out market, pricing power and the order in which customers are served are the results. Device and module makers should assume the race to lock in 2027 volumes has already begun, and the terms of long-term agreements (LTAs) — the trade-off between guaranteed volume and fixed price — become the key variable in second-half negotiations. Read alongside the Nasdaq debut (Headline 1), this is a rare moment when capital markets and real demand point the same way.
+@@ 53
+Source: <a href="https://www.mt.co.kr/industry/2026/07/09/2026070915023628717" rel="noopener" target="_blank">Money Today (7.9)</a>
+@@ 54
+Overseas radar · Japan
+@@ 55
+Hiroshima, Japan emerges as an "AI memory cluster" — built around Rapidus and Kioxia
+@@ 56
+◆ The cluster contest is international, not domestic
+@@ 57
+With some 90 chip-related companies concentrated in Hiroshima, analysts say that combining Rapidus's 2nm project with Kioxia's NAND strength (see Issue 2: 10th-gen BiCS) would give Japan all three pillars — memory, logic, and equipment and materials (weekly industry analysis).
+@@ 58
+<span class="lab">Policy takeaway</span>While Korea argues over Honam versus Yongin, the real unit of competition is a contest between countries' clusters. Japan's strength is that its equipment and materials ecosystem is already inside the cluster — which is why, when Korea designs new clusters, bringing the materials, equipment and talent ecosystem along matters more than attracting a fab. A case to benchmark for the Honam and Chungcheong plans.
+@@ 59
+Source: <a href="https://www.sptatimeskorea.com/post/%EC%A0%9C-20260712-ai-01%ED%98%B8-2026%EB%85%84-7%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EC%82%AC-%EB%B6%84%EC%84%9D" rel="noopener" target="_blank">Weekly industry analysis (7.12)</a>
+@@ 61
+Stories two to three years ahead of the news — after last issue's ferroelectrics, part 2 of our "post-capacitor" series.
+@@ 62
+DRAM without a capacitor — IGZO 2T0C reaches array demonstrations
+@@ 63
+◆ Another way out of the race to "dig the cup deeper" takes shape
+@@ 64
+The 2T0C structure, which builds a DRAM cell from two oxide-semiconductor (IGZO) transistors and no capacitor, has reached array-level demonstrations. Nature Electronics recently reported an 8×8 DRAM array of vertically stacked IGZO transistors (3 bits per cell, retention in the 100-second range), Nature Communications reported a 3D integrated structure based on vertical dual-gate IGZO, and Nature Reviews Electrical Engineering summarized the technology as a "candidate to shake up the DRAM roadmap."
+@@ 65
+Concept proposed
+@@ 66
+2025–26 now
+@@ 67
+Array demos
+@@ 68
+3D stacking, multi-bit
+@@ 69
+Density validation
+@@ 70
+Retention and reliability hurdles
+@@ 73
+<span class="lab">What it means</span>A DRAM cell capacitor is a "cup that holds charge." If last issue's ferroelectrics try to change what the cup is made of, 2T0C tries to get rid of the cup altogether: IGZO transistors leak so little current that the transistor itself can hold charge for a while. The key from a process standpoint is that IGZO can be deposited at low temperature (ALD), so memory can be stacked directly on top of a finished logic wafer (BEOL). If it works, it opens a fundamentally different architecture that "puts DRAM on top of the chip." Retention (refresh on the order of seconds) and high-capacity yield are big hurdles, but with ferroelectrics, 2T0C and 3D DRAM all accumulating conference data side by side, this is when the three memory makers' bets two generations out start to diverge. A five-year signal for Korean suppliers of ALD equipment and oxide precursors. <i>(Author's interpretation)</i>
+@@ 74
+Sources: <a href="https://www.nature.com/articles/s41928-025-01413-2" rel="noopener" target="_blank">Nature Electronics</a> · <a href="https://www.nature.com/articles/s41467-025-65925-3" rel="noopener" target="_blank">Nature Communications</a> · <a href="https://www.nature.com/articles/s44287-025-00162-w" rel="noopener" target="_blank">Nature Reviews EE</a>
+@@ 77
+FAB NOTE · Issue 3
+@@ 78
+Why a fab isn't a faucet — why ₩89 trillion in profit doesn't mean more output tomorrow
+@@ 79
+This week's numbers (₩89.4 trillion in operating profit, $26 billion raised) raise an obvious question: with this much money, why is the shortage expected to last into 2027? Because a fab is not a faucet. There are several valleys between deciding to add capacity and the first shipment. You put up the building (a year or more), build the cleanroom, bring in and install equipment (with EUV, the "moving house" job from Issue 2), and the last step is the longest — qualification. That is the stretch of repeated trial production and verification until the customer accepts that wafers from the new line match those from the existing line, and not one process but every one of hundreds of steps has to pass. In shop-floor terms, adding a fab isn't turning on a faucet; it's planting an orchard. However much you pay for the trees, the fruit comes only after the seasons turn. That's why today's capex news is 2028's supply news, and that lag is exactly what sets the length of the supercycle.
+@@ 80
+— This corner is a conceptual explanation based on the author's process experience and may differ from the current process or schedule details of any specific company.
+@@ 83
+SK hynix ADR debut
+@@ 84
+Offer $149 → first trade $170 (7.10; reports range +13–14%)
+@@ 85
+Samsung Electronics Q2 operating profit
+@@ 86
+₩89.4T
+@@ 87
+Preliminary, +56% q/q — final results late July
+@@ 89
+7.10 close — about -11% from the June high, back above the 50-day line (weekly data)
+@@ 90
+※ Last week's metric (Issue 2): SOX pulled back -10.8% for the week → this week it recovered its 50-day moving average. Index figures can vary depending on when they are measured.
+@@ 93
+<span class="d">7/13 (Mon)</span><span>SK hynix ADRs begin regular trading — ticker SKHY (from temporary ticker SKHYV)</span>
+@@ 94
+<span class="d">Mid-July</span><span>ASML Q2 earnings (as reported; may change) — EUV orders are the leading indicator of the capex war</span>
+@@ 95
+<span class="d hot">7/16 (Thu)</span><span>TSMC Q2 earnings (as reported) — the official thermometer of the foundry cycle, a candidate for next issue's headline</span>
+@@ 96
+<span class="d">Late July</span><span>Samsung Electronics final Q2 results — profit by division and HBM4's contribution</span>
+@@ 100
+<b>China</b><span>Push for technological self-reliance accelerates under export control pressure — CXMT and others expand in-house memory investment (weekly analysis).</span>
+@@ 101
+<b>Supply</b><span>After HBM at all three makers, SK hynix's 2026 DRAM and NAND volumes are also effectively sold out (see Radar 2).</span>
+@@ 102
+<b>Talent</b><span>The global race for chip talent intensifies — the flip side of the contest to build new clusters (weekly analysis).</span>
+@@ 103
+<b>Markets</b><span>SOX recovers its 50-day line after an 11% pullback from the June high — earnings season will set the direction (Yahoo Finance).</span>
+@@ 104
+<b>Earnings season</b><span>Global earnings season opens this week with TSMC and ASML — S&amp;P 500 earnings reportedly expected up 24% year on year.</span>
+@@ 109
+TSMC's thermometer — earnings season tests whether the supercycle can last
+@@ 110
+TSMC on July 16, followed by ASML and the two memory makers — what volumes and orders, not prices, will tell us.
+@@ 112
+<a href="https://www.sedaily.com/article/20066484" rel="noopener" target="_blank">SK hynix ADRs start trading at $170 — Seoul Economic Daily (7.10)</a>
+@@ 113
+<a href="https://www.etnews.com/20260709000291" rel="noopener" target="_blank">SK hynix Nasdaq listing, ₩43 trillion offering — Electronic Times (7.9)</a>
+@@ 114
+<a href="https://www.radioseoul1650.com/archives/146665" rel="noopener" target="_blank">Up 14% on day one — Radio Seoul (7.10)</a>
+@@ 115
+<a href="https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262022980-nvda-samsung-skhynix-dram-mu-spcx-sndk-tradingkey" rel="noopener" target="_blank">ADR first-day analysis — TradingKey</a>
+@@ 116
+<a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-2%EB%B6%84%EA%B8%B0-%EC%9E%A0%EC%A0%95%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">Samsung Electronics preliminary Q2 results — Samsung Newsroom (official)</a>
+@@ 117
+<a href="https://www.hankookilbo.com/news/article/A2026070707400004305" rel="noopener" target="_blank">₩89.4 trillion operating profit tops Nvidia — Hankook Ilbo (7.7)</a>
+@@ 118
+<a href="https://imnews.imbc.com/replay/2026/nwtoday/article/6832678_37012.html" rel="noopener" target="_blank">Honam and Chungcheong clusters, Yongin unchanged — MBC</a>
+@@ 119
+<a href="https://v.daum.net/v/20260701060202732" rel="noopener" target="_blank">Industry: "expanding Yongin and Pyeongtaek is enough" — report</a>
+@@ 120
+<a href="https://v.daum.net/v/20260625020719448" rel="noopener" target="_blank">Honam cluster: "power, water and people first" — report</a>
+@@ 121
+<a href="https://www.mt.co.kr/industry/2026/07/09/2026070915023628717" rel="noopener" target="_blank">SK hynix sold out, money piles in — Money Today (7.9)</a>
+@@ 122
+<a href="https://www.nature.com/articles/s41467-025-65925-3" rel="noopener" target="_blank">Vertical dual-gate IGZO 3D DRAM — Nature Communications</a>
+@@ 123
+<a href="https://finance.yahoo.com/quote/%5ESOX/" rel="noopener" target="_blank">Philadelphia Semiconductor Index — Yahoo Finance</a>
+@@ 124
+
+<span>Fab Lens · Issue 3</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published July 13, 2026 · Signals checked as of July 13, 2026</span>

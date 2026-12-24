@@ -1,0 +1,341 @@
+@@ 0
+Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1
+@@ 1
+Korea's chip week through a process engineer's eyes. Fab Lens explains the "why" behind the news from the process and materials side, then translates it into implications for companies and for policy.
+@@ 2
+Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1
+@@ 3
+SK hynix's ₩45 trillion ADR, the HBM4 strategy split, and CFET at VLSI 2026 — Korea's chip week through a process engineer's eyes.
+@@ 4
+Macro photo of a stacked HBM structure (AI-generated image)
+@@ 5
+Jump to section
+@@ 6
+Chart of HBM market share and memory price increases
+@@ 7
+Schematic map of the semiconductor clusters around Seoul
+@@ 8
+Diagram of transistor evolution from FinFET to GAA to CFET
+@@ 9
+Timeline from paper to mass production
+@@ 10
+Fab Lens · Issue 1
+@@ 11
+Money goes to Yongin,<br/>value moves to packaging
+@@ 12
+SK hynix's ₩45 trillion is headed not only to fabs but to packaging. Samsung and SK hynix are taking opposite paths on HBM4, and a senior presidential aide floated building packaging plants outside the capital region. This week's signals point one way: the map of where value is added in chips is being redrawn.
+@@ 13
+
+<span><b>Published</b> Fri, July 3, 2026</span>
+<span><b>Signals checked</b> as of July 3, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 14
+<a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from papers</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a>
+@@ 15
+<span class="sec-num">15-second summary</span><span class="sec-title">This week's top 3</span>
+@@ 16
+Read this far and you have the week.
+@@ 17
+SK hynix to raise up to ₩45.5 trillion through a Nasdaq ADR — the money goes to the Yongin fab and a "packaging fab."<small>Listing July 10 · Yongin cluster phase 1 + Cheongju P&amp;T7 advanced packaging</small>
+@@ 18
+Yongin national industrial complex now officially targets a groundbreaking this December, and Pyeongtaek P5 starts early too — Korea's cluster clock is speeding up.<small>Groundbreaking moved from June 2030 to December 2026 · Presidential policy chief Kim Yong-beom mentions "packaging in the regions" (June 24)</small>
+@@ 19
+HBM4 strategies diverge: Samsung races for speed, SK hynix for margin — underneath is the economics of converting lines.<small>Soaring commodity DRAM prices are flipping the opportunity cost of moving capacity to HBM</small>
+@@ 20
+<span class="sec-num">01</span><span class="sec-title">Global headlines</span>
+@@ 21
+Facts kept short, interpretation kept deep. The <b style="color:var(--accent)">So what?</b> in each card is the point of this brief.
+@@ 22
+Capital markets × back-end
+@@ 23
+SK hynix lists ADRs on Nasdaq on July 10 — raising up to ₩45.5 trillion
+@@ 24
+◆ Where the money goes tells you where the HBM bottleneck is
+@@ 25
+The company will issue up to 17.79 million new shares (about 2.5% of shares outstanding) to raise up to ₩45.45 trillion. Book-building starts July 6, pricing is set on the 9th (local time) and trading begins on the 10th. Proceeds will go to the first fab of the Yongin semiconductor cluster, the Cheongju P&amp;T7 advanced packaging fab, and key production equipment.
+@@ 26
+<span class="lab">So what?</span>The key detail is that a "packaging fab" is named alongside the front-end fab. The company itself is showing that the bottleneck in HBM supply is not wafer capacity but back-end capacity (TSV, stacking, bonding). Keeping the Korean listing while adding ADRs is an attempt to tap global capital crowding into the AI value chain directly; if it works, it sets a precedent for how large Korean manufacturers raise money.
+@@ 27
+Source: <a href="https://www.ytn.co.kr/_ln/0102_202606242247258682" rel="noopener" target="_blank">YTN (6.24)</a> and other reports
+@@ 28
+Memory × HBM4
+@@ 29
+HBM4 strategies split in the memory supercycle — Samsung goes for speed, SK hynix for margin
+@@ 30
+◆ This is not a fight over technology lead but over the economics of converting lines
+@@ 31
+Samsung's HBM4 revenue is estimated to have passed $1 billion in the first half (TrendForce, 6.23), while SK hynix has reportedly held back part of its HBM3E-to-HBM4 line conversion and is allocating capacity to commodity DRAM (DDR5), whose price has soared. Behind this is an unusual price environment: second-quarter contract prices up as much as 63% for DRAM and 75% for NAND (TrendForce). First-quarter HBM revenue share was reported at 58% for SK hynix and 21% each for Samsung and Micron (Counterpoint, 6.25).
+@@ 32
+Data: Counterpoint Research (reported 6.25), TrendForce 2Q26 outlook — figures based on secondary reports
+@@ 33
+<span class="lab">So what?</span>Because of its die size and TSV yield, HBM produces far fewer bits than commodity DRAM from the same capacity. With commodity prices surging, the opportunity cost of conversion is flipping. For SK hynix, the share leader, slowing down is a rational financial call; for Samsung, chasing share, it is the right moment to attack. The generational risk is elsewhere: from HBM4 the base die moves to a logic process (Samsung uses its own 4nm FinFET, SK hynix works with TSMC), so competition now also turns on access to a foundry. <i>(Author's interpretation)</i>
+@@ 34
+Sources: <a href="https://www.trendforce.com/news/2026/06/23/news-memory-giants-split-on-hbm4-strategy-samsung-hbm4-sales-reportedly-tops-1b-sk-hynix-slows-ramp/" rel="noopener" target="_blank">TrendForce (6.23)</a> · <a href="https://www.tomshardware.com/pc-components/dram/dram-and-nand-contract-prices-to-climb-again-in-q2" rel="noopener" target="_blank">Tom's Hardware</a>
+@@ 35
+Geopolitics × export controls
+@@ 36
+Export controls shift from "what the chip can do" to "who owns the buyer"
+@@ 37
+◆ When the axis of control moves, so does the scope of compliance
+@@ 38
+On June 1 the U.S. Commerce Department confirmed that its AI chip export rules also apply to overseas subsidiaries of Chinese companies. China added 10 U.S. companies to its export control list (6.22), and Taiwan is considering tighter controls on AI chip exports to China (6.10).
+@@ 39
+<span class="lab">Policy takeaway</span>Rules based on chip specifications can be sidestepped through third-country subsidiaries, so the test is moving to the company's nationality. Taiwan's possible participation signals that the regime is hardening from a U.S.-only effort into a coordinated one among allies, and Korea's government will be asked to state its position. For companies, compliance gets heavier across fab operations in China and the handling of Chinese customers and partners. Equipment and materials suppliers with a large share of China revenue should set up customer-nationality due diligence ahead of time.
+@@ 40
+Sources: <a href="https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china" rel="noopener" target="_blank">Al Jazeera (6.1)</a> · <a href="https://www.aljazeera.com/news/2026/6/22/china-adds-10-us-firms-including-rare-earth-miner-to-export-control-list" rel="noopener" target="_blank">Al Jazeera (6.22)</a> · <a href="https://www.taipeitimes.com/News/biz/archives/2026/06/10/2003858815" rel="noopener" target="_blank">Taipei Times (6.10)</a>
+@@ 41
+"The bottleneck is not the fab —<br/><span>it is the infrastructure</span>"
+@@ 42
+— The conclusion of this week's K-Cluster Radar
+@@ 43
+<span class="sec-num green">02</span><span class="sec-title">K-Cluster Radar</span>
+@@ 44
+This week's moves in Korean chip investment and clusters. You can read just the <b style="color:var(--accent)">business takeaway</b> and the <b style="color:var(--policy)">policy takeaway</b> in each item.
+@@ 45
+Schematic of semiconductor clusters around Seoul — locations and boundaries are conceptual and may differ from real geography
+@@ 46
+Yongin · National complex
+@@ 47
+Yongin national complex targets groundbreaking this December — schedule cut made official
+@@ 48
+◆ If groundbreaking comes sooner, the infrastructure clock has to move too
+@@ 49
+The Yongin advanced system semiconductor national industrial complex is moving to break ground in December 2026 (originally June 2030). SK hynix has pulled the completion of the last fab at its Yongin general industrial complex forward by ten years, from 2044 to 2034, and plans to expand roads, water and power to match first-fab operation in 2030. Kim Yong-beom, the presidential office's policy chief, said this "is not a relocation of capital-region plants to the provinces," but mentioned the possibility of building some facilities, such as packaging, outside the capital region (6.24).
+@@ 50
+<span class="lab">Policy takeaway</span>Whether the cluster succeeds depends on whether power, water, transport and housing keep pace with the faster groundbreaking — the bottleneck is not the fab but the infrastructure. The remark about "packaging in the regions" is the single sentence to watch most closely in this issue. It is a siting decision made just as value in the HBM era shifts to the back-end, so it is where capital-region regulation and balanced regional development will collide head-on with industrial efficiency.
+@@ 51
+Sources: <a href="https://www.jeonmae.co.kr/news/articleView.html?idxno=1105841" rel="noopener" target="_blank">Jeonmae</a> · <a href="https://www.mt.co.kr/politics/2026/06/24/2026062416110143862" rel="noopener" target="_blank">Money Today (6.24)</a>
+@@ 52
+Pyeongtaek · Capex
+@@ 53
+Samsung prepares early groundbreaking for Pyeongtaek P5 Fab 2 — six months ahead of plan
+@@ 54
+◆ An ordering cycle is coming — watch the equipment, materials and construction chain
+@@ 55
+P5 Fab 2, the last production building on the Pyeongtaek campus, has entered groundbreaking preparation. Planned at 200,000–300,000 wafers a month, it is designed as a mixed site that can house HBM, next-generation DRAM, NAND and advanced foundry.
+@@ 56
+<span class="lab">Business takeaway</span>This is evidence that the memory supercycle (Headline 2) is turning into real capital spending. A fab groundbreaking ripples down the value chain in order — cleanroom construction, then utilities, then equipment move-in, then volume demand for materials — so the groundbreaking date should be read as a leading indicator of orders for equipment and materials companies. Designing P5 as a "mixed site" is a move to keep capacity flexible between memory and foundry, which also hints that the product mix in supply contracts could change. <i>(Author's interpretation)</i>
+@@ 57
+Source: industry reports
+@@ 58
+Pangyo · System chips
+@@ 59
+Third Pangyo Techno Valley to become a fabless-centered cluster — ₩2.3 trillion total project cost
+@@ 60
+◆ Success will hinge not on land but on MPW access, IP and people
+@@ 61
+Gyeonggi Province is developing the Third Pangyo Techno Valley (about 73,000㎡ in Seongnam's Geumto district, 500,000㎡ of floor area) as an industrial cluster centered on fabless companies. A system semiconductor development support center has opened in the Second Pangyo valley.
+@@ 62
+<span class="lab">Policy takeaway</span>Moving away from over-reliance on memory is the right direction. But a fabless ecosystem lives or dies on access to MPW (multi-project wafer) runs, design IP and talent more than on land — the trap that land-supply cluster policies keep falling into. Whether it works depends on designing foundry shuttle support, joint purchasing of IP libraries and university system-chip tracks together with the site. <i>(Author's interpretation)</i>
+@@ 63
+Source: <a href="https://www.sentv.co.kr/article/view/sentv202603260208" rel="noopener" target="_blank">Seoul Economic TV</a>
+@@ 64
+Pyeongtaek · Materials
+@@ 65
+Handeok Chemical breaks ground on a developer plant in Pyeongtaek — quiet progress in materials localization
+@@ 66
+◆ A materials supply chain within reach of the fab is a cluster's real competitive edge
+@@ 67
+Handeok Chemical, Korea's only maker of semiconductor developer, held a groundbreaking ceremony for its Pyeongtaek plant.
+@@ 68
+<span class="lab">Business takeaway</span>Developer is an essential material in photolithography and one of the vulnerable categories exposed by Japan's 2019 export restrictions. It gets little attention next to giant fab investments, but a materials plant located next to the fab has a structural advantage in logistics and quality response. With fab investment pouring in during the supercycle, now is the time for makers of similar items (photoresist, specialty gases, slurry) to expand within reach of the fabs.
+@@ 69
+Source: <a href="http://www.bizwnews.com/news/articleView.html?idxno=139072" rel="noopener" target="_blank">BizWorld</a>
+@@ 70
+<span class="sec-num">03</span><span class="sec-title">Signals from papers</span>
+@@ 71
+Stories two to three years ahead of the news — picked from VLSI Symposium 2026 (the top conference for devices and circuits), held June 14–18 in Hawaii.
+@@ 72
+VLSI 2026 · Devices
+@@ 73
+CFET moves from paper to silicon — triple-stacked nanosheets and Intel's 45nm gate pitch demo
+@@ 74
+◆ A working circuit has arrived — a signal of the shift from research to development
+@@ 75
+At this year's VLSI, a 3D stacked FET with triple-stacked nanosheet channels for both n- and pFETs on the same wafer was reported for the first time (gate pitch 42nm, the smallest yet). Intel demonstrated a working CFET inverter at a 45nm gate pitch combining backside power delivery (PowerVia) with direct backside contacts, and a CFET SRAM (5T+1 structure) showing a 12.5% cell-area reduction was also presented.
+@@ 76
+Evolution of transistor structure (concept) — the VLSI 2026 papers demonstrate "working circuits" at the CFET stage
+@@ 77
+Single devices
+@@ 78
+Research demo
+@@ 79
+2026 now
+@@ 80
+Working circuits + SRAM
+@@ 81
+Signal of moving to development
+@@ 82
+Process integration
+@@ 83
+Foundry PDK
+@@ 84
+Around 2030
+@@ 85
+Volume production (1nm class)
+@@ 86
+Industry consensus
+@@ 87
+<span class="lab">What it means</span>CFET stacks a pMOS vertically on top of an nMOS, effectively halving standard-cell area; it is the transistor structure after GAA (today's 2nm generation). ① CFET and backside power will sharply increase demand for wafer bonding, carrier wafers, ultra-precise CMP and new interconnect materials — a new-market signal on a five-year horizon for front-end equipment and materials companies. ② Since Samsung Foundry was the first in the world to mass-produce GAA, the CFET generation could be another chance to catch up. It is a point of reference for Korean equipment and materials companies planning products two generations out. <i>(Author's interpretation)</i>
+@@ 88
+Sources: <a href="https://www.vlsisymposium.org/wp-content/uploads/2026/04/2026-VLSI-Technical-Tipsheet-REVISED-FINAL-4.25.26-1-1.pdf" rel="noopener" target="_blank">VLSI 2026 Technical Highlights (official)</a> · <a href="https://semiengineering.com/vlsi-2026-intel-18a-platform-momentum-from-devices-to-routed-designs/" rel="noopener" target="_blank">Semiconductor Engineering</a>
+@@ 89
+<span class="sec-num">04</span><span class="sec-title">Fab Note</span>
+@@ 90
+Each issue, a former fab engineer explains one term in the language of the shop floor.
+@@ 91
+FAB NOTE · Issue 1
+@@ 92
+MR-MUF vs. TC-NCF — where the two schools of HBM stacking part ways
+@@ 93
+HBM is made by stacking 12 to 16 DRAM dies. There are two ways to join them. SK hynix's MR-MUF tacks the dies together first, then flows a liquid protective material (mold) to fill the gaps in one go. Samsung's TC-NCF lays a film adhesive between each pair of dies and bonds them one at a time with heat and pressure. Put in shop-floor terms, the difference is "pour it all at once, or iron each layer." The first is better for process time and heat dissipation, but controlling the flow so the material fills every thin gap is hard. The second gives precise control layer by layer, but the more layers you stack, the more cumulative time and warpage you have to manage. From 16 layers on, both approach their physical limits, which is why the industry is looking toward hybrid bonding, which joins copper directly without bumps.
+@@ 94
+— This corner is a conceptual explanation based on the author's process experience and may differ from the current process details of any specific company.
+@@ 95
+<span class="sec-num">05</span><span class="sec-title">This week's metrics</span>
+@@ 96
+The market's temperature in three numbers.
+@@ 97
+Philadelphia Semiconductor Index
+@@ 98
+Q2 gain — the largest since records began in 1994 (Axios, 7.1)
+@@ 99
+DRAM contract price (2Q outlook)
+@@ 100
+NAND up to +75% — capacity reallocated toward AI servers (TrendForce)
+@@ 101
+HBM leader's share
+@@ 102
+SK hynix, by 1Q26 revenue (as reported by Counterpoint)
+@@ 103
+※ From the next issue we will track the weekly DRAM spot price (DRAMeXchange) — the longer it runs, the more it becomes a time series you can only find here.
+@@ 104
+<span class="sec-num">06</span><span class="sec-title">Next week's calendar</span>
+@@ 105
+Events the next issue will cover.
+@@ 106
+<span class="d hot">7/6 (Mon)</span><span>SK hynix ADR institutional book-building begins — registration statement takes effect</span>
+@@ 107
+<span class="d">7/7–8</span><span>Samsung Electronics expected to release preliminary Q2 results (as reported; date may change)</span>
+@@ 108
+<span class="d hot">7/9 (Thu)</span><span>SK hynix ADR pricing (local time) — global capital's valuation of Korean memory, in numbers</span>
+@@ 109
+<span class="d hot">7/10 (Fri)</span><span>SK hynix lists and begins trading on Nasdaq — reserved for next issue's headline</span>
+@@ 110
+<span class="d">7/16 (Thu)</span><span>TSMC Q2 earnings (as reported) — the official thermometer of the foundry cycle</span>
+@@ 111
+<span class="sec-num">07</span><span class="sec-title">In brief</span>
+@@ 112
+The rest of the signals, one line each.
+@@ 113
+<b>Foundry</b><span>TSMC 2nm ramp on track; Samsung SF2 targets 21,000 wafers a month by year-end amid reports of 50–60% yields.</span>
+@@ 114
+<b>Glass substrates</b><span>SK Absolics targets volume production this year; Intel shows a glass core + EMIB sample.</span>
+@@ 115
+<b>HBM supply</b><span>2026 HBM volumes at all three makers, Micron included, are effectively sold out.</span>
+@@ 116
+<b>Equipment</b><span>2026 equipment market forecast at $143 billion (+12%) (Counterpoint) — driven by memory capex.</span>
+@@ 117
+<b>Packaging</b><span>TSMC roadmap puts panel-level packaging (CoPoS) into volume in 2028–29 — the race to larger packages begins.</span>
+@@ 118
+<b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span>
+@@ 119
+Subscribe free
+@@ 120
+Fab Lens (Korean title: 공정한 시선, "Gongjeonghan Siseon") is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," and 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.
+@@ 121
+NEXT ISSUE — Coming next week
+@@ 122
+SK hynix's Nasdaq debut report card, and the second-half capex war
+@@ 123
+What the July 10 listing and the offer price will tell us — how much global capital thinks Korean memory is worth.
+@@ 124
+Show all sources (15)
+@@ 125
+<a href="https://www.ytn.co.kr/_ln/0102_202606242247258682" rel="noopener" target="_blank">SK hynix Nasdaq ADR listing — YTN (6.24, Korean)</a>
+@@ 126
+<a href="https://www.tomshardware.com/pc-components/dram/dram-and-nand-contract-prices-to-climb-again-in-q2" rel="noopener" target="_blank">DRAM/NAND 2Q contract price outlook — Tom's Hardware</a>
+@@ 127
+<a href="https://www.axios.com/2026/07/01/semiconductor-ai-stocks-chips" rel="noopener" target="_blank">Chip stocks post their biggest quarterly gain — Axios (7.1)</a>
+@@ 128
+<a href="https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china" rel="noopener" target="_blank">U.S. AI chip rules apply to Chinese firms' overseas units — Al Jazeera (6.1)</a>
+@@ 129
+<a href="https://www.aljazeera.com/news/2026/6/22/china-adds-10-us-firms-including-rare-earth-miner-to-export-control-list" rel="noopener" target="_blank">China adds 10 U.S. firms to export control list — Al Jazeera (6.22)</a>
+@@ 130
+<a href="https://www.taipeitimes.com/News/biz/archives/2026/06/10/2003858815" rel="noopener" target="_blank">Taiwan considers AI chip export controls on China — Taipei Times (6.10)</a>
+@@ 131
+<a href="https://www.jeonmae.co.kr/news/articleView.html?idxno=1105841" rel="noopener" target="_blank">Yongin national complex targets December groundbreaking — Jeonmae (Korean)</a>
+@@ 132
+<a href="https://www.mt.co.kr/politics/2026/06/24/2026062416110143862" rel="noopener" target="_blank">Remarks by policy chief Kim Yong-beom — Money Today (6.24, Korean)</a>
+@@ 133
+<a href="https://www.sentv.co.kr/article/view/sentv202603260208" rel="noopener" target="_blank">Third Pangyo fabless cluster — Seoul Economic TV (Korean)</a>
+@@ 134
+<a href="http://www.bizwnews.com/news/articleView.html?idxno=139072" rel="noopener" target="_blank">Handeok Chemical breaks ground on Pyeongtaek developer plant — BizWorld (Korean)</a>
+@@ 135
+<a href="https://www.vlsisymposium.org/wp-content/uploads/2026/04/2026-VLSI-Technical-Tipsheet-REVISED-FINAL-4.25.26-1-1.pdf" rel="noopener" target="_blank">VLSI Symposium 2026 Technical Highlights — official</a>
+@@ 136
+<a href="https://korea.counterpointresearch.com/ai-driven-semiconductor-equipment-market-2026-outlook/" rel="noopener" target="_blank">2026 semiconductor equipment market outlook — Counterpoint</a>
+@@ 137
+<a href="https://www.dramexchange.com/" rel="noopener" target="_blank">DRAM spot price tracking (planned) — DRAMeXchange</a>
+@@ 138
+
+<span>Fab Lens · Issue 1</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published July 3, 2026 · Signals checked as of July 3, 2026</span>
+@@ 139
+1Q26 HBM share (by revenue)
+@@ 140
+SK hynix
+@@ 141
+SK hynix 58
+@@ 142
+Samsung 21
+@@ 143
+Micron 21
+@@ 144
+2Q26 contract price increase outlook
+@@ 145
+Upper bound · driven by capacity shifted to AI servers/HBM
+@@ 146
+Seoul
+@@ 147
+Pangyo
+@@ 148
+3rd Pangyo fabless cluster ₩2.3T
+@@ 149
+Yongin ★ this week
+@@ 150
+Dec. groundbreaking target
+@@ 151
+SK hynix cluster phase 1
+@@ 152
+Icheon
+@@ 153
+SK hynix HQ · M16
+@@ 154
+Pyeongtaek ★ this week
+@@ 155
+P5 Fab 2 early start · Handeok
+@@ 156
+News this week
+@@ 157
+Major site
+@@ 158
+~5nm generation
+@@ 159
+Gate wraps the vertical fin on 3 sides
+@@ 160
+GAA nanosheet
+@@ 161
+2nm generation (now)
+@@ 162
+GATE (wraps all 4 sides)
+@@ 163
+Stacked horizontal sheets · gate on 4 sides
+@@ 164
+Around 2030 (this paper)
+@@ 165
+▼ Backside power (PowerVia)
+@@ 166
+p stacked on n → standard cell ~½
