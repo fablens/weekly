@@ -264,8 +264,8 @@ def block(n, lang):
 
 def apply(path, n, lang):
     s = open(path, encoding='utf-8').read()
-    s = re.sub(r'<!--figs-->[\s\S]*?<!--/figs-->', '', s)
-    s = re.sub(r'<style id="figs-css">[\s\S]*?</style>', '', s)
+    s = re.sub(r'\n*<!--figs-->[\s\S]*?<!--/figs-->\n*', '\n', s)
+    s = re.sub(r'\n*<style id="figs-css">[\s\S]*?</style>\n*', '\n', s)
     blk = block(n, lang)
     if blk:
         m = re.search(r'<section class="block three" id="s-1">[\s\S]*?</section>', s)
