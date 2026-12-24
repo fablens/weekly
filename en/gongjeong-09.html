@@ -222,8 +222,42 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
 @media print{.helper details{display:block}.helper details p{display:block}}
 </style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
 </head>
-<body><a class="langsw" href="../gongjeong-09.html" hreflang="ko" lang="ko">한국어</a>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-09.html" hreflang="ko" lang="ko">한국어</a>
 <div id="gauge"></div>
 <!-- ================= 히어로 ================= -->
 <header class="hero">
