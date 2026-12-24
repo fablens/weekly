@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gongjeong//calendar//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:공정한 시선 반도체 일정
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:gj-20270101-0@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:월간 수출입 동향 (산업부)
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270106-1@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027 (라스베이거스)
+DESCRIPTION:차세대 메모리·AI PC 발표 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270108-2@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:삼성전자 4분기 잠정실적
+DESCRIPTION:분기 영업이익 100조 이후 첫 연말 성적(19호) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270110-3@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:TSMC 월 매출 공시
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270118-4@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:BIS 원격 접근 규칙 의견 제출 기한
+DESCRIPTION:수출통제가 메모리 기업 실적에 닿는 경로(26호) · 
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270121-5@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:1~20일 수출 (관세청)
+DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270126-6@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:미국 FOMC
+DESCRIPTION:9월 금리 인상 이후 다음 결정(13호) · 
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270127-7@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:반도체클러스터 지정 신청 마감
+DESCRIPTION:반도체특별법 첫 지정 공모(26호) · 
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270201-8@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:월간 수출입 동향 (산업부)
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270210-9@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:TSMC 월 매출 공시
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270214-10@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270219
+SUMMARY:ISSCC 2027 (샌프란시스코)
+DESCRIPTION:4F²·HBM 회로 발표\, 양산까지의 거리 판정을 다시 본다 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270217-11@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:SEMICON Korea 2027 (코엑스)
+DESCRIPTION:국내 장비·소재사 신제품 · 
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270221-12@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270226
+SUMMARY:SPIE Advanced Lithography + Patterning 2027 (새너제이)
+DESCRIPTION:High-NA 레지스트·확률적 결함 · 
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270221-13@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:1~20일 수출 (관세청)
+DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270301-14@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:월간 수출입 동향 (산업부)
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270310-15@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:TSMC 월 매출 공시
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270316-16@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:미국 FOMC
+DESCRIPTION:
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270321-17@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:1~20일 수출 (관세청)
+DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270401-18@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:월간 수출입 동향 (산업부)
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270410-19@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:TSMC 월 매출 공시
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270421-20@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:1~20일 수출 (관세청)
+DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270427-21@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:미국 FOMC
+DESCRIPTION:
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270501-22@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:월간 수출입 동향 (산업부)
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270510-23@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:TSMC 월 매출 공시
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270521-24@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:1~20일 수출 (관세청)
+DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270601-25@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:ECTC 2027 (콜로라도)
+DESCRIPTION:하이브리드 본딩 다이-웨이퍼 수율 · 
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270601-26@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:월간 수출입 동향 (산업부)
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270608-27@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:미국 FOMC
+DESCRIPTION:
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270610-28@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:TSMC 월 매출 공시
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270620-29@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:VLSI Symposium 2027 (교토)
+DESCRIPTION:CFET·강유전체·3D D램 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270621-30@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:1~20일 수출 (관세청)
+DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+END:VCALENDAR

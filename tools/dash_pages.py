@@ -5,7 +5,7 @@
 """
 import html, math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from collect_pages import page, write, e, ilink
+from collect_pages import page, write, e, ilink, ROOT
 
 # 시계열: (라벨 ko, 라벨 en, 값, 실린 호)
 SERIES = [
@@ -18,6 +18,9 @@ SERIES = [
  dict(key='tsmc', ko='TSMC 월 매출', en='TSMC monthly revenue', unit_ko='억 대만달러', unit_en='NT$100M',
       note_ko='TSMC 월간 공시', note_en='TSMC monthly disclosures',
       pts=[('8월', 'Aug', 5148.1, 21), ('9월', 'Sep', 5118.6, 21), ('10월', 'Oct', 5868.9, 21), ('11월', 'Nov', 5619, 25)]),
+ dict(key='gap', ko='현물 − 고정거래가 차이', en='Spot − contract gap', unit_ko='달러', unit_en='$',
+      note_ko='DDR5 16Gb 현물가에서 같은 시점 고정거래가를 뺀 값 · 보도 집계', note_en='DDR5 16Gb spot minus the contract price at the time · reported tallies',
+      pts=[('10월 말', 'end-Oct', 11.5, 26), ('12/16', '12/16', 1.5, 26)]),
  dict(key='spot', ko='DDR5 16Gb 현물가', en='DDR5 16Gb spot price', unit_ko='달러', unit_en='$',
       note_ko='보도 집계 · 집계기관별 차이 있음', note_en='Reported tallies · vary by tracker',
       pts=[('10/13', '10/13', 59.9, 17), ('11월 말', 'end-Nov', 60, 26), ('12/11', '12/11', 55.0, 25), ('12/16', '12/16', 52.5, 26)]),
@@ -73,6 +76,14 @@ def dashboard(lang):
             f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px">{cards}</div>'
             f'<h2>{"분기 D램 계약가 상승률" if lang == "ko" else "Quarterly DRAM contract price growth"}</h2><div class="box">{rows}<div class="refs">{"트렌드포스 전망 범위" if lang == "ko" else "TrendForce outlook ranges"}</div></div>'
             f'<p style="margin-top:28px"><a href="cycle.html"><b>{"사이클 계기판(시범) →" if lang == "ko" else "Cycle gauge (pilot) →"}</b></a> · <a href="scorecard.html"><b>{"예측 성적표 →" if lang == "ko" else "Prediction scorecard →"}</b></a></p>')
+    import csv, io
+    buf = io.StringIO(); w = csv.writer(buf)
+    w.writerow(['series', 'label', 'value', 'unit', 'issue', 'source_note'])
+    for s_ in SERIES:
+        for p_ in s_['pts']: w.writerow([s_['en'], p_[1], p_[2], s_.get('unit') or s_['unit_en'], p_[3], s_['note_en']])
+    for c in CONTRACT: w.writerow(['DRAM contract price growth outlook', c[1], f'{c[2]}~{c[3]}', '%', c[4], 'TrendForce outlook range'])
+    open(os.path.join(ROOT, 'data', 'dashboard-public.csv'), 'w', encoding='utf-8', newline='').write(buf.getvalue())
+    body += (f'<p class="refs"><a href="{"" if lang == "ko" else "../"}data/dashboard-public.csv" download>' + ('이 화면의 숫자 내려받기 (CSV, 공개 수치만)' if lang == 'ko' else 'Download these numbers (CSV, public figures only)') + '</a></p>')
     t = ('지표 대시보드', '수출 비중, 월 반도체 수출, TSMC 월 매출, D램 현물가와 계약가 — 지난 호들이 추적해 온 숫자를 한 화면에 모았습니다.') if lang == 'ko' else \
         ('Metrics dashboard', 'Export share, monthly chip exports, TSMC monthly revenue, DRAM spot and contract prices — the numbers past issues have tracked, on one screen.')
     write(lang, 'dashboard.html', page(lang, 'dashboard.html', t[0], t[1], body))
