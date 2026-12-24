@@ -65,12 +65,19 @@ CSS = """<style id="guess-css">
 .guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
 .guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
 .guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
+.figs td.flip{cursor:pointer;position:relative}.figs td.flip:not(.open){color:transparent;background:repeating-linear-gradient(45deg,var(--panel),var(--panel) 6px,var(--soft,#fff8d6) 6px,var(--soft,#fff8d6) 12px)}
+.figs td.flip:not(.open)::after{content:'?';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink);font-weight:800}
+.figs td.flip.open{background:#fff3b0;color:#111;transition:background .4s}
+@media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
 .figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
 @media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
 </style>"""
 
 JS = r"""<script id="guess-js">
-(function(){var b=document.querySelector('.guess');if(!b)return;var G=JSON.parse(b.querySelector('script').textContent),T=G.t;
+(function(){var fb=document.querySelector('.flipbox');if(fb){var tb=document.querySelectorAll('.figs .fig')[+fb.dataset.fig];if(!tb)return;var cs=[].map.call(tb.querySelectorAll('tbody tr'),function(r){return r.lastElementChild});
+ cs.forEach(function(c){c.classList.add('flip');c.tabIndex=0;c.setAttribute('role','button');function o(){if(!c.classList.contains('open')){c.classList.add('open');try{gtag('event','flip',{issue:+fb.dataset.n})}catch(e){}}}c.onclick=o;c.onkeydown=function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();o()}}});
+ fb.querySelector('.fall').onclick=function(){cs.forEach(function(c){c.classList.add('open')})};return}
+var b=document.querySelector('.guess');if(!b)return;var G=JSON.parse(b.querySelector('script').textContent),T=G.t;
 var fig=document.querySelectorAll('.figs .fig')[G.fig];if(fig)fig.classList.add('gq-hide');
 var r=b.querySelector('input'),v=b.querySelector('.gv');
 function fmt(x){return G.pre+Number(x).toLocaleString(G.lang==='ko'?'ko-KR':'en-US',{minimumFractionDigits:G.dec,maximumFractionDigits:G.dec})+(G.unit?(G.lang==='ko'&&/^[가-힣]/.test(G.unit)?'':' ')+G.unit:'')}
@@ -86,6 +93,17 @@ b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').on
 b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
 })();
 </script>"""
+
+FL = dict(ko=dict(h='먼저 맞혀 보기', q='표의 마지막 칸을 가려 두었어요. 먼저 생각해 보고, 칸을 눌러 확인하세요.', all='모두 보기'),
+          en=dict(h='Guess first', q="The last column is hidden. Make a guess, then tap a cell to check.", all='Show all'))
+
+def flip_box(n, lang):
+    for i, f in enumerate(SPEC.get(n, [])):
+        if f['kind'] == 'table':
+            t = FL[lang]
+            return (f'<!--guess--><div class="guess flipbox" data-fig="{i}" data-n="{n}"><h4>{t["h"]}</h4><p class="gq2">{t["q"]}</p>'
+                    f'<div class="gb"><button type="button" class="s fall">{t["all"]}</button></div></div><!--/guess-->')
+    return ''
 
 def box(d, lang):
     t = L[lang]
@@ -109,8 +127,9 @@ def main():
             s = re.sub(r'\n?<style id="guess-css">[\s\S]*?</style>', '', s)
             s = re.sub(r'\n?<script id="guess-js">[\s\S]*?</script>', '', s)
             d = data(n, lang)
-            if d and '<div class="fgrid">' in s:
-                s = s.replace('<div class="fgrid">', box(d, lang) + '<div class="fgrid">', 1)
+            bx = box(d, lang) if d else flip_box(n, lang)
+            if bx and '<div class="fgrid">' in s:
+                s = s.replace('<div class="fgrid">', bx + '<div class="fgrid">', 1)
                 s = s.replace('</head>', CSS + '\n</head>', 1).replace('</body>', JS + '\n</body>', 1)
                 k += 1
             open(fp, 'w', encoding='utf-8').write(s)
