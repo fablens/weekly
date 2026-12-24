@@ -33,7 +33,7 @@ body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sa
 b{color:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(72vh,600px)}
 .hero-inner{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
-.brand{font-size:clamp(42px,7vw,72px);font-weight:700;line-height:1.05;color:var(--yk)}
+.brand{margin:0;font-size:clamp(42px,7vw,72px);font-weight:700;line-height:1.05;color:var(--yk)}
 .brand .hanja{color:var(--yk)}
 .tagline{font-size:clamp(16px,2vw,19px);margin:18px 0 0;max-width:40ch}
 .tagline b{color:var(--yk)!important}
@@ -123,7 +123,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 20px}
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="brand">공정한 시선<span class="hanja">.</span></div>
+    <h1 class="brand">공정한 시선<span class="hanja">.</span></h1>
     <p class="tagline"><b style="color:#fff">工程</b>의 눈으로 뉴스의 '왜'를 해설하고, 기업과 정책 양쪽에 <b style="color:#fff">公正</b>하게 번역합니다.<br>전직 팹 엔지니어가 쓰는 반도체 위클리 — 뉴스보다 깊게, 논문보다 빠르게.</p>
     <div class="pillars">
       <span class="pill">So what? 해설</span>

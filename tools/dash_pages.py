@@ -62,6 +62,7 @@ def dashboard(lang):
         d = last[2] - prev[2]
         arrow = '▲' if d > 0 else '▼' if d < 0 else '–'
         dtxt = (f'{arrow}{abs(d):.2f}%p' if unit == '%' else f'{arrow}{abs(d) / prev[2] * 100:.1f}%')
+        dtxt += ('<span style="display:block;font-size:12px;font-weight:400">' + (f'{e(last[0])} 값 · {e(prev[0])}({fmt(prev[2])}) 대비' if lang == 'ko' else f'{e(last[1])} value · vs {e(prev[1])} ({fmt(prev[2])})') + '</span>')
         refs = ' '.join(ilink(n, lang) for n in sorted({p[3] for p in s['pts']}))
         cards += (f'<div class="box"><div style="font-weight:700;color:var(--ink)">{e(s[lang])} <span style="font-weight:400;color:var(--mut);font-size:13px">({e(unit)})</span></div>'
                   f'<div style="font-size:34px;font-weight:700;color:var(--ink);line-height:1.2">{fmt(last[2])}<span style="font-size:15px;margin-left:8px;color:var(--mut)">{dtxt}</span></div>'
