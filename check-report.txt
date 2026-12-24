@@ -1,1 +1,2 @@
-pages 81, failures 0
+pages 83, failures 1
+  [5] en/signals.html: hangul 3: 분석 기사 후속
