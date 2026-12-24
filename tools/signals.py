@@ -25,12 +25,12 @@ S = [
    '대역폭 격차를 단 수로 메우면 적층 수율 곱셈(양산까지의 거리 참조)이 더 무거워진다. 메모리 면적이 GPU의 8배라는 숫자는 HBM이 웨이퍼를 얼마나 먹는지 보여 준다(필자 해석).'),
   ('Micron: compute triples every two years, HBM bandwidth doubles', 'Memory silicon in a GPU package is about 8x the GPU silicon, and HBM grew from 4-high to 16-high.',
    "Closing the gap with more layers makes stack-yield multiplication heavier. Memory area at 8x the GPU shows how many wafers HBM consumes (author's interpretation).")),
- ('2026-09-02', '분석 기사', 'hb', 8, [5, 25], ("Tom's Hardware", 'https://tomshardware.com/tech-industry/semiconductors/hybrid-bonding-roadmap-examined'),
+ ('2026-09-02', ('분석 기사', 'Analysis'), 'hb', 8, [5, 25], ("Tom's Hardware", 'https://tomshardware.com/tech-industry/semiconductors/hybrid-bonding-roadmap-examined'),
   ('HBM 하이브리드 본딩이 늦어진 이유: 높이 규격', 'JEDEC이 올해 1월 HBM 패키지 높이 한도를 720µm에서 775µm로 올려, 16단 HBM4가 기존 마이크로범프로 갈 수 있게 됐다는 분석이다. HBM 데뷔는 HBM4E·HBM5(2027년~)로 넘어갔다(보도).',
    '기술이 준비돼도 규격 한 줄이 전환 시점을 2년 미룰 수 있다. 장비·소재 수혜 시점을 볼 때 학회 수율보다 규격 회의가 먼저다(필자 해석).'),
   ('Why HBM hybrid bonding slipped: the height limit', "JEDEC raised the HBM package height limit from 720µm to 775µm in January, letting 16-high HBM4 stay on microbumps; hybrid bonding's HBM debut moved to HBM4E and HBM5 (2027 on), per the analysis.",
    "One line in a standard can push a transition back two years even when the technology is ready. For tool and material timing, watch the standards meetings before the conference yields (author's interpretation).")),
- ('2026-09-07', 'VLSI 2026 후속 (imec)', 'xtor', 6, [1], ('imec', 'https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell'),
+ ('2026-09-07', ('VLSI 2026 후속 (imec)', 'VLSI 2026 follow-up (imec)'), 'xtor', 6, [1], ('imec', 'https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell'),
   ('CFET 아래층 pFET 생존 수율 45%→85%', 'imec은 아래층 pFET의 접근 저항을 1753에서 378Ωµm로 낮추고, 생존 수율을 45%에서 85%로 올린 공정 모듈을 소개했다.',
    '쌓은 구조에서는 아래층이 위층 공정을 모두 견뎌야 한다. 수율 숫자가 처음 공개됐다는 점이 연구가 소자 동작에서 공정 통합으로 넘어간다는 신호다(필자 해석). 1호의 2030년 전후 전망은 그대로다.'),
   ('CFET bottom pFET survival yield 45% to 85%', 'imec described modules that cut bottom-pFET access resistance from 1753 to 378Ωµm and raised its survival yield from 45% to 85%.',
@@ -60,7 +60,7 @@ def build(lang):
     for s in sorted(S, key=lambda x: (-x[3], x[0])):
         x = s[6] if ko else s[7]
         rel = ', '.join(f'<a href="gongjeong-{n:02d}.html">{C.ino(n, lang)}</a>' for n in s[4])
-        b += (f'<section class="sg"><div class="mt">{s[0]} · {e(s[1])} · {t["imp"]} {s[3]}/10 · <a href="process-map.html#pm-{s[2]}">{t["area"]}</a></div>'
+        b += (f'<section class="sg"><div class="mt">{s[0]} · {e(s[1] if isinstance(s[1], str) else s[1][0 if ko else 1])} · {t["imp"]} {s[3]}/10 · <a href="process-map.html#pm-{s[2]}">{t["area"]}</a></div>'
               f'<h3>{e(x[0])}</h3><p><b>{t["f"]}</b> — {e(x[1])}</p><p><b>{t["m"]}</b> — {e(x[2])}</p>'
               f'<p class="mt">{t["src"]}: <a href="{s[5][1]}" target="_blank" rel="noopener">{e(s[5][0])}</a> · {t["rel"]} {rel}</p></section>')
     b += f'<p class="refs">{e(t["note"])}</p>'
