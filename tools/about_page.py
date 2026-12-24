@@ -24,7 +24,7 @@ def title_of(i, lang):
 
 def build(lang):
     ko = lang == 'ko'
-    cnt = {k: sum(1 for p in DP.PRED if p[-1] == k) for k in ('hit', 'miss', 'open')}
+    own = [p for p in DP.PRED if p[1] == '이 브리핑']; cnt = {k: sum(1 for p in DP.PRED if p[-1] == k) for k in DP.VERD}
     nsrc = len(re.findall(r'<div class="src">', open(os.path.join(C.ROOT, 'sources.html' if ko else 'en/sources.html'), encoding='utf-8').read()))
     corners = [('So what? 해설', '이미 아는 뉴스를 팹의 현실로 옮겨 "그래서 무엇이 달라지나"를 씁니다.'),
                ('K-클러스터 레이더', '용인·평택·이천 등 국내 투자 소식을 기업 시사점과 정책 시사점으로 나눠 씁니다.'),
@@ -49,13 +49,13 @@ def build(lang):
              '발표 수치로 직접 계산한 값에는 (필자 계산)을 붙입니다.',
              '확인하지 못한 숫자는 싣지 않고 다음 호에서 다시 확인합니다.',
              f'본문에 단 출처 {nsrc}건은 <a href="sources.html">원문 자료실</a>에 모아 두었습니다.',
-             f'지난 호에 기록한 회사·시장·증권사와 이 브리핑의 전망이 맞았는지 <a href="scorecard.html">예측 성적표</a>에서 채점합니다. 지금까지 적중 {cnt["hit"]}건, 빗나감 {cnt["miss"]}건, 진행 중 {cnt["open"]}건입니다.'] if ko else \
+             f'지난 호에 기록한 회사·시장·증권사와 이 브리핑의 전망이 맞았는지 <a href="scorecard.html">예측 성적표</a>에서 채점합니다. 기록한 {len(DP.PRED)}건 가운데 적중 {cnt["hit"]}, 부분 적중 {cnt["part"]}, 벗어남 {cnt["off"]}, 진행 중 {cnt["open"]}건이고, 이 중 {len(own)}건이 이 브리핑 자신의 예측입니다.'] if ko else \
             ['Every number carries its source and date. Figures that rest on press reports are marked (reported); estimates are marked (est.).',
              'Outlooks are split into confirmed plans, industry consensus and the author\'s reading.',
              'Values the author calculated from published figures are marked (author\'s calculation).',
              'Numbers that could not be confirmed are left out and checked again the next week.',
              f'All {nsrc} sources cited in the text are collected in the <a href="sources.html">source library</a>.',
-             f'Forecasts recorded in past issues, from companies, markets, brokers and this brief, are graded on the <a href="scorecard.html">scorecard</a>: {cnt["hit"]} hits, {cnt["miss"]} misses, {cnt["open"]} still open.']
+             f'Forecasts recorded in past issues, from companies, markets, brokers and this brief, are graded on the <a href="scorecard.html">scorecard</a>: of {len(DP.PRED)} recorded, {cnt["hit"]} hit, {cnt["part"]} partly, {cnt["off"]} off and {cnt["open"]} open; {len(own)} are this brief\'s own calls.']
     b += ''.join(f'<li>{r}</li>' for r in rules) + '</ul>'
     b += ('<p class="refs">공개된 자료만 씁니다. 본 발행물은 투자 권유가 아닙니다.</p>' if ko else
           '<p class="refs">Public sources only. Not investment advice.</p>')

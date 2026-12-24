@@ -44,12 +44,12 @@ for s in STORIES:
     s['ns'] = [n for n in s['ns'] if n in I]
 
 T = dict(
- ko=dict(top='이 호는 「{s}」 이야기의 {k}번째 편입니다.', topgo='처음부터 보기', topall='줄기 전체', h='이 호가 들어 있는 이야기', pos='{k}번째 / 전체 {m}편', read='{r}/{m}편 읽음', next='아직 안 읽은 다음 편', all='이야기 전체 보기',
+ ko=dict(top='이 호는 「{s}」 이야기의 {k}번째 편입니다.', topgo='처음부터 보기', topall='줄기 전체', h='이 호가 들어 있는 이야기', pos='{k}번째 / 전체 {m}편', read='{r}/{m}편 읽음', next='아직 안 읽은 다음 편', last='이 이야기의 최신 편입니다.', missed='놓친 편', parts='실린 호', all='이야기 전체 보기',
          idx='이야기로 읽기', idxlead='한 호로 끝나지 않는 이야기를 처음부터 따라 읽을 수 있습니다. 읽은 호는 이 기기에만 기록됩니다.',
          start='처음부터 읽기', cont='이어 읽기', done='다 읽었어요', n='{n}호', rd='읽음', total='전체 {t}편 중 {r}편 읽음',
          share='이번 주 한마디 공유하기', copied='링크를 복사했어요', page='이야기로 읽기',
          plead='한 호로 끝나지 않는 이야기를 줄기별로 모았습니다. 순서대로 읽으면 숫자가 어떻게 움직였는지 보입니다. 읽은 호 표시는 이 기기의 브라우저에만 남습니다.'),
- en=dict(top='This issue is part {k} of the story "{s}".', topgo='Start from part 1', topall='All parts', h='Stories this issue belongs to', pos='Part {k} of {m}', read='{r} of {m} read', next='Next unread in this story', all='See the whole story',
+ en=dict(top='This issue is part {k} of the story "{s}".', topgo='Start from part 1', topall='All parts', h='Stories this issue belongs to', pos='Part {k} of {m}', read='{r} of {m} read', next='Next unread in this story', last='This is the latest part of the story.', missed='Missed parts start at', parts='Issues in this story', all='See the whole story',
          idx='Read by story', idxlead='Some stories run across many issues. Follow one from the start. Read marks are stored on this device only.',
          start='Start from the beginning', cont='Continue', done='All read', n='Issue {n}', rd='Read', total='{r} of {t} issues read',
          share="Share this week's line", copied='Link copied', page='Read by story',
@@ -65,7 +65,7 @@ CSS = """<style id="stories-css">
 .st-dots a.rd{background:light-dark(#f1efe8,#26241e);color:var(--mut)}
 .st-dots a.rd::after{content:' ✓'}
 .st-dots a.cur{background:#ffc400;color:#111;border-color:#111}
-.st-next{margin:10px 0 0;font-size:15px}.st-next[hidden]{display:none}.st-next a{font-weight:700;color:var(--ink)}
+.stories .lbl{font-size:12px;color:var(--mut);margin:0 0 4px}.st-next{margin:10px 0 0;font-size:15px}.st-next[hidden]{display:none}.st-next a{font-weight:700;color:var(--ink)}
 .st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
 .sharebtn{margin-top:14px;font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
 .sharebtn .ok{font-weight:400;margin-left:6px}
@@ -78,10 +78,12 @@ var N=+(document.documentElement.dataset.issue||0);
 function save(){try{localStorage.setItem(K,JSON.stringify(r))}catch(e){}}
 function has(n){return r.indexOf(n)>=0}
 function paint(){document.querySelectorAll('[data-rd]').forEach(function(a){if(has(+a.dataset.rd))a.classList.add('rd')});
-document.querySelectorAll('.st[data-ns]').forEach(function(st){var ns=JSON.parse(st.dataset.ns),c=ns.filter(has).length,m=st.querySelector('.cnt');
-if(m)m.textContent=m.dataset.f.replace('{r}',c).replace('{m}',ns.length);
-var nx=st.querySelector('.st-next');if(nx){var i=ns.indexOf(N),t=null;for(var k=1;k<ns.length;k++){var q=ns[(i+k)%ns.length];if(!has(q)&&q!==N){t=q;break}}
-if(t){var a=st.querySelector('[data-rd="'+t+'"]');nx.querySelector('a').href=a.getAttribute('href');nx.querySelector('a').textContent=a.title;nx.hidden=false}else nx.hidden=true}
+document.querySelectorAll('.st[data-ns]').forEach(function(st){var ns=JSON.parse(st.dataset.ns),rd=function(q){return has(q)||q===N},c=ns.filter(rd).length,m=st.querySelector('.cnt');
+if(m){m.textContent=c?m.dataset.f.replace('{r}',c).replace('{m}',ns.length):'';var sp=m.previousSibling;if(sp&&sp.nodeType===3&&!c)sp.textContent=sp.textContent.replace(/ · $/,'')}
+var nx=st.querySelector('.st-next');if(nx){var i=ns.indexOf(N),f=null,b=null;for(var k=i+1;k<ns.length;k++){if(!rd(ns[k])){f=ns[k];break}}for(var k2=0;k2<i;k2++){if(!rd(ns[k2])){b=ns[k2];break}}
+var L=nx.querySelector('.lab'),a=nx.querySelector('a');if(f){L.textContent=nx.dataset.next+': ';a.href=st.querySelector('[data-rd="'+f+'"]').getAttribute('href');a.textContent=st.querySelector('[data-rd="'+f+'"]').title;nx.hidden=false}
+else if(i===ns.length-1){L.textContent=nx.dataset.last+(b?' '+nx.dataset.missed+': ':'');if(b){a.href=st.querySelector('[data-rd="'+b+'"]').getAttribute('href');a.textContent=st.querySelector('[data-rd="'+b+'"]').title}else a.textContent='';nx.hidden=false}
+else if(b){L.textContent=nx.dataset.missed+': ';a.href=st.querySelector('[data-rd="'+b+'"]').getAttribute('href');a.textContent=st.querySelector('[data-rd="'+b+'"]').title;nx.hidden=false}else nx.hidden=true}
 var go=st.querySelector('.go');if(go){var u=ns.filter(function(q){return !has(q)})[0];if(c&&u){go.href=st.querySelector('[data-rd="'+u+'"]').getAttribute('href');go.textContent=go.dataset.cont}else if(!u){go.textContent=go.dataset.done}}});
 var tot=document.querySelector('.st-total');if(tot){var ns=JSON.parse(tot.dataset.all),c=ns.filter(has).length;tot.textContent=c?tot.dataset.f.replace('{r}',c).replace('{t}',ns.length):''}}
 function mark(){if(N&&!has(N)){r.push(N);save();paint();if(window.gtag)gtag('event','issue_read',{issue:N})}}
@@ -108,7 +110,7 @@ def issue_block(n, lang):
         k = s['ns'].index(n) + 1; m = len(s['ns'])
         out += (f'<div class="st" data-ns="{json.dumps(s["ns"])}"><h4><a href="stories.html#{s["id"]}">{e(s[lang])}</a></h4>'
                 f'<div class="meta">{t["pos"].format(k=k, m=m)} · <span class="cnt" data-f="{e(t["read"])}"></span></div>'
-                f'{dots(s, lang, n)}<p class="st-next" hidden>{t["next"]}: <a href="#"></a></p></div>')
+                f'<div class="lbl">{t["parts"]}</div>{dots(s, lang, n)}<p class="st-next" hidden data-next="{e(t["next"])}" data-last="{e(t["last"])}" data-missed="{e(t["missed"])}"><span class="lab"></span><a href="#"></a></p></div>')
     return (f'<!--stories--><section class="block stories" id="s-story"><div class="wrap"><div class="sec-title">{t["h"]}</div>{out}'
             f'<p class="refs"><a href="stories.html">{t["all"]} →</a></p></div></section><!--/stories-->\n')
 
@@ -123,7 +125,7 @@ def cards(lang, full=False):
                 f'<li><span class="d">{C.ino(n, lang)} · {C.dlabel(I[n], lang)}</span><br><a href="gongjeong-{n:02d}.html" data-rd="{n}"><b>{e(title(n, lang))}</b></a></li>' for n in s['ns']) + '</ul>'
         out += (f'<div class="st" id="{s["id"]}" data-ns="{json.dumps(s["ns"])}"><h4><a href="stories.html#{s["id"]}">{e(s[lang])}</a></h4>'
                 f'<div class="meta">{span} · <span class="cnt" data-f="{e(t["read"])}"></span></div><p style="margin:0 0 10px">{e(s["hk" if lang == "ko" else "he"])}</p>'
-                f'{dots(s, lang) if not full else ""}<p style="margin:10px 0 0"><a class="go" href="gongjeong-{a:02d}.html" data-cont="{e(t["cont"])}" data-done="{e(t["done"])}">{t["start"]}</a></p>{extra}</div>')
+                f'<p style="margin:10px 0 0"><a class="go" href="gongjeong-{a:02d}.html" data-cont="{e(t["cont"])}" data-done="{e(t["done"])}">{t["start"]}</a></p>{extra}</div>')
     return out
 
 def patch_issue(n, lang, p):
@@ -160,6 +162,13 @@ def patch_index(lang):
     s = re.sub(r'\n?<style id="stories-css">[\s\S]*?</style>', '', s)
     s = re.sub(r'\n?<script id="stories-js">[\s\S]*?</script>', '', s)
     s = re.sub(r'\n?<style id="stories-idx">[\s\S]*?</style>', '', s)
+    s = re.sub(r'<!--herocta-->[\s\S]*?<!--/herocta-->', '', s)
+    sub = 'https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=hero'
+    cta = (f'<!--herocta--><div class="hcta"><a class="b1" href="gongjeong-{LATEST:02d}.html">' + (f'최신 {LATEST}호 읽기' if lang == 'ko' else f'Read Issue {LATEST}') + '</a>'
+           + ('<a href="about.html">처음 오신 분께</a>' if lang == 'ko' else '<a href="about.html">New here?</a>')
+           + (f'<a href="{sub}" target="_blank" rel="noopener">무료 구독</a>' if lang == 'ko' else '<a href="feed.xml">RSS</a>') + '</div><!--/herocta-->')
+    mh = re.search(r'<div class="meta">[^<]*</div>', s)
+    if mh: s = s[:mh.end()] + cta + s[mh.end():]
     lab = '지난 호 보기' if lang == 'ko' else None
     m = re.search(r'<section class="block">\s*<div class="wrap">\s*<div class="sec-title">[^<]*</div>\s*<div class="list">', s)
     if not m: print('no list anchor', p); return
@@ -169,6 +178,7 @@ def patch_index(lang):
            f'<div class="sgrid">{cards(lang)}</div></div></section><!--/stories-->\n')
     s = s[:m.start()] + blk + s[m.start():]
     idx_css = ('<style id="stories-idx">.stories .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 28px}'
+               '.hcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.hcta a{font-weight:700;font-size:15px;padding:10px 16px;border:1.5px solid #111;color:#111;text-decoration:none}.hcta a.b1{background:#111;color:#ffc400}'
                '.stories .sgrid .st{border-top:1px solid var(--line)}.stories .go{font-weight:700;color:var(--ink)}'
                f'.issue[data-rd].rd .no::after{{content:" · {t["rd"]}";font-weight:400}}</style>')
     s = s.replace('</head>', CSS + idx_css + '\n</head>', 1).replace('</body>', JS + '\n</body>', 1)
