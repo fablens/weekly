@@ -53,6 +53,7 @@ def build(lang):
              '발표 수치로 직접 계산한 값에는 (필자 계산)을 붙입니다.',
              '확인하지 못한 숫자는 싣지 않고 다음 호에서 다시 확인합니다.',
              '조사·번역·사이트 제작에 AI를 씁니다. 판정과 해석은 필자가 직접 합니다.',
+             '필자는 이 발행물에서 다루는 개별 반도체 종목을 직접 보유하지 않습니다.',
              f'본문에 단 출처 {nsrc}건은 <a href="sources.html">원문 자료실</a>에 모아 두었습니다.',
              f'지난 호에 기록한 회사·시장·증권사와 이 브리핑의 전망이 맞았는지 <a href="scorecard.html">예측 성적표</a>에서 채점합니다. 기록한 {len(DP.PRED)}건 가운데 적중 {cnt["hit"]}, 부분 적중 {cnt["part"]}, 벗어남 {cnt["off"]}, 진행 중 {cnt["open"]}건이고, 이 중 {len(own)}건이 이 브리핑 자신의 예측입니다.'] if ko else \
             ['Every number carries its source and date. Figures that rest on press reports are marked (reported); estimates are marked (est.).',
@@ -60,6 +61,7 @@ def build(lang):
              'Values the author calculated from published figures are marked (author\'s calculation).',
              'Numbers that could not be confirmed are left out and checked again the next week.',
              'AI is used for research, translation and building this site. The calls and interpretations are the author\'s own.',
+             'The author does not directly hold shares in the individual chip companies covered here.',
              f'All {nsrc} sources cited in the text are collected in the <a href="sources.html">source library</a>.',
              f'Forecasts recorded in past issues, from companies, markets, brokers and this brief, are graded on the <a href="scorecard.html">scorecard</a>: of {len(DP.PRED)} recorded, {cnt["hit"]} hit, {cnt["part"]} partly, {cnt["off"]} off and {cnt["open"]} open; {len(own)} are this brief\'s own calls.']
     b += ''.join(f'<li>{r}</li>' for r in rules) + '</ul>'
