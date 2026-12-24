@@ -161,6 +161,7 @@ def clean_old(s):
 
 def inject(s, lang):
     s = clean_old(s)
+    s = re.sub(r'\n{3,}(<header class="hero">)', r'\n\n\1', s)
     s = s.replace('</head>', CSS + '\n</head>', 1)
     i = s.find('</header>') + len('</header>')
     s = s[:i] + '\n' + tools_section(lang) + s[i:]

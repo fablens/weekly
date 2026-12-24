@@ -26,6 +26,7 @@ def fix(path, og):
         s = re.sub(r'<link rel="alternate" hreflang="en"[^>]*>\n(?=.*<link rel="alternate" hreflang="en")', '', s, flags=re.S)
     s = re.sub(r'<!--icons-->.*?<!--/icons-->', '', s)
     s = s.replace('<link rel="preconnect" href="https://fonts.googleapis.com">', ICONS + '\n<link rel="preconnect" href="https://fonts.googleapis.com">', 1)
+    s = re.sub(r'\n{2,}(<!--icons-->)', r'\n\1', s)
     s = re.sub(r'(<meta property="og:image" content=")[^"]*(")', r'\g<1>' + BASE + og + r'\2', s)
     if 'twitter:image' not in s:
         s = s.replace('<meta name="twitter:card" content="summary_large_image">',
