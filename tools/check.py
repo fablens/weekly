@@ -83,6 +83,8 @@ for p in PAGES:
                 if len(t) < 12: continue
                 if re.search(r'발행인|구독 *[:·]|뉴스레터 주소', t): continue  # footer fix (exempt)
                 if p == 'gongjeong-20.html' and '521억' in t: continue      # 20호 TSMC fix (exempt)
+                if p == 'gongjeong-05.html' and '열 배' in t: continue      # 05호 연결 밀도 fix (user-approved 12/24)
+                if p == 'gongjeong-06.html' and '약 190조' in t: continue   # 06호 합산 기준 fix (user-approved 12/24)
                 if t not in new_t: bad(8, p, 'changed: ' + t[:60])
 
 # 4b repo
