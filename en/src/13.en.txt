@@ -1,0 +1,169 @@
+@@ 0
+Rates Went Up, and the Gap Narrowed — Fab Lens, Issue 13
+@@ 1
+Fab Lens Issue 13. The Fed's first hike in three years, chips that rose anyway, an HBM gap cut in half, and 126 units left over in Yongin.
+@@ 2
+Rates Went Up, and the Gap Narrowed — Fab Lens, Issue 13
+@@ 3
+Chips rose despite the Fed's first hike in three years, the HBM share gap went from 37pp to 17pp, and 126 Yongin units were re-offered. Fab Note: "customer qual." Korea's chip week through a process engineer's eyes.
+@@ 4
+A dark reliability test room. Inside the open door of a burn-in oven, test boards are slotted rack upon rack with orange indicators lit, while boards not yet in testing wait their turn on a tray in front. (AI-generated image)
+@@ 6
+Fab Lens · Issue 13
+@@ 7
+Rates went up,<br/>and the gap narrowed
+@@ 8
+In the week the Fed raised its policy rate for the first time in three years, chips actually rose. The same week, HBM share narrowed to SK hynix 50% vs. Samsung Electronics 33%, and at the Yongin cluster's first apartments, 126 of 589 units failed to find owners. What rose, what narrowed, what was left — this week, three numbers each moved in a different direction.
+@@ 9
+
+<span><b>Published</b> Mon, September 21, 2026</span>
+<span><b>Signals checked</b> as of September 21, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 13
+On September 16 the Fed raised its policy rate by 0.25pp to 3.75–4.00% — the first hike since July 2023, by a 12–0 vote.<small>The answer to the "57% bets on a September hike" recorded in Issue 10</small>
+@@ 14
+And yet chips rose — the Philadelphia Semiconductor Index +3.14%, and on the 21st the KOSPI reclaimed 7,000 for the first time in seven sessions.<small>A week when the discount rate and the order book moved separately (reported)</small>
+@@ 15
+HBM share: SK hynix 50%, Samsung Electronics 33% — the gap shrank from 37pp to 17pp in a single quarter.<small>Q2 revenue basis, Counterpoint Research (reported) · a reversal of Issue 3's "the world lines up for Korean memory"</small>
+@@ 18
+The first hike in three years — uncertainty over "timing" is over, "level" remains<span class="lastweek">Issue 10 follow-up</span>
+@@ 19
+◆ The answer is in, but a harder question has taken its place
+@@ 20
+At its FOMC meeting on September 16 (local time), the Fed raised its policy rate by 0.25pp, adjusting the target range to 3.75–4.00%. It was the first hike since July 2023, and the vote was a unanimous 12–0. Chair Kevin Warsh said inflation had been "too high for too long" and that the bar for confidence that underlying inflation is falling fast enough toward the 2% target "has not yet been met." In the dot plot, 16 of 19 FOMC participants projected further hikes this year.
+@@ 21
+<span class="lab">So what?</span>This is the scale's answer to what we wrote in Issue 10: "57% hike bets after Jackson Hole." But the market's question immediately moved to the next stage — as Hana Securities analyst Park Jun-woo put it, "the uncertainty over the timing of the first hike has been resolved, but the uncertainty over the terminal rate level is, if anything, growing." From a chip standpoint, the paths by which this hike reaches capital spending differ by tier. Several years of capacity at Korea's two memory makers are already tied up in multi-year supply contracts (Issue 12's ₩1,390 trillion order book), so rates won't shake them. But the suppliers that attach to fabs to provide equipment, materials and construction mostly build with borrowed money. Big companies build with cash, suppliers build with interest — the bill for rates gets heavier the further down the value chain you go. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a {A0}>CNBC — Fed rate decision September 2026</a> · <a {A1}>Schwab — Fed Hikes in 12-0 Vote</a>
+@@ 23
+Rates went up and chips went up — but only the large caps rose
+@@ 24
+◆ The real economy's order book beat the discount rate, but it wasn't a market-wide rally
+@@ 25
+The day after the hike (September 17 local time), the Philadelphia Semiconductor Index rose 3.14%. Nvidia +2.54%, Micron +5.50%, SK hynix ADR +4.64%. The surge in oil prices and U.S. Treasury yields eased, and Nvidia CEO Jensen Huang's outlook for strong chip sales as the AI market expands lifted buying sentiment (reported). At home, Samsung Electronics and SK hynix gained 2–6% on the 18th, and on the 21st the KOSPI recovered 7,000 for the first time in seven sessions (Samsung Electronics +4.98%, reported). But as of the morning of the 21st, the KOSPI large-cap index was up 1.09% while mid- and small-cap indices fell 0.55% and 0.50%, and decliners on the main board (539) outnumbered advancers (313).
+@@ 26
+<span class="lab">So what?</span>The "swing of expectations" recorded in Issues 4–6 beat rates this time — as long as big tech capex outlooks are raised and DRAM prices rise (Hana Securities), memory earnings estimates offset the rise in the discount rate. But that day the market laid bare the gap in temperature between the index and individual stocks. What rose wasn't "chips" but "chip large caps," and the rest of the market reflected the rate hike honestly. The same structure applies to equipment and materials suppliers — the same story as Headline 1's conclusion. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a {A2}>Financial News — Jensen Huang's remarks and a chip tailwind (9.18)</a> · <a {A3}>Financial News — rates jump, but chips are bought (9.21)</a>
+@@ 28
+The HBM gap halves — Samsung shipped HBM4 first<span class="lastweek">Issue 3 follow-up</span>
+@@ 29
+◆ No. 1 stays No. 1, but its share fell from 64% to 50% in a year
+@@ 30
+According to Counterpoint Research, SK hynix kept the top spot in the global HBM market in Q2 with a 50% revenue share, but that was down 8pp from 58% the previous quarter and 14pp from 64% a year earlier. Samsung Electronics jumped 12pp from 21% in Q1 to 33% in Q2, narrowing the gap from 37pp to 17pp. The reasons cited are that Samsung got past its HBM3E quality verification problems and put supply back on track, and that it shipped HBM4 first to key customers including Nvidia (reported). At a forum in the U.S. on the 18th, SK hynix CEO Kwak Noh-jung said the company would "firmly defend today's technology lead and overwhelming market dominance through the new global production sites and research base we are preparing."
+@@ 31
+<span class="lab">So what?</span>When we wrote in Issue 3 that "the world lines up for Korean memory," one company was at the front of that line. This number shows that the order is decided anew at every generational change — there's no guarantee the winner of HBM3E will be the winner of HBM4, and in fact they differed. Through a process lens the reason is simple. A new HBM generation is a wholesale replacement in which stack height, bonding method and base die all change together, and each time a new gate called customer qualification opens (see Fab Note). Whoever passes first takes the early volume. For Korea, it's not a bad picture — the two companies combined hold 83%, and as long as the competition happens on the inside, the supply chain's added value stays in the country. The real thing to watch is share once the HBM4 transition is complete in the second half. <i>(Author's interpretation)</i>
+@@ 32
+Source: <a {A4}>Global Economic — SK hynix U.S./Japan investment talk and HBM share (9.21)</a>
+@@ 33
+"Big companies build with cash,<br/><span>suppliers build with interest</span>"
+@@ 34
+— How a rate hike reaches the value chain
+@@ 37
+126 units — the contract rate was never announced; the unsold units surfaced in a re-supply notice<span class="lastweek">Issues 9 & 12 follow-up</span>
+@@ 38
+A non-ranked re-supply notice for the Yongin chip cluster's first private apartments (589 units in total) came out on September 16. It covers the 126 remaining uncontracted units, with applications on the 21st. Any homeless household member nationwide can apply without a subscription account, with no restriction on repeat winners. Prices by unit type range from ₩370 million to ₩534 million, with move-in scheduled for January 2029. Winners are announced on the 28th, with regular contracts on October 1.
+@@ 39
+<b>Policy takeaway</b> — In Issue 9 we recorded a first-tier ratio of 2.13 to 1 and undersubscribed special supply, and in Issues 11 and 12 we wrote that "we'll settle the contract rate as soon as it's out." The answer came not as an announcement but in the form of a re-supply notice. Against 589 units, 126 is 21.4%, meaning one in five homes was left over <i>(author's calculation — the 589 units include special supply, so the basis differs from the general-sale contract rate; the contract rate itself remains unannounced)</i>. No account needed and no repeat-winner restriction lower the barrier to entry, but the demand that fills them is likely to be demand for presale rights rather than demand to settle. Move-in in January 2029 lines up with the cluster's operating schedule — the homework on living conditions flagged in Issues 4–5 begins the day sales end.
+@@ 40
+Source: <a {A5}>Wikitree — Yongin chip cluster Dongil Highvill non-ranked notice (9.21)</a>
+@@ 41
+Fabs are multiplying but people are missing — why overseas investment talk never stops
+@@ 42
+Talk of SK hynix investing in the U.S. and Japan continues. An AI memory packaging facility in Indiana ($3.87 billion, targeting operation in 2028) is already in view, and U.S.-made HBM production is reportedly planned for 2029. There have also been reports of a review of a plant in Japan and of a NAND site in the eastern U.S. for its subsidiary Solidigm (the company said on the 18th that "nothing has been decided"). At home, ₩54 trillion in new fabs in Yongin and Cheongju have been confirmed, and a Honam cluster is also being pursued. An industry official said, "We need to expand capacity, but the conditions and environment for siting a fab are demanding" (reported).
+@@ 43
+<b>Business takeaway</b> — Overseas sites are often summed up as a tariff hedge and customer proximity, but another variable this week's articles point to side by side is <b>people</b>. A fab needs not just a cleanroom but staff to run three shifts and places for them to live. It's the same story as the 126 units in the card just above — the lag in which money and equipment have arrived but the city and the people haven't is becoming the real constraint on the speed of domestic expansion. For equipment and materials suppliers, it also means that the more domestic fab schedules slip, the sooner the demand to follow customers to overseas sites will come. <i>(Author's interpretation)</i>
+@@ 44
+Source: <a {A6}>Global Economic — SK hynix U.S./Japan investment talk (9.21)</a>
+@@ 46
+We bring signals two to three years ahead of the news from conferences and research institutes. Until the IEDM program is released in November, we read research institute announcements.
+@@ 47
+When DRAM's capacitor hits its limit — imec plays the ferroelectric card
+@@ 48
+◆ From memory that traps charge to memory that remembers direction
+@@ 49
+At the VLSI Symposium in June, imec presented two strands of ferroelectric memory. A ferroelectric is a material whose internal polarization direction remains even after external voltage is cut, a different principle from conventional DRAM, which stores information by trapping charge.
+@@ 50
+① Ferroelectric capacitor (FeCAP)
+@@ 51
+A DRAM replacement candidate that runs at 1.3V
+@@ 52
+By thinning the ferroelectric layer, imec achieved low-voltage operation at about 1.3V while keeping remanent polarization above 40μC/cm² and endurance above 10¹³ cycles. These figures are a step closer to the conditions DRAM-class memory requires.
+@@ 53
+② Vertically stacked FeFET
+@@ 54
+The first working demonstration with five word lines stacked vertically
+@@ 55
+It's the first case of ferroelectric transistors based on IGZO (oxide semiconductor) channels stacked five high vertically and operated. It's an approach that raises density by stacking devices upward, and a dual-gate structure with an extra gate on the back side improves erase efficiency, a long-standing weakness of FeFETs.
+@@ 56
+<span class="lab">What it means</span>Why ferroelectrics now? The memory capacity AI workloads demand is rising steeply, but DRAM's capacitor can hardly shrink further — keeping capacitance requires surface area, keeping surface area requires digging deeper, and the deeper you dig, the more the aspect ratio exceeds the limits of the process. Ferroelectrics are a way around this dead end. But the timeline must be read coolly: endurance of 10¹³ cycles is enough for storage-class use but still short of what DRAM requires, and five-high stacking is only the starting line compared with NAND's 321 layers (Issue 12). It usually takes five years or more from the research stage to a production review. From Korea's standpoint: both strands hinge on HfO₂-based ferroelectric films, ALD and IGZO oxide channels — another point on the memory side of the "materials changeover" map drawn in Issue 12, and a signal in the same direction for precursor and deposition equipment companies. <i>(Author's interpretation)</i>
+@@ 57
+Source: <a {A7}>imec press release — Breakthroughs in ferroelectric memory research (2026.6.17)</a>
+@@ 60
+FAB NOTE · Issue 13
+@@ 61
+The gate called qual — why a finished chip waits another year
+@@ 62
+The word that decided the landscape in Headline 3 is "quality verification." On the floor it's just called qual (qualification). From outside it looks like a single pass/fail stamp, but from inside there are at least three gates. First is internal qual — it checks not whether wafers come out but whether the same wafer comes out again and again. It's the stage of running dozens of lots to check even the tails of the distribution. Next is reliability qual — applying high temperature, humidity and voltage stress to prove over weeks to months that this is something that will last ten years. It doesn't end there. Last is customer qual. You have to plug it into the customer's board, with the customer's controller and firmware, in the customer's data center environment, and run it. When a part fails at this stage, the reason is usually closer to "it doesn't fit our system" than "the chip is bad."<br/><br/>So qual is less a test than <b>standing in line</b>. A customer's validation slots are limited, and when a new generation opens, the supplier that gets into those slots first takes the early volume. Get in late and, regardless of the chip's quality, you have to wait your turn, while your rival raises yield and cuts cost in the meantime. In products like HBM, where stack height and bonding method change wholesale every generation, this queue starts over every time — that's the structural reason being first in the last generation doesn't guarantee being first in the next. In chips, saying you're a year late doesn't mean your technology is a year behind. Usually it means you stood at the back of the line.
+@@ 63
+— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current qualification procedures.
+@@ 66
+U.S. policy rate (decided 9/16)
+@@ 67
+▲0.25pp — the first hike since July 2023, unanimous 12–0
+@@ 68
+HBM share (Q2, revenue basis)
+@@ 69
+SK hynix : Samsung Electronics — previous quarter 58% : 21% (Counterpoint, reported)
+@@ 70
+Uncontracted units, Yongin's first apartments
+@@ 71
+126 units
+@@ 72
+21.4% of 589 units in total (author's calculation) — non-ranked applications 9/21
+@@ 73
+※ Week 13 of our own time series. Micron's fiscal Q4 earnings are due September 30, so the scorecard for Issue 7's guidance (about $50B) and Issue 11's HBM expansion plans moves to next issue — correcting Issue 12's preview here.
+@@ 76
+<span class="d">9/28 (Mon)</span><span>Yongin non-ranked winners announced — checking whether the 126 units were filled (see K-Radar)</span>
+@@ 77
+<span class="d hot">9/30 (Wed)</span><span>Micron fiscal Q4 earnings (after the U.S. close) — grading Issue 7's guidance of about $50B and Issue 11's HBM expansion plans, a front-page candidate for next issue</span>
+@@ 78
+<span class="d">10/1 (Thu)</span><span>September export data — whether chips top $40B for a fourth straight month and pass a 50% share (Issue 11 follow-up)</span>
+@@ 79
+<span class="d">10/1 (Thu)</span><span>Yongin non-ranked regular contracts</span>
+@@ 80
+<span class="d">During October</span><span>Q3 preliminary earnings season opens — whether the memory boom sets another quarterly record</span>
+@@ 81
+<span class="d">November</span><span>IEDM 2026 program released — an updated version of Issue 12's materials changeover map is booked</span>
+@@ 84
+<b>Memory</b>Despite Samsung's HBM4 expansion, even server DRAM is tight — outlook that "supply stays short even with expansion" (reported).
+@@ 85
+<b>NAND</b>On talk of a Solidigm NAND site in the eastern U.S., SK hynix says "nothing has been decided" (9/18) — current production relies on Dalian, China.
+@@ 86
+<b>Prices</b>DRAM spot trading slowed, but suppliers' firm quotes are supporting price levels (TrendForce, 9/2).
+@@ 87
+<b>Macro</b>"The recent drop in Treasury yields reflects oil price stability more than easing tightening uncertainty" — uncertainty over the level is, if anything, widening (Hana Securities).
+@@ 88
+<b>Investment</b>SK hynix confirms ₩54 trillion in new domestic fabs in Yongin and Cheongju; a Honam cluster is also being pursued (reported).
+@@ 89
+<b>Policy</b>The Semiconductor Special Act enforcement decree (in force since August) lays the legal basis for state support of cluster infrastructure costs — designation of a Gyeonggi-style cluster is being pursued (reported).
+@@ 92
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The exact contract rate for the Yongin apartments had not been announced as of this issue's publication; the 21.4% in the text is the non-ranked re-supply volume divided by the total number of units. This brief is not investment advice.
+@@ 94
+Micron's numbers, and 50% of exports
+@@ 95
+Micron's earnings on September 30 and export data on October 1 — we open two postponed scorecards in the same week.
+@@ 97
+<a {A8}>Jensen Huang's remarks and a chip tailwind — Financial News (9.18)</a>
+@@ 98
+<a {A9}>Rates jump, but chips are bought — Financial News (9.21)</a>
+@@ 99
+<a {A10}>SK hynix U.S./Japan investment talk and HBM share — Global Economic (9.21)</a>
+@@ 100
+<a {A11}>Yongin chip cluster Dongil Highvill non-ranked notice — Wikitree (9.21)</a>
+@@ 101
+
+<span>Fab Lens · Issue 13</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published September 21, 2026 · Signals checked as of September 21, 2026</span>

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hot Numbers, Cooling Market — Fab Lens, Issue 4</title>
+<meta content="Fab Lens Issue 4. TSMC's record quarter and ASML's earnings beat — yet the SOX enters a bear market." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Hot Numbers, Cooling Market — Fab Lens, Issue 4" property="og:title"/>
+<meta content="TSMC's record quarter and ASML's surprise vs. the SOX entering a bear market, and SKHY's roller coaster — Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-04.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-04.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-04.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-04.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-04.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-04.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-04.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Hot numbers, cooling market", "datePublished": "2026-07-20T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-04.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-04.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "4"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did chip stocks fall despite strong TSMC results?", "acceptedAnswer": {"@type": "Answer", "text": "TSMC posted record revenue of $40.2B and raised its annual growth outlook to 40%+, yet the SOX fell 20% from its June high into a bear market — rally fatigue outweighed results."}}, {"@type": "Question", "name": "What do ASML's results tell us?", "acceptedAnswer": {"@type": "Answer", "text": "It raised annual revenue guidance to €43–45 billion and High-NA EUV entered Intel production — the boom reaches equipment too."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-04.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 4</span></div>
+<h1>Hot numbers,<br/>cooling market</h1>
+<p class="deck">TSMC posted a record quarter and raised its full-year outlook to 40%+. ASML beat earnings and sharply raised guidance. Yet the same week, the Philadelphia Semiconductor Index fell 20% from its peak — a bear market. This week showed that "earnings have peaked" and "stocks have peaked" are two different sentences.</p>
+<div class="meta"><span><b>Published</b> Mon, July 20, 2026</span>
+<span><b>Signals checked</b> as of July 20, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="Overhead view of an AI accelerator package — the seating plan of processor and memory stacks (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-a10d074dc937.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from papers</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">15-second summary</span><span class="sec-title">This week's top 3</span></div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">TSMC's record quarter (revenue $40.2 billion, +36%) and a full-year growth outlook raised to 40%+ — AI demand is real.<small>Capex also raised to up to $64 billion · HPC is 66% of wafer revenue</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">Yet the SOX is down 20% from its June high and in a bear market (7/17) — "fatigue from a 105% rally" outweighed the earnings surprises.<small>SKHY rode a roller coaster too: common shares -15%, then ADRs +27%</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">ASML beats, sharply raising full-year revenue guidance to €43–45 billion — High-NA EUV goes into production use at Intel.<small>86 new lithography systems in the quarter (+28%) · the boom reaches equipment</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Philadelphia Semiconductor Index, one week apart</h4><div class="frow"><span>7/10 close</span><div class="track"><span class="bar" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">12,967</span></div></div><div class="frow"><span>7/17 close</span><div class="track"><span class="bar hl" style="left:0.00%;width:70.33%"></span><span class="val" style="right:29.67%">11,674 (▼10.0%)</span></div></div><div class="fnote">Source: Down 20% from the June high — bear market territory</div></figure><figure class="fig"><h4>TSMC annual growth outlook (USD revenue)</h4><div class="frow"><span>Previous</span><div class="track"><span class="bar" style="left:0.00%;width:58.59%"></span><span class="val" style="left:58.59%">30%+</span></div></div><div class="frow"><span>7.16 earnings call</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">40%+</span></div></div><div class="fnote">Source: TSMC earnings call</div></figure></div></div></section><!--/figs-->
+<!-- ================= 01 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">01</span><span class="sec-title">Global headlines</span></div>
+<div class="sec-desc">Facts kept short, interpretation kept deep. The <b style="color:var(--accent)">So what?</b> in each card is the point of this brief.</div>
+<article class="card reveal">
+<span class="tag">Foundry × earnings <span class="lastweek">Follow-up</span></span>
+<h3>TSMC's thermometer ran hot — a record quarter and a 40%+ full-year outlook</h3>
+<div class="takeaway">◆ The answer to last issue's question (the "thermometer"): real demand is real</div>
+<div class="card-grid"><p class="facts">TSMC posted a record Q2 with revenue of $40.2 billion (+36% YoY) and net income of NT$706.6 billion (+77%) (7.16). Gross margin was 67.7%; HPC (including AI accelerators) made up 66% of wafer revenue and 3nm (N3) 30%. It raised its full-year dollar revenue growth outlook from 30%+ to 40%+, lifted capex to up to $64 billion, and pledged an additional $100 billion in Arizona.</p>
+<div class="callout biz"><span class="lab">So what?</span>Last issue we called TSMC's earnings "the official thermometer of the foundry cycle" — it ran hot. What matters is the mix more than the growth rate: HPC at 66% means TSMC's main customer has shifted from smartphones to AI infrastructure, and raising capex is the strongest possible signal that a supplier is betting its own money on lasting demand. It is good news for memory too — as TSMC's AI accelerator wafers grow, HBM demand follows mechanically.</div></div>
+<div class="src">Sources: <a href="https://www.tradingkey.com/analysis/stocks/more/262034508-tsmc-q2-earnings-beat-expectations-raises-full-year-outlook-tradingkey" rel="noopener" target="_blank">TradingKey (7.16)</a> · <a href="https://www.techtimes.com/articles/320696/20260716/tsmc-posts-record-quarter-ai-chip-demand-pushes-full-year-growth-outlook-past-40.htm" rel="noopener" target="_blank">TechTimes (7.16)</a> · <a href="https://www.investing.com/news/company-news/tsmc-q2-2026-slides-ai-demand-drives-record-margins-hpc-surges-20-93CH-4794789" rel="noopener" target="_blank">Investing.com</a></div>
+</article>
+<article class="card reveal">
+<span class="tag">Markets × bear market</span>
+<h3>SOX enters a bear market — -20% confirmed in the week of record earnings</h3>
+<div class="takeaway">◆ "Earnings have peaked" and "stocks have peaked" are different statements</div>
+<div class="card-grid"><p class="facts">The Philadelphia Semiconductor Index (SOX) closed at 11,673.89 on July 17, down 20% from its record high in late June — a technical bear market. Bloomberg said "the 105% AI rally is cooling" (7.17). SK hynix rode a roller coaster as well: on the 13th its common shares plunged 15.4% on a report that Q2 results would miss forecasts (8% below a ₩65 trillion consensus), then on the 14th its ADRs rebounded 27% after Barclays initiated coverage (target $330) and Masayoshi Son spoke of "$5 trillion a year in AI investment." The ADR premium widened to as much as 51% before narrowing to 26% (as of 7.15, reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>The gap between the real economy and prices is the essence of this week. The real side — sold-out volumes, capex increases, record earnings — is still hot, but stock prices have started saying "it's all priced in." Back to Issue 3's orchard analogy: the physical shortage is structurally locked in until 2027 by fab lead times, but the stocks had already bought that 2027 and were holding it. SKHY's 51% premium showed how big the liquidity distortion was, and once two-way conversion between common shares and ADRs is allowed on July 29, arbitrage should close the gap quickly — the thing to watch next issue. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.bloomberg.com/news/articles/2026-07-17/chips-stocks-tumble-into-bear-market-as-105-ai-rally-fizzles" rel="noopener" target="_blank">Bloomberg (7.17)</a> · <a href="https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262028846-skhy-nvda-samsung-skhynix-adr-dram-mu-spcx-sndk-tradingkey" rel="noopener" target="_blank">TradingKey</a> · <a href="https://kr.investing.com/news/stock-market-news/article-2015570" rel="noopener" target="_blank">Investing.com (51% premium)</a></div>
+</article>
+<article class="card reveal">
+<span class="tag">Equipment × EUV <span class="lastweek">Follow-up</span></span>
+<h3>ASML beats — guidance raised sharply, High-NA enters production at Intel</h3>
+<div class="takeaway">◆ EUV orders lead the capex war — and the indicator just jumped</div>
+<div class="card-grid"><p class="facts">ASML reported Q2 revenue of €9.33 billion (above the €8.8 billion forecast) and net income of €2.92 billion (7.15). New lithography system sales rose to 86 units, up 28% from 67 the previous quarter. It raised full-year revenue guidance sharply from €36–40 billion to €43–45 billion and said its next-generation High-NA EUV has begun production use at Intel.</p>
+<div class="callout biz"><span class="lab">So what?</span>Just as last issue's calendar said, EUV orders are a leading indicator of fab capex. A 19% guidance increase (at the midpoint) is a tally of how much TSMC, Samsung, SK hynix and Intel have bet on capacity for the next two to three years. High-NA entering production at Intel signals the opening of the 1.4nm-class generation, and seen through Issue 2's "EUV is like moving house," the race to bring in High-NA has already begun. Even in a bear market (Headline 2), equipment orders run on a different clock.</div></div>
+<div class="src">Sources: <a href="https://www.asml.com/en/investors/financial-results/q2-2026" rel="noopener" target="_blank">ASML IR (official)</a> · <a href="https://www.sedaily.com/article/20068212" rel="noopener" target="_blank">Seoul Economic Daily (7.15)</a> · <a href="https://kr.investing.com/news/earnings/article-2015712" rel="noopener" target="_blank">Investing.com</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"The stocks had already bought 2027<br/><span>and were holding it</span>"</blockquote>
+<div class="who">— The conclusion of this week's global headlines</div>
+</div>
+<!-- ================= 02 K-클러스터 레이더 ================= -->
+<section class="block radar-band" id="s-3">
+<div class="wrap" style="padding-bottom:56px">
+<div class="radar-head" style="margin-bottom:30px">
+<div aria-hidden="true" class="scope">
+<span class="blip" style="top:22%;left:58%"></span>
+<span class="blip" style="top:55%;left:30%"></span>
+<span class="blip" style="top:68%;left:62%"></span>
+</div>
+<div>
+<div class="sec-head" style="margin-bottom:4px"><span class="sec-num green">02</span><span class="sec-title">K-Cluster Radar</span></div>
+<div class="sec-desc">This week's moves in Korean chip investment and clusters. You can read just the <b style="color:var(--accent)">business takeaway</b> and the <b style="color:var(--policy)">policy takeaway</b>.</div>
+</div>
+</div>
+<article class="card reveal">
+<span class="tag">Infrastructure · Power grid <span class="lastweek">Follow-up</span></span>
+<h3>"A cluster's fate depends on the grid" — long-distance lines for Yongin, local supply for the southwest</h3>
+<div class="takeaway green">◆ The sentence we've written since Issue 1 is now the government's problem: the bottleneck is infrastructure, not fabs</div>
+<div class="card-grid"><p class="facts">The government is reportedly struggling over how to power two giant clusters, Yongin and the southwest (7.19). For Yongin, the proposed answer is expanding long-distance transmission from distant power plants; for the southwest, a "produce locally, consume locally" supply combining the Hanbit nuclear plant, renewables and converted LNG capacity. Reports say the pace of grid construction is the key for both.</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>The siting debate has turned fully into an energy debate — "the bottleneck is infrastructure, not fabs," written since Issue 1, is now the language of government documents. The contrast between the two models is interesting: Yongin's long-distance lines are weak on local acceptance and construction time, the southwest's local supply on the stability of its generation mix (nuclear + renewables + LNG). Future cluster policy is better judged by kilometers of transmission line started than by the number of fabs started. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.fnnews.com/news/202607191820585123" rel="noopener" target="_blank">Financial News (7.19)</a></div>
+</article>
+<article class="card reveal">
+<span class="tag">Yongin · Living conditions</span>
+<h3>First apartments in the Yongin cluster go on sale in August — the industrial complex starts becoming a town</h3>
+<div class="takeaway">◆ The real fight for talent is about schools and hospitals, not commuter buses</div>
+<div class="card-grid"><p class="facts">The first apartments inside the Yongin semiconductor cluster industrial complex, being built at a total of ₩960 trillion, go on sale in August. The site is next to SK hynix's production facilities and the complex for its equipment and materials partners (7.10).</p>
+<div class="callout biz"><span class="lab">Business takeaway</span>The cluster talent war (see last issue's In brief) will ultimately be decided by living conditions. While the Giheung and Hwaseong generation commutes from Pangyo, how quickly the new Yongin town gets schools, hospitals and shops will decide even suppliers' hiring competitiveness. For partner companies, it is time to plan company housing and housing support around the sales schedule.</div></div>
+<div class="src">Source: <a href="https://news.bizwatch.co.kr/article/real_estate/2026/07/10/0008" rel="noopener" target="_blank">BizWatch (7.10)</a></div>
+</article>
+<article class="card reveal">
+<span class="tag">Expansion · Outlook</span>
+<h3>The shortage pulls Yongin's clock forward — "expansion may be faster than expected"</h3>
+<div class="takeaway">◆ A feedback loop in which the supercycle becomes a variable in the cluster schedule</div>
+<div class="card-grid"><p class="facts">With a boom in which chip supply can't keep up with demand, there are forecasts that Samsung Electronics and SK hynix may expand in Yongin faster than originally planned (reported).</p>
+<div class="callout biz"><span class="lab">Business takeaway</span>From Issue 1 (Yongin's December groundbreaking target) to Issue 2 (P5's early start) to this week, "schedule pulled forward" has been news three weeks running. The clock for suppliers riding the ordering cycle moves up accordingly — but if the grid (card above) can't keep pace, there is also a scenario in which finished fabs sit waiting, which should be counted as a risk.</div></div>
+<div class="src">Source: <a href="https://www.fnnews.com/news/202607131812189345" rel="noopener" target="_blank">Financial News (7.13)</a> and others</div>
+</article>
+</div>
+</section>
+<!-- ================= 03 논문에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Signals from papers</span></div>
+<div class="sec-desc">Stories two to three years ahead of the news — this week, the next bottleneck in AI data centers: light.</div>
+<article class="card paper-card reveal">
+<span class="tag">arXiv · Optical interconnect</span>
+<h3>Where electricity gets stuck, light moves in — 3D optical interposers and the advance of CPO</h3>
+<div class="takeaway">◆ Packaging's next battleground is optical waveguides, not copper wiring</div>
+<p class="facts">Research on a 3D silicon nitride optical interposer for dense optical connections has been posted on arXiv — a structure that stacks several layers of waveguides to raise chip-to-chip connection density. Industry voices predict that "within five years every interconnect in AI data centers will go optical," and 2026 is seen as the year co-packaged optics (CPO), which places optical engines right next to switch chips, matures in pilots and enters standards discussions. Nvidia has already announced CPO-based switch platforms, built on TSMC's 3D packaging technology.</p>
+<div aria-label="Timeline of optical interconnects" class="timeline">
+<div class="tl-node"><span class="yr">~2024</span><div class="lb">Pluggable optics</div><div class="st">At the board edge</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node now"><span class="yr">2026 now</span><div class="lb">CPO pilots</div><div class="st">Engines beside the switch, standards talks</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">~2029</span><div class="lb">Optical interposer</div><div class="st">Into the package</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">2030s</span><div class="lb">Chip-to-chip optical IO</div><div class="st">Industry outlook</div></div>
+</div>
+<div class="callout biz"><span class="lab">What it means</span>The bottleneck in AI clusters is moving from compute to communication — however fast GPUs get, the bandwidth and power of the copper wiring between them becomes the ceiling. Light removes that ceiling but brings new process problems: waveguide loss, heat from laser sources, and alignment — attaching optical parts at semiconductor packaging yields. At heart it is a fight in materials and packaging engineering. Two points matter for Korea. ① This trend meets glass substrates (see Issues 1 and 2): glass is a good material for carving waveguides, so the glass substrate race could feed into an optical packaging race. ② For Korean OSATs and materials companies looking for the next high-value packaging item after HBM, optical alignment and bonding is a new market on a five-year horizon. <i>(Author's interpretation)</i></div>
+<div class="src">Sources: <a href="https://arxiv.org/pdf/2604.12566" rel="noopener" target="_blank">arXiv: 3D SiN Photonic Interposer</a> · <a href="https://semiengineering.com/all-ai-data-center-interconnects-will-be-optical-within-5-years/" rel="noopener" target="_blank">Semiconductor Engineering</a> · <a href="https://www.edn.com/where-co-packaged-optics-cpo-technology-stands-in-2026/" rel="noopener" target="_blank">EDN: CPO in 2026</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 04 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">04</span><span class="sec-title">Fab Note</span></div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 4</div>
+<h3>What's so special about CoWoS — the packaging that comes up on every TSMC earnings call</h3>
+<p>The word CoWoS (Chip-on-Wafer-on-Substrate) comes up at every TSMC earnings call. It is the 2.5D packaging that has become the standard way to assemble AI accelerators, and the principle is close to a seating plan: the GPU and several HBM stacks sit side by side on a big "table" called a silicon interposer, and talk to each other through fine wiring carved underneath. It looks like assembly, so why is it a bottleneck? Because the table itself is made with semiconductor processes. Interposers are cut from wafers; the bigger the GPU+HBM combination, the bigger the table has to be, and the bigger it gets, the fewer tables come out of each wafer and the worse warpage and yield become. With AI chips in a "super-size" race, the bottleneck has often been the supply of tables rather than GPU wafers — which is why TSMC answers questions about CoWoS capacity separately on its calls. And this issue's paper signal (optical interposers) is about the next version of that table: one that light passes through instead of wires.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from the current process details of any specific company.</div>
+</div>
+</div>
+</section>
+<!-- ================= 05 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">05</span><span class="sec-title">This week's metrics</span></div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Philadelphia Semiconductor Index</div>
+<div class="m-val down">11,674</div>
+<div class="m-sub">7.17 close · ▼10.0% from last week (12,967) · bear market, -20% from June high</div>
+</div>
+<div class="metric">
+<div class="m-lab">TSMC full-year growth outlook</div>
+<div class="m-val up">40%+</div>
+<div class="m-sub">Dollar revenue basis, raised from 30%+ (7.16 earnings call)</div>
+</div>
+<div class="metric">
+<div class="m-lab">SKHY ADR premium</div>
+<div class="m-val">26%</div>
+<div class="m-sub">Peak 51% (7.14) → 26% (7.15, reported) · two-way conversion from 7/29</div>
+</div>
+</div>
+<div class="metric-note">※ Week-on-week change is based on our own time series (Issue 3: SOX 12,967). Index figures can vary depending on when they are measured.</div>
+</div>
+</section>
+<!-- ================= 06 다음 주 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">06</span><span class="sec-title">This week's calendar</span></div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d">4th week of July</span><span>U.S. big tech earnings season in full swing — hyperscalers' AI capex comments are the next variable in the bear-market debate (as reported)</span></li>
+<li><span class="d hot">Late July</span><span>Samsung Electronics final Q2 results — profit by division and HBM4's contribution (as previewed in Issue 3)</span></li>
+<li><span class="d hot">Late July</span><span>SK hynix Q2 results — testing the "consensus miss" forecast that triggered the plunge in common shares (as reported; date TBD)</span></li>
+<li><span class="d hot">7/29 (Wed)</span><span>Two-way conversion between SKHY common shares and ADRs allowed — watching how fast the 26% premium disappears (as reported)</span></li>
+<li><span class="d">Early August</span><span>First apartment sale in the Yongin cluster (see Radar 2)</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 07 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">07</span><span class="sec-title">In brief</span></div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Equipment</b><span>ASML ships 86 new lithography systems in the quarter (+28% QoQ) — what equipment orders say about the capex war (see Headline 3).</span></li>
+<li><b>Nodes</b><span>N3 at 30% and N5 at 33% of TSMC revenue — advanced nodes are already the core; the 2nm ramp accelerates in the second half.</span></li>
+<li><b>AI investment</b><span>Masayoshi Son: "$5 trillion a year in AI investment needed through 2040" — remarks at SoftBank World that triggered SKHY's rebound (reported).</span></li>
+<li><b>High-NA</b><span>Intel begins production use of High-NA EUV — the opening signal of the 1.4nm-class race (ASML announcement).</span></li>
+<li><b>Packaging</b><span>CPO market forecast at $20 billion by 2036 (37% annual growth, IDTechEx) — see Signals from papers.</span></li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Why did chip stocks fall despite strong TSMC results?</summary><p>TSMC posted record revenue of $40.2B and raised its annual growth outlook to 40%+, yet the SOX fell 20% from its June high into a bear market — rally fatigue outweighed results.</p></details><details><summary>What do ASML's results tell us?</summary><p>It raised annual revenue guidance to €43–45 billion and High-NA EUV entered Intel production — the boom reaches equipment too.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Guidance</dt><dd>The range a company itself gives for next quarter's or year's results.</dd><dt>Philadelphia Semiconductor Index (SOX)</dt><dd>A stock index of 30 major US-listed chip companies.</dd><dt>Bear market</dt><dd>A fall of 20% or more from a peak. A 20% rise from a low is read as a bull market.</dd><dt>ADR</dt><dd>A certificate that lets a foreign company's shares trade on US markets. It can trade at a premium to the home-market shares.</dd><dt>High-NA EUV</dt><dd>Next-generation EUV with numerical aperture raised from 0.33 to 0.55, printing finer lines in one shot.</dd><dt>EUV</dt><dd>Extreme ultraviolet lithography, printing circuits with 13.5nm light. Only ASML makes the tools.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 14 · official-source labels: 1 · (reported) labels: 6 · author interpretation/calculation labels: 4.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue04" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens (Korean title: 공정한 시선) is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">Report cards for the two memory makers, and conversion day</div>
+<p>Samsung's final results and SK hynix's Q2 — and on July 29, how fast will the 26% premium vanish?</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (14)</summary>
+<ul>
+<li><a href="https://www.tradingkey.com/analysis/stocks/more/262034508-tsmc-q2-earnings-beat-expectations-raises-full-year-outlook-tradingkey" rel="noopener" target="_blank">TSMC Q2 results and raised outlook — TradingKey (7.16)</a></li>
+<li><a href="https://www.techtimes.com/articles/320696/20260716/tsmc-posts-record-quarter-ai-chip-demand-pushes-full-year-growth-outlook-past-40.htm" rel="noopener" target="_blank">TSMC's record quarter — TechTimes (7.16)</a></li>
+<li><a href="https://www.investing.com/news/company-news/tsmc-q2-2026-slides-ai-demand-drives-record-margins-hpc-surges-20-93CH-4794789" rel="noopener" target="_blank">TSMC HPC 66% and record margins — Investing.com</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-07-17/chips-stocks-tumble-into-bear-market-as-105-ai-rally-fizzles" rel="noopener" target="_blank">SOX enters a bear market — Bloomberg (7.17)</a></li>
+<li><a href="https://finance.yahoo.com/quote/%5ESOX/" rel="noopener" target="_blank">SOX close — Yahoo Finance</a></li>
+<li><a href="https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262028846-skhy-nvda-samsung-skhynix-adr-dram-mu-spcx-sndk-tradingkey" rel="noopener" target="_blank">Analysis of SKHY price swings — TradingKey</a></li>
+<li><a href="https://kr.investing.com/news/stock-market-news/article-2015570" rel="noopener" target="_blank">51% ADR premium — Investing.com/The Guru</a></li>
+<li><a href="https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262034593-nvda-samsung-skhynix-dram-mu-spcx-sndk-tradingkey" rel="noopener" target="_blank">ADR premium narrows, two-way conversion — TradingKey (7.15)</a></li>
+<li><a href="https://www.asml.com/en/investors/financial-results/q2-2026" rel="noopener" target="_blank">ASML Q2 results — official IR (7.15)</a></li>
+<li><a href="https://www.sedaily.com/article/20068212" rel="noopener" target="_blank">ASML earnings surprise — Seoul Economic Daily (7.15)</a></li>
+<li><a href="https://www.fnnews.com/news/202607191820585123" rel="noopener" target="_blank">Cluster grid expansion — Financial News (7.19)</a></li>
+<li><a href="https://news.bizwatch.co.kr/article/real_estate/2026/07/10/0008" rel="noopener" target="_blank">First apartments in the Yongin cluster — BizWatch (7.10)</a></li>
+<li><a href="https://arxiv.org/pdf/2604.12566" rel="noopener" target="_blank">3D SiN optical interposer — arXiv</a></li>
+<li><a href="https://semiengineering.com/all-ai-data-center-interconnects-will-be-optical-within-5-years/" rel="noopener" target="_blank">Optical interconnect outlook — Semiconductor Engineering</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 4</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published July 20, 2026 · Signals checked as of July 20, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

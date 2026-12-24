@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Foundry Eyes Memory — Fab Lens, Issue 20</title>
+<meta content="Fab Lens Issue 20. Reports that Nvidia asked TSMC to make 3D DRAM, DRAM whose value per area has overtaken 2nm, and the IEDM 2026 program release." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Foundry Eyes Memory — Fab Lens, Issue 20" property="og:title"/>
+<meta content="In Issue 15 we wrote of &quot;an era when memory companies choose their foundry.&quot; Two months later, the question came from the opposite direction. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-20.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-20.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-20.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-20.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-20.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-20.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-20.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Foundry eyes memory", "datePublished": "2026-11-09T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-20.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-20.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "20"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is TSMC making DRAM?", "acceptedAnswer": {"@type": "Answer", "text": "A report (The Information, 11.6) said it began reviewing 3D DRAM at Nvidia's request; nothing is decided, and TSMC said it focuses on logic foundry."}}, {"@type": "Question", "name": "Why would DRAM attract a foundry?", "acceptedAnswer": {"@type": "Answer", "text": "An analysis put 1b DRAM at $0.654 per mm², more than 50% above TSMC 2nm wafer value (spot-price estimate)."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-20.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 20</span></div>
+<h1>Foundry<br/>eyes memory</h1>
+<p class="deck">Reports said Nvidia asked TSMC to make 3D DRAM and TSMC has begun reviewing it. The company effectively drew a line, saying it "focuses on logic foundry," yet its stock fell 10% and rose 6% within two days. In Issue 15 we wrote of "an era when memory companies choose their foundry"; two months later, the exact opposite question has come up. Behind it is a single number.</p>
+<div class="meta"><span><b>Published</b> Mon, November 9, 2026</span>
+<span><b>Signals checked</b> as of November 9, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="A microstructure cross-section contrasting a vertical well structure dug deep downward with a horizontal stack layered sideways. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-7d6d7973e4b4.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from conferences</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">Reports that TSMC has begun reviewing 3D DRAM production at Nvidia's request (The Information, 11.6). Nothing has been decided.<small>TSMC: "We don't respond to market rumors; we focus on logic foundry" — some read it as a de facto denial (reported)</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">The backdrop is price — analysis that the latest 1b DRAM's value per area exceeds TSMC's 2nm (N2) wafer price by more than 50%.<small>$0.654 per mm², an estimate based on spot prices (Kernel Insights, September analysis)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">The IEDM 2026 program is out — December 12–16 in San Francisco, under the theme "Devices at the Heart of the Intelligence Revolution."<small>Settling the "program released in November" preview from Issue 12</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>TSMC ADR, two days around the 3D DRAM report</h4><div class="frow"><span>Day before</span><div class="track"><span class="zero" style="left:58.50%"></span><span class="bar" style="left:17.95%;width:40.55%"></span><span class="val" style="right:82.05%">-10.78%</span></div></div><div class="frow"><span>Day of report (11/6)</span><div class="track"><span class="zero" style="left:58.50%"></span><span class="bar hl" style="left:58.50%;width:23.55%"></span><span class="val" style="right:17.95%">+6.26%</span></div></div><div class="fnote">Source: As reported</div></figure><figure class="fig"><h4>Korea among IEDM 2026 papers</h4><div class="frow"><span>Korea 59 / total 280</span><div class="track"><span class="bar hl" style="left:0.00%;width:21.00%"></span><span class="val" style="left:21.00%">21%</span></div></div><div class="fnote">Source: Single secondary-source tally · needs official confirmation</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>Nvidia asked TSMC for DRAM<span class="lastweek">Issue 15 follow-up</span></h3>
+<div class="takeaway">◆ When customers start designing the supply chain, customers draw the industry's boundaries too</div>
+<div class="card-grid"><p class="facts">The Information reported on November 6 (local time) that TSMC has begun reviewing plans to make 3D DRAM at the request of its largest customer, Nvidia. Building a new fab or buying an existing one and converting it to memory were mentioned, but no decision to start production has been made, and no investment amount, production target or volume schedule has been disclosed. TSMC said "we do not respond to market rumors or speculation" and that it is focused on its logic chip foundry business, which some outlets interpreted as a de facto denial (reports citing Tom's Hardware). Nvidia did not respond specifically. TSMC's U.S. ADRs, which fell 10.78% the day before the report, rose 6.26% on the day of the report.</p>
+<div class="callout biz"><span class="lab">So what?</span>What matters in this report isn't whether TSMC will make memory — 3D DRAM isn't yet commercialized, and the prevailing view is that with heat and process integration problems still open, it will take years to achieve yields and a production system (see Fab Note). The real signal is <b>the fact that Nvidia made such a request at all</b>. It means the memory shortage and price rises tracked in Issues 14–18 have grown deep enough that the largest customer is setting out to redesign the supply chain structure. It's in the same line as the custom HBM covered in Issue 15 and the 10-year supply guarantee demands in Issue 18, only a notch stronger. For the three memory makers it's no immediate threat, but the mere spread of the message through the press that the customer "could create another option" changes the terrain of price negotiations. In negotiations, a card you can make the other side believe you'll play works more often than a card you'll actually play. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=713605" rel="noopener" target="_blank">Digital Today — TSMC reviews 3D DRAM production at Nvidia's request (11.7)</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=217136" rel="noopener" target="_blank">AI Times — TSMC effectively denies 3D DRAM development reports</a></div>
+</article>
+<article class="card reveal">
+<h3>Value per area flipped — the moment DRAM became more expensive than 2nm<span class="lastweek">Issue 18 follow-up</span></h3>
+<div class="takeaway">◆ For 30 years, leading-edge logic was the most expensive silicon. Not anymore</div>
+<div class="card-grid"><p class="facts">According to analysis firm Kernel Insights, the value per mm² of the latest 1b-generation DRAM is $0.654, more than 50% above TSMC's N2 (2nm) wafer price. But note that this is an estimate based on DRAM spot prices (September analysis, reported). In the same vein, there were also reports that TSMC is considering raising chip prices by up to 20% citing supply shortages.</p>
+<div class="callout biz"><span class="lab">So what?</span>This number is the premise of Headline 1. The reason a foundry is pondering making memory is that more money comes out of the same area. Through a process lens, this reversal is less an event than a symptom. As we wrote in Issue 18's Fab Note, DRAM's engine of falling cost per bit has stopped, and as a result prices rose regardless of cost. On the logic side, by contrast, costs are rising with the 2nm ramp (Issue 17), but it's not yet fully reflected in wafer prices. Now is the point where the two trends cross. But three caveats apply. ① Spot prices are more volatile than contract prices and are now in an overheated stretch ② value per area is a number before subtracting yield and packaging costs ③ for this reversal to hold, memory prices must stay at current levels — the slowing contract price increases seen in Issue 17 were exactly a signal shaking that premise. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://zdnet.co.kr/view/?no=20260924090839" rel="noopener" target="_blank">ZDNet Korea — DRAM value overtakes TSMC's leading-edge process on the AI memory boom (9.24)</a></div>
+</article>
+<article class="card reveal">
+<h3>When a partner becomes a competitor — SK hynix's asymmetric exposure<span class="lastweek">Issue 15 follow-up</span></h3>
+<div class="takeaway">◆ The risks differ between the side that outsources the base die and the side that makes it</div>
+<div class="card-grid"><p class="facts">As summarized in Issue 15, in the HBM4 generation Samsung Electronics makes the base die itself in its own foundry, while SK hynix co-develops it using TSMC's processes. If this report becomes reality, SK hynix could find itself competing in memory with TSMC, its partner in the HBM business. But analysis also came out saying there are no grounds to read this review as a change or end to existing cooperation (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 15 we framed the two companies' choices as "do it all in-house vs. hand it to whoever does it best" and wrote there was no verdict on which is better; this week's report added <b>a new axis</b> to that comparison — the possibility that a partner becomes a competitor. On this axis, Samsung's turnkey structure becomes a clear advantage. But exaggeration should be guarded against. 3D DRAM is a technology that will take years, and for TSMC, entering memory is a decision that would shake its entire relationship with the three memory makers, its customers. At this stage, the practically meaningful response is less replacing the supply chain than recalculating how much in-house share to keep for key steps like the base die. For equipment and materials suppliers, the direction raises the value of companies that handle both memory and logic processes. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.sedaily.com/article/20111434" rel="noopener" target="_blank">Seoul Economic Daily — TSMC reviews advanced memory entry at Nvidia's request</a> · <a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3003244" rel="noopener" target="_blank">eFocus — after HBM's bottom layer, DRAM too</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"In negotiations, the card you make them believe you'll play<br/><span>works more often than the card you'll actually play</span>"</blockquote>
+<div class="who">— On how Nvidia's request was reported</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow reveal">
+<h3>$70 billion to $1 trillion — the record comes this month<span class="lastweek">Issue 19 preview in progress</span></h3>
+<p>Cumulative January–October exports were $930 billion, topping $900 billion for the first time (Issue 19). About $70 billion remains to $1 trillion for the year, and given that October alone saw $115.3 billion in exports, arithmetically it's likely to be reached in November <i>(author's calculation)</i>. But as of this issue's publication, no breakthrough date has been officially confirmed.</p>
+<div class="imp"><b>Policy takeaway</b> — We note in advance the numbers to read on the day the record is set. As confirmed in Issue 19, October's chip export share was 49.0%, and within that, memory was 88.8%. In other words, about half of $1 trillion was made by one item, and nine-tenths of that half by one product family. And as summarized in Issue 15's Fab Note, much of this increase is unit price, not volume. <b></b>Releasing the composition of the record along with the record itself would give the government the most honest material to use when explaining next year's base effect. Putting celebration and warning in the same press release is hard, but in this structure it's the right call. <i>(Author's interpretation)</i></div>
+<div class="src">Source: calculated from Issue 19's record (trade ministry October trade data, 11.1)</div>
+</div>
+<div class="krow biz reveal">
+<h3>TSMC October revenue tomorrow — the first check on Q4 guidance<span class="lastweek">Issue 16 tracking</span></h3>
+<p>TSMC's October revenue is scheduled to be disclosed on November 10 at 1:30 p.m. Taiwan time. The Q4 revenue guidance the company gave on October 15 is $52.3–54.3 billion, and the midpoint of $53.3 billion implies an increase of about 14.1% from the previous quarter (see Issue 17). September revenue was NT$511.86 billion, down 0.6% from the previous month.</p>
+<div class="imp"><b>Business takeaway</b> — This is why we decided in Issue 16 to add TSMC monthly revenue to our tracking. Unlike memory contract prices, foundry monthly revenue moves closer to <b>wafers actually started and shipped</b>, making it a cross-check indicator for telling whether AI demand is a price phenomenon or a volume phenomenon (Issue 16, Headline 3). Whether September's −0.6% was a seasonal adjustment or the start of a trend can only be judged after two more months, October and November. The disclosure comes a day after the publication date, so we couldn't include it this issue either; next issue covers two months together.</div>
+<div class="src">Source: <a href="https://www.gurufocus.com/news/9169964/tsmc-stocks-move-lower-as-november-sales-data-face-a-533-billion-quarterly-hurdle" rel="noopener" target="_blank">GuruFocus — TSMC revenue disclosure schedule and the Q4 hurdle</a></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 학회에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Signals from conferences</div>
+<div class="sec-desc">This is the slot we booked in Issue 12: "the program is released in November." As promised, we resume this corner, which took a break in Issue 19.</div>
+<article class="card paper-card reveal">
+<h3>IEDM 2026 — the December stage, under the theme "Devices at the Heart of the Intelligence Revolution"<span class="lastweek">Issue 12 follow-up</span></h3>
+<div class="takeaway">◆ The technologies this brief has tracked since Issue 12 get graded in one place</div>
+<p class="facts">IEEE IEDM 2026 will be held December 12–16 at the Hilton San Francisco Union Square. The official theme is "Devices at the Heart of the Intelligence Revolution," and the program covers logic, memory, power, compound semiconductors, sensors, quantum and neuromorphic devices, process integration and packaging. The regular paper deadline was July 16 and the late-news deadline August 18. One specialist guide site counted 280 papers in the final program, 59 of them (21%) from Korea, but this is a figure from a single secondary source and needs to be checked against the official program.</p>
+<div class="pick">
+<div class="who">What to watch ①</div>
+<h4>Materials change — tungsten to molybdenum, copper to ruthenium</h4>
+<p>In Issue 12, based on a round-up of the last conference, we summed up that "chips are swapping out their metals." As covered in Issue 14, tungsten APT prices rose eightfold in a year and seven months, adding a second reason — the supply chain — to that swap. How many molybdenum word line and ruthenium interconnect papers appear at this conference will show the speed of that transition.</p>
+</div>
+<div class="pick">
+<div class="who">What to watch ②</div>
+<h4>3D DRAM and PIM — the technical roots of this week's headlines</h4>
+<p>Headline 1's 3D DRAM and the LPDDR-PIM covered in Issue 18 both fall in this conference's memory sessions. In particular, whether the assessment that 3D DRAM "will take years" is right can be checked against progress at the paper stage — look for the stack count demonstrated, yield data and thermal analysis. For gauging schedules, a conference's measured values are far more honest than a trade show's product announcements (Issue 18).</p>
+</div>
+<div class="pick">
+<div class="who">What to watch ③</div>
+<h4>CFET and High-NA — the next step on the logic roadmap</h4>
+<p>In Issue 12 we covered CFET's progress, and in Issues 16–17 the divergent choices of Intel, TSMC and Samsung around High-NA EUV. ASML put High-NA's volume adoption around 2030 (Issue 17), and this conference's CFET and lithography papers will help gauge whether they support that schedule or pull it forward.</p>
+</div>
+<div class="callout biz" style="margin-top:18px"><span class="lab">What it means</span>The technologies this brief has flagged from Issue 12 through Issue 20 are verified all at once in December. Unlike product announcements or roadmap materials, conference papers <b>disclose measured values and conditions</b>, making them the most reliable material for judging how far a technology has actually come. If the tally that Korean papers are 21% of the total is right, the next thing to look at is which sessions they're spread across — if they're concentrated on the memory side, the "skew toward memory within chips" pointed out in Issue 19 would be confirmed at the research stage too. We'll summarize the main presentations in the issue right after the conference in December. <i>(Author's interpretation)</i></div>
+<div class="src">Sources: <a href="https://ieee-iedm.org/" rel="noopener" target="_blank">IEEE IEDM official website</a> · <a href="https://semiengineering.com/semi_events/iedm-2026-international-electron-devices-meeting/" rel="noopener" target="_blank">Semiconductor Engineering — IEDM 2026 guide</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 20</div>
+<h3>3D DRAM — NAND lay down 30 years ago, so why can't DRAM?</h3>
+<p>Hearing "3D DRAM" raises a natural question. NAND has already been stacked to 321 layers (Issue 12), so why is DRAM still flat? Because the two memories <b>remember in different ways</b>.<br/><br/>NAND traps charge and barely touches it. It's a warehouse where you write once and store for a long time, so it's fine if each cell is a bit slow and leaks a little. That's why it could move to a structure that bores channels vertically and stacks layer upon layer. DRAM is the opposite. The charge stored in a capacitor escapes within tens of milliseconds, so it must <b>be refilled constantly</b> (refresh). In this structure, each cell needs enough capacitance to hold sufficient charge, and at the same time must read and write fast. Raising capacitance requires area or height, and since area can't grow on a plane, the industry's answer for the past 20 years has been <b>to dig deep downward</b>. It's a method of digging capacitors down long and vertical like wells to secure surface area, and the depth-to-width ratio of those wells is already near the limit the process can handle.<br/><br/>3D DRAM is the idea of abandoning the well and laying the cells themselves on their side to stack them layer by layer. The difficulty is threefold. First, a transistor must be made on every layer, and DRAM transistors must leak extremely little, so they're hard to stack like NAND's simple cells. Second, the more you stack, the longer the <b>thermal history</b> the lower layers endure — every time an upper layer is made, the lower layers are reheated, and the hard-won properties change in the process. Third, refreshing cells scattered across hundreds of layers on time requires wiring and power design entirely different from a planar chip.<br/><br/>So the right reaction on the floor to this week's report (Headline 1) is a calm one. Even with money and will, unwinding these three layers takes time. NAND took nearly ten years from research to volume to go from planar to vertical, and DRAM is trickier than that. But the direction itself is clear — if the well can't go deeper, someday the cells will have to lie down. The question isn't "will it happen?" but "who gets there first?", and this week's news was a signal that a foundry might sign up for that race.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current process details or research stage.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">DRAM value per area (1b generation)</div>
+<div class="m-val up">$0.654/mm²</div>
+<div class="m-sub">More than 50% above TSMC's N2 wafer price — estimate based on spot prices (Kernel Insights)</div>
+</div>
+<div class="metric">
+<div class="m-lab">TSMC ADR, two days around the report</div>
+<div class="m-val">-10.78% → +6.26%</div>
+<div class="m-sub">The day before and the day of the 3D DRAM review report (11/6) (reported)</div>
+</div>
+<div class="metric">
+<div class="m-lab">IEDM 2026 paper count</div>
+<div class="m-val">280 papers</div>
+<div class="m-sub">Korea 59 (21%) — tallied by a single secondary source, official check needed</div>
+</div>
+</div>
+<div class="metric-note">※ Week 20 of our own time series. None of this issue's three metrics are confirmed measurements — each is noted as an estimate, a stock move or a secondary-source tally. TSMC's October revenue is disclosed a day after the publication date (11/10), so next issue covers September and October together.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">11/10 (Tue)</span><span>TSMC October revenue disclosure — monthly tracking round 2, the first check on Q4 guidance ($52.1–54.3B)</span></li>
+<li><span class="d hot">During November</span><span>Annual exports reach $1 trillion — about $70B remaining, a first-ever record (see K-Radar)</span></li>
+<li><span class="d">During November</span><span>Q4 memory contract price negotiation results — testing Issue 18's "server DRAM mid-teens, mobile 30%+" outlook</span></li>
+<li><span class="d">12/1 (Tue)</span><span>November export data — chips' share makes a third run at 50%</span></li>
+<li><span class="d hot">12/12–16</span><span>IEDM 2026 (San Francisco) — grading day for the technology coordinates built up since Issue 12</span></li>
+<li><span class="d">Late December</span><span>Q4 memory prices settled and the year-end wrap-up — the last record of this year's cycle</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Foundry</b>On reports of a 3D DRAM review, TSMC says "we don't respond to market rumors; we focus on logic foundry" (11.6–7, reported).</li>
+<li><b>Technology</b>3D DRAM is not yet commercialized — heat and process integration problems mean years before stable yields (industry assessment, reported).</li>
+<li><b>Prices</b>Reports that TSMC is considering raising chip prices by up to 20%, citing supply shortages.</li>
+<li><b>Conferences</b>IEDM 2026 registration and hotel booking deadline November 10; the conference runs December 12–16 in San Francisco (official).</li>
+<li><b>Exports</b>Cumulative January–October exports $930 billion — about $70 billion left to $1 trillion for the year (author's calculation).</li>
+<li><b>Landscape</b>SK hynix has outsourced the base die to TSMC since HBM4, so if this review becomes reality, cooperation and competition overlap (see Issue 15).</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Is TSMC making DRAM?</summary><p>A report (The Information, 11.6) said it began reviewing 3D DRAM at Nvidia's request; nothing is decided, and TSMC said it focuses on logic foundry.</p></details><details><summary>Why would DRAM attract a foundry?</summary><p>An analysis put 1b DRAM at $0.654 per mm², more than 50% above TSMC 2nm wafer value (spot-price estimate).</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>3D DRAM</dt><dd>An effort to stack DRAM cells in layers like NAND. Aligning capacitors is the biggest hurdle.</dd><dt>2nm (N2)</dt><dd>The most advanced logic generation in production. The number is a generation name, not a real dimension.</dd><dt>Spot price</dt><dd>The price traded on the open market at the moment. Only part of total trade, but it shows direction first.</dd><dt>IEDM</dt><dd>The largest semiconductor device conference, every December — technology 2–3 years before production.</dd><dt>Yield</dt><dd>The share of usable chips out of all chips on a wafer.</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 7 · official-source labels: 1 · (reported) labels: 5 · author interpretation/calculation labels: 9.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue20" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's Headline 1 is based on secondary material citing The Information's report and is not officially confirmed by TSMC or Nvidia. The DRAM value per area ($0.654/mm²) is an estimate based on spot prices, and the IEDM paper count is from a single secondary source and needs checking against the official program. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">Did wafers grow?</div>
+<p>TSMC's October revenue is disclosed. Was September's −0.6% a seasonal adjustment or the start of a trend? It's the second tick mark for telling whether the AI boom is price or volume.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (7)</summary>
+<ul>
+<li><a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=713605" rel="noopener" target="_blank">TSMC reviews 3D DRAM production at Nvidia's request — Digital Today (11.7)</a></li>
+<li><a href="https://www.aitimes.com/news/articleView.html?idxno=217136" rel="noopener" target="_blank">TSMC effectively denies 3D DRAM development reports — AI Times</a></li>
+<li><a href="https://www.sedaily.com/article/20111434" rel="noopener" target="_blank">TSMC reviews advanced memory entry at Nvidia's request — Seoul Economic Daily</a></li>
+<li><a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3003244" rel="noopener" target="_blank">After HBM's bottom layer, DRAM too — eFocus</a></li>
+<li><a href="https://zdnet.co.kr/view/?no=20260924090839" rel="noopener" target="_blank">DRAM value overtakes TSMC's leading-edge process — ZDNet Korea (9.24)</a></li>
+<li><a href="https://ieee-iedm.org/" rel="noopener" target="_blank">IEEE IEDM 2026 official website</a></li>
+<li><a href="https://www.gurufocus.com/news/9169964/tsmc-stocks-move-lower-as-november-sales-data-face-a-533-billion-quarterly-hurdle" rel="noopener" target="_blank">TSMC revenue disclosure schedule and the Q4 hurdle — GuruFocus</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 20</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 9, 2026 · Signals checked as of November 9, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

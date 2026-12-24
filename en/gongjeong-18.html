@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Servers Are Taking Phones' DRAM Too — Fab Lens, Issue 18</title>
+<meta content="Fab Lens Issue 18. Next year's memory market seen at ₩2,015 trillion, mobile DRAM seen up 30% as servers fight over LPDDR, and demands for 10-year supply contracts through 2035." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Servers Are Taking Phones' DRAM Too — Fab Lens, Issue 18" property="og:title"/>
+<meta content="In Issue 14 we wrote that commodity DRAM was drying up. Now the drought has reached phones. The phase in which the memory boom's bill goes outside the industry. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-18.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-18.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-18.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-18.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-18.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-18.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-18.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Servers are taking phones' DRAM too", "datePublished": "2026-10-26T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-18.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-18.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "18"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How big will next year's memory market be?", "acceptedAnswer": {"@type": "Answer", "text": "Daishin Securities forecasts $1.5188 trillion, +60% from this year's $949.6 billion — a forecast, not final."}}, {"@type": "Question", "name": "Why are 10-year supply deals appearing?", "acceptedAnswer": {"@type": "Answer", "text": "Some customers want supply guaranteed through 2035 — the 2027 forward contracts of Issue 15 stretched to a decade (reported)."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-18.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 18</span></div>
+<h1>Servers are taking<br/>phones' DRAM too</h1>
+<p class="deck">Daishin Securities sees the global memory market growing 60% next year to ₩2,015 trillion. Inside that outlook is one quiet sentence — server makers have joined the race to secure low-power DRAM made for mobile. Mobile DRAM prices are expected to rise more than 30% in Q1 next year alone. In Issue 14 we wrote that "commodity DRAM is drying up"; now the drought has reached phones.</p>
+<div class="meta"><span><b>Published</b> Mon, October 26, 2026</span>
+<span><b>Signals checked</b> as of October 26, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="A close-up cross-section of a microstructure in which DRAM capacitor pillars repeat densely like a forest. Orange light glancing in from one side only forms ridges. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-3652ff31af55.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from technology</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">Next year's global memory market forecast at $1.5188 trillion (about ₩2,015 trillion) — +60% from this year, about 7× last year.<small>Daishin Securities analyst Ryu Hyung-geun's report (10.26) · a forecast, not a certainty</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">As server makers join the race for mobile LPDDR, mobile DRAM is forecast to rise more than 30% quarter on quarter in Q1 next year.<small>Server DRAM is also expected to rise in the mid-teens percent over two quarters, Q4 through Q1 next year</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">Some customers are demanding contracts that guarantee supply for 10 years, through 2035.<small>Issue 15's "75% of 2027 volume pre-contracted" has stretched to a 10-year horizon (reported)</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Global memory market (outlook)</h4><div class="frow"><span>This year</span><div class="track"><span class="bar" style="left:0.00%;width:48.85%"></span><span class="val" style="left:48.85%">$949.6B</span></div></div><div class="frow"><span>Next year (outlook)</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">$1.5188T</span></div></div><div class="frow"><span>Next year HBM market</span><div class="track"><span class="bar" style="left:0.00%;width:8.43%"></span><span class="val" style="left:8.43%">$163.9B</span></div></div><div class="fnote">Source: Daishin Securities outlook (10.26) · not final</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>7× in two years — the bigger the number, the more you need to look at the assumptions</h3>
+<div class="takeaway">◆ The market isn't growing; the same things are getting pricier</div>
+<div class="card-grid"><p class="facts">In a report on the 26th, Daishin Securities analyst Ryu Hyung-geun forecast the global memory chip market to grow 60% from $949.6 billion (about ₩1,260 trillion) this year to $1.5188 trillion (about ₩2,015 trillion) next year. Compared with last year's market size of $219.7 billion, that's about 7× in two years. In detail, commodity DRAM is seen growing 55% from $578.2 billion this year to $897.3 billion next year, and HBM 192% from $56.1 billion to $163.9 billion. HBM's average selling price (ASP) next year is expected to rise 89% from this year. All are brokerage forecasts.</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 15's Fab Note we wrote that "fabs make bits, not dollars." Hold this forecast against that ruler and the structure shows. While the market grows 7× in two years, the world's fabs haven't multiplied 7×, and bit growth is still in the 10–20% range per year. In other words, most of this growth is <b>price, not volume</b>, and the figure of HBM ASP +89% shows that fact plainly. This isn't only a bad thing — making more expensive products from the same wafers is also an upgrade of the industry. But it must be read differently. <b>A market that grew on price shrinks on price.</b> The slowing contract price increases seen in Issue 17 and foreign investors' "margin durability" doubts in Issue 16 all point to this one line. When citing forecasts, it's safer to check first what price the number assumes rather than the number itself. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.fnnews.com/news/202610251630073141" rel="noopener" target="_blank">Financial News — Daishin Securities: "a ₩2,000 trillion memory market next year" (10.26)</a></div>
+</article>
+<article class="card reveal">
+<h3>Servers buy phones' memory — the scramble for LPDDR<span class="lastweek">Issue 14 follow-up</span></h3>
+<div class="takeaway">◆ The path by which data centers' power problem translates into smartphone parts prices</div>
+<div class="card-grid"><p class="facts">Daishin Securities analyzed that competition to buy memory will intensify as server makers join the race to secure low-power DRAM (LPDDR), mainly used in mobile devices. As a result, mobile DRAM is expected to rise more than 30% quarter on quarter in Q1 next year as new contract structures take effect. Server DRAM is also expected to rise in the mid-teens percent over two quarters, from Q4 this year through Q1 next year. Meanwhile, TrendForce analysis also found that rising memory prices are increasing memory's share of smartphone component costs (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>LPDDR is DRAM originally built to save power for devices that have to last on a battery. Why are data centers buying it? Because <b>the real constraint on AI servers has become power, not performance</b>. If the power that can go into one rack is fixed, whoever attaches more memory for the same power wins. The power grid problem tracked in Issues 4 and 12 has now come down to the choice of parts. Through a process lens there's one more implication. LPDDR, server DRAM and HBM <b>all ultimately come from the same DRAM lines.</b> When demand for one grows, wafers for the others shrink — the structure we wrote about in Issue 14, in which HBM takes capacity from commodity DRAM, has spread one step further, this time in the form of servers taking mobile's capacity. So the next sentence is unavoidable: this cost ultimately goes into finished-product prices. <i>(Author's interpretation)</i></div></div>
+<div class="callout policy" style="margin-top:12px"><span class="lab">Policy takeaway</span>In Issue 15 we wrote that chips account for 49.86% of exports. On the other side of that boom is Korea's device industry — companies making smartphones, PCs, appliances and automotive electronics now receive memory at higher prices and later. It's a phase in which export statistics improve while domestic manufacturing costs rise, and that gap ultimately shows up in consumer prices. While chip support policy has focused on "support for expansion," the downstream procurement problem flagged in Issue 14 has become more concrete with this forecast. But prices are the market's domain, so providing information and improving long-term contract practices is more realistic than intervention.</div>
+<div class="src">Sources: <a href="https://www.fnnews.com/news/202610251630073141" rel="noopener" target="_blank">Financial News — Daishin Securities report (10.26)</a> · <a href="https://www.g-enews.com/article/Global-Biz/2026/10/202610250614369989fbbec65dfb_1" rel="noopener" target="_blank">Global Economic — cascading cost pressure on finished products (10.25)</a></div>
+</article>
+<article class="card reveal">
+<h3>Ten years to 2035 — contracts are getting longer, and capacity is locked<span class="lastweek">Issues 15 &amp; 17 follow-up</span></h3>
+<div class="takeaway">◆ Suppliers not rushing to expand isn't a mistake; it's a choice</div>
+<div class="card-grid"><p class="facts">As global cloud operators race to secure AI infrastructure, they are lengthening and enlarging long-term contracts with memory suppliers, and some customers are reportedly demanding <b>contracts guaranteeing supply for 10 years, through 2035</b>. At the same time, supply isn't expected to grow easily. Analyst Ryu said, "Major memory suppliers will push ahead with fab construction preemptively, but execute the equipment investment directly tied to actual production flexibly according to customer demand." DRAM lead times have stretched to 20 weeks by TrendForce's count, and Barclays expects DRAM demand to exceed supply by 13.9% in Q4 2027 (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>"Build the fabs, but install tools to match demand" is the key sentence this week. It's a strategy learned from two rounds of losses. As explained in Issue 17's Fab Note, depreciation starts the moment tools arrive, and if demand turns, only that fixed cost remains. That's how the losses of 2019 and 2023 were made. So in this cycle, suppliers make the <b>reversible investment</b> — buildings — in advance, and execute the <b>irreversible investment</b> — tools — once contracts are in hand. The demand for 10-year supply guarantees comes from the same place: customers want to buy capacity ahead of time, and suppliers won't create capacity without contracts. As a result, the shortage comes closer to an equilibrium both sides have agreed on. It's the same picture as ASML's "demand will outrun supply through 2028" in Issue 17, and as long as this structure holds, a price-crash scenario is distant. Put the other way, the signal that this equilibrium is breaking will appear first not in prices but in <b>equipment orders</b>. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.fnnews.com/news/202610251630073141" rel="noopener" target="_blank">Financial News — Daishin Securities report (10.26)</a> · <a href="https://www.mt.co.kr/industry/2026/10/16/2026101523212871551" rel="noopener" target="_blank">Money Today — lead times and supply-demand outlook (10.16)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"Build the buildings in advance,<br/><span>install the tools once the contract is signed</span>"</blockquote>
+<div class="who">— The expansion strategy taught by two rounds of losses</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow reveal">
+<h3>The timetable for Yongin's ₩360 trillion — groundbreaking in 2027, first operation in October 2029<span class="lastweek">Issues 5 &amp; 9 follow-up</span></h3>
+<p>At SEDEX 2026 in mid-October, Samsung Electronics unveiled a blueprint to invest about ₩360 trillion in the Yongin national industrial complex. Groundbreaking is in 2027, and the target for the first production line to run is October 2029. At the same event, next-generation products were also displayed, including HBM4E, zHBM and LPDDR-PIM, which puts computing functions inside memory (reported).</p>
+<div class="imp"><b>Policy takeaway</b> — Move-in for Yongin's first apartments, tracked in Issues 9 and 13, is scheduled for January 2029. With the fab's first operation targeted for October 2029, the homes come nine months earlier. The order itself is right — people have to come first for the fab to run. The question is whether commuting, schools and shops will work in those nine months, and the 126 uncontracted units seen in Issue 13 were the market's answer to that uncertainty. The "buildings first, tools later" strategy of Headline 3 is being applied to the city side too, but a city, unlike tools, <b>can't be installed later</b>. The two years between groundbreaking in 2027 and operation in 2029 are the real deadline for policy on living conditions. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://www.newspim.com/news/view/20261014000479" rel="noopener" target="_blank">Newspim — Samsung Electronics' ₩360T Yongin investment blueprint (10.14)</a></div>
+</div>
+<div class="krow biz reveal">
+<h3>Final results this week — and consensus came down again<span class="lastweek">Correcting Issue 17's preview</span></h3>
+<p>SK hynix is scheduled to hold its final Q3 results and conference call on October 28, and Samsung Electronics on October 29 (some outlets list SK hynix on the 29th). FnGuide's consensus for SK hynix's Q3 operating profit is ₩76.964 trillion, 1.5% below the ₩78.1291 trillion recorded in Issue 14 <i>(author's calculation)</i>. Meritz Securities put it at ₩80.1 trillion. The two companies' combined Q3 operating profit forecast is reported in the ₩180–185 trillion range. Meanwhile, reports also said that with Solidigm's listing halted, funding SK hynix's new U.S. plant investment has become a challenge (10.25).</p>
+<div class="imp"><b>Business takeaway</b> — We couldn't answer Issue 17's preview "What did DS earn?" in this issue either. The announcements are on Wednesday and Thursday and this brief comes out on Monday — <b>the third carry-over since Issue 14</b>. It means the publication day and the earnings calendar are structurally out of step, so we're considering an adjustment. We fix the items to check next issue: ① what % of the total is DS operating profit ② HBM4's revenue share and the status of supply for Vera Rubin ③ 2027 capex plans — where Headline 3's "tools go in once contracts are signed" gets confirmed in real numbers ④ the size of shareholder returns (brokerages expect at least ₩30 trillion in additional funds at SK hynix).</div>
+<div class="src">Sources: <a href="https://biz.sbs.co.kr/article/20000341950" rel="noopener" target="_blank">SBS Biz — final Q3 results this week, combined operating profit seen at ₩185T</a> · <a href="https://www.g-enews.com/article/Industry/2026/10/202610181102265167fa4bb4fab2_1" rel="noopener" target="_blank">Global Economic — eyes on SK hynix topping ₩80T in Q3 operating profit (10.18)</a></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 기술에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Signals from technology</div>
+<div class="sec-desc">This issue we read products unveiled at a trade show. It's a chance to see what answer the technology roadmap gives to Headline 2's power problem.</div>
+<article class="card paper-card reveal">
+<h3>LPDDR-PIM — memory starts computing</h3>
+<div class="takeaway">◆ Instead of moving data, process it where it sits</div>
+<p class="facts">At SEDEX 2026, Samsung Electronics unveiled <b>LPDDR-PIM</b> alongside HBM4E and zHBM. PIM (Processing-In-Memory) puts simple computing functions inside the memory chip so some calculations finish inside memory without sending data all the way to the processor (reported).</p>
+<div class="pick">
+<div class="who">Why now</div>
+<h4>Moving has become more expensive than computing</h4>
+<p>In AI computing, what uses the most power isn't multiplication but <b>moving data</b>. The energy it takes to carry bits from memory to the processor is far greater than the energy to do one calculation with those bits. If HBM is the solution of shortening the distance by stacking memory right next to the processor, PIM is the solution of <b>not moving it at all</b>. It rests on the same awareness as why servers buy LPDDR in Headline 2 — the moment power becomes the constraint, the industry turns toward efficiency rather than performance.</p>
+</div>
+<div class="pick">
+<div class="who">The process view</div>
+<h4>The difficulty of making logic in a memory process</h4>
+<p>The reason PIM has been researched for so long yet hasn't been widely used lies in process. DRAM processes are optimized for packing capacitors densely, so putting logic transistors in the same area lowers performance and loses cell space. The base die problem covered in Issue 15 — that it's hard to do memory and logic both well on one chip — repeats here. In the end, how much computing to put inside memory is a trade between area and power.</p>
+</div>
+<div class="callout biz" style="margin-top:18px"><span class="lab">What it means</span>Read the timeline conservatively. A trade show unveiling isn't volume production, and for PIM the <b>software ecosystem</b> is a bigger gate than memory-side readiness — frameworks have to know how to use PIM for performance to show. But the direction is clear. If the story running through Issues 14–18 was "memory is short," PIM is an attempt to solve that shortage by using less memory. From Korea's standpoint, it's a question of how far memory companies take logic capabilities (Issue 15's base die, Issue 17's ramp), and for equipment and materials suppliers, demand arises for metrology and inspection of hybrid processes in which logic process steps mix into memory lines. Once the IEDM program is released in November, the number of papers in this field will give a sense of actual progress. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://biz.newdaily.co.kr/site/data/html/2026/10/14/2026101400038.html" rel="noopener" target="_blank">New Daily — Samsung Electronics unveils HBM4E and advanced packaging at SEDEX (10.14)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 18</div>
+<h3>Cost per bit — what got cheaper for free for 30 years has stopped</h3>
+<p>There was a hidden engine behind why electronics got better every year for the past 30 years without prices rising much: <b>cost per bit</b> fell year after year. Shrink the process and more cells come out of the same wafer; with more cells, the money it takes to make one gigabit falls. So even when memory prices rose, device makers could hold on — the next generation would make things cheaper on its own.<br/><br/>That engine is now blocked in three places at once. First, <b>scaling has slowed.</b> Make DRAM's capacitor smaller and it can't hold charge. Since density can no longer be raised just by shrinking line widths as before, the industry has turned to standing cells up (3D DRAM) or changing materials (Issue 12), and that road is expensive. Second, <b>process steps have increased.</b> With each generation, the number of lithography passes and inspection steps grows, so the processing cost of a single wafer itself rises — the margin pressure from the 2nm ramp seen in Issue 17 happens the same way in memory. Third, <b>good wafers go to HBM.</b> Making HBM on the same lines cuts the capacity available for commodity DRAM, and the reduced supply pushes up prices regardless of cost per bit.<br/><br/>That's why this cycle differs in character from the past. Past memory price spikes were temporary phenomena of demand rushing in, resolved when the next generation came. Now <b>the very mechanism that used to resolve them has weakened.</b> Device makers can no longer wait, thinking "it'll be cheaper next quarter," and the result is the cost pass-through in Headline 2. The moment consumers feel it will probably be the price tag of the next generation of smartphones, or reduced base storage at the same price. It always takes a year or two for the physics of the fab to reach the price tags on the shelf.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current process and cost structure.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Next year's global memory market (forecast)</div>
+<div class="m-val up">$1.5188T</div>
+<div class="m-sub">About ₩2,015 trillion · +60% from this year's $949.6B (Daishin Securities forecast)</div>
+</div>
+<div class="metric">
+<div class="m-lab">Next year's HBM market (forecast)</div>
+<div class="m-val up">$163.9B</div>
+<div class="m-sub">+192% · ASP forecast +89% from this year (Daishin Securities)</div>
+</div>
+<div class="metric">
+<div class="m-lab">SK hynix Q3 operating profit consensus</div>
+<div class="m-val down">₩76.96T</div>
+<div class="m-sub">▼1.5% (vs. Issue 14's ₩78.13T, author's calculation) · final figure announced 10/28</div>
+</div>
+</div>
+<div class="metric-note">※ Week 18 of our own time series. Two of the three metrics this issue are brokerage forecasts — in a week when final results come after the publication date (10/28–29), we run them as a matter of principle with a clear note that they're estimates. TSMC's October revenue is due in early November and will be reflected next issue.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">10/28 (Wed)</span><span>SK hynix final Q3 results and conference call — grading Issue 14's ₩78.1T consensus and the size of shareholder returns (some outlets list the 29th)</span></li>
+<li><span class="d hot">10/29 (Thu)</span><span>Samsung Electronics final Q3 results and conference call — DS numbers, HBM4 share, 2027 capex plans</span></li>
+<li><span class="d">11/1 (Sun)</span><span>October export data — checking whether chips' share tops 50% for the first time (Issue 15 follow-up)</span></li>
+<li><span class="d">Early November</span><span>TSMC October revenue disclosure — monthly tracking, round 2</span></li>
+<li><span class="d">During November</span><span>Whether annual exports reach $1 trillion</span></li>
+<li><span class="d">November</span><span>IEDM 2026 program released — updated coordinates for materials change (Issue 12), High-NA (Issues 16–17) and PIM</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>DRAM</b>Daishin Securities forecasts next year's commodity DRAM market at $897.3 billion — +55% from this year's $578.2 billion (report).</li>
+<li><b>Supply and demand</b>DRAM lead times at 20 weeks per TrendForce; Barclays sees Q4 2027 demand exceeding supply by 13.9% (reported).</li>
+<li><b>Investment</b>With Solidigm's listing halted, funding SK hynix's new U.S. plant investment becomes a challenge (10.25, reported).</li>
+<li><b>Products</b>Samsung Electronics unveils HBM4E, zHBM and LPDDR-PIM at SEDEX 2026 (10.14, reported).</li>
+<li><b>Costs</b>TrendForce analysis finds memory's share of smartphone component costs growing as memory prices rise (reported).</li>
+<li><b>Earnings</b>Samsung and SK hynix combined Q3 operating profit forecasts in the ₩180–185 trillion range (tallies vary by outlet, reported).</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>How big will next year's memory market be?</summary><p>Daishin Securities forecasts $1.5188 trillion, +60% from this year's $949.6 billion — a forecast, not final.</p></details><details><summary>Why are 10-year supply deals appearing?</summary><p>Some customers want supply guaranteed through 2035 — the 2027 forward contracts of Issue 15 stretched to a decade (reported).</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Commodity DRAM</dt><dd>Standard DRAM (DDR4, DDR5, LPDDR) used across PCs, servers and phones. It shares wafers on the same lines as HBM.</dd><dt>LPDDR</dt><dd>Low-power DRAM for phones, now also sought for AI servers.</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>ASP (average selling price)</dt><dd>The average price of products sold. It rises when the mix shifts to pricier products, even if individual prices hold.</dd><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd><dt>Long-term contract (take-or-pay)</dt><dd>A multiyear volume purchase commitment. Take-or-pay means the buyer pays even if it does not take delivery.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 6 · official-source labels: 0 · (reported) labels: 8 · author interpretation/calculation labels: 9.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue18" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The market size and price figures in this issue's headlines are all Daishin Securities forecasts, not established facts. SK hynix and Samsung Electronics' final Q3 results are announced after this issue's publication (October 28–29) and will be graded next issue — the third carry-over since Issue 14, and we're considering adjusting the publication day. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">At last, DS</div>
+<p>The two companies' conference calls on October 28–29. We'll look at the chip division's actual share, and whether this issue's strategy — "tools go in once contracts are signed" — is confirmed in 2027 capex plans.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (6)</summary>
+<ul>
+<li><a href="https://www.fnnews.com/news/202610251630073141" rel="noopener" target="_blank">Daishin Securities: "A ₩2,000 trillion memory market next year" — Financial News (10.26)</a></li>
+<li><a href="https://www.g-enews.com/article/Global-Biz/2026/10/202610250614369989fbbec65dfb_1" rel="noopener" target="_blank">AI memory demand and cascading cost pressure on finished products — Global Economic (10.25)</a></li>
+<li><a href="https://www.mt.co.kr/industry/2026/10/16/2026101523212871551" rel="noopener" target="_blank">Lead times, supply-demand outlook and next year's combined profit — Money Today (10.16)</a></li>
+<li><a href="https://www.newspim.com/news/view/20261014000479" rel="noopener" target="_blank">Samsung Electronics' ₩360T Yongin investment blueprint — Newspim (10.14)</a></li>
+<li><a href="https://biz.newdaily.co.kr/site/data/html/2026/10/14/2026101400038.html" rel="noopener" target="_blank">SEDEX 2026 unveils HBM4E and advanced packaging — New Daily (10.14)</a></li>
+<li><a href="https://biz.sbs.co.kr/article/20000341950" rel="noopener" target="_blank">Final Q3 results this week, combined operating profit seen at ₩185T — SBS Biz</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 18</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published October 26, 2026 · Signals checked as of October 26, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

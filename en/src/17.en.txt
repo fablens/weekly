@@ -1,0 +1,167 @@
+@@ 0
+The Margin 2nm Ate — Fab Lens, Issue 17
+@@ 1
+Fab Lens Issue 17. TSMC beat guidance, yet its gross margin came down. The culprit: the 2nm ramp. ASML posts a record, with High-NA volume production around 2030.
+@@ 2
+The Margin 2nm Ate — Fab Lens, Issue 17
+@@ 3
+With a new node, the tools arrive first and yield comes up later. The lever we saw in Issue 16, working from the other side this time. Korea's chip week through a process engineer's eyes.
+@@ 4
+The tool bay of a new line that has just started running. Only the tools in front are running with orange status lights on, while the rest line up in the dark under protective plastic. (AI-generated image)
+@@ 6
+Fab Lens · Issue 17
+@@ 7
+The margin<br/>2nm ate
+@@ 8
+TSMC delivered a quarter 2% above the top of its guidance, yet its gross margin came down to 66.4%. The culprit is 2nm. With a new node, tools arrive first and yield comes up later — the lever we saw in Issue 16, working from the other side this time. The same week, ASML posted record revenue and pinned High-NA volume production at around 2030, and DRAM contract prices rose but their slope bent within a quarter.
+@@ 9
+
+<span><b>Published</b> Mon, October 19, 2026</span>
+<span><b>Signals checked</b> as of October 19, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 13
+TSMC Q3 revenue $46.72 billion, 2.0% above the top of guidance, net income +68.7%. Yet gross margin fell to 66.4%.<small>The effect of the early 2nm ramp — the first quarter this year to land inside the guidance range (reported)</small>
+@@ 14
+Q3 DRAM and NAND contract prices each rose nearly 20%, but by less than in Q2.<small>Prices still rising, the slope bending · Bernstein sees further increases in Q4 (reported)</small>
+@@ 15
+ASML Q3 revenue €11.66 billion, a record, with the low end of its annual outlook raised. One High-NA tool sold in the quarter, and volume adoption was put at around 2030.<small>The answer to the High-NA timelines that split in Issue 16's "Signals from equipment"</small>
+@@ 18
+66.4% — a quarter of selling well yet shaving margin<span class="lastweek">Issue 16 follow-up</span>
+@@ 19
+◆ A new node arrives as a cost before it brings in money
+@@ 20
+TSMC's Q3 results, released October 15, showed revenue of $46.72 billion, 2.0% above the top of its own guidance ($45.8 billion). Net income was NT$763 billion, up 68.7% year on year, and EPS was NT$29.43. But gross margin, affected by the early 2nm ramp, came down to 66.4% from the previous quarter, landing inside the guidance range for the first time this year. Q4 guidance is revenue of $52.3–54.3 billion, gross margin of 65–67% and operating margin of 56.5–58.5%. Q3 capex was about $13.8 billion, and the 2026 annual capex budget is cited at around $60–64 billion (accounts differ on whether it was kept or raised, so it needs checking). Despite beating expectations, the stock fell (reported).
+@@ 21
+<span class="lab">So what?</span>In Issue 16 we wrote that "a 55% operating margin is a number that comes from standing on the long end of the lever." This TSMC number is <b>the first scene showing how that lever tips the other way</b>. But what cut the margin here isn't a price drop — it's <b>a new node's ramp</b>: the 2nm tools are already in and depreciating, while early yields are low and output is small (see Fab Note). So this drop is closer to a scheduled cost, and indeed Q4 guidance is at a similar 65–67%. What matters is elsewhere: both TSMC and Samsung (Issue 16) fell on the day of strong results. It means what the market is buying now isn't quarterly results but <b>how long margins hold</b>, and no one has answered that question yet. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a {A0}>Infostock Daily — TSMC Q3 results beat top of guidance (10.15)</a> · <a {A1}>AI Matters — TSMC Q3 net income up 68.7%</a>
+@@ 23
+Prices are rising but the slope bent — an inflection in memory contract prices<span class="lastweek">Issue 8 follow-up</span>
+@@ 24
+◆ Not the end of the rise but a change in its speed. The two must be read differently
+@@ 25
+Q3 DRAM and NAND flash contract prices each rose nearly 20% from the previous quarter, but the increase was smaller than in Q2. Bernstein expects contract prices to rise further in Q4 (reported). The spot market is still strong — as of October 13, the spot price of commodity DDR5 16Gb was $59.90, up 0.8% from the previous day and 10.2% from a month earlier. Meanwhile, in early October brokerages cut their Q3 operating profit forecasts for Samsung Electronics and SK hynix by 6.5–7.5% within a month, citing a stronger won and a slowing pace of DRAM price increases (reported).
+@@ 26
+<span class="lab">So what?</span>In Issue 8 we first flagged the cycle's slope, recording "a sharp slowdown from +58–63% in Q2 to 13–18% in Q3," and that trend continued for another quarter. There's a distinction to draw here. <b>Prices falling and the rate of price increases shrinking are entirely different events</b>. The former directly cuts the three memory makers' revenue; the latter keeps revenue growing while <b>raising the base for growth rates</b>, making next quarter's growth look smaller. Stocks usually react to the latter first — Issue 16's foreign selling and this week's TSMC stock drop follow the same grammar. With spot prices still rising and lead times at 52 weeks (Issue 14), it's too early to talk of a price crash, but the signal that the phase of "how fast it rises" is ending is clear. <i>(Author's interpretation)</i>
+@@ 27
+Source: <a {A2}>Money Today — spot prices jumped, next year's combined profit seen at ₩964T (10.16)</a>
+@@ 28
+CXMT shook the stocks but not the prices
+@@ 29
+◆ The spot market already knows the distance between an announcement and volume production
+@@ 30
+China's CXMT announcement of next-generation DRAM technology rattled chip stocks. Yet over the same period, DRAM spot prices actually rose (reported). Combined with Korean brokerages cutting their Q3 earnings forecasts, it was a week of shaken sentiment.
+@@ 31
+<span class="lab">So what?</span>From the process side, this disconnect is natural. A technology announcement and volume supply are different events, and between them lies the gate called <b>qualification</b> covered in Issue 13's Fab Note. DRAM used by server and data center customers must pass ten-year reliability and system compatibility, and that queue takes several quarters per generation. That's why spot prices didn't react to the announcement — for those who need product now, supply two or three years out means nothing. But in the medium to long term it should be read differently. If CXMT takes the low-price tier of commodity DRAM, Korean companies get pushed further up into HBM and high-capacity server DRAM. That's a path that, this time from the supply side, further entrenches the "structure in which commodity DRAM dries up" seen in Issue 14. <i>(Author's interpretation)</i>
+@@ 32
+Source: <a {A3}>Money Today — A Chinese DRAM offensive? Spot prices jumped (10.16)</a>
+@@ 33
+"Prices falling and<br/><span>the rate of increase shrinking are different events</span>"
+@@ 34
+— How to read the slope of memory contract prices
+@@ 37
+The forgotten variable, the exchange rate — the second reason forecasts were cut
+@@ 38
+Brokerages cut their Q3 operating profit forecasts for Samsung Electronics and SK hynix by 6.5–7.5% within a month, citing, alongside slowing DRAM price increases, <b>a stronger won</b> (reported).
+@@ 39
+<b>Policy takeaway</b> — "Half of exports" covered in Issue 15 (September chip exports of $60.3 billion) is a number tallied in dollars. When the won strengthens, the same dollar exports convert into less won revenue, and the higher the margin, the bigger the absolute size of the translation loss. That the $1 trillion annual export target is in dollars while companies' results and tax revenue are in won is a gap seldom mentioned when celebrating records. In an export structure where chips' share has reached half, the exchange rate is an industrial policy variable too. <i>(Author's interpretation)</i>
+@@ 40
+Source: <a {A4}>Global Economic — forecasts adjusted on a stronger won and slowing price increases (early October)</a>
+@@ 41
+₩964 trillion in combined operating profit next year — the bigger the number, the bigger the base
+@@ 42
+By FnGuide's tally, this year's combined operating profit consensus for Samsung Electronics and SK hynix is around ₩534 trillion, and next year it is forecast to grow to the ₩964 trillion range (reported).
+@@ 43
+<b>Business takeaway</b> — If this forecast is right, next year's growth is about 80% <i>(author's calculation: 964 ÷ 534)</i>. The problem is that such consensus rests on <b>the assumption that price increases continue</b>, and as Headline 2 shows, the slope of that assumption is already flattening. The "doubts about margin durability" cited as why foreign investors sold in Issue 16 aim exactly at this point. In practice, it's better to read it this way — ₩964 trillion is merely the arithmetic result if current prices hold, and the real thing to check is whether the 2027 capex and supply plans in the two companies' late-October conference calls support or contradict that assumption.
+@@ 44
+Source: <a {A5}>Money Today — Samsung and SK hynix combined profit seen at ₩964T next year (10.16)</a>
+@@ 46
+In Issue 16 we wrote that the three companies' choices around High-NA EUV had split. This week, the toolmaker itself spoke about the timeline.
+@@ 47
+ASML — "Demand will outrun supply through 2028," High-NA volume production around 2030<span class="lastweek">Issue 16 follow-up</span>
+@@ 48
+◆ Saying tools are short means the pace of expansion is set through 2028
+@@ 49
+ASML's Q3 results, released October 14, showed record revenue of €11.662 billion, net income of €4.96 billion and gross margin of 57.5%. The 2026 annual revenue outlook was raised at the low end, from €43–45 billion to €44–45 billion, and Q4 guidance is €14.2–15.2 billion. The company said it expects <b>demand to outrun supply through at least 2028</b> and is considering expanding capacity more than previously planned. Some customers are even inquiring about orders for 2030 delivery. One High-NA EUV tool was sold in Q3 (included in €4.1 billion of EUV system sales), and the company put the timing of High-NA's adoption for volume production at <b>around 2030</b>. Reports differ on the number of EUV systems sold in Q3, 17 or 40, so it needs checking.
+@@ 50
+After Issue 16's fork in the road
+@@ 51
+The toolmaker's 2030 is closer to TSMC's view
+@@ 52
+In Issue 16 we summarized that Intel will use High-NA at 14A, TSMC has no volume plans through 2029, and Samsung is preparing commercialization at 1.4nm in 2027. ASML's "volume adoption around 2030" this time is closer to TSMC's cautious view. The number of one tool sold in a quarter says the same thing — it's still a tool at the research and advanced development stage. This week made it clearer that Samsung's 2027 is a schedule well ahead of the industry average.
+@@ 53
+The real bottleneck
+@@ 54
+Not money but tool lead times set the pace of expansion
+@@ 55
+"Demand will outrun supply through 2028" sounds like a toolmaker's boast, but read from the fab side, it's a constraint. Covering the 52-week server DDR5 lead time in Issue 14 we wrote that "capacity doesn't grow in a month," and to grow that capacity you first have to receive lithography tools — and that line is full through 2028. In other words, <b>even if you decide to spend the money now, the tools arrive two to three years later.</b> Another piece of evidence from the equipment side joins Issues 14–15's diagnosis that the memory shortage is structural.
+@@ 56
+<span class="lab">What it means</span>Overlay three numbers and the picture sharpens. ASML's tool supply is tight through 2028, 75% of Micron's 2027 volume is already sold (Issue 15), and server DRAM lead times are 52 weeks (Issue 14). That no path for supply to grow is visible anywhere is the most solid fact of the current cycle. But the risk sits in the same place — around 2028, when all the tools ordered in the meantime come online at once, if demand hasn't grown by as much, oversupply arrives all at once. As memory cycles always have. For Korea's equipment and materials suppliers, 2027–2028 becomes both the peak of orders and the time to prepare for what comes after. <i>(Author's interpretation)</i>
+@@ 57
+Sources: <a {A6}>Digital Daily — ASML Q3 revenue €11.7B, a record (10.14)</a> · <a {A7}>Korea Economic Daily — ASML record Q3 revenue, to expand capacity further</a>
+@@ 60
+FAB NOTE · Issue 17
+@@ 61
+The ramp — why a new node loses money in its first year
+@@ 62
+"Margins fell because of 2nm" sounds odd at first. It's a better process — why doesn't it make money? The answer is that costs and revenue arrive <b>at different times</b>.<br/><br/>When you open a new node, the tools come in first. From the moment lithography, etch, deposition and metrology tools are laid down on the line, depreciation begins — not a single sellable wafer has come out yet, but costs already go out monthly. Next is yield. Early yields are far below those of a mature node. With fewer dies recovered from the same wafer, cost per wafer rises. Moreover, early on the line isn't even full. While process conditions are being dialed in, lots are run through a little at a time to gather data, so expensive tools sit idle for long stretches. A stretch in which costs are 100% laid down but utilization is 30% lasts for several quarters.<br/><br/>On the floor this stretch is just called "the ramp." The yield curve usually traces an S — rising slowly at first, jumping like a step when one root cause is caught, then flattening past a certain point. The engineers' job is to pull that step forward by even one notch, and finance's job is to explain the margin shaved in the meantime. That's why the income statement of a company with leading-edge processes always has <b>two nodes overlapping</b>. It's a structure in which the money earned by mature nodes covers the losses of the new node.<br/><br/>That's why this TSMC number (Headline 1) isn't a bad signal. The margin was cut not because demand cooled but because <b>the company is buying the next generation</b>, and once 2nm yields come up, it moves in the opposite direction from the same spot. But this logic is conditional — if the assumption that enough orders flow to the new node breaks, only the depreciation laid down is left. The lever from Issue 16 works both ways at a new node too.
+@@ 63
+— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current process and cost structure.
+@@ 66
+TSMC Q3 gross margin
+@@ 67
+Down from the previous quarter — the effect of the 2nm ramp · Q4 guidance 65–67%
+@@ 69
+$46.72B
+@@ 70
++2.0% vs. the top of guidance at $45.8B (author's calculation) · net income +68.7% YoY
+@@ 71
+DDR5 16Gb spot price (10/13)
+@@ 72
+▲10.2% (vs. a month earlier) · +0.8% from the previous day (reported)
+@@ 73
+※ Week 17 of our own time series. TSMC monthly revenue, which we began tracking in Issue 16, will be reflected next issue because October's figure is due in early November. ASML's Q3 EUV unit sales are left out of the metrics because reports differ (17 vs. 40) — we'll cover it next issue after checking primary sources.
+@@ 76
+<span class="d hot">Late October</span><span>SK hynix final Q3 results and conference call — grading Issue 14's ₩78.1 trillion operating profit consensus, a front-page candidate for next issue</span>
+@@ 77
+<span class="d hot">Late October</span><span>Samsung Electronics final Q3 results and conference call — DS numbers, HBM share, 2027 capex plans (see K-Radar)</span>
+@@ 79
+<span class="d">Early November</span><span>TSMC October revenue disclosure — monthly tracking, round 2</span>
+@@ 81
+<span class="d">November</span><span>IEDM 2026 program released — an updated version of Issue 12's materials changeover map and Issues 16–17's High-NA coordinates</span>
+@@ 84
+<b>Foundry</b>TSMC Q4 guidance: revenue $52.3–54.3 billion, operating margin 56.5–58.5% (filing).
+@@ 85
+<b>Investment</b>TSMC Q3 capex about $13.8 billion; a 2026 annual budget around $60–64 billion is cited — accounts of "kept" vs. "raised" differ by outlet.
+@@ 86
+<b>Equipment</b>ASML raises the low end of its 2026 revenue outlook from €43 billion to €44 billion, gross margin 57.5% (filing).
+@@ 87
+<b>Equipment</b>ASML: "Some customers are inquiring about orders through 2030 delivery" — reviewing how far to expand capacity (call, reported).
+@@ 88
+<b>Earnings</b>FnGuide's tally puts this year's combined Samsung and SK hynix operating profit consensus at ₩534 trillion (reported).
+@@ 89
+<b>Stocks</b>TSMC fell even after results beat expectations — the same pattern as Samsung in Issue 16 (reported).
+@@ 92
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. In this issue, whether TSMC's annual capex budget was kept or raised and ASML's Q3 EUV unit sales are written as reported, without a firm conclusion, because outlets differ. This brief is not investment advice.
+@@ 94
+What did DS earn?
+@@ 95
+Samsung and SK hynix conference calls in late October. We'll check the chip division's actual share hidden behind the company-wide numbers, and the assumptions behind next year's ₩964 trillion outlook.
+@@ 97
+<a {A8}>TSMC Q3 results beat top of guidance — Infostock Daily (10.15)</a>
+@@ 98
+<a {A9}>TSMC Q3 net income up 68.7%, Q4 outlook — AI Matters</a>
+@@ 99
+<a {A10}>ASML Q3 revenue €11.7B, a record — Digital Daily (10.14)</a>
+@@ 100
+<a {A11}>ASML record Q3 revenue, to expand capacity further — Korea Economic Daily (10.14)</a>
+@@ 101
+<a {A12}>A Chinese DRAM offensive? Spot prices jumped, next year's combined profit ₩964T — Money Today (10.16)</a>
+@@ 102
+<a {A13}>Forecasts adjusted on a stronger won and slowing price increases — Global Economic</a>
+@@ 103
+
+<span>Fab Lens · Issue 17</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published October 19, 2026 · Signals checked as of October 19, 2026</span>

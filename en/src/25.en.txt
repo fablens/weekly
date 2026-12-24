@@ -1,0 +1,199 @@
+@@ 0
+Four Questions from Three Months Ago, December's Answers — Fab Lens, Issue 25
+@@ 1
+Fab Lens Issue 25, Korea's chip week through a process lens. IEDM 2026 opens — we check how far High-NA, materials change, 3D DRAM and PIM, booked in Issue 12, have come at the paper stage. Plus TSMC's November revenue and early-December exports.
+@@ 2
+Four Questions from Three Months Ago, December's Answers — Fab Lens, Issue 25
+@@ 3
+The slot we booked in Issue 12 as "the December stage" has opened. Papers talk about 2028; prices talk about this month. Korea's chip week through a process engineer's eyes.
+@@ 4
+An extreme close-up of thin metal lines lined up at nearly equal spacing. The gaps alternate slightly between wide and narrow, orange light gathers in the slits, and focus softens toward the right. (AI-generated image)
+@@ 6
+Fab Lens · Issue 25
+@@ 7
+Four questions from three months ago,<br/>December's answers
+@@ 8
+IEDM 2026 opened on December 12. It's been three months since we wrote "previewing the December stage" in Issue 12 and put High-NA, materials change, 3D DRAM and PIM on the scorecard. Here are the answers confirmed in official materials — High-NA single exposure has been electrically verified at an 18nm pitch, the metal to replace copper has narrowed to ruthenium, two companies put designs for laying DRAM on its side in the same session, and TSMC's A14 stated mass production in 2028. The same week, the numbers on the price side pointed the other way.
+@@ 9
+
+<span><b>Published</b> Mon, December 14, 2026</span>
+<span><b>Signals checked</b> as of December 14, 2026</span>
+<span><b>Reading time</b> about 12 min</span>
+
+@@ 10
+<a {A0}>Top 3</a><a {A1}>Global headlines</a><a {A2}>Signals from papers</a><a {A3}>K-Radar</a><a {A4}>Fab Note</a><a {A5}>Metrics</a><a {A6}>Calendar</a><a {A7}>Quick hits</a>
+@@ 13
+IEDM 2026 opens (12/12–16). TSMC stated mass production of its A14 platform in 2028, and imec electrically verified 18nm-pitch ruthenium interconnects with High-NA single exposure.<small>Based on the official IEEE IEDM tip sheet · the key memory session is December 15, the day after publication</small>
+@@ 14
+TSMC November revenue NT$561.9 billion — up 63.5% year on year, down 4.3% month on month.<small>A record for a November · within the range needed for Q4 guidance calculated in Issue 21</small>
+@@ 15
+December 1–10 chip exports $18.1 billion (+243.8%), a 48.1% share. But the daily average by calendar days is $1.81 billion, lower than November ($2.10 billion).<small>DDR5 16Gb spot price down five straight weeks, −8.7% over 30 days (reported)</small>
+@@ 18
+The stage opened — and A14 got a year attached<span class="lastweek">Issues 12 & 20 follow-up</span>
+@@ 19
+◆ The next square on the roadmap was revealed, including "when"
+@@ 20
+The 72nd IEEE IEDM runs December 12–16 at the Hilton San Francisco Union Square, under the theme "Devices at the Heart of the Intelligence Revolution." According to the official tip sheet, TSMC presents in Paper 3.2 its A14 CMOS NanoFlex Pro platform using second-generation nanosheets, stating it is <b>on track for mass production in 2028</b>. Scaled TSVs, BEOL MIM capacitors and a Cu-RDL process enabling a 4.5μm SoIC bonding pitch are introduced alongside. Intel unveils in Paper 33.1 germanium nanoribbon PMOS for CFET for the first time, reporting EOT of 4.8–8.7Å, hole mobility of about 230cm²/V·s and NBTI degradation at about 40% of silicon nanoribbons. In Focus Session 39, IBM, Intel, Nvidia, Marvell, SK hynix and UCLA bring system-level co-optimization of logic, memory and packaging.
+@@ 21
+<span class="lab">So what?</span>There was one reason we booked IEDM as "the December stage" in Issue 12 — papers reveal <b>timing</b> that the news can't. This A14 announcement is an example. Until now, A14 was a process name, but this week the sentence "on track for mass production in 2028" was attached in official materials. Link it with Issue 17's observation that 2nm is eating margins, and the foundry's next two years become a stretch where A14 ramp-up preparation overlaps with 2nm yield recovery. That a 4.5μm SoIC bonding pitch was mentioned together isn't minor either — it means logic scaling and packaging scaling came tied in the same announcement, and Focus Session 39's makeup (logic, memory and packaging in one place) shows that direction as is. Through a process lens, a single node name can no longer explain competitiveness. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a {A8}>IEEE IEDM 2026 Technical Tip Sheet (official, primary)</a> · <a {A9}>IEDM 2026 Technical Program (official)</a>
+@@ 23
+TSMC November — +63.5% YoY, −4.3% MoM<span class="lastweek">Issue 21 follow-up · tracking round 3</span>
+@@ 24
+◆ Guidance moved into the safe zone, and monthly revenue fell back for the first time
+@@ 25
+TSMC's November consolidated revenue, disclosed December 10, was NT$561.9 billion (about ₩22.4 trillion), up 63.5% from the same month a year earlier (NT$343.614 billion). It's a record for a November. Compared with October's NT$586.89 billion, though, it fell 4.3%. Cumulative January–November revenue was NT$5.0475 trillion, up 45.3% year on year. The Q4 guidance noted in Issue 21 is $52.3–54.3 billion, and we calculated that meeting it requires a November–December monthly average of NT$538.1–569.9 billion — November's actual NT$561.9 billion is within that range. What December needs is about NT$514.3 billion at the low end and about NT$577.9 billion at the high end, so on the low end alone, it's met even if revenue falls up to 8.5% from November <i>(author's calculation)</i>.
+@@ 26
+<span class="lab">So what?</span>In Issue 21 we wrote that "October revenue is August's wafers." Since revenue recognition lands as late as the process TAT, monthly revenue is the shadow of inputs from two or three months earlier. From that view, what to look at in this November number isn't 63.5% but <b>−4.3%</b>. Year-on-year growth still comes out large because the comparison base is low, but the month-on-month drop is the first since September. Still, one month can't tell a direction. November has one fewer calendar day than October, and it's the nature of foundry revenue for a single end-of-month shipment schedule to move it by a few percent. So for now this number goes to the watch list — if December revenue (disclosed around January 10) shows another month-on-month drop, there will be grounds to suspect the input side. Conversely, there's already considerable room to the low end of guidance. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a {A10}>Korea Economic Daily — TSMC November revenue NT$561.9B, up 63.5% YoY (12.10)</a> · <a {A11}>VLSI.kr — Taiwan foundry November revenue roundup</a>
+@@ 28
+48.1%, but the pace is below November<span class="lastweek">Issue 24 follow-up</span>
+@@ 29
+◆ The export value is a record; the daily average is back to two months ago
+@@ 30
+In the December 1–10 trade figures released by the Korea Customs Service on December 11 (preliminary customs-clearance basis), chip exports were $18.123 billion, up 243.8% year on year, a record for early December. Total exports were $37.7 billion (+83.4%), and the trade surplus was $11.1 billion. The chip share was 48.1%, lower than November's 51.8% covered in Issue 24. Dividing the value by calendar days, however, gives a daily average of $1.81 billion — lower than November's $2.1 billion and similar to October's $1.82 billion <i>(author's calculation)</i>. Chipmaking equipment imports fell 5.1% to $959 million, and chip imports rose 71.3% to $5.072 billion. Meanwhile, the DDR5 16Gb spot price was $55.00 on December 11, a fifth straight weekly drop and down 8.7% over 30 days, and NAND spot prices fell 21.6% in a month (reported).
+@@ 31
+<span class="lab">Policy takeaway</span>Ten days of preliminary data shouldn't be used to talk about a monthly trend — shipment schedules over the remaining 20 days set the monthly total, and the shorter the sample, the bigger the swings. So this card points to an angle of reading more than the numbers. The share (48.1%) is a ratio that moves with its denominator, so it can't show the pace of chips themselves, and year-on-year growth (243.8%) looks inflated because last year's base was low. To see the state of chip exports, look at the daily average value instead of those two. That number has come down from $2.10 billion in November to $1.81 billion, back to October's level. It's time to add one more — the daily average value — to the supplementary indicators proposed in Issue 24 (volume/unit price breakdown, memory mix, non-chip growth rate). Five straight weeks of spot price drops point in the same direction, but spot is only part of total trade and moves differently from fixed contract prices — December fixed prices come out at month-end. <i>(Author's interpretation)</i>
+@@ 32
+Sources: <a {A12}>VLSI.kr — early-December chip exports $18.1B, 48.1% share (12.11)</a> · <a {A13}>Yonhap — December 1–10 trade data (12.11)</a> · <a {A14}>VLSI.kr — memory spot prices down five straight weeks</a>
+@@ 33
+"Papers talk about 2028,<br/><span>prices talk about this month"</span>
+@@ 34
+— Two kinds of numbers that came out the same week
+@@ 36
+From a seat 2–3 years ahead of the news, this week's scorecard.
+@@ 37
+18nm pitch with High-NA single exposure — ruthenium etched directly
+@@ 38
+imec presents results of implementing 18nm-pitch interconnects with High-NA EUV single exposure and <b>verifying them electrically</b>. Previously, this pitch required multipatterning — exposing several times in splits — which added process steps, lengthened cycle time and brought pitch walk, where the spacing drifts. This paper eliminates pitch walk with single exposure and confirmed defect-free yield on 1.2mm-long lines using ruthenium direct metal etch (DME). It reports shrinking line width, minimum island and tip-to-tip spacing together through design-technology co-optimization (DTCO) using curvilinear layouts.
+@@ 39
+<span class="lab">So what?</span>Two questions noted separately in Issue 12 got answers at once in one paper. One was "does High-NA (NA 0.55) actually replace multipatterning?" — single exposure working electrically at an 18nm pitch is evidence for <b>reducing the number of process steps itself</b>. The other is the materials change covered in Issue 12's Fab Note. Back then we wrote about swapping tungsten for molybdenum; this time <b>ruthenium</b> appeared as the alternative on the copper interconnect side. And by etching it away, at that. Copper is hard to etch, so the damascene method of digging trenches and filling them has been used, but ruthenium can be etched directly, an advantage at narrow line widths. In other words, this paper's message isn't one thing — "a better scanner" — but that <b>exposure, materials and layout all have to change at once for 18nm to open up</b>. <i>(Author's interpretation)</i>
+@@ 40
+<b>Paper → production timeline</b> — The imec announcement is at the research-platform stage, and no production schedule was given. Set beside TSMC stating A14's mass-production timing as 2028 at the same conference, the point when this interconnect technology actually lands in a node would be a later generation <i>(author's interpretation)</i>.
+@@ 41
+Source: <a {A15}>IEEE IEDM 2026 Tip Sheet — Paper 22.1 (official, primary)</a>
+@@ 42
+IEDM 2026 · SESSION 11 · Samsung Electronics · SK hynix
+@@ 43
+Two ways to lay DRAM on its side, in the same session
+@@ 44
+In the memory session (Session 11, NAND &amp; DRAM), the two companies' 3D DRAM papers were placed side by side. Per the program abstracts, SK hynix presents in 11-1 a capacitorless 4F² vertical-gate floating-body cell, reporting retention of 170 seconds at 85°C and 8,000 seconds at 25°C, and Samsung Electronics presents in 11-2 a design strategy for 16-layer vertically stacked DRAM (VS-DRAM). Samsung also presents its 9th-generation 2Tb QLC 3D NAND in 11-7. <b>This session is on December 15, the day after this brief's publication</b> — what follows is based on secondary sources summarizing the published program abstracts, and the figures need to be checked after the live presentations.
+@@ 45
+<span class="lab">So what?</span>In Issue 23, covering an SK hynix executive's remark that "the first stack is 100 layers, the technology is all complete, and it takes time because we have to grow together with the equipment makers," we wrote that we'd check in December how that looks at the paper stage. This session's lineup is that check. The two companies are solving different problems first. SK hynix's side is the cell structure — removing the capacitor eliminates the biggest obstacle to stacking, but with nowhere to hold charge, retention becomes the key. 170 seconds at 85°C is overwhelmingly long compared with the refresh cycle of production DRAM, but once server temperature conditions and cell variation come in, the story changes. Samsung's side is the number of layers and the design — 16 layers is a small number next to 321-layer NAND, but in DRAM every layer's capacitor and bit line must align, so the difficulty is different (Issue 23 Fab Note). In sum, two paths — <b>change the cell, or change how it's stacked</b> — were revealed in the same session. <i>(Author's interpretation)</i>
+@@ 46
+<b>Paper → production timeline</b> — The industry remark cited in Issue 23 mentioned 4–5 years to mass production. Neither paper gave a production schedule, and the proceedings aren't public yet. It's safer to read this at the level of industry consensus rather than a firm roadmap.
+@@ 47
+Sources: <a {A16}>VLSI.kr — Samsung 16-layer vertically stacked DRAM design strategy (based on program abstract)</a> · <a {A17}>VLSI.kr — SK hynix capacitorless 4F² DRAM</a> · <a {A18}>VLSI.kr — Samsung 9th-gen 2Tb QLC 3D NAND</a>
+@@ 48
+IEDM 2026 · PAPER 2.1 &amp; 11.4 · SK hynix · University of Tokyo
+@@ 49
+Read voltage from 6V to 3V, and 48 dies without TSVs
+@@ 50
+According to the official tip sheet, SK hynix in Paper 2.1 presents the <b>first chip-level demonstration</b> of 176-layer ferroelectric NAND (FeNAND). Instead of a complex oxide semiconductor channel, it used a polysilicon channel structure compatible with existing NAND manufacturing, and estimated that lowering operating voltage through ferroelectric switching — cutting the read pass voltage from 6V to 3V — reduces read energy per bit by about 32%. In the same memory session, the University of Tokyo presents in Paper 11.4 IntMOSAIC, which stacks memory dies orthogonally on an organic interposer without TSVs, hybrid bonding or sidewall wiring. It achieved the world's first 48-die orthogonal stack at a 130μm bump pitch, securing 84GB, 3.1TB/s and 1,536 parallel I/Os, and reported access energy of 1.10pJ per bit and a peak temperature of 85°C in a GPU-integrated system.
+@@ 51
+<span class="lab">So what?</span>The fourth item on Issue 12's scorecard was PIM and memory bandwidth. These two papers attack the same problem at entirely different levels. SK hynix's side is <b>cell physics</b> — the NAND weakness this paper targets is voltage, and halving the read voltage directly cuts power in read-dominated work like AI inference. The University of Tokyo's side is <b>the assembly method</b>. A large part of why HBM is expensive is TSVs and hybrid bonding, and if standing dies up on an organic interposer without them works, the cost-per-capacity structure changes. But the numbers shouldn't be compared directly with HBM. 3.1TB/s is meaningful for a single stack, but a 130μm bump pitch is far coarser than HBM's microbumps, and making 84GB from 48 dies means capacity per die is small. In other words, it's better seen not as a substitute for HBM but as <b>a new option in the capacity-first, cost-first segment</b>. It's a picture of one more low-cost, high-capacity option added to the "mix is moving" structure we wrote about in Issue 24. <i>(Author's interpretation)</i>
+@@ 52
+<b>Paper → production timeline</b> — SK hynix's FeNAND is the furthest ahead at the research stage with a chip-level demonstration, but there's no production schedule. The University of Tokyo's IntMOSAIC is at the university-platform level, with yield and reliability verification of the assembly process still remaining <i>(author's interpretation)</i>.
+@@ 53
+Source: <a {A19}>IEEE IEDM 2026 Tip Sheet — Papers 2.1, 11.4 (official, primary)</a>
+@@ 56
+Yongin Fab 1's cleanroom opening moved up three months<span class="lastweek">Issues 8 & 12 follow-up</span>
+@@ 57
+SK hynix has reportedly moved the first cleanroom opening of Fab 1 at the Yongin semiconductor cluster, where it is investing about ₩31 trillion, up three months from May to February next year. The completion target for Fab 4 was also pulled forward from 2045 to 2033 (reported). Samsung Electronics said it will change Pyeongtaek Plants 5 (P5) and 6 (P6) from sequential to simultaneous construction and cut the construction period of the Yongin national industrial complex by seven years. At the government's request, both companies also decided to pursue memory fab investment in the Honam region, though the investment amounts vary widely between reports (reported).
+@@ 58
+<b>Business takeaway</b> — In Issues 8 and 12, tracking land sales and contract progress at the Yongin industrial complex, we repeatedly wrote that "the speed money goes in and the speed fabs go up are different." This schedule cut is a signal that the gap is narrowing, but through a process lens, <b>a cleanroom opening is the starting line, not the finish line</b>. After the cleanroom opens, tool move-in, installation, hook-up, qualification (Issue 13 Fab Note) and ramp-up (Issue 17) still remain in turn. As summarized in Issue 13, it takes months for one tool to enter a production line and have product quality certified, and that period doesn't shrink with a schedule-cut announcement. Rather, for the moved-up schedule to carry real meaning, <b>tool lead times</b> have to keep pace — and if the equipment shortage seen in Issue 17 is still ongoing, a February cleanroom opening also means tool orders were completed well before. Read that way, this announcement is closer to <b>confirmation of orders already placed</b> than a schedule adjustment. <i>(Author's interpretation)</i>
+@@ 59
+Source: <a {A20}>Financial News — Samsung Pyeongtaek & Onyang, SK hynix Yongin mega-investments on track (12.7)</a>
+@@ 60
+Korea's share at IEDM — university papers beside corporate ones
+@@ 61
+This IEDM's official tip sheet includes a KAIST paper (27.5). It's an active backside power delivery network (BSPDN) platform that vertically integrates CMOS, gallium nitride power switches and 3D pillar capacitors; system-level thermal measurements found capacitor temperatures reaching 160°C, and a dual heat-spreading layer lowered that by 33°C, cutting thermal resistance from 7.50 to 3.60 K·mm/W. Samsung Electronics presents in Paper 8.4 a 32Gb/s, 8-wavelength DWDM optical engine combining 4nm FinFET CMOS with silicon photonics (3.85pJ per bit). Earlier, in September, it was reported that two papers by a University of Seoul research team were accepted to IEDM 2026.
+@@ 62
+<b>Policy takeaway</b> — Counting only corporate papers on a conference scorecard misses something. That the KAIST paper made the official tip sheet's highlights across nine fields means Korea's research capability was <b></b>recognized on system-level challenges — power and heat — more than on devices themselves. And this is the area industry now needs most urgently — it's exactly the theme of Focus Session 39 at the same conference, and SK hynix America gives an invited talk on "thermal and mechanical challenges of advanced packaging for HBM." The implication for support policy is clear. Device scaling challenges are already where companies spend money; where universities and government research institutes can hold a relative advantage is <b>fields where measurement and modeling are core, like heat, power and reliability</b>. Looking at which session papers appear in is more useful for allocating resources than a paper-count metric. <i>(Author's interpretation)</i>
+@@ 63
+Sources: <a {A21}>IEEE IEDM 2026 Tip Sheet — Papers 27.5, 8.4, Session 39 (official, primary)</a> · <a {A22}>Financial News — two University of Seoul papers accepted to IEDM (9.30)</a>
+@@ 66
+FAB NOTE · Issue 25
+@@ 67
+Pitch walk — expose twice and the spacing drifts
+@@ 68
+Why the single line "eliminated pitch walk" in the imec paper is an achievement needs no explanation for anyone who has done multipatterning. For readers who haven't, this corner unpacks it.<br/><br/>There's a physical limit to the narrowest spacing a scanner can print in one shot. To make interconnects denser than that limit, you <b>split the exposure.</b> Print the odd-numbered lines first, then print the even-numbered lines between them. You expose twice to make the spacing of two lines, so cost and time double. But something else is more troublesome.<br/><br/>Expose twice and the two patterns don't land in perfectly the same place. The scanner's overlay error remains at the nanometer level, and by that error, spacing widens on one side and narrows on the other. Ten lines should stand at identical spacing, but instead <b>wide-narrow-wide-narrow</b> repeats. That's pitch walk. A pattern that should be evenly spaced as if measured with a ruler ends up limping every two steps.<br/><br/>Why is this frightening in the fab? On the narrow side, two lines get closer, raising short risk and parasitic capacitance; on the wide side, resistance differs from the design. So designs must leave margin <b>for the worst side</b>, and that margin eats into the gains of scaling. You exposed twice to halve the spacing, but after handing back design margin, what you actually gained isn't half. On top of that, pitch walk shows up differently at each location across a wafer, so catching it with metrology means adding measurement points, which costs more time again.<br/><br/>That's why the words <b>expose once</b> carry different weight. With single exposure there's no room for overlay error to creep in, so pitch walk doesn't occur at all. Process steps fall, metrology falls, and design margin comes back. This is why High-NA EUV pencils out despite the expensive tool price — the calculation we called "a fork in the road" in Issue 12.<br/><br/>But single exposure carries its own bill. Shallower depth of focus, pickier resists, a smaller exposure field. And it's no coincidence that this paper came with ruthenium direct etch and curvilinear layouts together. Reduce exposure to once, and the burden of making patterns shifts to etch and materials. A process never gets better at just one step — seeing where the burden goes is a process engineer's job.
+@@ 69
+— This corner is a conceptual explanation based on the author's process experience and may differ from specific companies' or institutions' current process details.
+@@ 72
+TSMC November revenue
+@@ 73
+NT$561.9B · down month on month, +63.5% year on year (disclosed)
+@@ 74
+Early-December daily average chip exports
+@@ 75
+$1.81B
+@@ 76
+▼$0.29B (November $2.10B) — at October's $1.82B level (calendar-day basis, author's calculation)
+@@ 77
+DDR5 16Gb spot price
+@@ 78
+As of 12/11 · down five straight weeks, −8.7% over 30 days (reported)
+@@ 79
+※ Week 25 of our own time series. <b>DRAM fixed prices</b>, which we said in Issue 24 we'd add to tracking, aren't included in this issue because December's figure is released at month-end; spot prices, a leading indicator, are shown for reference instead — spot is only part of total trade and moves differently from fixed prices, so it's a reference indicator, not a substitute. The export daily average is the announced value divided by calendar days, a different basis from the Korea Customs Service's official daily average (total exports of $4.43 billion on an 8.5 working-day basis). TSMC revenue is based on monthly disclosures.
+@@ 82
+<span class="d hot">12/15 (Tue)</span><span>IEDM Session 11 (NAND &amp; DRAM) — Samsung 16-layer VS-DRAM (11-2), SK hynix capacitorless 4F² (11-1) and MILC channel (11-6), Samsung 2Tb QLC (11-7). It's the day after this brief's publication, so the presented figures will be checked in Issue 26</span>
+@@ 83
+<span class="d hot">12/16 (Wed)</span><span>IEDM closes — wrap-up of Focus Sessions 39 (system co-optimization of logic, memory and packaging) and 17 (semiconductors for quantum computing)</span>
+@@ 84
+<span class="d">Late December</span><span>Q4 memory contract prices settled and December DRAM & NAND fixed prices — the first ruling on the reference point set in Issue 24, "the month DRAM fixed prices first fall"</span>
+@@ 85
+<span class="d">Early January 2027</span><span>December monthly trade data — whether the monthly chip total tops November's $62.98 billion, and whether annual exports passing $1.1 trillion is confirmed</span>
+@@ 86
+<span class="d">Around January 10, 2027</span><span>TSMC December revenue disclosure — tracking round 4. Checking whether the month-on-month drop runs two months in a row (as reported, subject to change)</span>
+@@ 87
+<span class="d">January 2027</span><span>Samsung Electronics and SK hynix Q4 results — the effect of long-term contracts on upcycle prices (see Issue 21)</span>
+@@ 90
+<b>Conference</b>Intel's IEDM paper count reportedly went from 5 last year to 2, SK hynix's from 6 to 10 (secondary analysis, official tally unconfirmed).
+@@ 91
+<b>Devices</b>imec: IGZO vertical GAA transistors for 3D NAND peripheral circuits with OFF-state breakdown voltage above 27V — about 4× polysilicon (Paper 38.2, official tip sheet).
+@@ 92
+<b>Packaging</b>TSMC's A14 presentation includes a 4.5μm SoIC bonding pitch and scaled TSVs — logic and packaging tied into the same paper (Paper 3.2).
+@@ 93
+<b>Exports</b>December 1–10 exports to Taiwan $3.018 billion, up 200.3%; to China $9.958 billion, up 135.7% (Korea Customs Service, preliminary).
+@@ 94
+<b>Equipment</b>Chipmaking equipment imports over the same period fell 5.1% to $959 million — too early to call a capex slowdown from ten days.
+@@ 95
+<b>Prices</b>NAND spot prices down 21.6% in a month, DDR5 16Gb spot price down five straight weeks (reported).
+@@ 96
+<b>Construction</b>SK hynix Yongin Fab 1 first cleanroom opening moved up three months to February next year; Fab 4 completion target 2033 (reported).
+@@ 99
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. Of this issue's IEDM content, Papers 2.1, 3.2, 11.4, 22.1, 27.5, 33.1, 38.2 and 8.4 and the focus session lineup were checked against the official IEEE IEDM tip sheet (primary source), while the 3D DRAM and QLC NAND figures from Session 11 are based on secondary sources summarizing the published program abstracts and are <b>pre-presentation</b> — that session is December 15, the day after publication, so confirmed figures will be corrected or supplemented in the next issue. Export figures are preliminary customs-clearance numbers, and the daily average is the author's calculation dividing the announced value by calendar days. Spot prices differ by tracking firm. This brief is not investment advice.
+@@ 101
+Numbers confirmed at the podium
+@@ 102
+After the December 15 memory session ends, we check whether the 3D DRAM figures this issue took from secondary sources match the actual presentations. December fixed prices come out the same week too — the first ruling on the reference point set in Issue 24.
+@@ 104
+<a {A23}>2026 IEEE IEDM Technical Tip Sheet — IEEE Electron Devices Society (official, primary)</a>
+@@ 105
+<a {A24}>IEDM 2026 Technical Program (official)</a>
+@@ 106
+<a {A25}>TSMC November revenue NT$561.9B, up 63.5% YoY — Korea Economic Daily (12.10)</a>
+@@ 107
+<a {A26}>Taiwan foundry November revenue roundup — VLSI.kr</a>
+@@ 108
+<a {A27}>Early-December chip exports $18.1B, 48.1% share — VLSI.kr (12.11)</a>
+@@ 109
+<a {A28}>December 1–10 trade data — Yonhap (12.11)</a>
+@@ 110
+<a {A29}>Memory spot prices down five straight weeks, NAND down 21.6% in a month — VLSI.kr</a>
+@@ 111
+<a {A30}>Samsung Electronics 16-layer vertically stacked DRAM design strategy — VLSI.kr (based on program abstract)</a>
+@@ 112
+<a {A31}>SK hynix capacitorless 4F² DRAM — VLSI.kr (based on program abstract)</a>
+@@ 113
+<a {A32}>Samsung Pyeongtaek & Onyang, SK hynix Yongin mega-investments on track — Financial News (12.7)</a>
+@@ 114
+<a {A33}>University of Seoul has two IEDM papers accepted — Financial News (9.30)</a>
+@@ 115
+
+<span>Fab Lens · Issue 25</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published December 14, 2026 · Signals checked as of December 14, 2026</span>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Take Out Chips and It's No. 8 — Fab Lens, Issue 22</title>
+<meta content="Fab Lens Issue 22. Korea becomes the fourth country to reach $1 trillion in exports — but without chips, its rank falls from 5th to 8th. Chips' share for November 1–20: 49.7%." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Take Out Chips and It's No. 8 — Fab Lens, Issue 22" property="og:title"/>
+<meta content="In Issue 21 we wrote that &quot;$1 trillion is the size of exports, not the strength of the industry.&quot; This week, the press and the government laid out that nutrition label first. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-22.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-22.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-22.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-22.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-22.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-22.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-22.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Take out chips and it's No. 8", "datePublished": "2026-11-23T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-22.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-22.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "22"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When did exports pass $1 trillion?", "acceptedAnswer": {"@type": "Answer", "text": "At 2:09 p.m. on November 19 — fourth in the world after the US, Germany and China."}}, {"@type": "Question", "name": "What are Korean exports without chips?", "acceptedAnswer": {"@type": "Answer", "text": "The rank drops from 5th to 8th: $413.6 billion of non-chip exports in Jan–Jul trails Mexico, Italy and Japan (WTO, UN Comtrade)."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-22.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 22</span></div>
+<h1>Take out chips<br/>and it's No. 8</h1>
+<p class="deck">At 2:09 p.m. on November 19, Korea topped $1 trillion in annual exports for the first time ever — the fourth country in the world after the U.S., Germany and China. But another number came out the same week — based on January–July, take out chips and its rank falls three places, from 5th to 8th. In Issue 21 we wrote that "$1 trillion is the size of exports, not the strength of the industry"; this week, the press and the government laid out that nutrition label first.</p>
+<div class="meta"><span><b>Published</b> Mon, November 23, 2026</span>
+<span><b>Signals checked</b> as of November 23, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="A close-up of finished memory modules neatly lined up on a tray. Identical black packages repeat endlessly in a grid, with orange light reflecting thinly only off the edges of the metal contacts. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-0f6f45c9f9a5.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Fab Note</a><a href="#s-5">Metrics</a><a href="#s-6">Calendar</a><a href="#s-7">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">At 2:09 p.m. on November 19, annual exports top $1 trillion — the fourth country in the world after the U.S., Germany and China.<small>The trade ministry forecasts annual exports of $1.17 trillion · settling Issue 21's preview</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">Take out chips and the rank falls from 5th to 8th — January–July non-chip exports of $413.6 billion trail Mexico, Italy and Japan.<small>Based on WTO and UN Comtrade · among the top 10, only Taiwan (32.4%) has a higher chip share than Korea</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">November 1–20 exports $77.4 billion (+101.5%), chips $38.466 billion (+294.4%) for a 49.7% share.<small>Daily average exports $4.84 billion (+95.2%) · stopped short of half for the fourth time (customs preliminary)</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Chips' share: stopping at the halfway line</h4><div class="frow"><span>July</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:40.30%"></span><span class="val" style="left:40.30%">40.3%</span></div></div><div class="frow"><span>September</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:49.86%"></span><span class="val" style="left:49.86%">49.86%</span></div></div><div class="frow"><span>October</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:49.00%"></span><span class="val" style="left:49.00%">49.0%</span></div></div><div class="frow"><span>Nov 1–10</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:49.70%"></span><span class="val" style="left:49.70%">49.7%</span></div></div><div class="frow"><span>Nov 1–20</span><div class="track"><span class="half"></span><span class="bar hl" style="left:0.00%;width:49.70%"></span><span class="val" style="left:49.70%">49.7%</span></div></div><div class="fnote">Source: Trade ministry, Korea Customs Service (preliminary) · dashed line = half (50%)</div></figure><figure class="fig"><h4>Export rank, excluding chips</h4><table><thead><tr><th>Basis</th><th>Korea's rank</th></tr></thead><tbody><tr><td>Total exports</td><td>5th</td></tr><tr><td>Non-chip exports (Jan–Jul)</td><td>8th</td></tr></tbody></table><div class="fnote">Source: WTO, UN Comtrade</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>$1 trillion, fourth in the world<span class="lastweek">Settling Issue 21's preview</span></h3>
+<div class="takeaway">◆ The number we've chased since Issue 11 crosses the finish line</div>
+<div class="card-grid"><p class="facts">Korea's cumulative exports this year topped $1 trillion at 2:09 p.m. on November 19 — the fourth country in the world after the U.S., Germany and China. The trade ministry forecast full-year exports to reach $1.17 trillion. On a January–July basis, Korea's exports were $595.3 billion, fifth in the world after China ($2.5221 trillion), the U.S. ($1.4366 trillion), Germany ($1.1159 trillion) and the Netherlands ($627.7 billion), and the ministry expects Korea to pass the Netherlands and rank fourth for the year given the second-half growth. In September, monthly exports hit a record $120.9 billion (see Issues 11 and 15).</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>This brief began tracking this trend in Issue 7, recording a 40.3% chip export share; in Issue 11 we wrote at 47.5% that "chips are becoming half of exports," and in Issue 15 we noted 49.86%, "0.14pp short of half." In four months the finish line has moved — the question is no longer whether the share tops half, but <b>what that half is made of</b>. In Issue 21 we wrote that "attaching a nutrition label to the celebratory press release is the most honest material," and this week that label was actually published (Headline 2). There's no reason to belittle the record. But policy's timetable starts the day after a record is set. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://biz.heraldcorp.com/article/10942813" rel="noopener" target="_blank">Herald Economy — Korea's exports top $1 trillion for the first time, fourth in the world</a> · <a href="https://www.hankookilbo.com/news/article/A2026112013480000181" rel="noopener" target="_blank">Hankook Ilbo — even at the moment of $1 trillion, chips are the star (11.20)</a></div>
+</article>
+<article class="card reveal">
+<h3>Take out chips and it's No. 8 — the week the nutrition label was published</h3>
+<div class="takeaway">◆ $1 trillion is close to a record made by a single item</div>
+<div class="card-grid"><p class="facts">Based on WTO and UN Comtrade data, Korea's chip exports for January–July this year were $181.7 billion, 30.5% of the total. Among the world's top 10 exporters, only Taiwan (32.4%) has a higher chip share than Korea. Excluding chips, Korea's January–July exports were $413.6 billion, behind Mexico ($468.8 billion), Italy ($465.8 billion) and Japan ($428.8 billion), and its rank falls three places from 5th overall to <b>8th in non-chip exports</b>. Monthly chip shares were 47.5% in August, 49.9% in September and 49.0% in October, and the share, 24.4% for all of last year, rose to 42.7% cumulatively for January–October this year. Over the same period, chip exports were $396.8 billion, up 193.1% year on year.</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>One more calculation sharpens the picture. As confirmed in Issue 19, 88.8% of October chip exports were memory, so about <b>43.5% of total exports that month came from a single item, memory</b> <i>(author's calculation: 49.0% × 88.8%, single-month basis)</i>. And memory is the product family with the biggest price cycle, even among chips (see Fab Note). In other words, the structural risk in Korea's exports today isn't fully captured by the phrase "dependence on chips." It's more accurate to say two-fifths of national exports hang on the item with the greatest price volatility. If AI investment slows or memory contract prices turn, export statistics will come down fast regardless of volume — a phase in which the ASP and mix effects flagged in Issue 15's Fab Note work in reverse. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">Asia Economy — $1 trillion in exports, but take out chips and it's 8th in the world (11.22)</a></div>
+</article>
+<article class="card reveal">
+<h3>$77.4 billion for November 1–20 — 49.7%, stopped for the fourth time<span class="lastweek">Issues 15, 19 &amp; 21 follow-up</span></h3>
+<div class="takeaway">◆ Daily average exports doubled. Most of the increase is one item</div>
+<div class="card-grid"><p class="facts">According to preliminary figures released by the customs service on the 23rd, exports for November 1–20 were $77.4 billion, up 101.5% year on year, a record for that period. Chip exports rose 294.4% to $38.466 billion, also a record, and their share of total exports was 49.7%, up 24.3pp from a year earlier. Daily average exports, reflecting working days (16.0), were $4.84 billion, up 95.2%. Imports were $50.3 billion (+39.4%), for a trade surplus of $27.1 billion. Cumulative exports from January 1 to November 20 were $1.0076 trillion, up 63.2% from the same period last year ($617.483 billion). The customs service noted that these statistics are short-term figures affected by working days and may be revised until the annual figures are finalized in February 2027.</p>
+<div class="callout biz"><span class="lab">So what?</span>The 49.7% share is <b>the fourth time it has stopped just short of half</b>, after Issue 15 (September 49.86%), Issue 19 (October 49.0%) and Issue 21 (early November 49.7%). The reason it can't cross, as pointed out in Issue 19, is that non-chip items are growing too, which in itself is a healthy signal (see K-Radar). The more notable number is the daily average +95.2%. While export value doubled, working days stayed the same, meaning the value shipped out each day doubled. Through a process lens, most of this increase came not from the number of containers but from <b>the unit price inside the containers</b> — the bit growth logic of Issue 15's Fab Note reproduced exactly at the level of national statistics. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.ajunews.com/view/20261123092143955" rel="noopener" target="_blank">Aju Business Daily — November 1–20 exports $77.4B, chips $38.5B (11.23)</a> · <a href="https://view.asiae.co.kr/article/2026112309193139916" rel="noopener" target="_blank">Asia Economy — cumulative exports $1.0076 trillion</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"There's no reason to belittle the record.<br/><span>But policy's timetable starts the next day</span>"</blockquote>
+<div class="who">— Where $1 trillion was set</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow reveal">
+<h3>The other side — non-chip exports also grew at their fastest in 20 years</h3>
+<p>January–October non-chip exports this year rose 20.2% year on year, the highest growth rate in the past 20 years. The range of items widened, from consumer goods like K-beauty and K-food to nuclear power and defense. SME exports were $107.6 billion, topping $100 billion and setting a record for the fifth straight year since 2022 (reported).</p>
+<div class="imp"><b>Policy takeaway</b> — Reading only Headline 2 gives a picture of "everything but chips is dead," but the facts differ. The 20.2% rise in non-chip exports is a 20-year record, and SME exports topping $100 billion is a first too. <b>The problem isn't that non-chips can't grow but that chips are growing abnormally fast</b> — with chips up 193.1% for January–October, 20.2% is a tenth of that pace. The distinction matters because the prescription differs. If you see non-chips as "an area to be saved through restructuring," it becomes subsidy policy; if you see it as "an area growing at a normal pace," it's better designed as <b>a buffer for when the chip cycle turns</b>. In Issue 19, covering the structure in which Samsung DS accounted for 99% of company profit, we wrote that "the shock absorber is gone"; at the national level, that buffer is still growing. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">Asia Economy — non-chip exports grow 20.2% (11.22)</a></div>
+</div>
+<div class="krow biz reveal">
+<h3>"I worry whether there will be another industry like chips" — the minister in charge is aware</h3>
+<p>Meeting the heads of six business associations on November 20, Trade Minister Kim Jung-kwan said, "Thinking about the future, I'm also very worried about what industries like chips there will be going forward." Stressing the need for a super-regional special zones act to support R&amp;D in advanced fields, the minister said he felt "truly desperate, anxious and eager." The bill grants regulatory exemptions to advanced industry hubs, and whether to exempt R&amp;D from the 52-hour workweek is the point of contention (reported).</p>
+<div class="imp"><b>Business takeaway</b> — The day after the record, what the minister in charge brought up was "worry." But the approach of "finding the next chips" has a trap. It took chips 40 years to reach where they are, and that process was closer to the industry growing on its own than the result of the government picking a sector. The more realistic practical question is less "what's the next No. 1 item?" than <b>"where in the chip value chain is Korea still weak?"</b> — system chips at 11.2% seen in Issue 19, the materials tracked in Issues 12 and 14 (molybdenum, ruthenium, tungsten) and the equipment of Issue 17 all sit in that spot. Shifting shares within the same boom has a shorter timetable than growing a new industry from scratch. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">Asia Economy — Trade Minister Kim Jung-kwan's remarks (11.22)</a></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 22</div>
+<h3>Why does memory ride cycles? Because it's all the same thing</h3>
+<p>Why it's a warning sign that about 43% of Korea's exports come from a single item, memory (Headline 2), becomes clear once you know what kind of product memory is. The key isn't technical difficulty but <b>standards</b>.<br/><br/>DRAM and NAND are made to an international standard called JEDEC. Pin layout, voltage, timing and command set are all fixed by spec. So you can plug company B's DRAM into the slot where company A's went, and it just works. For the industry as a whole, that's a blessing — compatibility made the market grow. But from the maker's side, it's a frightening condition. <b>With almost no room to differentiate by product, competition converges on a single axis: price.</b><br/><br/>The result is the cycle. When demand grows, all three companies decide to expand at once, and since fabs take two to three years to build (Issues 14, 17), volume arrives late and all at once. By the time it arrives, demand has cooled, and since it's the same product, there's no way to sell it except on price, so prices collapse. Then everyone stops investing, and a few years later it's short again. The losses of 2019 and 2023, and today's boom, are all different positions on the same cogwheel.<br/><br/>Logic chips aren't like this. You can't plug another company's chip into an Nvidia GPU's slot, and with design and software bundled together, customers can't easily switch. So prices sway less and the cycle is gentler. That's the difference between TSMC's gross margin holding in the 66% range despite the 2nm ramp in Issue 17 and SK hynix's operating margin soaring to 80% in Issue 19 — one is steadily high, the other <b>goes extremely high and then extremely low.</b><br/><br/>So "chips are 49% of exports" tells only half the story. More precisely, it means <b>two-fifths of national exports hang on the manufactured good with the greatest price volatility in the world</b>. That's why the growth of product families with a strong custom character, like HBM, is both a technology issue and national risk management — the further from a standard product, the smaller the cycle's amplitude.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from the actual scope of standards or contract structures for individual products.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Cumulative annual exports (as of 11/20)</div>
+<div class="m-val up">$1.0076T</div>
+<div class="m-sub">+63.2% · first-ever $1 trillion, fourth in the world (customs preliminary)</div>
+</div>
+<div class="metric">
+<div class="m-lab">Chip share, November 1–20</div>
+<div class="m-val">49.7%</div>
+<div class="m-sub">▲24.3pp YoY · exports of $38.47B (+294.4%), the fourth time at the halfway threshold</div>
+</div>
+<div class="metric">
+<div class="m-lab">World rank in non-chip exports</div>
+<div class="m-val down">8th</div>
+<div class="m-sub">Three places below 5th overall (January–July, WTO and UN Comtrade)</div>
+</div>
+</div>
+<div class="metric-note">※ Week 22 of our own time series. The chip export share we've tracked for five months since Issue 7 (40.3%) stopped short of the halfway threshold for the fourth time in this issue. The rank comparison is January–July based and cumulative exports are as of November 20, so the tally dates differ — the customs service noted figures may be revised until the annual figures are finalized in February 2027. TSMC's November revenue is due in early December and will be reflected next issue.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">12/1 (Tue)</span><span>November export data finalized — the fourth run at a 50% monthly chip share (see Headline 3)</span></li>
+<li><span class="d">Early December</span><span>TSMC November revenue disclosure — monthly tracking round 3, the trend after October's +14.7%</span></li>
+<li><span class="d hot">12/12–16</span><span>IEDM 2026 (San Francisco) — grading day for the technology coordinates built up since Issue 12 (see Issue 20)</span></li>
+<li><span class="d">Late December</span><span>Q4 memory contract prices settled — testing Issue 21's "commodity slowing, total widening" outlook</span></li>
+<li><span class="d">January 2027</span><span>Samsung Electronics and SK hynix Q4 results — checking how long-term contracts affected prices in the upswing (see Issue 21)</span></li>
+<li><span class="d">February 2027</span><span>2026 annual export data finalized — the day today's preliminary figures become the final record</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Exports</b>November 1–20 imports $50.3 billion (+39.4%), trade surplus $27.1 billion (customs service).</li>
+<li><b>Exports</b>January–October chip exports $396.8 billion (+193.1%), a cumulative share of 42.7% — up sharply from 24.4% for all of last year (reported).</li>
+<li><b>Structure</b>Among the world's top 10 exporters, only Taiwan (32.4%) has a higher chip share than Korea (WTO and UN Comtrade, January–July).</li>
+<li><b>Base</b>SME exports of $107.6 billion top $100 billion for the first time, a record for the fifth straight year (reported).</li>
+<li><b>Policy</b>The super-regional special zones act is being pursued — regulatory exemptions for advanced industry hubs, with an R&amp;D exemption from the 52-hour workweek the point of contention (reported).</li>
+<li><b>Outlook</b>The trade ministry forecasts annual exports of $1.17 trillion this year — expected to pass the Netherlands for fourth in the world (reported).</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>When did exports pass $1 trillion?</summary><p>At 2:09 p.m. on November 19 — fourth in the world after the US, Germany and China.</p></details><details><summary>What are Korean exports without chips?</summary><p>The rank drops from 5th to 8th: $413.6 billion of non-chip exports in Jan–Jul trails Mexico, Italy and Japan (WTO, UN Comtrade).</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd><dt>ASP (average selling price)</dt><dd>The average price of products sold. It rises when the mix shifts to pricier products, even if individual prices hold.</dd><dt>Molybdenum</dt><dd>A candidate to replace tungsten in contacts and lines; resistance rises less in thin lines.</dd><dt>Ruthenium</dt><dd>A candidate to replace copper interconnects; it can be etched directly, helping at narrow widths.</dd><dt>Tungsten</dt><dd>A metal long used in contacts and lines. Its raw material (APT) price surge became a supply-chain issue.</dd><dt>NAND flash</dt><dd>Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 5 · official-source labels: 0 · (reported) labels: 7 · author interpretation/calculation labels: 8.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue22" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's country rank comparison is based on January–July WTO and UN Comtrade data, while cumulative exports are customs service preliminary figures as of November 20, so tally dates and agencies differ. The "about 43.5% of total exports is memory" in the text is the author's multiplication of single-month October figures (chip share 49.0% × memory's share of chips 88.8%), not an item announced by the government. The customs service noted that the November 1–20 statistics are short-term figures and may be revised until the annual figures are finalized in February 2027. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">On to the December stage</div>
+<p>November's final export figures on December 1, and IEDM 2026 on December 12. The slot we booked in Issue 12 as "the December stage" is now two weeks away — grading day for materials change, High-NA, 3D DRAM and PIM.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (5)</summary>
+<ul>
+<li><a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">$1 trillion in exports, but take out chips and it's 8th in the world — Asia Economy (11.22)</a></li>
+<li><a href="https://biz.heraldcorp.com/article/10942813" rel="noopener" target="_blank">Korea's exports top $1 trillion for the first time, fourth in the world — Herald Economy</a></li>
+<li><a href="https://www.hankookilbo.com/news/article/A2026112013480000181" rel="noopener" target="_blank">Even at the moment of $1 trillion, chips are the star — Hankook Ilbo (11.20)</a></li>
+<li><a href="https://www.ajunews.com/view/20261123092143955" rel="noopener" target="_blank">November 1–20 exports $77.4B, chips $38.5B — Aju Business Daily (11.23)</a></li>
+<li><a href="https://view.asiae.co.kr/article/2026112309193139916" rel="noopener" target="_blank">Cumulative exports $1.0076 trillion, trade surplus $322.1B — Asia Economy (11.23)</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 22</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 23, 2026 · Signals checked as of November 23, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

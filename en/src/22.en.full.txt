@@ -1,0 +1,149 @@
+@@ 0
+Take Out Chips and It's No. 8 — Fab Lens, Issue 22
+@@ 1
+Fab Lens Issue 22. Korea becomes the fourth country to reach $1 trillion in exports — but without chips, its rank falls from 5th to 8th. Chips' share for November 1–20: 49.7%.
+@@ 2
+Take Out Chips and It's No. 8 — Fab Lens, Issue 22
+@@ 3
+In Issue 21 we wrote that "$1 trillion is the size of exports, not the strength of the industry." This week, the press and the government laid out that nutrition label first. Korea's chip week through a process engineer's eyes.
+@@ 4
+A close-up of finished memory modules neatly lined up on a tray. Identical black packages repeat endlessly in a grid, with orange light reflecting thinly only off the edges of the metal contacts. (AI-generated image)
+@@ 6
+Fab Lens · Issue 22
+@@ 7
+Take out chips<br/>and it's No. 8
+@@ 8
+At 2:09 p.m. on November 19, Korea topped $1 trillion in annual exports for the first time ever — the fourth country in the world after the U.S., Germany and China. But another number came out the same week — based on January–July, take out chips and its rank falls three places, from 5th to 8th. In Issue 21 we wrote that "$1 trillion is the size of exports, not the strength of the industry"; this week, the press and the government laid out that nutrition label first.
+@@ 9
+
+<span><b>Published</b> Mon, November 23, 2026</span>
+<span><b>Signals checked</b> as of November 23, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 13
+At 2:09 p.m. on November 19, annual exports top $1 trillion — the fourth country in the world after the U.S., Germany and China.<small>The trade ministry forecasts annual exports of $1.17 trillion · settling Issue 21's preview</small>
+@@ 14
+Take out chips and the rank falls from 5th to 8th — January–July non-chip exports of $413.6 billion trail Mexico, Italy and Japan.<small>Based on WTO and UN Comtrade · among the top 10, only Taiwan (32.4%) has a higher chip share than Korea</small>
+@@ 15
+November 1–20 exports $77.4 billion (+101.5%), chips $38.466 billion (+294.4%) for a 49.7% share.<small>Daily average exports $4.84 billion (+95.2%) · stopped short of half for the fourth time (customs preliminary)</small>
+@@ 18
+$1 trillion, fourth in the world<span class="lastweek">Settling Issue 21's preview</span>
+@@ 19
+◆ The number we've chased since Issue 11 crosses the finish line
+@@ 20
+Korea's cumulative exports this year topped $1 trillion at 2:09 p.m. on November 19 — the fourth country in the world after the U.S., Germany and China. The trade ministry forecast full-year exports to reach $1.17 trillion. On a January–July basis, Korea's exports were $595.3 billion, fifth in the world after China ($2.5221 trillion), the U.S. ($1.4366 trillion), Germany ($1.1159 trillion) and the Netherlands ($627.7 billion), and the ministry expects Korea to pass the Netherlands and rank fourth for the year given the second-half growth. In September, monthly exports hit a record $120.9 billion (see Issues 11 and 15).
+@@ 21
+<span class="lab">Policy takeaway</span>This brief began tracking this trend in Issue 7, recording a 40.3% chip export share; in Issue 11 we wrote at 47.5% that "chips are becoming half of exports," and in Issue 15 we noted 49.86%, "0.14pp short of half." In four months the finish line has moved — the question is no longer whether the share tops half, but <b>what that half is made of</b>. In Issue 21 we wrote that "attaching a nutrition label to the celebratory press release is the most honest material," and this week that label was actually published (Headline 2). There's no reason to belittle the record. But policy's timetable starts the day after a record is set. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a href="https://biz.heraldcorp.com/article/10942813" rel="noopener" target="_blank">Herald Economy — Korea's exports top $1 trillion for the first time, fourth in the world</a> · <a href="https://www.hankookilbo.com/news/article/A2026112013480000181" rel="noopener" target="_blank">Hankook Ilbo — even at the moment of $1 trillion, chips are the star (11.20)</a>
+@@ 23
+Take out chips and it's No. 8 — the week the nutrition label was published
+@@ 24
+◆ $1 trillion is close to a record made by a single item
+@@ 25
+Based on WTO and UN Comtrade data, Korea's chip exports for January–July this year were $181.7 billion, 30.5% of the total. Among the world's top 10 exporters, only Taiwan (32.4%) has a higher chip share than Korea. Excluding chips, Korea's January–July exports were $413.6 billion, behind Mexico ($468.8 billion), Italy ($465.8 billion) and Japan ($428.8 billion), and its rank falls three places from 5th overall to <b>8th in non-chip exports</b>. Monthly chip shares were 47.5% in August, 49.9% in September and 49.0% in October, and the share, 24.4% for all of last year, rose to 42.7% cumulatively for January–October this year. Over the same period, chip exports were $396.8 billion, up 193.1% year on year.
+@@ 26
+<span class="lab">Policy takeaway</span>One more calculation sharpens the picture. As confirmed in Issue 19, 88.8% of October chip exports were memory, so about <b>43.5% of total exports that month came from a single item, memory</b> <i>(author's calculation: 49.0% × 88.8%, single-month basis)</i>. And memory is the product family with the biggest price cycle, even among chips (see Fab Note). In other words, the structural risk in Korea's exports today isn't fully captured by the phrase "dependence on chips." It's more accurate to say two-fifths of national exports hang on the item with the greatest price volatility. If AI investment slows or memory contract prices turn, export statistics will come down fast regardless of volume — a phase in which the ASP and mix effects flagged in Issue 15's Fab Note work in reverse. <i>(Author's interpretation)</i>
+@@ 27
+Source: <a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">Asia Economy — $1 trillion in exports, but take out chips and it's 8th in the world (11.22)</a>
+@@ 28
+$77.4 billion for November 1–20 — 49.7%, stopped for the fourth time<span class="lastweek">Issues 15, 19 & 21 follow-up</span>
+@@ 29
+◆ Daily average exports doubled. Most of the increase is one item
+@@ 30
+According to preliminary figures released by the customs service on the 23rd, exports for November 1–20 were $77.4 billion, up 101.5% year on year, a record for that period. Chip exports rose 294.4% to $38.466 billion, also a record, and their share of total exports was 49.7%, up 24.3pp from a year earlier. Daily average exports, reflecting working days (16.0), were $4.84 billion, up 95.2%. Imports were $50.3 billion (+39.4%), for a trade surplus of $27.1 billion. Cumulative exports from January 1 to November 20 were $1.0076 trillion, up 63.2% from the same period last year ($617.483 billion). The customs service noted that these statistics are short-term figures affected by working days and may be revised until the annual figures are finalized in February 2027.
+@@ 31
+<span class="lab">So what?</span>The 49.7% share is <b>the fourth time it has stopped just short of half</b>, after Issue 15 (September 49.86%), Issue 19 (October 49.0%) and Issue 21 (early November 49.7%). The reason it can't cross, as pointed out in Issue 19, is that non-chip items are growing too, which in itself is a healthy signal (see K-Radar). The more notable number is the daily average +95.2%. While export value doubled, working days stayed the same, meaning the value shipped out each day doubled. Through a process lens, most of this increase came not from the number of containers but from <b>the unit price inside the containers</b> — the bit growth logic of Issue 15's Fab Note reproduced exactly at the level of national statistics. <i>(Author's interpretation)</i>
+@@ 32
+Sources: <a href="https://www.ajunews.com/view/20261123092143955" rel="noopener" target="_blank">Aju Business Daily — November 1–20 exports $77.4B, chips $38.5B (11.23)</a> · <a href="https://view.asiae.co.kr/article/2026112309193139916" rel="noopener" target="_blank">Asia Economy — cumulative exports $1.0076 trillion</a>
+@@ 33
+"There's no reason to belittle the record.<br/><span>But policy's timetable starts the next day</span>"
+@@ 34
+— Where $1 trillion was set
+@@ 37
+The other side — non-chip exports also grew at their fastest in 20 years
+@@ 38
+January–October non-chip exports this year rose 20.2% year on year, the highest growth rate in the past 20 years. The range of items widened, from consumer goods like K-beauty and K-food to nuclear power and defense. SME exports were $107.6 billion, topping $100 billion and setting a record for the fifth straight year since 2022 (reported).
+@@ 39
+<b>Policy takeaway</b> — Reading only Headline 2 gives a picture of "everything but chips is dead," but the facts differ. The 20.2% rise in non-chip exports is a 20-year record, and SME exports topping $100 billion is a first too. <b>The problem isn't that non-chips can't grow but that chips are growing abnormally fast</b> — with chips up 193.1% for January–October, 20.2% is a tenth of that pace. The distinction matters because the prescription differs. If you see non-chips as "an area to be saved through restructuring," it becomes subsidy policy; if you see it as "an area growing at a normal pace," it's better designed as <b>a buffer for when the chip cycle turns</b>. In Issue 19, covering the structure in which Samsung DS accounted for 99% of company profit, we wrote that "the shock absorber is gone"; at the national level, that buffer is still growing. <i>(Author's interpretation)</i>
+@@ 40
+Source: <a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">Asia Economy — non-chip exports grow 20.2% (11.22)</a>
+@@ 41
+"I worry whether there will be another industry like chips" — the minister in charge is aware
+@@ 42
+Meeting the heads of six business associations on November 20, Trade Minister Kim Jung-kwan said, "Thinking about the future, I'm also very worried about what industries like chips there will be going forward." Stressing the need for a super-regional special zones act to support R&D in advanced fields, the minister said he felt "truly desperate, anxious and eager." The bill grants regulatory exemptions to advanced industry hubs, and whether to exempt R&D from the 52-hour workweek is the point of contention (reported).
+@@ 43
+<b>Business takeaway</b> — The day after the record, what the minister in charge brought up was "worry." But the approach of "finding the next chips" has a trap. It took chips 40 years to reach where they are, and that process was closer to the industry growing on its own than the result of the government picking a sector. The more realistic practical question is less "what's the next No. 1 item?" than <b>"where in the chip value chain is Korea still weak?"</b> — system chips at 11.2% seen in Issue 19, the materials tracked in Issues 12 and 14 (molybdenum, ruthenium, tungsten) and the equipment of Issue 17 all sit in that spot. Shifting shares within the same boom has a shorter timetable than growing a new industry from scratch. <i>(Author's interpretation)</i>
+@@ 44
+Source: <a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">Asia Economy — Trade Minister Kim Jung-kwan's remarks (11.22)</a>
+@@ 47
+FAB NOTE · Issue 22
+@@ 48
+Why does memory ride cycles? Because it's all the same thing
+@@ 49
+Why it's a warning sign that about 43% of Korea's exports come from a single item, memory (Headline 2), becomes clear once you know what kind of product memory is. The key isn't technical difficulty but <b>standards</b>.<br/><br/>DRAM and NAND are made to an international standard called JEDEC. Pin layout, voltage, timing and command set are all fixed by spec. So you can plug company B's DRAM into the slot where company A's went, and it just works. For the industry as a whole, that's a blessing — compatibility made the market grow. But from the maker's side, it's a frightening condition. <b>With almost no room to differentiate by product, competition converges on a single axis: price.</b><br/><br/>The result is the cycle. When demand grows, all three companies decide to expand at once, and since fabs take two to three years to build (Issues 14, 17), volume arrives late and all at once. By the time it arrives, demand has cooled, and since it's the same product, there's no way to sell it except on price, so prices collapse. Then everyone stops investing, and a few years later it's short again. The losses of 2019 and 2023, and today's boom, are all different positions on the same cogwheel.<br/><br/>Logic chips aren't like this. You can't plug another company's chip into an Nvidia GPU's slot, and with design and software bundled together, customers can't easily switch. So prices sway less and the cycle is gentler. That's the difference between TSMC's gross margin holding in the 66% range despite the 2nm ramp in Issue 17 and SK hynix's operating margin soaring to 80% in Issue 19 — one is steadily high, the other <b>goes extremely high and then extremely low.</b><br/><br/>So "chips are 49% of exports" tells only half the story. More precisely, it means <b>two-fifths of national exports hang on the manufactured good with the greatest price volatility in the world</b>. That's why the growth of product families with a strong custom character, like HBM, is both a technology issue and national risk management — the further from a standard product, the smaller the cycle's amplitude.
+@@ 50
+— This corner is a conceptual explanation based on the author's process experience and may differ from the actual scope of standards or contract structures for individual products.
+@@ 53
+Cumulative annual exports (as of 11/20)
+@@ 54
+$1.0076T
+@@ 55
++63.2% · first-ever $1 trillion, fourth in the world (customs preliminary)
+@@ 56
+Chip share, November 1–20
+@@ 57
+▲24.3pp YoY · exports of $38.47B (+294.4%), the fourth time at the halfway threshold
+@@ 58
+World rank in non-chip exports
+@@ 59
+8th
+@@ 60
+Three places below 5th overall (January–July, WTO and UN Comtrade)
+@@ 61
+※ Week 22 of our own time series. The chip export share we've tracked for five months since Issue 7 (40.3%) stopped short of the halfway threshold for the fourth time in this issue. The rank comparison is January–July based and cumulative exports are as of November 20, so the tally dates differ — the customs service noted figures may be revised until the annual figures are finalized in February 2027. TSMC's November revenue is due in early December and will be reflected next issue.
+@@ 64
+<span class="d hot">12/1 (Tue)</span><span>November export data finalized — the fourth run at a 50% monthly chip share (see Headline 3)</span>
+@@ 65
+<span class="d">Early December</span><span>TSMC November revenue disclosure — monthly tracking round 3, the trend after October's +14.7%</span>
+@@ 67
+<span class="d">Late December</span><span>Q4 memory contract prices settled — testing Issue 21's "commodity slowing, total widening" outlook</span>
+@@ 68
+<span class="d">January 2027</span><span>Samsung Electronics and SK hynix Q4 results — checking how long-term contracts affected prices in the upswing (see Issue 21)</span>
+@@ 69
+<span class="d">February 2027</span><span>2026 annual export data finalized — the day today's preliminary figures become the final record</span>
+@@ 72
+<b>Exports</b>November 1–20 imports $50.3 billion (+39.4%), trade surplus $27.1 billion (customs service).
+@@ 73
+<b>Exports</b>January–October chip exports $396.8 billion (+193.1%), a cumulative share of 42.7% — up sharply from 24.4% for all of last year (reported).
+@@ 74
+<b>Structure</b>Among the world's top 10 exporters, only Taiwan (32.4%) has a higher chip share than Korea (WTO and UN Comtrade, January–July).
+@@ 75
+<b>Base</b>SME exports of $107.6 billion top $100 billion for the first time, a record for the fifth straight year (reported).
+@@ 76
+<b>Policy</b>The super-regional special zones act is being pursued — regulatory exemptions for advanced industry hubs, with an R&D exemption from the 52-hour workweek the point of contention (reported).
+@@ 77
+<b>Outlook</b>The trade ministry forecasts annual exports of $1.17 trillion this year — expected to pass the Netherlands for fourth in the world (reported).
+@@ 80
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's country rank comparison is based on January–July WTO and UN Comtrade data, while cumulative exports are customs service preliminary figures as of November 20, so tally dates and agencies differ. The "about 43.5% of total exports is memory" in the text is the author's multiplication of single-month October figures (chip share 49.0% × memory's share of chips 88.8%), not an item announced by the government. The customs service noted that the November 1–20 statistics are short-term figures and may be revised until the annual figures are finalized in February 2027. This brief is not investment advice.
+@@ 82
+On to the December stage
+@@ 83
+November's final export figures on December 1, and IEDM 2026 on December 12. The slot we booked in Issue 12 as "the December stage" is now two weeks away — grading day for materials change, High-NA, 3D DRAM and PIM.
+@@ 84
+Show all sources (5)
+@@ 85
+<a href="https://view.asiae.co.kr/article/2026112209010052796" rel="noopener" target="_blank">$1 trillion in exports, but take out chips and it's 8th in the world — Asia Economy (11.22)</a>
+@@ 86
+<a href="https://biz.heraldcorp.com/article/10942813" rel="noopener" target="_blank">Korea's exports top $1 trillion for the first time, fourth in the world — Herald Economy</a>
+@@ 87
+<a href="https://www.hankookilbo.com/news/article/A2026112013480000181" rel="noopener" target="_blank">Even at the moment of $1 trillion, chips are the star — Hankook Ilbo (11.20)</a>
+@@ 88
+<a href="https://www.ajunews.com/view/20261123092143955" rel="noopener" target="_blank">November 1–20 exports $77.4B, chips $38.5B — Aju Business Daily (11.23)</a>
+@@ 89
+<a href="https://view.asiae.co.kr/article/2026112309193139916" rel="noopener" target="_blank">Cumulative exports $1.0076 trillion, trade surplus $322.1B — Asia Economy (11.23)</a>
+@@ 90
+
+<span>Fab Lens · Issue 22</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 23, 2026 · Signals checked as of November 23, 2026</span>

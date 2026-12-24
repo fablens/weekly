@@ -1,0 +1,179 @@
+@@ 0
+0.14 Points Short of Half — Fab Lens, Issue 15
+@@ 1
+Fab Lens Issue 15. September chip exports at $60.3 billion, a 49.86% share, Micron beats guidance, and the eve of Samsung's ₩100 trillion. Fab Note: bit growth and ASP.
+@@ 2
+0.14 Points Short of Half — Fab Lens, Issue 15
+@@ 3
+Chips became the first single item to top $60 billion in monthly exports — 49.86% of the total, 0.14pp short of half. A week when three scorecards came back at once. Korea's chip week through a process engineer's eyes.
+@@ 4
+Close-up of a wafer tilted up under the light. The die grid repeats regularly and glows in rainbow colors from diffracted light. (AI-generated image)
+@@ 6
+Fab Lens · Issue 15
+@@ 7
+0.14 points<br/>short of half
+@@ 8
+September chip exports: $60.3 billion. It was the first time a single item topped $60 billion, and its share of total exports of $120.9 billion was 49.86%. The half we wrote about in Issue 11 — "chips are becoming half of exports" — was 0.14pp away. The same week, Micron beat its guidance and Samsung came within sight of ₩100 trillion in quarterly operating profit — a week when three postponed scorecards came back at once.
+@@ 9
+
+<span><b>Published</b> Tue, October 6, 2026</span>
+<span><b>Signals checked</b> as of October 6, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 10
+<a {A0}>Top 3</a><a {A1}>Global headlines</a><a {A2}>K-Radar</a><a {A3}>Signals from technology</a><a {A4}>Fab Note</a><a {A5}>Metrics</a><a {A6}>Calendar</a><a {A7}>Quick hits</a>
+@@ 13
+September chip exports $60.3 billion (+262.8%) — the first single item to top $60 billion in a month. 49.86% of total exports of $120.94 billion.<small>0.14pp short of half (author's calculation) · settling Issue 11's "chips are becoming half of exports"</small>
+@@ 14
+Micron fiscal Q4 revenue $54.23 billion — above the $50 billion guidance recorded in Issue 7, with next-quarter guidance of $61.5 billion.<small>More than 75% of 2027 output already under contract (call, reported)</small>
+@@ 15
+Samsung Electronics Q3 operating profit consensus ₩108 trillion — preliminary results come October 8, and whether it joins the ₩100 trillion club will be graded next issue.<small>Slightly down from WISEfn's ₩111.4 trillion cited in Issue 14 (FnGuide)</small>
+@@ 18
+$60.3 billion — one item reaches half the nation's exports<span class="lastweek">Issue 11 follow-up</span>
+@@ 19
+◆ A number to celebrate, and at the same time the most dangerous number
+@@ 20
+According to September trade data released by the trade ministry on October 1, September exports were $120.94 billion, up 83.5% from a year earlier and above $120 billion for the first time ever. Chip exports rose 262.8% to $60.3 billion, the first time a single item has topped $60 billion in a month. The trade surplus was a record $49.85 billion. Cumulative January–September exports of $814.5 billion already exceed last year's annual total ($709.3 billion), and the government mentioned the possibility of reaching $1 trillion in annual exports.
+@@ 21
+<span class="lab">Policy takeaway</span>Chips' share is 49.86% — 0.14pp short of half <i>(author's calculation: 603 ÷ 1,209.4)</i>. It was 40.3% in Issue 7 and 47.5% in Issue 11, so it rose another 2.4pp in a month. There are two ways to read this number. One is as the overwhelming competitiveness of the national flagship industry; the other is as dependence on a single item. Read the second way, the question changes: when the chip cycle turns, can the other half absorb the shock? The reverse transmission path of the "silicon shield" covered in Issue 12 is now confirmed in numbers. Apart from boasting of a $1 trillion export target, the real policy task is less to force the share down than to build up the strength of the other 50%. <i>(Author's interpretation)</i>
+@@ 22
+<span class="lab">So what?</span>One more point needs flagging. The 262.8% growth rate is <b>value, not volume</b>. Everyone in the industry knows wafer starts didn't rise 3.6× over the same period — prices rose and the product mix shifted to the expensive side. Miss this distinction and you draw the wrong picture that "supply exploded" (see Fab Note). Issue 14's 52-week DDR5 lead time and this surge in export value are two results of the same fact.
+@@ 23
+Sources: <a {A8}>Seoul Shinmun — September exports $120.9B, chips top $60B for the first time (10.1)</a> · <a {A9}>Money Today — September trade data (10.1)</a>
+@@ 24
+Micron passes the scorecard — and "2027 is already sold"<span class="lastweek">Issues 7 & 11 follow-up</span>
+@@ 25
+◆ Supply isn't short — supply has all been booked in advance
+@@ 26
+Micron's fiscal 2026 Q4 (June–August) revenue, reported September 30, was $54.229 billion (about ₩73.6 trillion), up 379% from $11.32 billion a year earlier. It beat both the roughly $50 billion guidance recorded in Issue 7 and the LSEG consensus of $51.07 billion. Non-GAAP gross margin was 87%, up from 85% the previous quarter and 46% a year earlier. Fiscal 2027 Q1 guidance is $61.5 billion. On the conference call, the company said HBM revenue outpaced company-wide growth, that <b>more than 75% of 2027 output is already committed</b>, and that it is co-developing custom HBM4E (NVHBM) with Nvidia.
+@@ 27
+<span class="lab">So what?</span>An 87% gross margin isn't a memory company's number — it's software territory. It says one thing: <b>pricing power has passed completely to suppliers</b>. Add to that "75% of 2027 volume pre-contracted." When we covered Micron's HBM expansion (a 100,000-wafer-a-month target) in Issue 11, the thing to watch was "can it expand?" — this call answered that even the added output is already sold. It's exactly the same structure as Issue 14's 52-week DDR5 lead time. Demand isn't waiting for supply; <b>supply disappears into contracts before it's even produced</b>. For downstream industries, it means the moment you get in line decides procurement more than money, and the "qual is standing in line" of Issue 13's Fab Note has now moved up to the finished-goods procurement stage. <i>(Author's interpretation)</i>
+@@ 28
+Source: <a {A10}>Economic Review — Micron quarterly revenue ₩73T, most 2027 HBM volume contracted (9.30)</a>
+@@ 29
+The eve of ₩100 trillion — Samsung's preliminary results on October 8<span class="lastweek">Issue 14 follow-up</span>
+@@ 30
+◆ We don't print numbers that aren't out yet. But we note that expectations have come down
+@@ 31
+Samsung Electronics' Q3 preliminary results are scheduled for October 8. FnGuide consensus is around ₩201.7 trillion in revenue and ₩108.1 trillion in operating profit, up 134.4% and 788.8% year on year, respectively (some tallies put it at ₩200.7 trillion in revenue and ₩106.9 trillion in operating profit). That's slightly down from the ₩111.3772 trillion WISEfn figure cited in Issue 14. Estimates that Q3 HBM revenue will rise 60% from the previous quarter also came out (reported).
+@@ 32
+<span class="lab">So what?</span>As a matter of this brief's principles, we don't write pre-announcement estimates as if they were final. But <b>consensus coming down from ₩111 trillion to ₩108 trillion in two weeks</b> is a signal in itself. In a phase when estimates are cut even ahead of record results, it's common for "short of expectations" rather than an "earnings surprise" to move the stock on announcement day — the "swing of expectations" pattern observed repeatedly in Issues 4–6. The number itself (whether it tops ₩100 trillion) and the market's reaction should be viewed separately, and we'll grade both next issue. <i>(Author's interpretation)</i>
+@@ 33
+Source: <a {A11}>Money Today — Samsung Electronics results D-3 (10.5)</a>
+@@ 34
+"Supply isn't short —<br/><span>it's booked and gone before it's produced</span>"
+@@ 35
+— What Micron's "75% of 2027 volume pre-contracted" means
+@@ 38
+$1 trillion in annual exports — an outlook of reaching it in November, and what comes after<span class="lastweek">Linked to Headline 1</span>
+@@ 39
+Cumulative January–September exports of $814.5 billion have already surpassed last year's annual total. If the current trend holds, annual exports are expected to reach the $1 trillion mark sometime in November (reported). It would be a first.
+@@ 40
+<b>Policy takeaway</b> — If a single item, chips, makes up nearly half of $1 trillion, that record is both an industrial policy achievement and a risk indicator. Especially given that much of this increase came from prices rather than volume (see Headline 1), when prices normalize, export value will fall fast regardless of volume. Even while celebrating hitting the target, policy's job is to calculate the next year's base effect alongside it.
+@@ 41
+Source: <a {A12}>Financial News — $1 trillion in exports expected in November (10.1)</a>
+@@ 42
+Yongin's 126 units: regular contracts held October 1 — results unannounced again<span class="lastweek">Issues 13 & 14 follow-up</span>
+@@ 43
+For the Yongin chip cluster's first private apartments, non-ranked winners were announced September 28, documents were accepted on the 29th–30th, and regular contracts were held October 1. As of this issue's publication, no official reports had confirmed the non-ranked competition ratio or final contract results.
+@@ 44
+<b>Business takeaway</b> — The third number, after Issue 9's subscription ratio of 2.13 to 1 and Issue 13's 126 uncontracted units, wasn't disclosed. True to the principle of not making up numbers, we leave it blank, but we record the pattern itself: performance indicators for cluster housing sales are reported when they're a hit and not reported when they're weak. Move-in is scheduled for January 2029, when the reality of demand to settle will come to light.
+@@ 45
+Source: <a {A13}>Financial News — Dongil Highvill Park Valley regular contracts October 1 (9.29)</a>
+@@ 46
+Signals from technology
+@@ 47
+This issue we read product roadmaps instead of papers. Depending on who makes HBM4's base die, the line between memory companies and foundries is being redrawn.
+@@ 48
+The base die — an era when memory companies choose their foundry
+@@ 49
+◆ As the bottom layer of HBM becomes a logic chip, the axis of competition has shifted
+@@ 50
+On October 1 Micron formalized joint development of custom HBM for Nvidia's next-generation accelerators, bringing into focus the three companies' choices around the HBM4 base die. Samsung Electronics makes the base die itself in its own 4nm and 2nm foundry and is pursuing turnkey production that bundles memory, foundry and advanced packaging. SK hynix is co-developing the base die using TSMC's 12nm and 5nm processes (reported). On October 5 SK hynix took part in TSMC's North America OIP Ecosystem Forum to present the results of their cooperation, and received the "3D Fabric–HBM" partner award for the second year in a row (reported).
+@@ 51
+What changed
+@@ 52
+The bottom layer of HBM is no longer DRAM
+@@ 53
+HBM stacks several DRAM dies with a base die at the bottom that organizes the signals. That layer used to be made in a memory process too, but from the HBM4 generation, some computation and complex interfaces go into it, making it <b>effectively a logic chip</b>. Memory processes are optimized for packing cells densely and logic processes for making transistors fast, so it's hard to do both well in the same fab. Hence a situation in which memory companies "choose" a foundry.
+@@ 54
+Two ways of doing the math
+@@ 55
+Do it all in-house vs. hand it to whoever does it best
+@@ 56
+Samsung's turnkey approach has the advantage of running memory, foundry and packaging inside one company, holding schedule and yield information in full. Shorter feedback loops between processes are a benefit you feel on the floor. SK hynix's cooperation with TSMC, by contrast, is a choice to borrow the maturity of a logic process as is. If the HBM share reshuffle seen in Issue 13 (50% vs. 33%) repeats every generation, the HBM4 contest is likely to be decided less by cell technology than by <b>the yield and supply stability of this base die</b>.
+@@ 57
+<span class="lab">What it means</span>Talk that the line between memory and foundry is blurring has been around a long time, but the base die is close to the first case of that line actually being erased inside a product. From Korea's standpoint, two points stand out. First, for Samsung, HBM is a memory business and at the same time <b>an anchor customer for its foundry business</b> — its own HBM guarantees its own foundry volume. Second, SK hynix's choice presupposes dependence on TSMC. There's no verdict yet on which is better, but both point to the same fact: "memory companies are changing strategy because of logic process capabilities." For equipment and materials suppliers, it also means demand for hybrid bonding and base die inspection opens up anew at every generational change. <i>(Author's interpretation)</i>
+@@ 58
+Sources: combined reports on Micron formalizing custom HBM co-development (10.1) and <a {A14}>Etoday — SK hynix wins TSMC's 3D Fabric–HBM partner award two years running</a>
+@@ 61
+FAB NOTE · Issue 15
+@@ 62
+262.8% isn't volume — fabs make bits, not dollars
+@@ 63
+Reading that export value rose 262.8%, you'd think factories ran nearly three times harder, but nothing like that happened inside the fab. The units used for production planning aren't money but <b>wafer count</b> and <b>bits</b>. How many wafers to start each month (wafer input), how many gigabits come out of each wafer (die size and yield), and so how many bits in total to ship. That's the number the industry calls "bit growth," and the only way to raise bit growth significantly without adding equipment is to pull more dies from the same wafer through process shrinks. So bit growth usually moves in <b>the 10–20% range per year</b>. It's not a number that can triple.<br/><br/>So where did 262.8% come from? Two places. One is <b>ASP (average selling price)</b> — the same bits sold for more. The other is <b>product mix</b> — the same wafers turned to HBM instead of commodity DRAM (see Issue 14). HBM stacks several DRAM dies and goes through complex packaging, so its price per bit is several times higher. In other words, the steep slope of the export value chart isn't a trace of factories getting bigger but <b>a trace of the same factories making more expensive things</b>.<br/><br/>The distinction matters because of what shows up in a downturn. Revenue from more bits leaves the bits behind even when prices fall, but revenue from price and mix vanishes as soon as prices fall. It's money earned not by selling more by weight but because prices went up. That's exactly what to look at when reading the fact that half of exports are chips (Headline 1). More than the size of a number, its composition tells you the strength of the industry.
+@@ 64
+— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current production planning methods.
+@@ 67
+September chip exports
+@@ 68
+$60.3B
+@@ 69
+▲29.3% (August $46.65B) · +262.8% YoY — the first single item at $60B (MOTIE 10.1)
+@@ 70
+Chip share of total exports
+@@ 71
+▲2.4pp (August 47.5%) — 0.14pp short of half (author's calculation)
+@@ 72
+Micron FY4Q revenue
+@@ 73
+$54.23B
+@@ 74
+Beat guidance of $50B and consensus of $51.07B · gross margin 87%
+@@ 75
+※ Week 15 of our own time series. Month-on-month figures were calculated against the August values recorded in Issue 11 ($46.65B, 47.5%). Samsung Electronics' Q3 preliminary results (10/8) fall after the publication date and will be graded next issue.
+@@ 78
+<span class="d hot">10/8 (Thu)</span><span>Samsung Electronics Q3 preliminary results — whether quarterly operating profit tops ₩100 trillion and how the market reacts, a front-page candidate for next issue (grading Headline 3)</span>
+@@ 79
+<span class="d">Mid-October</span><span>TSMC Q3 earnings — foundry utilization and any mention of HBM base die volume (see the technology signals corner)</span>
+@@ 80
+<span class="d hot">Late October</span><span>SK hynix Q3 final results — grading Issue 14's ₩78.1 trillion consensus</span>
+@@ 81
+<span class="d">11/1 (Sun)</span><span>October export data — checking whether chips' share tops 50% for the first time (Headline 1 follow-up)</span>
+@@ 82
+<span class="d">During November</span><span>Whether annual exports reach $1 trillion (see K-Radar)</span>
+@@ 86
+<b>Trade</b>September trade surplus $49.85 billion — a record (MOTIE 10.1).
+@@ 87
+<b>Cumulative</b>January–September exports of $814.5 billion surpass last year's annual total ($709.3 billion) (MOTIE 10.1).
+@@ 88
+<b>Micron</b>Non-GAAP gross margin 87% — 85% the previous quarter, 46% a year earlier (filing, reported).
+@@ 89
+<b>HBM</b>Micron formalizes custom HBM4E (NVHBM) co-development with Nvidia (10.1, reported).
+@@ 90
+<b>Foundry</b>SK hynix wins the "3D Fabric–HBM" partner award at TSMC's North America OIP Forum for the second year running (10.5, reported).
+@@ 91
+<b>Samsung</b>Q3 HBM revenue estimated up 60% from the previous quarter — to be checked in preliminary results on 10/8 (reported).
+@@ 94
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The 49.86% chip export share is the ministry's $60.3 billion divided by total exports of $120.94 billion and is not an item in the government's official release. All Samsung Electronics Q3 figures are pre-announcement estimates. This issue was published a day late due to the October 5 public holiday. This brief is not investment advice.
+@@ 96
+The day ₩100 trillion prints — where does the stock go?
+@@ 97
+Samsung's preliminary results on October 8. A first-ever ₩100 trillion quarterly operating profit, and expectations that came down ₩3 trillion in two weeks — we'll see which of the two moves the market.
+@@ 99
+<a {A15}>September exports $120.9B, chips top $60B for the first time — Seoul Shinmun (10.1)</a>
+@@ 100
+<a {A16}>September exports +83.5%, chips +262.8% — Money Today (10.1)</a>
+@@ 101
+<a {A17}>$1 trillion in exports expected in November — Financial News (10.1)</a>
+@@ 102
+<a {A18}>Micron quarterly revenue ₩73T, most 2027 HBM volume contracted — Economic Review (9.30)</a>
+@@ 103
+<a {A19}>Samsung Electronics results D-3, ₩100T quarterly operating profit in sight — Money Today (10.5)</a>
+@@ 104
+<a {A20}>Yongin chip cluster Dongil Highvill regular contracts October 1 — Financial News (9.29)</a>
+@@ 105
+
+<span>Fab Lens · Issue 15</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published October 6, 2026 · Signals checked as of October 6, 2026</span>

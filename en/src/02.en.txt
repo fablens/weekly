@@ -1,0 +1,221 @@
+@@ 0
+Prices Rise, the Map Widens — Fab Lens, Issue 2
+@@ 1
+Fab Lens Issue 2. Samsung's Q3 DRAM price hike notice, the president's "Yongin and Pyeongtaek are at their limit" remark, and SK hynix's Nasdaq book-building begins.
+@@ 2
+Prices Rise, the Map Widens — Fab Lens, Issue 2
+@@ 3
+Samsung's Q3 DRAM price hike notice, the president's "Yongin and Pyeongtaek at their limit" remark, SK hynix's Nasdaq book-building — Korea's chip week through a process engineer's eyes.
+@@ 4
+Imagined interior of an EUV lithography chamber (AI-generated image)
+@@ 6
+Timeline of ferroelectric memory development
+@@ 7
+Fab Lens · Issue 2
+@@ 8
+Prices rise,<br/>the map widens
+@@ 9
+A report that Samsung has notified customers of a 20% DRAM price increase for the third quarter, the president saying "Yongin and Pyeongtaek are at their limit," and SK hynix's Nasdaq book-building, which started today. Supercycle money is rewriting both the price tags and the map of Korean chipmaking at the same time.
+@@ 10
+
+<span><b>Published</b> Mon, July 6, 2026</span>
+<span><b>Signals checked</b> as of July 6, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 14
+Samsung reportedly seeks Q3 DRAM price increases of up to 20% — pricing power has moved entirely to the seller.<small>Reported by China's Yicai · TrendForce forecasts +13–18%</small>
+@@ 15
+President: "Yongin and Pyeongtaek are at their limit; large new investment in the southwest" — the debate over redrawing Korea's chip map opens.<small>Remarks on 6.29 · an extension of last issue's "packaging in the regions" comment</small>
+@@ 16
+SK hynix ADR book-building starts today — Nasdaq listing on Friday, report card next issue.<small>0.1 common share = 1 ADR · pricing 7/9 → listing 7/10</small>
+@@ 19
+Memory × pricing
+@@ 20
+Samsung seeks Q3 DRAM price increases of up to 20% — "verbal notice to some customers"
+@@ 21
+◆ The seller now holds the upper hand in negotiations
+@@ 22
+China's business outlet Yicai reported that Samsung Electronics verbally told some Chinese customers it plans to raise its Q3 DRAM average selling price (ASP) by up to 20% from the previous quarter (cited by Korean media, 7.3–4). Samsung has not commented officially. TrendForce, meanwhile, expects Q3 DRAM contract prices to rise a gentler 13–18%, after up to 63% in Q2.
+@@ 23
+<span class="lab">So what?</span>What matters is less the 20% figure than the form: a notice. Contract price negotiations are usually a quarterly back-and-forth; now the supplier names the increase first and customers accept it to secure volume. The split between the reported figure (+20%) and the market research forecast (+13–18%) is itself a signal — nobody disputes that prices keep rising, only how steeply. It is safest to assume cost pressure on device makers continues through Q3. <i>(Author's interpretation)</i>
+@@ 24
+Sources: <a href="https://zdnet.co.kr/view/?no=20260703111704" rel="noopener" target="_blank">ZDNet Korea (7.3)</a> · <a href="https://www.sedaily.com/article/20063771" rel="noopener" target="_blank">Seoul Economic Daily</a> · <a href="https://www.ajunews.com/view/20260704165255917" rel="noopener" target="_blank">Aju Business Daily (7.4)</a>
+@@ 25
+Capital markets × listing D-4 <span class="lastweek">Follow-up</span>
+@@ 26
+SK hynix ADR book-building starts today — one common share cut into ten pieces
+@@ 27
+◆ The pricing on 7/9 will be global capital's price tag for Korean memory
+@@ 28
+Today (7.6) the registration statement took effect and book-building for institutional investors began. The company will issue up to 17.71–17.79 million new shares (about 2.5% of shares outstanding; reports differ) to raise up to roughly ₩45 trillion, with one ADR issued per 0.1 common share — in effect a 1-for-10 split. The listing is on the Nasdaq Global Select Market; pricing is set on the 9th (local time) and trading begins on the 10th. Proceeds go to the first fab of the Yongin cluster (Y1), the Cheongju P&amp;T7 advanced packaging fab, and equipment including EUV scanners.
+@@ 29
+<span class="lab">So what?</span>The ADR structure is interesting. Splitting a common share into ten lowers the entry price for U.S. retail investors, which makes this listing a kind of liquidity experiment — Korea's long-running debate over stock splits gets real data. Naming EUV scanners among the uses of funds also adds a new axis to last issue's observation (the bottleneck is back-end capacity): the race to secure front-end equipment. How hot the book is and where the price lands will be known on Friday — the first page of the next issue.
+@@ 30
+Sources: <a href="https://news.mtn.co.kr/news-detail/2026063009265563539" rel="noopener" target="_blank">MTN (6.30)</a> · <a href="https://www.etnews.com/20260624000425" rel="noopener" target="_blank">Electronic Times (6.24)</a> · <a href="https://www.etoday.co.kr/news/view/2596968" rel="noopener" target="_blank">eToday</a>
+@@ 31
+NAND × generation shift
+@@ 32
+Kioxia ships samples of 10th-gen BiCS 1Tb TLC — the NAND generation race reignites
+@@ 33
+◆ A generation shift during a price spike is a profitability card, not a volume card
+@@ 34
+On July 3 Kioxia announced it had begun sample shipments of a 1Tb (terabit) TLC product based on its 10th-generation BiCS FLASH 3D NAND.
+@@ 35
+<span class="lab">So what?</span>With NAND contract prices jumping as much as 75% in a quarter (see last issue), a generation shift means something different. In normal times, moving to a new generation lowers cost per bit and creates room to cut prices; in a shortage, it squeezes more bits out of the same wafer and widens margins. Since process difficulty — channel-hole etching above all — rises steeply with each stacking generation, differences in conversion speed will turn into a gap in NAND profitability in the second half. <i>(Author's interpretation)</i>
+@@ 36
+Source: <a href="https://www.utmel.com/blog/news/semiconductor/2026-semiconductor-and-electronic-components-price-trends" rel="noopener" target="_blank">Industry report (citing the 7.3 announcement)</a>
+@@ 37
+"Declaring the capital region full<br/><span>means redrawing the power grid map</span>"
+@@ 40
+This week's moves in Korean chip investment and clusters. You can read just the <b style="color:var(--accent)">business takeaway</b> and the <b style="color:var(--policy)">policy takeaway</b>.
+@@ 41
+National strategy · Siting <span class="lastweek">Follow-up</span>
+@@ 42
+President: "The Yongin and Pyeongtaek sites are at their limit — large new investment in the southwest and elsewhere"
+@@ 43
+◆ The debate over redrawing Korea's chip map has officially begun
+@@ 44
+On June 29 President Lee Jae-myung said "the existing sites centered on Yongin and Pyeongtaek are already reaching their limit" and that Korea "must secure overwhelming supply capacity in advance through large new investment in the southwest and other regions." Following policy chief Kim Yong-beom's remark last week about building "some facilities, such as packaging, in the regions" (see last issue), the president himself has now raised diversifying locations.
+@@ 45
+<span class="lab">Policy takeaway</span>The real "limit" is not land but power and water. With a single Yongin cluster estimated to need the output of several nuclear reactors, the government has effectively admitted a structural problem: grid expansion in the capital region cannot keep pace with fab construction. The southwest option is tied to the Honam region's renewable energy and spare power, so the siting debate will increasingly play out as energy policy rather than industrial policy. The point to watch is what gets sent there — front-end or back-end and packaging — because that completely changes the division of labor with the existing clusters.
+@@ 46
+<span class="lab">Business takeaway</span>The signal of geographic diversification is a variable in where equipment and materials companies put new plants. New regions are likely to come with tax and subsidy incentives, so for a company planning an expansion, watching the announcement schedule and deciding later can be a strategy in itself. <i>(Author's interpretation)</i>
+@@ 47
+Sources: <a href="https://www.fnnews.com/news/202606291432275184" rel="noopener" target="_blank">Financial News (6.29)</a> · <a href="https://www.hankyung.com/article/2026062942377" rel="noopener" target="_blank">Korea Economic Daily</a>
+@@ 48
+Equipment & materials · Expansion
+@@ 49
+Mid-size and small suppliers speed up capacity expansion too — the cluster trickle-down has begun
+@@ 50
+◆ The fab investment cycle has reached the bottom of the value chain
+@@ 51
+In step with rising demand for AI chips such as HBM and talk of the Yongin cluster and new regional investment, not only large companies but mid-size and small equipment and materials suppliers are speeding up capacity expansion, according to reports (7.1).
+@@ 52
+<span class="lab">Business takeaway</span>There is usually a lag of about two years between a fab groundbreaking (Pyeongtaek P5; Yongin targeting December — see last issue) and equipment move-in. Suppliers expanding now are riding that lag exactly; those who start when the fab begins operating are already late. Suppliers' capex disclosures in the second half are the leading indicator of this cycle.
+@@ 53
+Source: <a href="https://www.sptatimeskorea.com/post/%EC%A0%9C20260701-tm-01%ED%98%B8-2026%EB%85%84-7%EC%9B%94-1%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%9C%EC%A1%B0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD" rel="noopener" target="_blank">Industry news summary (7.1)</a>
+@@ 54
+Packaging · Materials <span class="lastweek">Follow-up</span>
+@@ 55
+Samsung Electro-Mechanics moves to scale up glass substrates — the step after the Sejong pilot
+@@ 56
+◆ Glass has moved from "materials news" to "capex news"
+@@ 57
+Samsung Electro-Mechanics, which has been running a glass substrate pilot line at its Sejong site, is reportedly taking follow-up steps toward expanding production. It is the Korean camp's move after SK Absolics (targeting volume production this year) and Intel (glass core sample), covered last issue.
+@@ 58
+<span class="lab">Business takeaway</span>When glass substrates move from pilot to volume investment, the benefits won't go to substrate makers alone. A new value chain opens up: glass processing (TGV via drilling), inspection equipment, handling materials. But managing glass's tendency to crack and warp is the key to yield, so it is right to be conservative about when volume production arrives. <i>(Author's interpretation)</i>
+@@ 59
+Source: <a href="https://www.ftcelectronics.com/news/technology-semiconductor-outlook-2026" rel="noopener" target="_blank">Industry reports</a>
+@@ 61
+Stories two to three years ahead of the news — picked from the memory track of last month's VLSI Symposium 2026, which we couldn't cover last issue.
+@@ 62
+VLSI 2026 · Next-generation memory
+@@ 63
+imec's progress in ferroelectric memory — experiments looking for what comes after the DRAM capacitor
+@@ 64
+◆ The insurance policy for when cells can't shrink any further is getting thicker
+@@ 65
+imec (the Belgian semiconductor research institute) presented two advances in ferroelectric memory at VLSI 2026. Both the ferroelectric capacitor (FeCAP) and ferroelectric transistor (FeFET) results aim at low-voltage operation and high density.
+@@ 66
+Materials search
+@@ 67
+Ferroelectricity in HfO₂ confirmed
+@@ 69
+Device optimization
+@@ 70
+Low-voltage, dense demo
+@@ 71
+Array validation
+@@ 72
+Yield and endurance hurdles
+@@ 73
+Production candidate
+@@ 75
+<span class="lab">What it means</span>A DRAM cell capacitor is a cup that holds charge. Each generation has survived by digging the cup narrower and deeper, and that approach is nearing its limit. Ferroelectric memory tries to get around the problem by storing information in the material's polarization rather than in charge. Endurance (how many times a cell can be rewritten) and array yield remain big hurdles, so this is not about replacing DRAM soon — but the way data on "post-capacitor" candidates, alongside 3D DRAM, piles up at every conference is a hint for reading how the three memory makers allocate R&amp;D two generations out. On the materials side, controlling deposition and crystallization of hafnium-based films (HfO₂) is central, which ties it to ALD equipment and precursor suppliers. <i>(Author's interpretation)</i>
+@@ 76
+Source: <a href="https://www.imec-int.com/en/press/imec-achieves-breakthroughs-ferroelectric-memory-research-next-generation-memory-solutions" rel="noopener" target="_blank">imec announcement</a>
+@@ 79
+FAB NOTE · Issue 2
+@@ 80
+What's so special about one EUV scanner — the tool named in a ₩45 trillion use-of-funds statement
+@@ 81
+SK hynix's ADR use of funds explicitly lists "acquisition of EUV scanners" (Headline 2). An EUV lithography tool draws circuits with light at a 13.5nm wavelength, and that light doesn't occur naturally. Inside a vacuum chamber, a laser hits droplets of tin tens of thousands of times a second to create a plasma, and the light it emits is bounced off a dozen-plus mirrors onto the wafer — mirrors rather than lenses because light at this wavelength can't pass through glass. In shop-floor terms, bringing in EUV is less like buying a tool and more like moving house. Beyond the price of hundreds of billions of won per unit, the real costs are securing a path to bring it in, controlling floor vibration and temperature, and months of setup and yield stabilization. That's why naming a specific tool in a use-of-funds statement is a signal — the company itself is pointing to where the bottleneck in the capacity race is.
+@@ 82
+— This corner is a conceptual explanation based on the author's process experience and may differ from the current process or equipment details of any specific company.
+@@ 85
+Philadelphia Semiconductor Index (weekly)
+@@ 86
+Pullback over the past week (TradingView data) — catching its breath after +87.8% in Q2
+@@ 87
+Q3 DRAM contract price outlook
+@@ 88
+TrendForce — Samsung's target is up to +20% (as reported by Yicai)
+@@ 89
+Maximum ADR proceeds
+@@ 90
+₩45 trillion
+@@ 91
+SK hynix Nasdaq offering — book-building under way, pricing 7/9
+@@ 92
+※ Weekly index moves can differ depending on when they are measured. Weekly DRAM spot price tracking (DRAMeXchange) becomes a fixed corner once data access is secured.
+@@ 93
+<span class="sec-num">06</span><span class="sec-title">This week's calendar</span>
+@@ 95
+<span class="d">7/7–8</span><span>Samsung Electronics expected to release preliminary Q2 results (as reported; may change) — the first official report card of the memory supercycle</span>
+@@ 96
+<span class="d hot">7/9 (Thu)</span><span>SK hynix ADR pricing (local time) — global capital's valuation of Korean memory</span>
+@@ 97
+<span class="d hot">7/10 (Fri)</span><span>SK hynix lists and begins trading on Nasdaq — reserved for next issue's first page</span>
+@@ 99
+<span class="d">Late July</span><span>SK hynix Q2 earnings (as reported; date TBD)</span>
+@@ 102
+<b>Packaging</b><span>Panel-level packaging investment race speeds up — after foundries and OSATs, Chinese firms move into equipment too (reported).</span>
+@@ 103
+<b>R&amp;D</b><span>Samsung Electronics begins developing quantum computer simulation for lithography (reported 7.1).</span>
+@@ 104
+<b>Roadmap</b><span>imec releases its 2026 roadmap — CFET viable at the 0.7nm class, extending to the 0.3nm class by 2038 (Tom's Hardware). The roadmap version of last issue's paper signal.</span>
+@@ 105
+<b>Pricing</b><span>Price increases spread across the whole value chain — foundry, OSAT, materials — a "repricing wave" (industry analysis).</span>
+@@ 106
+<b>NAND</b><span>Kioxia's 10th-gen BiCS samples reignite the race to 400-plus layers (see Headline 3).</span>
+@@ 109
+Fab Lens (Korean title: 공정한 시선) is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.
+@@ 110
+※ The "Nasdaq debut report card" promised in Issue 1 will appear in Issue 3, because the listing date (7.10) falls after this issue's publication. This issue offers a structural analysis just before the listing as a preview.
+@@ 112
+The price Nasdaq set — SK hynix's debut report card and Samsung's preliminary results dissected
+@@ 113
+The July 10 close and the early-July preliminary results — we read the supercycle's two report cards side by side.
+@@ 114
+Show all sources (13)
+@@ 115
+<a href="https://zdnet.co.kr/view/?no=20260703111704" rel="noopener" target="_blank">Samsung seeks up to 20% Q3 DRAM increase — ZDNet Korea (7.3)</a>
+@@ 116
+<a href="https://www.sedaily.com/article/20063771" rel="noopener" target="_blank">Report citing Yicai — Seoul Economic Daily</a>
+@@ 117
+<a href="https://www.ajunews.com/view/20260704165255917" rel="noopener" target="_blank">Samsung pushes DRAM price increase — Aju Business Daily (7.4)</a>
+@@ 118
+<a href="https://news.mtn.co.kr/news-detail/2026063009265563539" rel="noopener" target="_blank">ADR structure and the stock-split debate — MTN (6.30)</a>
+@@ 119
+<a href="https://www.etnews.com/20260624000425" rel="noopener" target="_blank">SK hynix confirms ADR issuance — Electronic Times (6.24)</a>
+@@ 120
+<a href="https://www.etoday.co.kr/news/view/2596968" rel="noopener" target="_blank">ADR use of funds (Yongin, Cheongju) — eToday</a>
+@@ 121
+<a href="https://www.fnnews.com/news/202606291432275184" rel="noopener" target="_blank">President's "Yongin, Pyeongtaek at their limit" remark — Financial News (6.29)</a>
+@@ 122
+<a href="https://www.hankyung.com/article/2026062942377" rel="noopener" target="_blank">New investment in the southwest — Korea Economic Daily</a>
+@@ 123
+<a href="https://www.sptatimeskorea.com/post/%EC%A0%9C20260701-tm-01%ED%98%B8-2026%EB%85%84-7%EC%9B%94-1%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%9C%EC%A1%B0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD" rel="noopener" target="_blank">Supplier expansion, quantum lithography simulation — industry news summary (7.1)</a>
+@@ 124
+<a href="https://www.imec-int.com/en/press/imec-achieves-breakthroughs-ferroelectric-memory-research-next-generation-memory-solutions" rel="noopener" target="_blank">imec ferroelectric memory announcement — imec</a>
+@@ 125
+<a href="https://www.tomshardware.com/tech-industry/semiconductors/imecs-2026-roadmap-details-0-3nm-nodes-by-2038-cfet-transistors-become-viable-at-0-7nm-company-redefines-moores-law-as-cell-sizes-gain-importance-for-density" rel="noopener" target="_blank">imec 2026 roadmap — Tom's Hardware</a>
+@@ 126
+<a href="https://siliconanalysts.com/analysis/semiconductor-repricing-wave-price-hikes-reshape-chip-supply-chain" rel="noopener" target="_blank">Repricing wave analysis — Silicon Analysts</a>
+@@ 127
+<a href="https://www.tradingview.com/symbols/NASDAQ-SOX/" rel="noopener" target="_blank">Philadelphia Semiconductor Index — TradingView</a>
+@@ 128
+
+<span>Fab Lens · Issue 2</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published July 6, 2026 · Signals checked as of July 6, 2026</span>

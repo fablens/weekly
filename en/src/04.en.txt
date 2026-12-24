@@ -1,0 +1,211 @@
+@@ 0
+Hot Numbers, Cooling Market — Fab Lens, Issue 4
+@@ 1
+Fab Lens Issue 4. TSMC's record quarter and ASML's earnings beat — yet the SOX enters a bear market.
+@@ 2
+Hot Numbers, Cooling Market — Fab Lens, Issue 4
+@@ 3
+TSMC's record quarter and ASML's surprise vs. the SOX entering a bear market, and SKHY's roller coaster — Korea's chip week through a process engineer's eyes.
+@@ 4
+Overhead view of an AI accelerator package — the seating plan of processor and memory stacks (AI-generated image)
+@@ 6
+Timeline of optical interconnects
+@@ 7
+Fab Lens · Issue 4
+@@ 8
+Hot numbers,<br/>cooling market
+@@ 9
+TSMC posted a record quarter and raised its full-year outlook to 40%+. ASML beat earnings and sharply raised guidance. Yet the same week, the Philadelphia Semiconductor Index fell 20% from its peak — a bear market. This week showed that "earnings have peaked" and "stocks have peaked" are two different sentences.
+@@ 10
+
+<span><b>Published</b> Mon, July 20, 2026</span>
+<span><b>Signals checked</b> as of July 20, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 14
+TSMC's record quarter (revenue $40.2 billion, +36%) and a full-year growth outlook raised to 40%+ — AI demand is real.<small>Capex also raised to up to $64 billion · HPC is 66% of wafer revenue</small>
+@@ 15
+Yet the SOX is down 20% from its June high and in a bear market (7/17) — "fatigue from a 105% rally" outweighed the earnings surprises.<small>SKHY rode a roller coaster too: common shares -15%, then ADRs +27%</small>
+@@ 16
+ASML beats, sharply raising full-year revenue guidance to €43–45 billion — High-NA EUV goes into production use at Intel.<small>86 new lithography systems in the quarter (+28%) · the boom reaches equipment</small>
+@@ 19
+Foundry × earnings <span class="lastweek">Follow-up</span>
+@@ 20
+TSMC's thermometer ran hot — a record quarter and a 40%+ full-year outlook
+@@ 21
+◆ The answer to last issue's question (the "thermometer"): real demand is real
+@@ 22
+TSMC posted a record Q2 with revenue of $40.2 billion (+36% YoY) and net income of NT$706.6 billion (+77%) (7.16). Gross margin was 67.7%; HPC (including AI accelerators) made up 66% of wafer revenue and 3nm (N3) 30%. It raised its full-year dollar revenue growth outlook from 30%+ to 40%+, lifted capex to up to $64 billion, and pledged an additional $100 billion in Arizona.
+@@ 23
+<span class="lab">So what?</span>Last issue we called TSMC's earnings "the official thermometer of the foundry cycle" — it ran hot. What matters is the mix more than the growth rate: HPC at 66% means TSMC's main customer has shifted from smartphones to AI infrastructure, and raising capex is the strongest possible signal that a supplier is betting its own money on lasting demand. It is good news for memory too — as TSMC's AI accelerator wafers grow, HBM demand follows mechanically.
+@@ 24
+Sources: <a {A0}>TradingKey (7.16)</a> · <a {A1}>TechTimes (7.16)</a> · <a {A2}>Investing.com</a>
+@@ 25
+Markets × bear market
+@@ 26
+SOX enters a bear market — -20% confirmed in the week of record earnings
+@@ 27
+◆ "Earnings have peaked" and "stocks have peaked" are different statements
+@@ 28
+The Philadelphia Semiconductor Index (SOX) closed at 11,673.89 on July 17, down 20% from its record high in late June — a technical bear market. Bloomberg said "the 105% AI rally is cooling" (7.17). SK hynix rode a roller coaster as well: on the 13th its common shares plunged 15.4% on a report that Q2 results would miss forecasts (8% below a ₩65 trillion consensus), then on the 14th its ADRs rebounded 27% after Barclays initiated coverage (target $330) and Masayoshi Son spoke of "$5 trillion a year in AI investment." The ADR premium widened to as much as 51% before narrowing to 26% (as of 7.15, reported).
+@@ 29
+<span class="lab">So what?</span>The gap between the real economy and prices is the essence of this week. The real side — sold-out volumes, capex increases, record earnings — is still hot, but stock prices have started saying "it's all priced in." Back to Issue 3's orchard analogy: the physical shortage is structurally locked in until 2027 by fab lead times, but the stocks had already bought that 2027 and were holding it. SKHY's 51% premium showed how big the liquidity distortion was, and once two-way conversion between common shares and ADRs is allowed on July 29, arbitrage should close the gap quickly — the thing to watch next issue. <i>(Author's interpretation)</i>
+@@ 30
+Sources: <a {A3}>Bloomberg (7.17)</a> · <a {A4}>TradingKey</a> · <a {A5}>Investing.com (51% premium)</a>
+@@ 31
+Equipment × EUV <span class="lastweek">Follow-up</span>
+@@ 32
+ASML beats — guidance raised sharply, High-NA enters production at Intel
+@@ 33
+◆ EUV orders lead the capex war — and the indicator just jumped
+@@ 34
+ASML reported Q2 revenue of €9.33 billion (above the €8.8 billion forecast) and net income of €2.92 billion (7.15). New lithography system sales rose to 86 units, up 28% from 67 the previous quarter. It raised full-year revenue guidance sharply from €36–40 billion to €43–45 billion and said its next-generation High-NA EUV has begun production use at Intel.
+@@ 35
+<span class="lab">So what?</span>Just as last issue's calendar said, EUV orders are a leading indicator of fab capex. A 19% guidance increase (at the midpoint) is a tally of how much TSMC, Samsung, SK hynix and Intel have bet on capacity for the next two to three years. High-NA entering production at Intel signals the opening of the 1.4nm-class generation, and seen through Issue 2's "EUV is like moving house," the race to bring in High-NA has already begun. Even in a bear market (Headline 2), equipment orders run on a different clock.
+@@ 36
+Sources: <a {A6}>ASML IR (official)</a> · <a {A7}>Seoul Economic Daily (7.15)</a> · <a {A8}>Investing.com</a>
+@@ 37
+"The stocks had already bought 2027<br/><span>and were holding it</span>"
+@@ 41
+Infrastructure · Power grid <span class="lastweek">Follow-up</span>
+@@ 42
+"A cluster's fate depends on the grid" — long-distance lines for Yongin, local supply for the southwest
+@@ 43
+◆ The sentence we've written since Issue 1 is now the government's problem: the bottleneck is infrastructure, not fabs
+@@ 44
+The government is reportedly struggling over how to power two giant clusters, Yongin and the southwest (7.19). For Yongin, the proposed answer is expanding long-distance transmission from distant power plants; for the southwest, a "produce locally, consume locally" supply combining the Hanbit nuclear plant, renewables and converted LNG capacity. Reports say the pace of grid construction is the key for both.
+@@ 45
+<span class="lab">Policy takeaway</span>The siting debate has turned fully into an energy debate — "the bottleneck is infrastructure, not fabs," written since Issue 1, is now the language of government documents. The contrast between the two models is interesting: Yongin's long-distance lines are weak on local acceptance and construction time, the southwest's local supply on the stability of its generation mix (nuclear + renewables + LNG). Future cluster policy is better judged by kilometers of transmission line started than by the number of fabs started. <i>(Author's interpretation)</i>
+@@ 46
+Source: <a {A9}>Financial News (7.19)</a>
+@@ 47
+Yongin · Living conditions
+@@ 48
+First apartments in the Yongin cluster go on sale in August — the industrial complex starts becoming a town
+@@ 49
+◆ The real fight for talent is about schools and hospitals, not commuter buses
+@@ 50
+The first apartments inside the Yongin semiconductor cluster industrial complex, being built at a total of ₩960 trillion, go on sale in August. The site is next to SK hynix's production facilities and the complex for its equipment and materials partners (7.10).
+@@ 51
+<span class="lab">Business takeaway</span>The cluster talent war (see last issue's In brief) will ultimately be decided by living conditions. While the Giheung and Hwaseong generation commutes from Pangyo, how quickly the new Yongin town gets schools, hospitals and shops will decide even suppliers' hiring competitiveness. For partner companies, it is time to plan company housing and housing support around the sales schedule.
+@@ 52
+Source: <a {A10}>BizWatch (7.10)</a>
+@@ 53
+Expansion · Outlook
+@@ 54
+The shortage pulls Yongin's clock forward — "expansion may be faster than expected"
+@@ 55
+◆ A feedback loop in which the supercycle becomes a variable in the cluster schedule
+@@ 56
+With a boom in which chip supply can't keep up with demand, there are forecasts that Samsung Electronics and SK hynix may expand in Yongin faster than originally planned (reported).
+@@ 57
+<span class="lab">Business takeaway</span>From Issue 1 (Yongin's December groundbreaking target) to Issue 2 (P5's early start) to this week, "schedule pulled forward" has been news three weeks running. The clock for suppliers riding the ordering cycle moves up accordingly — but if the grid (card above) can't keep pace, there is also a scenario in which finished fabs sit waiting, which should be counted as a risk.
+@@ 58
+Source: <a {A11}>Financial News (7.13)</a> and others
+@@ 60
+Stories two to three years ahead of the news — this week, the next bottleneck in AI data centers: light.
+@@ 61
+arXiv · Optical interconnect
+@@ 62
+Where electricity gets stuck, light moves in — 3D optical interposers and the advance of CPO
+@@ 63
+◆ Packaging's next battleground is optical waveguides, not copper wiring
+@@ 64
+Research on a 3D silicon nitride optical interposer for dense optical connections has been posted on arXiv — a structure that stacks several layers of waveguides to raise chip-to-chip connection density. Industry voices predict that "within five years every interconnect in AI data centers will go optical," and 2026 is seen as the year co-packaged optics (CPO), which places optical engines right next to switch chips, matures in pilots and enters standards discussions. Nvidia has already announced CPO-based switch platforms, built on TSMC's 3D packaging technology.
+@@ 65
+Pluggable optics
+@@ 66
+At the board edge
+@@ 68
+CPO pilots
+@@ 69
+Engines beside the switch, standards talks
+@@ 70
+Optical interposer
+@@ 71
+Into the package
+@@ 72
+Chip-to-chip optical IO
+@@ 73
+Industry outlook
+@@ 74
+<span class="lab">What it means</span>The bottleneck in AI clusters is moving from compute to communication — however fast GPUs get, the bandwidth and power of the copper wiring between them becomes the ceiling. Light removes that ceiling but brings new process problems: waveguide loss, heat from laser sources, and alignment — attaching optical parts at semiconductor packaging yields. At heart it is a fight in materials and packaging engineering. Two points matter for Korea. ① This trend meets glass substrates (see Issues 1 and 2): glass is a good material for carving waveguides, so the glass substrate race could feed into an optical packaging race. ② For Korean OSATs and materials companies looking for the next high-value packaging item after HBM, optical alignment and bonding is a new market on a five-year horizon. <i>(Author's interpretation)</i>
+@@ 75
+Sources: <a {A12}>arXiv: 3D SiN Photonic Interposer</a> · <a {A13}>Semiconductor Engineering</a> · <a {A14}>EDN: CPO in 2026</a>
+@@ 78
+FAB NOTE · Issue 4
+@@ 79
+What's so special about CoWoS — the packaging that comes up on every TSMC earnings call
+@@ 80
+The word CoWoS (Chip-on-Wafer-on-Substrate) comes up at every TSMC earnings call. It is the 2.5D packaging that has become the standard way to assemble AI accelerators, and the principle is close to a seating plan: the GPU and several HBM stacks sit side by side on a big "table" called a silicon interposer, and talk to each other through fine wiring carved underneath. It looks like assembly, so why is it a bottleneck? Because the table itself is made with semiconductor processes. Interposers are cut from wafers; the bigger the GPU+HBM combination, the bigger the table has to be, and the bigger it gets, the fewer tables come out of each wafer and the worse warpage and yield become. With AI chips in a "super-size" race, the bottleneck has often been the supply of tables rather than GPU wafers — which is why TSMC answers questions about CoWoS capacity separately on its calls. And this issue's paper signal (optical interposers) is about the next version of that table: one that light passes through instead of wires.
+@@ 85
+7.17 close · ▼10.0% from last week (12,967) · bear market, -20% from June high
+@@ 86
+TSMC full-year growth outlook
+@@ 87
+Dollar revenue basis, raised from 30%+ (7.16 earnings call)
+@@ 88
+SKHY ADR premium
+@@ 89
+Peak 51% (7.14) → 26% (7.15, reported) · two-way conversion from 7/29
+@@ 90
+※ Week-on-week change is based on our own time series (Issue 3: SOX 12,967). Index figures can vary depending on when they are measured.
+@@ 93
+<span class="d">4th week of July</span><span>U.S. big tech earnings season in full swing — hyperscalers' AI capex comments are the next variable in the bear-market debate (as reported)</span>
+@@ 94
+<span class="d hot">Late July</span><span>Samsung Electronics final Q2 results — profit by division and HBM4's contribution (as previewed in Issue 3)</span>
+@@ 95
+<span class="d hot">Late July</span><span>SK hynix Q2 results — testing the "consensus miss" forecast that triggered the plunge in common shares (as reported; date TBD)</span>
+@@ 96
+<span class="d hot">7/29 (Wed)</span><span>Two-way conversion between SKHY common shares and ADRs allowed — watching how fast the 26% premium disappears (as reported)</span>
+@@ 97
+<span class="d">Early August</span><span>First apartment sale in the Yongin cluster (see Radar 2)</span>
+@@ 100
+<b>Equipment</b><span>ASML ships 86 new lithography systems in the quarter (+28% QoQ) — what equipment orders say about the capex war (see Headline 3).</span>
+@@ 101
+<b>Nodes</b><span>N3 at 30% and N5 at 33% of TSMC revenue — advanced nodes are already the core; the 2nm ramp accelerates in the second half.</span>
+@@ 102
+<b>AI investment</b><span>Masayoshi Son: "$5 trillion a year in AI investment needed through 2040" — remarks at SoftBank World that triggered SKHY's rebound (reported).</span>
+@@ 103
+<b>High-NA</b><span>Intel begins production use of High-NA EUV — the opening signal of the 1.4nm-class race (ASML announcement).</span>
+@@ 104
+<b>Packaging</b><span>CPO market forecast at $20 billion by 2036 (37% annual growth, IDTechEx) — see Signals from papers.</span>
+@@ 109
+Report cards for the two memory makers, and conversion day
+@@ 110
+Samsung's final results and SK hynix's Q2 — and on July 29, how fast will the 26% premium vanish?
+@@ 111
+Show all sources (14)
+@@ 112
+<a {A15}>TSMC Q2 results and raised outlook — TradingKey (7.16)</a>
+@@ 113
+<a {A16}>TSMC's record quarter — TechTimes (7.16)</a>
+@@ 114
+<a {A17}>TSMC HPC 66% and record margins — Investing.com</a>
+@@ 115
+<a {A18}>SOX enters a bear market — Bloomberg (7.17)</a>
+@@ 116
+<a {A19}>SOX close — Yahoo Finance</a>
+@@ 117
+<a {A20}>Analysis of SKHY price swings — TradingKey</a>
+@@ 118
+<a {A21}>51% ADR premium — Investing.com/The Guru</a>
+@@ 119
+<a {A22}>ADR premium narrows, two-way conversion — TradingKey (7.15)</a>
+@@ 120
+<a {A23}>ASML Q2 results — official IR (7.15)</a>
+@@ 121
+<a {A24}>ASML earnings surprise — Seoul Economic Daily (7.15)</a>
+@@ 122
+<a {A25}>Cluster grid expansion — Financial News (7.19)</a>
+@@ 123
+<a {A26}>First apartments in the Yongin cluster — BizWatch (7.10)</a>
+@@ 124
+<a {A27}>3D SiN optical interposer — arXiv</a>
+@@ 125
+<a {A28}>Optical interconnect outlook — Semiconductor Engineering</a>
+@@ 126
+
+<span>Fab Lens · Issue 4</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published July 20, 2026 · Signals checked as of July 20, 2026</span>

@@ -1,0 +1,179 @@
+@@ 0
+The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8
+@@ 1
+Fab Lens Issue 8. The end of the Q3 contract price debate, the SOX's longest-ever 16-day winning streak, and the first Yongin apartment subscription opening today.
+@@ 2
+The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8
+@@ 3
+Q3 contract prices settle at +13–18%, the SOX's longest streak in 32 years, Yongin subscriptions open — Korea's chip week through a process engineer's eyes.
+@@ 4
+A wafer resting on contract papers (AI-generated image)
+@@ 6
+IEDM 2026 schedule
+@@ 7
+Fab Lens · Issue 8
+@@ 8
+The slope bent,<br/>but the streak goes on
+@@ 9
+Q3 contract prices: DRAM +13–18% — the "slope debate" we've tracked since Issue 2 ended in a win for the gradual camp. While the price slope bent, stocks ran the other way: the SOX rose 16 straight sessions, its longest streak in 32 years. And today, subscriptions open for the first apartments in the Yongin cluster.
+@@ 10
+
+<span><b>Published</b> Tue, August 18, 2026</span>
+<span><b>Signals checked</b> as of August 18, 2026</span>
+<span><b>Reading time</b> about 9 min</span>
+
+@@ 14
+The Q3 contract price verdict — DRAM +13–18%, NAND +10–15% (TrendForce). Still rising, but at less than half the slope.<small>A sharp slowdown from Q2's +58–63% · "consumers reaching their limit" · the end of Issue 2's debate</small>
+@@ 15
+SOX up 16 straight sessions — the longest in the index's 32-year history, +38.7% over the streak. Nvidia market cap at $4.92 trillion.<small>A reversal a month after entering a bear market in July (Issue 4) · next hurdle: Nvidia earnings on 8/26</small>
+@@ 16
+Subscriptions for the first Yongin cluster apartments open today — 589 units, open nationwide in the first tier, under a price cap.<small>Special supply 8/18–19 · first tier 8/20 · winners announced 8/27 — the real measurement previewed in Issue 4 begins</small>
+@@ 19
+The end of the contract price debate — a ceiling comes into view, and a floor with it<span class="lastweek">Issue 2 follow-up</span>
+@@ 20
+◆ Still rising + slope slowing = the cycle's first inflection signal
+@@ 21
+TrendForce forecast Q3 contract prices at +13–18% for conventional DRAM, +8–13% for mobile DRAM and +10–15% for NAND — less than half the slope of Q2 (DRAM +58–63%, NAND +55–60%). Weaker electronics demand and "consumers' price burden reaching its limit" were cited as the background (reported). The "Samsung's +20% notice vs. TrendForce's +13–18%" debate covered in Issue 2 ended up converging on TrendForce's range.
+@@ 22
+<span class="lab">So what?</span>This is the first week the shape of a ceiling has appeared — the "limit on the demand side" foreshadowed by Issue 6's device losses (Samsung DX −₩0.8 trillion) has begun to show up in price negotiations. But the floor is solid too: 2026 volumes sold out (Issue 3), 10 long-term contracts (Issue 7) and higher big tech CapEx (Issue 6) are holding up the bottom of demand. In short, the cycle is moving from a "vertical climb" to a "plateau" — the length of the plateau will decide the total size of this supercycle, and half the answer is in Nvidia's hands on August 26. <i>(Author's interpretation)</i>
+@@ 23
+Sources: <a {A0}>Seoul Economic Daily — Q3 DRAM +13–18%</a> · <a {A1}>HuffPost Korea — increases in the 10% range</a> · <a {A2}>Money Today — mobile DRAM (8.7)</a>
+@@ 24
+SOX up 16 straight sessions — a record unseen in 32 years<span class="lastweek">Follow-up</span>
+@@ 25
+◆ An index in a bear market a month ago is on its longest-ever streak — volatility is the new normal
+@@ 26
+The Philadelphia Semiconductor Index rose for 16 straight sessions — its longest winning streak since records began in 1994, gaining 38.7% over the run (reported). Nvidia holds the world's top spot with a market cap of $4.92 trillion, and reports earnings on August 26. Prediction markets put the probability of data center revenue above $80 billion at 95% (Polymarket, a reference indicator).
+@@ 27
+<span class="lab">So what?</span>On this brief's time series, it took exactly five weeks to go from entering a bear market in July (Issue 4) → rebound (Issue 5) → a +8.2% rally (Issue 6) → the longest streak ever (this week). It's a round trip made by the swing of expectations rather than the real economy, and that round trip itself is hardening into a feature of this cycle — stocks extending a record streak just as the price slope bends (Headline 1) means the market is betting on "the length of the plateau." The day that bet gets graded is August 26. <i>(Author's interpretation)</i>
+@@ 28
+Sources: <a {A3}>Yahoo Finance — longest streak</a> · <a {A4}>AI Stocks Daily (8.14)</a> · <a {A5}>247WallSt — August earnings wave</a>
+@@ 29
+Yongin's first apartment subscriptions open — the first real measure of living conditions in the cluster<span class="lastweek">Issue 4 follow-up</span>
+@@ 30
+◆ The competition ratio is the first data on demand to "live in Yongin"
+@@ 31
+Subscriptions for 589 units in Block 1 of "Dongil Highvill Park Valley," the first apartment complex inside the Yongin semiconductor cluster industrial complex, open today (8/18) with special supply — first tier on the 20th, second tier on the 21st, winners announced on the 27th. As housing within an industrial complex, it is open to first-tier applicants nationwide regardless of residence, and a price cap applies. Block 1 is part of 1,250 units across two blocks.
+@@ 32
+<span class="lab">Policy takeaway</span>In Issue 4 we wrote that "the real test of attracting talent is schools and hospitals" — the first report card on that test arrives within ten days. This competition ratio should be read less as a housing market indicator than as a leading indicator of "whether the people who will commute to the fab running from 2027 (see Issue 5) have actually decided to move." Opening the first tier nationwide and capping prices work as devices to draw early demand, but the same devices also mix investment demand with owner-occupier demand — the real data runs all the way to the actual move-in rate after winners are announced.
+@@ 33
+Sources: <a {A6}>News1</a> · <a {A7}>Joongdo Ilbo (8.11)</a> · <a {A8}>Subscription schedule (8.13)</a>
+@@ 34
+"The market isn't betting on the rise now —<br/><span>it's betting on the length of the plateau</span>"
+@@ 38
+Mobile DRAM +8–13% — a little breathing room for device makers
+@@ 39
+Among Q3 increases, mobile DRAM is the most gradual (+8–13%). That means next quarter's smartphone cost pressure (see Issue 6: Samsung DX losses) eases a notch.
+@@ 40
+<b>Business takeaway</b> — There is now some room for the pressure on device makers to "spec down memory" (the demand risk for next year raised in Issue 6) to ease. But the cumulative increase is so large that price hikes for second-half new products are unavoidable in themselves — how fast costs pass through to consumer prices remains a variable for next year's demand.
+@@ 41
+The K-value chain ahead of Nvidia week — the source data for HBM demand is coming
+@@ 42
+Nvidia's August 26 earnings are not someone else's results — data center revenue and next-quarter guidance are the source data for Korea's HBM order book.
+@@ 43
+<b>Business takeaway</b> — What to watch, in order: ① the absolute size of data center revenue ② mentions of the next platform (with HBM4) ③ comments on China revenue (the export control variable we've tracked since Issue 1). These three are the inputs to next issue's K-value chain outlook.
+@@ 45
+This week is a trailer — the calendar for the biggest conference of the second half is out.
+@@ 46
+San Francisco in December — IEDM 2026, "Devices at the Heart of the Intelligence Revolution"
+@@ 47
+◆ The main stage for second-half "Signals from papers" is set
+@@ 48
+The 72nd IEDM (International Electron Devices Meeting) will be held December 12–16 in San Francisco, under the theme "Devices at the Heart of the Intelligence Revolution." Regular paper submissions closed in July, and the deadline for late-news papers with the latest results happens to be today (8/18). Acceptance notices go out September 9 — from then, the outline of which research takes the stage will emerge. At last year's IEDM, monolithic CFET, 3D DRAM and in-memory computing were the highlights (IEEE Spectrum).
+@@ 49
+8/18 today
+@@ 50
+Late-news deadline
+@@ 51
+Latest results submitted
+@@ 52
+Acceptance notices
+@@ 53
+Program takes shape
+@@ 54
+November
+@@ 55
+Preview season
+@@ 56
+Key papers released
+@@ 57
+Main conference
+@@ 58
+San Francisco
+@@ 59
+<span class="lab">What it means</span>Most of the next data on the signals this brief has covered — CFET (Issue 1), ferroelectrics (Issue 2), IGZO 3D DRAM (Issue 3), optical interposers (Issue 4), hybrid bonding (Issue 5) — will come from this stage. A late-news deadline of today means that right now, company labs are submitting the freshest results of the year. Once acceptances come out on September 9, we'll read the submission trends of Korea's two makers, imec, Intel and TSMC in the program to map out second-half R&amp;D — worth marking on the calendar.
+@@ 60
+Sources: <a {A9}>IEDM official — Call for Papers</a> · <a {A10}>Semiconductor Digest</a> · <a {A11}>IEEE Spectrum — last year's highlights</a>
+@@ 63
+FAB NOTE · Issue 8
+@@ 64
+A subscription and a convenience store — why contract and spot prices move separately
+@@ 65
+Let's take apart the term "contract price" that this brief has used for eight weeks straight. Memory prices have two markets — the contract price is a subscription price, where big customers commit to volumes by the quarter, and the spot price is a convenience-store price, where small lots are bought and sold as needed. Contract prices set big device makers' costs, while the "price surge" in news headlines is usually made first by spot prices. Their relationship matters because of the order: when supply dries up, spot prices jump first, and at the next quarter's contract negotiations suppliers use those spot prices to raise contract prices — that is how Q2's +63% was made. Conversely, when the cycle turns, spot prices fall first too. That's why people who connect the fab floor and the market watch for a turn in spot prices before contract price announcements — more important than this week's "+13–18%" verdict (Headline 1) is the flow of spot prices that will signal the next inflection. It's also why this brief has been meaning to add spot price tracking to the metrics corner someday.
+@@ 66
+— This corner is a conceptual explanation based on the author's process experience and may differ from the details of actual contract practices.
+@@ 69
+Q3 DRAM contract price (settled forecast)
+@@ 70
+A sharp slowdown in slope from +58–63% last quarter (TrendForce) — Issue 2's debate closed
+@@ 71
+SOX winning streak
+@@ 72
+16 days
+@@ 73
+Longest in 32 years, +38.7% over the streak (reported) — five weeks after Issue 4's bear market
+@@ 74
+Nvidia market cap
+@@ 75
+World No. 1 — earnings on 8/26, the day the cycle bet is graded
+@@ 76
+※ Week 8 of our own time series — the contract price slope (Q2 +58–63% → Q3 +13–18%) and the SOX round trip (bear market → longest streak) are recorded as two sides of the same cycle.
+@@ 79
+<span class="d">8/20–21</span><span>First- and second-tier subscriptions for Yongin's first apartments — the competition ratio as the first real measure of housing demand (see Headline 3)</span>
+@@ 80
+<span class="d hot">8/26 (Wed)</span><span>Nvidia Q2 earnings — the day the cycle bet is graded, the source data for HBM orders</span>
+@@ 81
+<span class="d">8/27 (Thu)</span><span>Yongin apartment winners announced · Jackson Hole meeting opens (8/27–29) — the rate path and valuations (as reported)</span>
+@@ 82
+<span class="d">9/9 (Wed)</span><span>IEDM 2026 paper acceptance notices — a reading of the second-half R&amp;D map is booked (see Signals from papers)</span>
+@@ 85
+<b>Prediction markets</b>Polymarket puts a 95% probability on Nvidia data center revenue above $80 billion (reference indicator, reported).
+@@ 86
+<b>Returns</b>Before Nvidia's earnings, 10 chip stocks are already beating the S&amp;P 500 (reported).
+@@ 87
+<b>Conferences</b>The IEDM late-news paper deadline is today — each company's freshest results of the year are being submitted now.
+@@ 88
+<b>Prices</b>Mobile DRAM is the most gradual at +8–13% — see K-Radar for device makers' breathing room.
+@@ 93
+Nvidia night — where August 26 will tell us the cycle stands
+@@ 94
+Data center revenue, the next platform, China comments — and the Yongin subscription ratio too: we wrap up a week of real measurements.
+@@ 96
+<a {A12}>Q3 DRAM +13–18% — Seoul Economic Daily</a>
+@@ 97
+<a {A13}>Q3 increases in the 10% range — HuffPost Korea</a>
+@@ 98
+<a {A14}>Mobile DRAM +8–13% — Money Today (8.7)</a>
+@@ 99
+<a {A15}>Slower increases, weaker demand — BusinessPost</a>
+@@ 100
+<a {A16}>SOX longest streak — Yahoo Finance</a>
+@@ 101
+<a {A17}>Nvidia market cap $4.92T — AI Stocks Daily (8.14)</a>
+@@ 102
+<a {A18}>August earnings wave, Jackson Hole — 247WallSt (8.13)</a>
+@@ 103
+<a {A19}>10 stocks before Nvidia earnings — Seeking Alpha</a>
+@@ 104
+<a {A20}>Yongin's first private apartment sale — News1</a>
+@@ 105
+<a {A21}>Subscriptions open — Joongdo Ilbo (8.11)</a>
+@@ 106
+<a {A22}>IEDM 2026 Call for Papers — official</a>
+@@ 107
+<a {A23}>CFET and 3D circuits — IEEE Spectrum</a>
+@@ 108
+
+<span>Fab Lens · Issue 8</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 18, 2026 · Signals checked as of August 18, 2026</span>

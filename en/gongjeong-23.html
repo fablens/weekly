@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Overproduction With a 52-Week Wait — Fab Lens, Issue 23</title>
+<meta content="Fab Lens Issue 23. USTR named Korea for chip overproduction — while server DRAM lead times are 52 weeks. And SK hynix's 100-layer 3D DRAM roadmap." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Overproduction With a 52-Week Wait — Fab Lens, Issue 23" property="og:title"/>
+<meta content="Two words, shortage and overproduction, point at the same industry. Between USTR's logic and the numbers on the ground. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-23.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-23.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-23.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-23.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-23.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-23.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-23.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Overproduction with a 52-week wait", "datePublished": "2026-11-30T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-23.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-23.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "23"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the USTR probe tariff Korean memory?", "acceptedAnswer": {"@type": "Answer", "text": "No. DRAM, NAND, HBM and equipment are excluded; the target is fabs yet to be built, such as the Honam cluster (reported)."}}, {"@type": "Question", "name": "When will 3D DRAM arrive?", "acceptedAnswer": {"@type": "Answer", "text": "SK hynix gave a first target of 100 layers and mass production in 4–5 years (11.25 forum)."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-23.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 23</span></div>
+<h1>Overproduction<br/>with a 52-week wait</h1>
+<p class="deck">The U.S. Trade Representative named Korea for chip overproduction, citing Samsung and SK hynix's 70% DRAM share and the Honam cluster's ₩30 trillion investment over 15 years. Yet the facts this brief has recorded since Issue 14 point the opposite way — server DRAM lead times are 52 weeks, and customers are demanding contracts that guarantee supply through 2035. The same week, SK hynix put volume production of 100-layer 3D DRAM four to five years out. Shortage and overproduction: two words pointing at the same industry.</p>
+<div class="meta"><span><b>Published</b> Mon, November 30, 2026</span>
+<span><b>Signals checked</b> as of November 30, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="A microstructure cross-section contrasting two stacked structures side by side. On the left, bands of electrodes repeat regularly along the wall of a single deep vertical hole; on the right, different blocks and wiring interlock in a complex stack on every layer. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-f2a68ab424a8.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Fab Note</a><a href="#s-5">Metrics</a><a href="#s-6">Calendar</a><a href="#s-7">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">USTR's overproduction investigation, released November 25, named Korea — specifying the Honam cluster (₩30 trillion over 15 years) and citing a 70% DRAM share and 51% NAND share.<small>Proposed tariffs of up to 15%, 25% if talks fail · reports differ on the timing of a final decision (secondary reports)</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">But DRAM, NAND, HBM and equipment were excluded from these overproduction tariffs — because another provision (Section 232) already applies.<small>The target isn't the products sold now but the fabs yet to be built (reported)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">SK hynix sets a first stacking target of 100 layers for 3D DRAM, with volume production four to five years out. "The technology is all done; it takes time because we have to grow together with equipment companies."<small>November 25 Seoul National University AI chip forum · the answer to Issue 20's "why can't DRAM lie down?"</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>USTR overproduction probe — the proposal for Korea</h4><table><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody><tr><td>Tariff proposal</td><td>Up to 15% (25% if talks fail)</td></tr><tr><td>Share cited</td><td>DRAM 70%+ · NAND 51%</td></tr><tr><td>Excluded</td><td>DRAM, NAND, HBM, equipment (Section 232 applies)</td></tr><tr><td>Plan named</td><td>Honam cluster (₩30T over 15 years)</td></tr></tbody></table><div class="fnote">Source: Based on secondary reports</div></figure><figure class="fig"><h4>3D DRAM: the numbers SK hynix gave</h4><table><thead><tr><th>Item</th><th>Stated</th></tr></thead><tbody><tr><td>First stacking target</td><td>100 layers</td></tr><tr><td>To mass production</td><td>4–5 years</td></tr><tr><td>Possible extension</td><td>up to 1,000 layers</td></tr></tbody></table><div class="fnote">Source: 11.25 SNU AI semiconductor forum</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>When an industry with 52-week lead times is called overproduction<span class="lastweek">Issues 14 &amp; 18 follow-up</span></h3>
+<div class="takeaway">◆ Looking at the same industry, one side talks of shortage and the other of overproduction</div>
+<div class="card-grid"><p class="facts">In an overproduction investigation released November 25, the Office of the U.S. Trade Representative (USTR) took issue with Korea's chip support measures. It pointed out that Samsung Electronics and SK hynix hold more than 70% of the global DRAM market and 51% of NAND flash, making memory production excessively concentrated in Korea. The Honam chip cluster plan was cited specifically, saying streamlined permitting, expanded power and water infrastructure, and ₩30 trillion in investment over 15 years could contribute to oversupply. A tariff proposal of up to 15% for Korea, rising to 25% if talks fail, was presented. Reports differ on whether a final decision comes in March 2027 or implementation in January next year. The trade ministry maintained that Korea does not engage in structural overproduction and said it would continue negotiating (all based on secondary reports).</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>Let's line up the numbers from the ground that this brief has recorded. Issue 14: server DDR5 lead times of 52 weeks (eight times normal). Issue 15: more than 75% of Micron's 2027 volume already under contract. Issue 18: some customers demanding 10-year supply guarantees through 2035. Issue 21: suppliers getting less than the market average in an upswing because of long-term contracts. <b>The picture these numbers draw is chronic shortage.</b> So is USTR's logic wrong? Reading it that way misses the point. What trade authorities look at isn't current supply and demand but <b>the geographic concentration of production capacity</b>. The fact that Korean companies hold 70% of the DRAM market stays the same whether supply is short or overflowing, and from a security standpoint, the shorter it is, the bigger the problem. In other words, the word "overproduction" is less a supply-demand judgment than <b>the name of a bargaining chip</b>. What to rebut is the frame more than the numbers. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://en.sedaily.com/business/2026/11/26/us-targets-koreas-chip-subsidies-flags-25-percent-tariff" rel="noopener" target="_blank">Seoul Economic Daily — US Targets Korea's Chip Subsidies (11.26)</a> · <a href="https://en.nocutnews.co.kr/news/6613377" rel="noopener" target="_blank">NOCUTNEWS — Korean Chips Short in Supply Yet Overproduced?</a></div>
+</article>
+<article class="card reveal">
+<h3>Memory was exempted — the target isn't products but fabs</h3>
+<div class="takeaway">◆ America's gaze is on the fabs yet to be built</div>
+<div class="card-grid"><p class="facts">In the same announcement, memory chips such as DRAM, NAND flash and HBM, as well as chip equipment, were excluded from these overproduction tariffs, on the grounds that another trade provision (Section 232) already applies. The investigation covered 16 economies, with proposed measures for 14 of them. President Lee Jae-myung defended the government's role in fostering industry, and the government said it has no plans to significantly change its industrial policy (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>It left out the products and took issue only with support measures and expansion plans. Since it's not a picture of tariffs on DRAM being exported right now, the short-term earnings shock is limited. Instead, the direction of the pressure is clear — build the fabs planned for Honam in the U.S. In Issue 13 we covered talk of SK hynix investing in the U.S. and Japan, and in Issue 19 Samsung's ₩76 trillion chip investment announcement; this measure puts the <b>location</b> of that investment on the negotiating table. Through a process lens, the demand faces real constraints. Neither company has a memory front-end fab in the U.S., and building a new front-end fab ties up both tool lead times (Issue 17, ASML: "short supply through 2028") and people (Issues 13–14). Even if the decision were made tomorrow, wafers would come out in the 2030s. <b>Tariffs move by the quarter; fabs move by the decade</b> — that lag is the real difficulty in the negotiations. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://en.sedaily.com/world/2026/11/26/ustr-singles-out-honam-chip-cluster-warns-of-25-percent" rel="noopener" target="_blank">Seoul Economic Daily — USTR Targets Korean Memory Fabs (11.26)</a> · <a href="https://www.koreatimes.co.kr/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme" rel="noopener" target="_blank">The Korea Times — President defends state backing (11.29)</a></div>
+</article>
+<article class="card reveal">
+<h3>100 layers, and four to five years — a schedule for laying DRAM down is out<span class="lastweek">Issue 20 follow-up</span></h3>
+<div class="takeaway">◆ "The technology is all done. It takes time because we have to grow together with equipment companies"</div>
+<div class="card-grid"><p class="facts">At the "2026 Seoul National University AI Semiconductor Forum" held at SNU on November 25, SK hynix Distinguished Engineer (DE) Choi Kang-sik said the first stacking target for 3D DRAM is 100 layers. He said "combining multi-tier stacking with wafer bonding could scale up to as many as 1,000 layers," and predicted volume production of 100-layer 3D DRAM four to five years out. He went on to explain, "The technology for 3D DRAM is all done. But it takes a little time because we have to grow together with equipment companies." On China's pursuit, he said, "It's fair to say they've fully caught up in 3D NAND. We have the experience and know-how of 2D DRAM, so I think there's a barrier to entry, but they'll catch up quickly in 3D DRAM too." At the same event, Samsung Electronics VP Shim Ho-jun introduced zHBM, which stacks HBM directly on the GPU for 4–5× the bandwidth of HBM5, and the CXM prototype "MD320," which compresses memory up to 8× on an LPDDR basis.</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 20's Fab Note, covering "NAND lay down 30 years ago, so why can't DRAM?", we wrote "the question isn't whether it will happen but who gets there first" — and two weeks later, a party to the race put out a timetable. Three points matter. First, the figure of <b>four to five years</b> matches the industry assessment cited in Issue 20 that "it will take years" — meaning that even if the report of Nvidia asking TSMC for 3D DRAM (Issue 20) becomes reality, the current memory shortage won't be solved anytime soon. Second, "the technology is done and <b>we have to grow together with equipment companies</b>" dovetails exactly with ASML's "demand will outrun supply through 2028" in Issue 17 — what sets the pace of next-generation memory is equipment more than design. Third, his outlook that China "will catch up quickly" should be read alongside the trade debate in Headline 1. The fact that capacity is concentrated in Korea won't last forever. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.fnnews.com/news/202611251503184524" rel="noopener" target="_blank">Financial News, Newsis — SK hynix: "100-layer 3D DRAM in volume within 4–5 years" (11.25)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"Tariffs move by the quarter,<br/><span>fabs move by the decade</span>"</blockquote>
+<div class="who">— The lag that demands for U.S. production run into</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow reveal">
+<h3>Why Honam was named — a structure in which support becomes evidence<span class="lastweek">Issue 18 follow-up</span></h3>
+<p>The specific items in the Honam cluster plan USTR took issue with are streamlined permitting, expanded power and water infrastructure, ₩30 trillion in investment over 15 years, and tax benefits (reported). All of these items have been presented at home as the core of the Semiconductor Special Act and cluster support policy.</p>
+<div class="imp"><b>Policy takeaway</b> — In Issue 12 we noted that under the Semiconductor Special Act enforcement decree, "the state supports up to 100% of cluster infrastructure costs," and in Issue 18 we covered Samsung's ₩360 trillion Yongin blueprint. This time those support items were <b>quoted verbatim in another country's investigation</b>. Here the dilemma policy faces comes into focus — support for power, water and permitting is the means to unblock the clusters' real bottlenecks flagged in Issues 4–5, yet in trade disputes, that same means becomes evidence of subsidies. The practical distinction to draw is that <b>infrastructure support and production subsidies are different</b>. Governments in every country lay roads, transmission lines and water pipes, and if that's defined as a subsidy, industrial complex policy itself can't exist. It means the line to defend in negotiations lies not in "whether you supported" but in "what you supported," and preparing material that explains that distinction is the immediate task. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://en.sedaily.com/world/2026/11/26/ustr-singles-out-honam-chip-cluster-warns-of-25-percent" rel="noopener" target="_blank">Seoul Economic Daily — Honam cluster named (11.26)</a></div>
+</div>
+<div class="krow biz reveal">
+<h3>KV cache up 60× — Samsung's diagnosis and prescription</h3>
+<p>At the same forum, Samsung Electronics VP Shim Ho-jun diagnosed that "the capacity needed to store the KV cache (data that temporarily stores intermediate results of computation) per token has grown about 60× this year compared with 2024," adding that "HBM and DDR5 capacity have grown, but they're woefully short of handling it." As prescriptions, he presented zHBM, which stacks HBM directly on the GPU (4–5× the bandwidth of HBM5), a CXM prototype that compresses memory up to 8× on an LPDDR basis, and a "memory pool" in which multiple GPUs share memory (reported).</p>
+<div class="imp"><b>Business takeaway</b> — The 60× figure explains the root cause of the phenomenon covered in Issue 18: "servers are buying even mobile DRAM." As AI inference grows, <b>the memory holding conversation context</b> grows faster than model parameters, and capacity demand explodes accordingly. The prescriptions also point in a consistent direction — Issue 18's LPDDR-PIM, Issue 14's HBF, and this week's zHBM and CXM all lean not toward "make more" but toward "move less and pack more in." From an equipment and materials standpoint, if direct stacking on the GPU (zHBM) becomes reality, requirements for hybrid bonding and thermal management go up another notch, and CXL-based memory pools open a new market for module and controller companies. But both are still at the prototype or concept stage, and Samsung said only that it "can't name specific customers."</div>
+<div class="src">Source: <a href="https://www.fnnews.com/news/202611251503184524" rel="noopener" target="_blank">Financial News, Newsis — SNU AI semiconductor forum (11.25)</a></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 23</div>
+<h3>100 layers and 321 layers — not the same "layer"</h3>
+<p>Put "a first target of 100 layers for 3D DRAM" next to "SK hynix's 321-layer NAND" covered in Issue 12 and it looks strange. NAND is already at 321 layers and DRAM is only now targeting 100, which seems like less than a third of the level. But <b>"one layer" in the two numbers is an entirely different thing</b>.<br/><br/>A NAND layer is simple. You drill one deep hole into the wafer and wrap electrodes layer by layer along its wall, and each layer becomes a cell. The key is that <b>the hole is drilled only once</b>. Adding layers doesn't add process steps proportionally; only the burden of a deeper hole grows. That's how going past 300 layers was possible.<br/><br/>A DRAM layer is far heavier. Each cell needs both a transistor and a capacitor (see Issue 20), and the two must be connected with wiring. Stacking this vertically means <b>building new transistors on every layer</b>. It's not a structure where you drill once and you're done, like NAND; it's closer to completing one floor and then building another on top. Process steps grow almost in proportion to layer count, and thermal history piles up too — every time an upper layer is made, the lower layers are reheated and their hard-won properties change.<br/><br/>So the figure of 100 layers is a far more ambitious target than NAND's 100 layers. If an analogy is needed, NAND is <b>a construction job that sinks an elevator shaft once and hangs a door on each floor</b>, while DRAM is closer to <b>raising a building by laying new foundations and plumbing on every floor</b>. Both use the word "layer," but the process difficulty and cost structure differ.<br/><br/>That's why "the technology is all done, but we have to grow together with equipment companies" (Headline 3) is meaningful. Between stacking a few layers in the lab and getting them to work, and mass-producing 100 layers at yield, there has to be <b>equipment that can reproduce the process again and again</b>. Most of the four to five years isn't design but the time to build that equipment together. ASML's "short supply through 2028" seen in Issue 17 and this remark are the front and back of the same reality — who makes the next generation of memory first is also a question of who teams up with toolmakers first.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from each company's actual 3D DRAM structure and process methods.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">USTR's proposed tariff (Korea)</div>
+<div class="m-val down">Up to 15%</div>
+<div class="m-sub">25% if talks fail · memory and equipment excluded (secondary reports)</div>
+</div>
+<div class="metric">
+<div class="m-lab">Korea's DRAM / NAND share</div>
+<div class="m-val">70%+ / 51%</div>
+<div class="m-sub">Samsung and SK hynix combined, figures cited by USTR (secondary reports)</div>
+</div>
+<div class="metric">
+<div class="m-lab">3D DRAM first target / volume production</div>
+<div class="m-val up">100 layers / 4–5 years</div>
+<div class="m-sub">Presented by SK hynix · mentions scaling up to 1,000 layers (11/25 forum)</div>
+</div>
+</div>
+<div class="metric-note">※ Week 23 of our own time series. None of this issue's three metrics are confirmed measurements — the tariff is a proposed measure with reports differing on the timing of a final decision, the shares are figures cited by USTR, and the 3D DRAM schedule is a company executive's public remark. November's final export figures come out December 1 and will be reflected next issue.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">12/1 (Tue)</span><span>November final export data — the fourth run at a 50% monthly chip share (Issue 22 follow-up)</span></li>
+<li><span class="d">Early December</span><span>TSMC November revenue disclosure — monthly tracking round 3, the trend after October's +14.7%</span></li>
+<li><span class="d hot">12/12–16</span><span>IEDM 2026 (San Francisco) — grading day for the technology coordinates built up since Issue 12. The actual progress of 3D DRAM papers will be confirmed</span></li>
+<li><span class="d">Late December</span><span>Q4 memory contract prices settled — testing Issue 21's "commodity slowing, total widening" outlook</span></li>
+<li><span class="d">January 2027</span><span>Whether USTR measures take effect — a timing on which reports differ, to be checked (see Headline 1)</span></li>
+<li><span class="d">March 2027</span><span>Expected timing of USTR's final decision (as reported, subject to change)</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Trade</b>USTR's investigation covered 16 economies, with proposed measures for 14 of them (reported).</li>
+<li><b>Trade</b>The trade ministry maintains "it's not structural overproduction"; the government has no plans to change its industrial policy stance (reported).</li>
+<li><b>Technology</b>SK hynix: "It's fair to say China has fully caught up in 3D NAND, and it will catch up quickly in 3D DRAM too" (11.25 forum).</li>
+<li><b>Technology</b>Samsung zHBM — HBM stacked directly on the GPU, 4–5× the bandwidth of HBM5 (11.25 forum).</li>
+<li><b>Technology</b>Samsung CXM prototype "MD320" — LPDDR-based memory compressed up to 8×, a memory pool solution presented (11.25 forum).</li>
+<li><b>Demand</b>KV cache capacity per token up about 60× this year compared with 2024 (Samsung presentation, reported).</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Does the USTR probe tariff Korean memory?</summary><p>No. DRAM, NAND, HBM and equipment are excluded; the target is fabs yet to be built, such as the Honam cluster (reported).</p></details><details><summary>When will 3D DRAM arrive?</summary><p>SK hynix gave a first target of 100 layers and mass production in 4–5 years (11.25 forum).</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>3D DRAM</dt><dd>An effort to stack DRAM cells in layers like NAND. Aligning capacitors is the biggest hurdle.</dd><dt>NAND flash</dt><dd>Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>Section 232</dt><dd>The US trade law provision allowing tariffs on imports for national security.</dd><dt>Lead time</dt><dd>Time from order to delivery. The longer it gets, the tighter supply is.</dd><dt>Long-term contract (take-or-pay)</dt><dd>A multiyear volume purchase commitment. Take-or-pay means the buyer pays even if it does not take delivery.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 5 · official-source labels: 0 · (reported) labels: 8 · author interpretation/calculation labels: 5.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue23" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All USTR-related content in this issue is secondary material quoting domestic and foreign press reports, and we could not check the original directly — tariff rates, scope and timing vary by report and may change before a final decision. Figures on 3D DRAM and zHBM are company executives' remarks at a public forum, not confirmed roadmaps. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">Before the December stage</div>
+<p>November's final export figures on December 1 and IEDM 2026 opening on the 12th. The slot we booked in Issue 12 as "the December stage" is now ten days away — and then we'll also check how far this issue's 100-layer 3D DRAM has come at the paper stage.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (5)</summary>
+<ul>
+<li><a href="https://www.fnnews.com/news/202611251503184524" rel="noopener" target="_blank">SK hynix: "100-layer 3D DRAM in volume within 4–5 years" — Financial News, Newsis (11.25)</a></li>
+<li><a href="https://en.sedaily.com/business/2026/11/26/us-targets-koreas-chip-subsidies-flags-25-percent-tariff" rel="noopener" target="_blank">US Targets Korea's Chip Subsidies, Flags 25% Tariff — Seoul Economic Daily(11.26)</a></li>
+<li><a href="https://en.sedaily.com/world/2026/11/26/ustr-singles-out-honam-chip-cluster-warns-of-25-percent" rel="noopener" target="_blank">USTR Targets Korean Memory Fabs, Pressing for U.S. Investment — Seoul Economic Daily(11.26)</a></li>
+<li><a href="https://en.nocutnews.co.kr/news/6613377" rel="noopener" target="_blank">Korean Chips Short in Supply Yet Overproduced? — NOCUTNEWS</a></li>
+<li><a href="https://www.koreatimes.co.kr/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme" rel="noopener" target="_blank">President defends state backing for chip industry — The Korea Times(11.29)</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 23</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 30, 2026 · Signals checked as of November 30, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

@@ -1,0 +1,209 @@
+@@ 0
+All Roads Lead to Wednesday — Fab Lens, Issue 5
+@@ 1
+Fab Lens Issue 5. The market rebounds within a week, and on July 29 SK hynix's earnings and two-way conversion arrive on the same day.
+@@ 2
+All Roads Lead to Wednesday — Fab Lens, Issue 5
+@@ 3
+SOX rebounds, big tech's $725 billion capex reconfirmed, and SK hynix earnings plus two-way conversion on 7/29 — Korea's chip week through a process engineer's eyes.
+@@ 4
+Night-time equipment line in a long-running fab (AI-generated image)
+@@ 6
+Timeline of hybrid bonding
+@@ 7
+Fab Lens · Issue 5
+@@ 8
+All roads lead<br/>to Wednesday
+@@ 9
+A week after entering a bear market, the market came back saying "the AI trade goes on." And this Wednesday, July 29, SK hynix's Q2 results and two-way conversion between its common shares and ADRs arrive on the same day. The forecast that triggered a 15% plunge three weeks ago goes on trial, and the fate of the 26% premium is decided.
+@@ 10
+
+<span><b>Published</b> Mon, July 27, 2026</span>
+<span><b>Signals checked</b> as of July 27, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 14
+SOX jumps 5.2% in a day and Micron 12.2% — a week after the bear market began, "the AI trade goes on."<small>The four big tech companies' combined 2026 AI infrastructure spending forecast at $725 billion (reported)</small>
+@@ 15
+A double event on Wednesday (7/29) — SK hynix's Q2 results (consensus operating profit about ₩64 trillion) and two-way common/ADR conversion on the same day.<small>Operating margin seen at 75% · testing the "consensus miss" forecast behind the plunge three weeks ago</small>
+@@ 16
+Samsung pulls the first fab at the Yongin national complex forward 1–2 years to 2029 — last issue's "faster expansion" outlook becomes a set schedule.<small>Originally 2030–31 → 2029 (reported) · SK hynix's first Yongin fab starts in 2027</small>
+@@ 19
+Markets × rebound <span class="lastweek">Follow-up</span>
+@@ 20
+Back a week after the bear market — "the AI trade goes on"
+@@ 21
+◆ What the correction digested was expectations, not demand
+@@ 22
+After entering the bear market covered last issue, chip stocks turned around within a week. On Tuesday the 21st, right after the biggest weekly drop in 12 months, the SOX jumped 5.2% in a day and Micron rose 12.2%. Behind it were forecasts that the four hyperscalers (Amazon, Microsoft, Alphabet, Meta) would spend a combined $725 billion on AI infrastructure in 2026, and expectations that big tech earnings starting with Alphabet on the 23rd would reconfirm the spending trend. Wall Street said "the AI trade is still valid" (reported). Even after the correction, the SOX is up about 66% year to date.
+@@ 23
+<span class="lab">So what?</span>Round one of last issue's gap debate (real economy up vs. stocks down) ended in victory for the real economy — the reading is that the market digested overheated expectations more than slowing demand. But note that this rebound rests on the forecast that big tech will keep spending. That forecast itself gets tested this week as capex guidance in earnings reports, so this week may be more volatile than last. <i>(Author's interpretation)</i>
+@@ 24
+Sources: <a {A0}>Yahoo Finance</a> · <a {A1}>VT Markets</a> · <a {A2}>Capex $725B analysis (reported)</a>
+@@ 25
+Memory × D-2 <span class="lastweek">Follow-up</span>
+@@ 26
+Wednesday's double event — earnings and the start of conversion on the same day
+@@ 27
+◆ The trigger of the 15% plunge three weeks ago goes on trial
+@@ 28
+SK hynix reports Q2 results on the 29th. Consensus is about ₩84 trillion in revenue and about ₩64 trillion in operating profit (+597% YoY), with some expecting an operating margin above 75% (reported). The same day, two-way conversion between common shares and ADRs is allowed — the first time the mechanism for unwinding the 26% ADR premium covered in Issue 4 comes into play. Since the 15.4% plunge in common shares three weeks ago was triggered by a report forecasting results 8% below consensus (see Issue 4), this release is also that forecast's answer sheet.
+@@ 29
+<span class="lab">So what?</span>Here's the order to watch. ① Do results hold consensus (₩64 trillion)? If so, the plunge three weeks ago is confirmed as an overreaction. ② Comments on 2027 volumes and prices on the call — after "sold out" (see Issue 3), the focus is next year's contract terms. ③ How fast the premium narrows on conversion day one — if arbitrage piles in, which side moves to converge, ADRs or common shares, is the last data point of this listing experiment. How a 75% operating margin is possible is explained separately in the Fab Note below.
+@@ 30
+Sources: <a {A3}>Financial News (7.26)</a> · <a {A4}>Geumgang Ilbo</a>
+@@ 31
+Yongin × schedule cut <span class="lastweek">Follow-up</span>
+@@ 32
+Samsung moves its first Yongin fab to 2029 — "one to two years earlier"
+@@ 33
+◆ Four weeks of "schedule cut" news — now the bottleneck is infrastructure
+@@ 34
+Samsung Electronics has reportedly rescheduled the first of six fabs at the Yongin national complex to start operating in 2029, one to two years earlier than the original 2030–31. SK hynix's first Yongin fab is due to start in 2027, focused on HBM and 10nm-class DRAM. Analysts say the chip shortage has ignited a race to add fabs.
+@@ 35
+<span class="lab">Policy takeaway</span>From Issue 1 (December groundbreaking target) to Issue 2 (P5's early start) to Issue 4 (faster expansion outlook) to this week (a firmly earlier start year), schedule-cut news has run all month. The planning bottleneck is now clearly infrastructure — given the grid debate in Issue 4, a 2029 start pulls the deadlines for transmission lines and water forward just as much. One more point from the process side: pulling the start date forward compresses equipment move-in and qualification (see Issue 3's Fab Note), so delivery competition among equipment makers and suppliers, and demand for people, move first.
+@@ 36
+Sources: <a {A5}>Herald Business</a> · <a {A6}>Global Economic</a>
+@@ 37
+"One number on Wednesday<br/><span>ends three weeks of debate</span>"
+@@ 41
+Yongin · Operating roadmap
+@@ 42
+SK hynix in 2027, Samsung in 2029 — Yongin's timetable takes shape
+@@ 43
+◆ Fab start years are the suppliers' ordering calendar
+@@ 44
+With the schedule cut in Headline 3, Yongin's operating roadmap has become concrete: SK hynix's first fab in the general industrial complex in 2027 (HBM, 10nm-class DRAM) and Samsung's first fab in the national complex in 2029. The two companies will bring giant fabs online in sequence, two years apart.
+@@ 45
+<span class="lab">Business takeaway</span>Apply the lag formula from Issue 3's Fab Note and you get an ordering calendar: equipment for the fab starting in 2027 effectively moves in from now, and for the 2029 fab from around 2027. So Yongin's equipment and materials orders won't come in a single wave but in steps every two years — suppliers' expansion and hiring plans should be matched to those steps. <i>(Author's interpretation)</i>
+@@ 46
+Source: <a {A7}>Herald Business</a>
+@@ 47
+Honam · Suppliers
+@@ 48
+"The real beneficiaries of Honam chips are suppliers" — the debate over who benefits first
+@@ 49
+◆ In a new cluster, money starts flowing somewhere other than the fab
+@@ 50
+As talk of a Honam cluster continues, analysts say the real benefits will go to equipment, materials and components suppliers before large fabs (reported) — because in the sequence of site preparation, utilities, cleanroom construction and equipment move-in, revenue appears from the bottom of the value chain first.
+@@ 51
+<span class="lab">Business takeaway</span>As with the Hiroshima case in Issue 3, it is the ecosystem rather than the fab that first makes a cluster real. If the Honam option moves to a final decision, infrastructure, construction and utilities benefit first, then equipment and materials. But since this is still at the policy design stage (see Issue 3: industry caution), it is safer to hold investment decisions until there is a groundbreaking to point to.
+@@ 52
+Source: <a {A8}>Korea Daily (U.S.)</a>
+@@ 53
+Markets · Korean stocks
+@@ 54
+Korean chip stocks also working through the correction — Wednesday sets their direction
+@@ 55
+◆ July in KOSPI chip stocks mirrored the global SOX
+@@ 56
+Samsung Electronics and SK hynix shares also fell sharply during July's global correction (reported). Confirmation of big tech capex and SK hynix's results are cited as conditions for a rebound — both arrive this week.
+@@ 57
+<span class="lab">Business takeaway</span>If Wednesday's results hold consensus and big tech guidance stays intact, July's correction will be filed as "digesting expectations" (see Headline 1). If not, August becomes round two of the cycle debate. Either way, the next issue will sort it out with answers in hand.
+@@ 58
+Source: <a {A9}>Financial News</a> and other reports
+@@ 60
+Stories two to three years ahead of the news — the "shift to hybrid bonding" previewed in Issue 1 is back with conference data.
+@@ 61
+ECTC 2026 · Packaging <span class="lastweek">Issue 1 follow-up</span>
+@@ 62
+The day bumps disappear — hybrid bonding reaches 450nm pitch and 98% yield
+@@ 63
+◆ Issue 1's preview came back as numbers: the door to 32-high HBM is opening
+@@ 64
+At ECTC 2026, the top packaging conference held in late May, there was a flood of progress on hybrid bonding (joining copper to copper directly without bumps). Applied Materials and EV Group demonstrated 98% yield across 20 million interconnects at a 450nm pitch (about 1/10 of today's 4–5µm in volume production), and Intel reported low-temperature bonding at 175–200°C using fine-grained copper. The industry sees the technology as the key gateway to HBM of 32 layers and up and to memory bonded directly to CMOS.
+@@ 65
+Volume today 4–5µm
+@@ 66
+Mostly logic stacking
+@@ 68
+450nm, 98% demo
+@@ 69
+Low-temp process progress
+@@ 70
+HBM validation
+@@ 71
+16-high+ generation
+@@ 73
+32-high HBM
+@@ 75
+<span class="lab">What it means</span>In Issue 1 we wrote that hybrid bonding comes after MR-MUF vs. TC-NCF — and at this conference there was progress on both of that shift's gateways at once. Finer pitch (450nm) raises interlayer connection density per unit area roughly a hundredfold and pushes back the limit on layer count, while low-temperature bonding (175°C) reduces the cumulative heat load of bonding layer after layer. What remains is a battle over surfaces — CMP planarization quality and bonding-interface cleanliness decide yield, a war of materials and surface engineering. For Korea, bonders, CMP slurries and pads, and cleaning materials are the direct beneficiaries on a five-year horizon, and the structural opportunity is that the two Korean companies leading HBM are the biggest buyers of this shift. <i>(Author's interpretation)</i>
+@@ 76
+Sources: <a {A10}>AMAT·EVG 450nm demo</a> · <a {A11}>Semiconductor Engineering</a> · <a {A12}>SemiAnalysis ECTC 2026</a>
+@@ 79
+FAB NOTE · Issue 5
+@@ 80
+How a 75% operating margin is possible — collecting rent on a paid-off house
+@@ 81
+One number to watch in Wednesday's results is the margin — an expected 75% operating margin (Headline 2) sounds unrealistic by manufacturing standards. The secret is depreciation. A big chunk of memory cost isn't materials but depreciation on fabs and equipment, a cost spread over several years after start-up that disappears once it runs out. But a fully depreciated fab keeps turning out wafers — so a memory company in a boom is like a landlord collecting rent on a house whose mortgage is paid off. Add a supercycle and the structure explodes: with costs low because depreciation has ended and prices rising by double digits every quarter, almost all of each increase becomes profit. In reverse, the same structure explains how brutal downturns are — depreciation doesn't care about market conditions, so when prices break, the same fab becomes a machine posting trillions of won in losses every quarter. An industry where a 75% margin and -30% come out of the same factory: that is memory.
+@@ 82
+— This corner is a conceptual explanation based on the author's process experience and may differ from the current cost structure of any specific company.
+@@ 85
+SOX rebound (7/21)
+@@ 86
+One-day gain · back a week after the bear market (-20% last week) · YTD +66%
+@@ 87
+SK hynix 2Q consensus
+@@ 88
+₩64T
+@@ 89
+Operating profit (won), out 7/29 — 75% margin expected (reported)
+@@ 90
+Big tech AI capex (4 companies)
+@@ 91
+Combined 2026 forecast (reported) — guidance tested in this week's earnings
+@@ 92
+※ Last week's metric (Issue 4): SOX 11,674 · bear market → rebound this week. The index close was not final at publication and will be updated next issue.
+@@ 95
+<span class="d hot">7/29 (Wed)</span><span>SK hynix Q2 results — consensus operating profit ₩64 trillion; testing the forecast behind the plunge three weeks ago</span>
+@@ 96
+<span class="d hot">7/29 (Wed)</span><span>SKHY two-way common/ADR conversion begins — watching how fast the 26% premium unwinds</span>
+@@ 97
+<span class="d">5th week of July</span><span>Microsoft, Meta, Amazon earnings — AI capex guidance as the final test of the rebound logic (as reported)</span>
+@@ 98
+<span class="d hot">Late July</span><span>Samsung Electronics final Q2 results — profit by division and HBM4's contribution (previewed since Issue 3)</span>
+@@ 99
+<span class="d">Early August</span><span>First apartment sale in the Yongin cluster (see Issue 4)</span>
+@@ 102
+<b>Memory</b><span>Micron +12.2% in a day — the biggest loser of the correction becomes the biggest gainer of the rebound (7.21, reported).</span>
+@@ 103
+<b>Earnings season</b><span>Big tech super-week starting with Alphabet (7.23) — the point to watch is capex guidance, not profit.</span>
+@@ 104
+<b>Packaging</b><span>Hybrid bonding progress from ECTC 2026 — see Signals from papers; the preview from Issue 1 delivered.</span>
+@@ 105
+<b>Yongin</b><span>SK hynix 2027 → Samsung 2029 — Yongin's operating timetable complete (see Headline 3).</span>
+@@ 106
+<b>Supply</b><span>The shortage continues — the "fab expansion race" frame has become the default in Korean coverage (reports).</span>
+@@ 111
+The numbers Wednesday left behind — the truth about ₩64 trillion and the premium's fate
+@@ 112
+SK hynix results, the first week of two-way conversion, Samsung's final results, big tech capex — a week's flood of answer sheets on one page.
+@@ 113
+Show all sources (12)
+@@ 114
+<a {A13}>"The AI trade goes on" — Yahoo Finance</a>
+@@ 115
+<a {A14}>Chip stocks rebound, earnings season — VT Markets</a>
+@@ 116
+<a {A15}>Capex $725B analysis — report</a>
+@@ 117
+<a {A16}>August rebound outlook, bottoming — BigGo Finance</a>
+@@ 118
+<a {A17}>SK hynix 2Q operating profit ₩64T, 75% margin expected — Financial News (7.26)</a>
+@@ 119
+<a {A18}>SK hynix earnings date — Geumgang Ilbo</a>
+@@ 120
+<a {A19}>Samsung pulls Yongin start 1–2 years forward — Herald Business</a>
+@@ 121
+<a {A20}>SK hynix 2027 start — Global Economic</a>
+@@ 122
+<a {A21}>Honam beneficiaries are suppliers — Korea Daily</a>
+@@ 123
+<a {A22}>AMAT·EVG 450nm hybrid bonding at 98% — ECTC 2026</a>
+@@ 124
+<a {A23}>ECTC 2026 review — SemiAnalysis</a>
+@@ 125
+
+<span>Fab Lens · Issue 5</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published July 27, 2026 · Signals checked as of July 27, 2026</span>

@@ -1,0 +1,177 @@
+@@ 0
+A ₩190 Trillion Quarter, a 52-Week Lead Time — Fab Lens, Issue 14
+@@ 1
+Fab Lens Issue 14. Samsung and SK hynix's Q3 operating profit forecast at ₩190 trillion, server DDR5 lead times of 52 weeks, and tungsten up eightfold. Fab Note: lead times.
+@@ 2
+A ₩190 Trillion Quarter, a 52-Week Lead Time — Fab Lens, Issue 14
+@@ 3
+Korea's first ₩100 trillion quarterly operating profit is in sight, while server DRAM lead times have stretched to a year. And tungsten prices are up eightfold. Korea's chip week through a process engineer's eyes.
+@@ 4
+Looking up at the OHT transport rail on a fab ceiling. Wafer carriers hang in a line along the rail, stretching endlessly into the distance, while the orange status lights of the tool bays below line up in the dark. (AI-generated image)
+@@ 6
+Fab Lens · Issue 14
+@@ 7
+A ₩190 trillion quarter,<br/>a 52-week lead time
+@@ 8
+Samsung Electronics and SK hynix's combined Q3 operating profit: ₩190 trillion. The first ₩100 trillion quarterly operating profit by a Korean company is in sight. Yet the same week, lead times for server DDR5 stretched to 52 weeks, and tungsten prices rose eightfold in a year and a half. The numbers of the boom and the numbers of supply constraints are growing in the same direction — in fact, they're the same story.
+@@ 9
+
+<span><b>Published</b> Mon, September 28, 2026</span>
+<span><b>Signals checked</b> as of September 28, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 10
+<a {A0}>Top 3</a><a {A1}>Global headlines</a><a {A2}>K-Radar</a><a {A3}>Signals from standards</a><a {A4}>Fab Note</a><a {A5}>Metrics</a><a {A6}>Calendar</a><a {A7}>Quick hits</a>
+@@ 13
+Samsung ₩111 trillion, SK hynix ₩78 trillion — combined Q3 operating profit forecast at ₩190 trillion. A quarterly operating profit above ₩100 trillion would be a first for a Korean company.<small>Based on WISEfn consensus (reported) · Samsung on track for its fourth straight record quarter</small>
+@@ 14
+Server DDR5 lead times of up to 52 weeks — eight times normal (6 weeks). It's become a market where you order and wait a year.<small>Commodity DRAM is drying up structurally as capacity goes to HBM (KB Securities, reported)</small>
+@@ 15
+Tungsten APT price from $342 to $2,950 a ton — eightfold in a year and seven months.<small>The second reason for the "metal swap" in Issue 12 comes to light — not just performance but the supply chain</small>
+@@ 18
+A ₩100 trillion quarterly operating profit — a number Korean manufacturing has never reached
+@@ 19
+◆ When records fall four quarters running, it's no longer an event but a phase
+@@ 20
+According to WISEfn, Samsung Electronics' expected Q3 revenue is ₩204.7647 trillion and operating profit ₩111.3772 trillion (up 137.9% and 815.5% year on year, respectively). It would be the first time a Korean company has topped ₩100 trillion in quarterly operating profit, and a fourth straight record quarter, beating Q2's all-time high (₩89.4924 trillion). SK hynix is estimated at revenue of ₩99.5381 trillion and operating profit of ₩78.1291 trillion (revenue +307.1%, operating profit +586.3%). The two companies' combined operating profit is around ₩190 trillion. All are brokerage estimates; final results will be announced from October.
+@@ 21
+<span class="lab">So what?</span>Look less at the size of the number than at where the profit comes from. Samsung's Q3 HBM4 revenue is estimated to more than triple from the previous quarter, and HBM4 is estimated to exceed 60% of total HBM revenue in the second half (reported). In other words, this profit comes from product mix, not volume — the same wafers are being made into something more expensive. Through a process lens, this structure comes at a price. Making one more HBM wafer means making one fewer commodity DRAM wafer, and the result is the very next headline. In Issues 6 and 8 we asked about "the length of the plateau," and this week's answer is: the plateau isn't over yet, but it's getting narrower. <i>(Author's interpretation)</i>
+@@ 22
+Source: <a {A8}>News1, Financial News — record Q3 forecasts (9.28)</a>
+@@ 23
+Order and wait a year — what a 52-week server DDR5 lead time says
+@@ 24
+◆ The shortage came not from rising demand but from giving production space to HBM
+@@ 25
+As of September, lead times for high-capacity server DDR5 have reportedly stretched to as long as 52 weeks — more than eight times a normal market lead time of 6 weeks (KB Securities head of research Kim Dong-won, reported). Behind it is a reallocation of capacity. By KB Securities' estimates, HBM's share of Samsung Electronics' total DRAM capacity rises from 27% in 2025 to 33% in 2026 and 40% in 2027, while commodity DRAM's share falls from 73% → 65% → 59%. Q3 commodity DRAM contract prices are expected to rise 13–18% from the previous quarter, and NAND 10–15% (TrendForce).
+@@ 26
+<span class="lab">So what?</span>A 52-week lead time is a scarier number than price. Prices can be adjusted through negotiation, but <b>lead times can't physically be shortened</b> — fab capacity doesn't grow in a month, and moving tools switched to HBM lines back to commodity DRAM takes time and money too (see Fab Note). The losses of this structure fall on those below the three memory makers. Server, PC and industrial device makers, Korea's mid-sized equipment and module companies, and late-coming data centers that need to lay down AI infrastructure can't get parts even with money in hand. It means a phase has begun in which the memory boom spreads into procurement constraints for downstream industries, and it's something policy should look at too. <i>(Author's interpretation)</i>
+@@ 27
+<span class="lab">Policy takeaway</span>The indicator that exports are at a record (Issue 11) and the reality that Korea's device industry can't get memory hold true at the same time. If the fruits of the chip boom concentrate in a few large companies while the cost falls on downstream SMEs and mid-sized firms through procurement costs, support policy needs to look at "domestic allocation" and "downstream procurement" alongside "support for expansion." But this area collides with companies' freedom to sell, so providing information and improving contract practices is more realistic than intervention.
+@@ 28
+Source: <a {A9}>News1, Financial News — DDR5 lead times of 52 weeks (9.28)</a>
+@@ 29
+Tungsten up eightfold — one more reason to swap metals<span class="lastweek">Issue 12 follow-up</span>
+@@ 30
+◆ A swap meant to cut resistance by 40% is now a supply chain issue too
+@@ 31
+The price of ammonium paratungstate (APT), the international benchmark for tungsten, rose more than eightfold from $342.50 a ton in February 2025 to $2,950 a ton as of September 18, 2026 (Fastmarkets). It's the result of China's commerce ministry designating tungsten ore and cemented carbide products as dual-use military-civilian items and controlling exports to the West. China accounts for about 80% of global tungsten production (USGS). Against this backdrop, U.S.-based Elmet Group acquired a 4.99% stake in Vietnam's Masan High-Tech Materials, the world's largest tungsten processing site outside China, for about $125 million, and signed a long-term purchase agreement for 1,250 tons a year over eight years (Nikkei Asia, 9.25 local time). Elmet had earlier won, as sole bidder, a stockpiling contract worth about $2 billion from the U.S. Defense Logistics Agency.
+@@ 32
+<span class="lab">So what?</span>In Issue 12 we covered Samsung's IEDM paper on swapping NAND word line metal from tungsten (W) to molybdenum (Mo), cutting contact resistance by 40%. Then we read the swap as <b>a matter of performance</b>. This week's numbers add <b>a matter of supply chain</b> — one country holds 80% of a metal used for 30 years, and when it tightened exports, the price went up eightfold. Chip-grade tungsten is a smaller share of total demand than defense or cutting tools, so this isn't a picture of fabs stopping tomorrow. But for anyone drawing up a materials roadmap, the equation changes: the reward of 40% lower resistance gains an extra line item, "reducing dependence on China." From the standpoint of Korea's equipment and materials suppliers, it reads as a signal that the entry window on the molybdenum and ruthenium precursor side (Issue 12) has widened that much more. <i>(Author's interpretation)</i>
+@@ 33
+Source: <a {A10}>Global Economic — Elmet acquires a stake in Vietnam's Masan (9.26)</a>
+@@ 34
+"Prices can be adjusted through negotiation,<br/><span>but lead times can't be shortened</span>"
+@@ 35
+— Why a 52-week lead time weighs more than a price tag
+@@ 38
+"There are no people" — fabs are multiplying, but there's no one to staff them<span class="lastweek">Issue 13 follow-up</span>
+@@ 39
+Reports say Samsung Electronics is expanding local hiring for 2nm volume production at its Taylor fab in the U.S. Earlier, reports at home also pointed to the gap between the chip workforce needed in the coming years and actual supply. This is in the same vein as the SK hynix U.S./Japan investment talk summarized in Issue 13 and an industry official's remark that "the conditions and environment for siting a fab are demanding."
+@@ 40
+<b>Policy takeaway</b> — All three headlines in this issue point to the same place. There's money (₩190 trillion) and there are orders (a 52-week wait), but there aren't enough places to make things or people to make them. It means the constraint that sets the speed of expansion has shifted from capital to people, land and power. Workforce policy takes at least three to five years to show results, so even starting now it lands in the early 2030s — something to handle as one bundle with Yongin's housing problem in Issue 9 and the power grid homework in Issue 12.
+@@ 41
+Source: combined reports on Samsung expanding local U.S. hiring (9.27)
+@@ 42
+Glass substrate carriers ×2.5 — a domestic supplier signal from HBM4 expansion
+@@ 43
+Reports say Samsung Electronics is sharply increasing procurement of glass substrate carriers to support expanded HBM4 production, aiming to absorb about 2.5 times 2026's volume in 2027, at 50,000 sheets a month (9.22).
+@@ 44
+<b>Business takeaway</b> — This procurement expansion is concrete evidence for the story that the higher the HBM generation, the more the contest is decided in packaging rather than cells (Issue 13 Fab Note). Glass substrate carriers are auxiliary materials that hold stack warpage in check during high-temperature, high-pressure bonding, and the requirements get tougher as stack height rises. Procurement volume ×2.5 means order visibility for related materials and auxiliary suppliers is secured through 2027. The trend we described in the first issue — "added value moves to the back end" — has now come down to the auxiliary-materials level.
+@@ 45
+Source: reports on Samsung expanding HBM4 glass substrate carrier procurement (9.22)
+@@ 46
+Signals from standards
+@@ 47
+This issue we read a standards document instead of a paper. A standard comes later than a paper and earlier than a product — evidence that the industry has agreed on a direction.
+@@ 48
+After HBM comes HBF — the first spec to solve the capacity bottleneck with NAND
+@@ 49
+◆ A declaration: capacity once stacked with expensive DRAM will be stacked with cheap NAND
+@@ 50
+SK hynix and SanDisk released the first standard specification for High Bandwidth Flash (HBF) (August 2026, FMS and OCP). It defines up to 512GB in two configurations stacking NAND dies 8 and 16 high, and specifies bandwidth in three grades from about 0.4TB/s to 3.0TB/s. For the connection to the processor, it adopts the open chiplet standard UCIe so it can attach to both GPUs and CPUs. Along with electrical characteristics, the standard includes reliability and packaging guidelines for the stacking process and even software usage guidelines. Samsung Electronics and Micron reportedly haven't joined yet and are watching (reported).
+@@ 51
+Why now
+@@ 52
+AI memory's bottleneck is moving from bandwidth to capacity
+@@ 53
+HBM solved the bandwidth problem, but capacity is still expensive. Because it stacks DRAM dies, cost per GB is high, and it connects to the 52-week lead time (Headline 2) in that the same DRAM capacity must be handed over to HBM. HBF's idea is to secure capacity by stacking NAND, with a far lower cost per GB, while delivering much higher bandwidth than SSDs. As long as model parameters keep growing, demand in this direction is structural.
+@@ 54
+The process view
+@@ 55
+The difficulty of stacking NAND like HBM
+@@ 56
+NAND dies are bigger and thicker than DRAM and have lower write endurance (P/E cycles). Stack them 16 high and attach them next to a processor, and heat, warpage and lifetime management all become problems at once. That's why the standards document includes stacking reliability and packaging guidelines — it means process problems are being carried along from the spec-setting stage.
+@@ 57
+<span class="lab">What it means</span>Read the timeline conservatively. Releasing a standard is <b>the start of agreement</b>, not volume production, and a spec that Samsung and Micron haven't joined isn't yet an industry standard. It usually takes two to four years from a standard's release to commercial products. But there's something notable from Korea's standpoint. Korea won in HBM because it was strong in DRAM, but HBF is a NAND game — the competitive landscape in NAND differs from DRAM, with players like SanDisk and Kioxia out front. If the HBM share reshuffle seen in Issue 13 (50% vs. 33%) happens at every generational change, HBF is <b>a transition in which not the generation but the product family itself changes</b>. The position of Korea's NAND business will be decided in this spec contest. <i>(Author's interpretation)</i>
+@@ 58
+Source: <a {A11}>Herald Economy — SK hynix and SanDisk release the first HBF standard spec</a>
+@@ 61
+FAB NOTE · Issue 14
+@@ 62
+A 52-week lead time — the kitchen is already full, and just changing the menu takes two months
+@@ 63
+Hearing "a one-year lead time" makes it sound like the factory is lazy, but inside the fab it's a completely different picture. The time it takes for a wafer to go in and come out as a finished product is called TAT (turn-around time). In DRAM, layers are built up over hundreds of steps, and because several layers take turns on the same tools, wafers keep waiting in line inside the fab. Pure processing time alone is short, but actual TAT including wait time is typically <b>two to three months</b>. In other words, even if you raise starts today, the results come out a quarter later.<br/><br/>Then there's a second wall. Switching capacity from HBM to commodity DRAM, or the other way, isn't a switch. When the product changes, the reticles (lithography masks) change, the recipes change and the tool settings change. After the change comes another round of checking that the first lot comes out to spec. Switching one line takes weeks to months, and production effectively stops in the meantime. So companies don't reverse course lightly — because it's <b>a nearly irreversible decision</b>.<br/><br/>A third factor piles on top. Building new capacity means building a fab, and a fab demands power, water and people (see K-Radar). In the end, the 52-week figure is less "orders are backed up" than a confession that <b>"this is simply the time unit of this industry."</b> In restaurant terms, it's not that customers have flooded in; the kitchen is already full of a pricier tasting menu, and just changing the menu takes two months. Even if AI demand flips within months, fabs can't follow at that speed. The reason supply doesn't grow in a boom and the reason production cuts come late in a bust are exactly the same.
+@@ 67
+Q3 operating profit (consensus)
+@@ 68
+₩190T
+@@ 69
+Samsung ₩111.4T + SK hynix ₩78.1T — not final (WISEfn, reported)
+@@ 70
+Server DDR5 lead time
+@@ 71
+52 weeks
+@@ 72
+More than 8× a normal 6 weeks (KB Securities, as of September, reported)
+@@ 73
+Tungsten APT price
+@@ 74
+From $342.50 in February 2025 → as of 9/18, more than 8× (Fastmarkets)
+@@ 75
+※ Week 14 of our own time series. Micron's fiscal Q4 earnings (9/30) and September export data (10/1) fall after this issue's publication date, so they move to next issue once more — a second carry-over after Issue 13, because Monday publication and month-end events don't line up. Next issue grades both together.
+@@ 78
+<span class="d">9/28 (Mon)</span><span>Yongin non-ranked winners announced — checking whether the 126 units (Issue 13) were filled; results settled next issue</span>
+@@ 79
+<span class="d hot">9/30 (Wed)</span><span>Micron fiscal Q4 earnings (after the U.S. close) — grading Issue 7's guidance of about $50B and Issue 11's HBM expansion plans</span>
+@@ 80
+<span class="d hot">10/1 (Thu)</span><span>September export data — whether chips top $40B for a fourth straight month and pass a 50% share (Issue 11 follow-up)</span>
+@@ 82
+<span class="d hot">Early October</span><span>Samsung Electronics Q3 preliminary results — checking whether quarterly operating profit tops ₩100 trillion (grading Headline 1)</span>
+@@ 86
+<b>HBM</b>2026 global HBM market revenue forecast at $54.6 billion (about ₩74.6 trillion), +58% year on year — SK hynix estimate (reported).
+@@ 87
+<b>Supply and demand</b>Citi forecasts bit demand growth of 62% in 2027 and 69% in 2028 vs. DRAM supply growth of 19% and 22% — supply constraints to persist (reported).
+@@ 88
+<b>Memory</b>Intel CEO Lip-Bu Tan: "Memory shortages and soaring prices will deepen next year" (AI Infra Summit, reported).
+@@ 89
+<b>Policy</b>U.S. Congress moves to phase out Chinese optical transceivers — possible windfall for Korean companies (reported).
+@@ 90
+<b>Power</b>Texas grid restricts new connections after 474GW of speculative interconnection requests — big tech works around it with direct cash investment (reported). The U.S. version of Yongin's power homework (Issues 4–5).
+@@ 91
+<b>Macro</b>Oil falls on optimism over Hormuz talks, and all three major New York indices rise (9/25 local) — the "oil stability" path flagged in Issue 13 continues.
+@@ 94
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers and standards. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All Q3 earnings figures in this issue are brokerage estimates, not final results, and will be graded here when preliminary results are announced in October. This brief is not investment advice.
+@@ 96
+Grading week — Micron, exports and ₩100 trillion
+@@ 97
+Micron's earnings on September 30, export data on October 1, Samsung's preliminary results in early October. We open three postponed scorecards at once.
+@@ 98
+Show all sources (6)
+@@ 99
+<a {A12}>"Samsung ₩111T, SK hynix ₩78T": record Q3 forecasts — News1, Financial News (9.28)</a>
+@@ 100
+<a {A13}>"Breaking China's tungsten monopoly": Elmet buys a stake in Vietnam's Masan — Global Economic (9.26)</a>
+@@ 101
+<a {A14}>HBM share 50%, market forecast at $54.6B — Global Economic (9.25)</a>
+@@ 102
+<a {A15}>SK hynix and SanDisk release the first HBF standard spec — Herald Economy</a>
+@@ 103
+<a {A16}>Samsung raises HBM4 glass substrate carrier procurement 2.5× — Global Economic (9.22)</a>
+@@ 104
+<a {A17}>"There are no people": Samsung hires locally in the U.S. for 2nm — Global Economic (9.27)</a>
+@@ 105
+
+<span>Fab Lens · Issue 14</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published September 28, 2026 · Signals checked as of September 28, 2026</span>

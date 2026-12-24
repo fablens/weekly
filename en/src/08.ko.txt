@@ -1,0 +1,180 @@
+@@ 0
+기울기는 꺾였는데, 연승은 계속된다 — 공정한 시선 8호
+@@ 1
+工程의 눈으로 읽는 반도체 위클리 8호. 3분기 계약가 논쟁의 결말, SOX 사상 최장 16일 연승, 그리고 오늘 시작된 용인 첫 아파트 청약.
+@@ 2
+기울기는 꺾였는데, 연승은 계속된다 — 공정한 시선 8호
+@@ 3
+3Q 계약가 +13~18%로 결말, SOX 32년 역사상 최장 연승, 용인 청약 개시 — 工程의 눈으로 읽는 반도체 위클리.
+@@ 4
+계약 서류 위에 놓인 웨이퍼 (AI 생성 이미지)
+@@ 6
+IEDM 2026 일정
+@@ 7
+공정한 시선 · 반도체 위클리 8호
+@@ 8
+기울기는 꺾였는데,<br/>연승은 계속된다
+@@ 9
+3분기 계약가는 D램 +13~18% — 2호부터 추적한 '기울기 논쟁'이 완만론의 승리로 끝났다. 가격의 기울기가 꺾이는 사이, 주가는 반대로 달렸다: SOX 16거래일 연승, 32년 역사상 최장. 그리고 오늘, 용인 클러스터 첫 아파트의 청약이 시작된다.
+@@ 10
+
+<span><b>발행</b> 2026. 8. 18.(화)</span>
+<span><b>글로벌 신호 확인</b> 2026년 8월 18일 자</span>
+<span><b>읽는 시간</b> 약 9분</span>
+
+@@ 14
+3분기 계약가 결말 — D램 +13~18%, NAND +10~15% (TrendForce). 상승은 계속, 기울기는 절반 이하로.<small>2분기 +58~63%에서 급둔화 · "소비자 수용 한계 도달" · 2호 논쟁의 결말</small>
+@@ 15
+SOX 16거래일 연승 — 32년 지수 역사상 최장, 연승 기간 +38.7%. 엔비디아 시총 4.92조 달러.<small>7월 약세장 진입(4호)에서 한 달 만의 반전 · 다음 고비는 8/26 엔비디아 실적</small>
+@@ 16
+용인 클러스터 첫 아파트 청약, 오늘 시작 — 589가구, 전국 1순위 가능, 분양가 상한제.<small>특별공급 8/18~19 · 1순위 8/20 · 당첨 발표 8/27 — 4호 예고의 실측 개시</small>
+@@ 19
+계약가 논쟁의 결말 — 천장이 보이기 시작했다, 바닥도 함께<span class="lastweek">2호 후속</span>
+@@ 20
+◆ 상승 지속 + 기울기 둔화 = 사이클의 1차 변곡 신호
+@@ 21
+TrendForce가 3분기 계약가를 범용 D램 +13~18%, 모바일 D램 +8~13%, NAND +10~15%로 전망했다 — 2분기(D램 +58~63%, NAND +55~60%)의 절반에도 못 미치는 기울기다. 배경으로는 전자제품 수요 약화와 "소비자 가격 부담·수용 한계 도달"이 지목됐다(보도). 2호에서 다룬 '삼성 +20% 통보 vs TrendForce +13~18%' 논쟁은 결과적으로 TrendForce 범위로 수렴했다.
+@@ 22
+<span class="lab">So what?</span>처음으로 천장의 형태가 보인 주다 — 6호의 세트 적자(삼성 DX -0.8조)가 예고했던 '수요 측의 한계'가 가격 협상에 반영되기 시작했다. 다만 바닥도 튼튼하다: 2026년 물량 완판(3호), 10곳 장기계약(7호), 빅테크 CapEx 상향(6호)이 수요의 하단을 받치고 있다. 정리하면 사이클은 '수직 상승'에서 '고원(플래토)'으로 넘어가는 국면이다 — 고원의 길이가 이번 슈퍼사이클의 총량을 결정하고, 그 답의 절반은 8월 26일 엔비디아가 들고 있다. <i>(필자 해석)</i>
+@@ 23
+출처: <a href="https://www.sedaily.com/article/20064210" rel="noopener" target="_blank">서울경제 — 3Q D램 +13~18%</a> · <a href="https://www.huffingtonpost.kr/article/258505" rel="noopener" target="_blank">허프포스트 — 상승률 10%대</a> · <a href="https://www.mt.co.kr/industry/2026/08/07/2026080613261399240" rel="noopener" target="_blank">머니투데이 — 모바일 D램(8.7)</a>
+@@ 24
+SOX 16거래일 연승 — 32년 역사에 없던 기록<span class="lastweek">지난 호 후속</span>
+@@ 25
+◆ 한 달 전 약세장이던 지수가 사상 최장 연승 중 — 변동성이 뉴노멀이다
+@@ 26
+필라델피아 반도체지수가 16거래일 연속 상승 — 1994년 집계 이래 최장 연승 기록이며, 연승 기간 상승률은 +38.7%다(보도). 엔비디아는 시가총액 4.92조 달러로 세계 1위를 지키고 있고, 실적 발표는 8월 26일이다. 예측시장에서는 데이터센터 매출 800억 달러 상회 확률을 95%로 매기고 있다(Polymarket, 참고 지표).
+@@ 27
+<span class="lab">So what?</span>이 브리핑의 시계열로 보면 7월 약세장 진입(4호) → 반등(5호) → +8.2% 랠리(6호) → 사상 최장 연승(이번 주)까지, 딱 5주다. 실물이 아니라 기대의 진폭이 만든 왕복이고, 이 왕복 자체가 이번 사이클의 특징으로 굳어지고 있다 — 가격 기울기가 꺾이는(헤드라인 1) 국면에서 주가가 최장 연승을 이어가는 조합은, 시장이 '고원의 길이'에 베팅하고 있다는 뜻이다. 그 베팅의 채점일이 8월 26일이다. <i>(필자 해석)</i>
+@@ 28
+출처: <a href="https://finance.yahoo.com/news/semiconductor-stocks-like-nvidia-and-micron-are-on-a-remarkable-streak-150827239.html" rel="noopener" target="_blank">Yahoo Finance — 최장 연승</a> · <a href="https://www.startuphub.ai/ai-news/ai-stocks-daily/2026/ai-stocks-2026-08-14" rel="noopener" target="_blank">AI Stocks Daily(8.14)</a> · <a href="https://247wallst.com/investing/2026/08/13/3-semiconductor-stocks-to-buy-before-the-next-ai-earnings-wave-in-august/" rel="noopener" target="_blank">247WallSt — 8월 실적 웨이브</a>
+@@ 29
+용인 첫 아파트 청약 개시 — 클러스터 정주 여건의 첫 실측<span class="lastweek">4호 후속</span>
+@@ 30
+◆ 경쟁률이 곧 '용인에 살겠다'는 수요의 첫 데이터다
+@@ 31
+용인 반도체클러스터 산업단지 내 첫 공동주택 '동일하이빌 파크밸리' 1단지 589가구의 청약이 오늘(8/18) 특별공급으로 시작된다 — 1순위 20일, 2순위 21일, 당첨자 발표 27일. 산업단지 주택이라 거주지역과 무관하게 전국 1순위 청약이 가능하고, 분양가 상한제가 적용된다. 총 2개 단지 1,250가구 중 1단지 분양이다.
+@@ 32
+<span class="lab">정책 시사점</span>4호에서 "인력 유치의 실전은 학군과 병원"이라고 썼다 — 그 실전의 첫 성적표가 열흘 안에 나온다. 이 경쟁률은 아파트 시장 지표라기보다 '2027년 가동 팹(5호 참조)에 출근할 사람들이 실제로 이주를 결심했는가'의 선행지표로 읽어야 한다. 전국 1순위 개방과 분양가 상한제라는 설계는 초기 수요를 끌어오는 장치로는 유효하나, 투자 수요와 실거주 수요가 섞이는 부작용도 같은 장치에서 나온다 — 당첨자 발표 후 실입주율까지가 진짜 데이터다.
+@@ 33
+출처: <a href="https://www.news1.kr/local/gyeonggi/6255666" rel="noopener" target="_blank">뉴스1</a> · <a href="https://www.joongdo.co.kr/web/view.php?key=20260811010003499" rel="noopener" target="_blank">중도일보(8.11)</a> · <a href="https://m.news.nate.com/view/20260813n15171" rel="noopener" target="_blank">청약 일정(8.13)</a>
+@@ 34
+"시장은 지금 상승이 아니라<br/><span>고원의 길이에 베팅하고 있다</span>"
+@@ 38
+모바일 D램 +8~13% — 세트 업계의 숨통이 조금 트인다
+@@ 39
+3분기 인상률 중 모바일 D램이 가장 완만하다(+8~13%). 다음 분기 스마트폰 원가 압박(6호 참조: 삼성 DX 적자)이 한 단계 누그러진다는 뜻이다.
+@@ 40
+<b>기업 시사점</b> — 세트 업체들의 '메모리 스펙 다운' 압력(6호에서 제기한 내년 수요 리스크)이 다소 완화될 여지가 생겼다. 다만 누적 인상분이 워낙 커서 하반기 신제품 가격 인상 자체는 불가피하다 — 소비자 가격 전가의 속도가 내년 수요의 변수로 남는다.
+@@ 41
+엔비디아 주간을 앞둔 K-밸류체인 — HBM 수요의 원천 데이터가 온다
+@@ 42
+8월 26일 엔비디아 실적은 남의 회사 실적이 아니다 — 데이터센터 매출과 다음 분기 가이던스가 곧 한국 HBM 주문서의 원천 데이터다.
+@@ 43
+<b>기업 시사점</b> — 관전 순서: ①데이터센터 매출의 절대 규모 ②차기 플랫폼(HBM4 탑재) 언급 ③중국 매출 코멘트(1호부터 추적한 수출통제 변수). 세 가지가 다음 호 K-밸류체인 전망의 입력값이다.
+@@ 45
+이번 주는 예고편입니다 — 하반기 최대 학회의 달력이 공개됐습니다.
+@@ 46
+12월 샌프란시스코 — IEDM 2026, "지능 혁명의 심장에 있는 소자들"
+@@ 47
+◆ 하반기 '논문에서 온 신호'의 주 무대가 확정됐다
+@@ 48
+제72회 IEDM(국제전자소자학회)이 12월 12~16일 샌프란시스코에서 열린다 — 주제는 "Devices at the Heart of the Intelligence Revolution". 일반 논문 접수는 7월에 마감됐고, 최신 성과를 담는 late-news 논문은 공교롭게도 오늘(8/18)이 마감이다. 채택 통보는 9월 9일 — 그때부터 어떤 연구가 무대에 오르는지 윤곽이 나온다. 지난해 IEDM에서는 모놀리식 CFET와 3D DRAM, 인메모리 컴퓨팅이 하이라이트였다(IEEE Spectrum).
+@@ 49
+8/18 오늘
+@@ 50
+late-news 마감
+@@ 51
+최신 성과 접수
+@@ 52
+채택 통보
+@@ 53
+프로그램 윤곽
+@@ 54
+11월
+@@ 55
+프리뷰 시즌
+@@ 56
+주요 논문 공개
+@@ 57
+본 학회
+@@ 58
+샌프란시스코
+@@ 59
+<span class="lab">이것이 의미하는 것</span>이 브리핑이 다뤄온 신호들 — CFET(1호), 강유전체(2호), IGZO 3D DRAM(3호), 광 인터포저(4호), 하이브리드 본딩(5호) — 의 다음 데이터가 대부분 이 무대에서 나온다. late-news 마감일이 오늘이라는 건, 지금 이 순간 각 사 연구소들이 올해의 가장 신선한 결과를 제출하고 있다는 뜻이다. 9월 9일 채택 발표가 나오면 프로그램에서 한국 양사와 imec·인텔·TSMC의 출품 경향을 읽어 하반기 R&amp;D 지형도를 정리한다 — 달력에 표시해 둘 일이다.
+@@ 60
+출처: <a href="https://ieee-iedm.org/call-for-papers-overview/" rel="noopener" target="_blank">IEDM 공식 — Call for Papers</a> · <a href="https://www.semiconductor-digest.com/ieee-international-electron-devices-meeting-announces-2026-call-for-papers/" rel="noopener" target="_blank">Semiconductor Digest</a> · <a href="https://spectrum.ieee.org/iedm/complementary-fets-and-3d-circuits" rel="noopener" target="_blank">IEEE Spectrum — 지난해 하이라이트</a>
+@@ 63
+FAB NOTE · 8호
+@@ 64
+정기구독과 편의점 — 계약가와 현물가는 왜 따로 노는가
+@@ 65
+이 브리핑이 8주 내내 쓴 '계약가'라는 말을 오늘 한 번 뜯어보자. 메모리 가격에는 두 개의 시장이 있다 — 계약가는 대형 고객이 분기 단위로 물량을 약정하는 정기구독 가격이고, 현물가는 그때그때 소량을 사고파는 편의점 가격이다. 세트 대기업의 원가는 계약가가 정하고, 뉴스 헤드라인의 '가격 급등'은 대개 현물가가 먼저 만든다. 둘의 관계가 중요한 이유는 순서다: 공급이 마르면 현물가가 먼저 뛰고, 다음 분기 계약 협상 테이블에서 공급자가 그 현물가를 근거로 계약가를 올린다 — 2분기 +63%는 그렇게 만들어졌다. 거꾸로 사이클이 꺾일 때도 현물가가 먼저 빠진다. 그래서 현장과 시장을 잇는 사람들은 계약가 발표보다 현물가의 방향 전환을 먼저 본다 — 이번 주 '+13~18%'라는 결말(헤드라인 1)보다 중요한 것은, 다음 변곡을 알려줄 현물가의 흐름이다. 이 브리핑이 언젠가 지표 코너에 현물가 트래킹을 넣겠다고 벼르는 이유이기도 하다.
+@@ 66
+— 이 코너는 필자의 공정 경험에 기반한 개념 해설로, 실제 계약 관행의 세부와 다를 수 있습니다.
+@@ 69
+3Q D램 계약가 (확정 전망)
+@@ 70
+전분기 +58~63%에서 기울기 급둔화 (TrendForce) — 2호 논쟁 종결
+@@ 71
+SOX 연승 기록
+@@ 72
+16일
+@@ 73
+32년 역사상 최장, 연승 기간 +38.7% (보도) — 4호 약세장에서 5주
+@@ 74
+엔비디아 시가총액
+@@ 75
+세계 1위 — 실적 발표 8/26, 사이클 베팅의 채점일
+@@ 76
+※ 자체 시계열 8주차 — 계약가 기울기(2Q +58~63% → 3Q +13~18%)와 SOX 왕복(약세장→최장 연승)이 같은 사이클의 양면으로 기록됐습니다.
+@@ 79
+<span class="d">8/20~21</span><span>용인 첫 아파트 1·2순위 청약 — 경쟁률이 정주 수요의 첫 실측 (헤드라인 3 참조)</span>
+@@ 80
+<span class="d hot">8/26 (수)</span><span>엔비디아 2분기 실적 — 사이클 베팅의 채점일, HBM 주문서의 원천 데이터</span>
+@@ 81
+<span class="d">8/27 (목)</span><span>용인 아파트 당첨자 발표 · 잭슨홀 미팅 개막(8/27~29) — 금리 경로와 밸류에이션 (보도 기준)</span>
+@@ 82
+<span class="d">9/9 (수)</span><span>IEDM 2026 논문 채택 통보 — 하반기 R&amp;D 지형도 읽기 예약 (논문 신호 참조)</span>
+@@ 85
+<b>예측시장</b>폴리마켓, 엔비디아 데이터센터 매출 $800억 상회 확률 95% (참고 지표, 보도).
+@@ 86
+<b>수익률</b>엔비디아 실적 전, 반도체 10개 종목이 이미 S&amp;P500 수익률 상회 (보도).
+@@ 87
+<b>학회</b>IEDM late-news 논문 마감이 오늘 — 각 사의 올해 최신 성과가 지금 접수되고 있다.
+@@ 88
+<b>가격</b>모바일 D램 +8~13%로 가장 완만 — 세트 숨통은 K-레이더 참조.
+@@ 93
+엔비디아의 밤 — 8월 26일이 말해줄 사이클의 위치
+@@ 94
+데이터센터 매출, 차기 플랫폼, 중국 코멘트 — 그리고 용인 청약 경쟁률까지, 실측의 한 주를 정리합니다.
+@@ 96
+<a href="https://www.sedaily.com/article/20064210" rel="noopener" target="_blank">3Q D램 +13~18% — 서울경제</a>
+@@ 97
+<a href="https://www.huffingtonpost.kr/article/258505" rel="noopener" target="_blank">3Q 상승률 10%대 전망 — 허프포스트</a>
+@@ 98
+<a href="https://www.mt.co.kr/industry/2026/08/07/2026080613261399240" rel="noopener" target="_blank">모바일 D램 +8~13% — 머니투데이(8.7)</a>
+@@ 99
+<a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=441625" rel="noopener" target="_blank">인상률 둔화·수요 약화 — 비즈니스포스트</a>
+@@ 100
+<a href="https://finance.yahoo.com/news/semiconductor-stocks-like-nvidia-and-micron-are-on-a-remarkable-streak-150827239.html" rel="noopener" target="_blank">SOX 최장 연승 — Yahoo Finance</a>
+@@ 101
+<a href="https://www.startuphub.ai/ai-news/ai-stocks-daily/2026/ai-stocks-2026-08-14" rel="noopener" target="_blank">엔비디아 시총 $4.92T — AI Stocks Daily(8.14)</a>
+@@ 102
+<a href="https://247wallst.com/investing/2026/08/13/3-semiconductor-stocks-to-buy-before-the-next-ai-earnings-wave-in-august/" rel="noopener" target="_blank">8월 실적 웨이브·잭슨홀 — 247WallSt(8.13)</a>
+@@ 103
+<a href="https://seekingalpha.com/news/4481379-ahead-of-nvidias-earnings-these-10-semiconductor-stocks-are-already-beating-the-sp-500" rel="noopener" target="_blank">엔비디아 실적 전 10종목 — Seeking Alpha</a>
+@@ 104
+<a href="https://www.news1.kr/local/gyeonggi/6255666" rel="noopener" target="_blank">용인 첫 민간아파트 분양 — 뉴스1</a>
+@@ 105
+<a href="https://www.joongdo.co.kr/web/view.php?key=20260811010003499" rel="noopener" target="_blank">청약 시작 — 중도일보(8.11)</a>
+@@ 106
+<a href="https://ieee-iedm.org/call-for-papers-overview/" rel="noopener" target="_blank">IEDM 2026 Call for Papers — 공식</a>
+@@ 107
+<a href="https://spectrum.ieee.org/iedm/complementary-fets-and-3d-circuits" rel="noopener" target="_blank">CFET·3D 회로 — IEEE Spectrum</a>
+@@ 108
+
+<span>공정한 시선 8호</span>
+<span>발행인: (이름) · 구독: (뉴스레터 주소)</span>
+<span>발행 2026. 8. 18. · 글로벌 신호 확인 2026년 8월 18일 자</span>
+

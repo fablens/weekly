@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Day Chips Became 40% of Exports — Fab Lens, Issue 7</title>
+<meta content="Fab Lens Issue 7. Chip exports at $41 billion (+179%), the earnings call's answer on 2027, and the post-HBM map drawn at FMS 2026." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="The Day Chips Became 40% of Exports — Fab Lens, Issue 7" property="og:title"/>
+<meta content="Chip exports at $41 billion and a 40.3% share, the answer on 2027 negotiations, and the next map drawn by HBF and zHBM — Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-07.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-07.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-07.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-07.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-07.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-07.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-07.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The day chips became 40% of exports", "datePublished": "2026-08-10T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-07.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-07.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "7"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much were July chip exports?", "acceptedAnswer": {"@type": "Answer", "text": "$41.0 billion (+179%), 40.3% of total exports — above $40 billion for a second month."}}, {"@type": "Question", "name": "What is HBF?", "acceptedAnswer": {"@type": "Answer", "text": "High-bandwidth flash, stacking NAND like HBM. SK hynix and Sandisk published an open standard of up to 512GB and 3TB/s."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-07.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 7</span></div>
+<h1>The day chips became<br/>40% of exports</h1>
+<p class="deck">Of Korea's $98.9 billion in July exports, $41 billion was chips — a 40.3% share, above $40 billion for the second month running. The same week, the earnings call gave an answer on 2027, and the FMS conference drew a memory map for after HBM. This issue puts today's numbers and tomorrow's roadmap side by side.</p>
+<div class="meta"><span><b>Published</b> Mon, August 10, 2026</span>
+<span><b>Signals checked</b> as of August 10, 2026</span>
+<span><b>Reading time</b> about 9 min</span></div>
+</div>
+<div aria-label="The memory hierarchy inside a server rack (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-e7857eb284d2.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from papers</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">July chip exports $41 billion (+179%) — 40.3% of total exports, above $40 billion for the second month running.<small>Total exports $98.9 billion, the second highest ever · trade surplus $30.3 billion</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">The earnings call's answer on 2027 — HBM negotiations going smoothly, long-term contracts with 10 customers including big tech, Q3 revenue seen topping ₩100 trillion for the first time.<small>Settling the "pending" verdict on last issue's scorecard · HBM4 yield nearing HBM3E levels (call)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">The post-HBM map drawn at FMS 2026 — the HBF standard unveiled (SK hynix, SanDisk) and Samsung's zHBM concept.<small>HBF: up to 512GB and 3TB/s, an OCP open standard · zHBM claims "8× HBM5" but is still a concept</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Chips' share of total exports</h4><div class="frow"><span>July 2026</span><div class="track"><span class="half"></span><span class="bar hl" style="left:0.00%;width:40.30%"></span><span class="val" style="left:40.30%">40.3%</span></div></div><div class="fnote">Source: Trade ministry (8.1) · dashed line = half (50%)</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>Chip exports hit $41 billion — Issue 6's question is settled in numbers<span class="lastweek">Follow-up</span></h3>
+<div class="takeaway">◆ 40.3% is both a number of blessing and a number of risk</div>
+<div class="card-grid"><p class="facts">July exports reported by the trade ministry were $98.9 billion (+62.8%), the second highest ever, and chips accounted for $41.01 billion (+178.8%), or 40.3% of the total. It is the second straight month of chip exports above $40 billion and the 14th straight month of a record for the same month. The trade balance showed a $30.32 billion surplus.</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>Last issue we posed "exports tilting toward chips" as a policy question, and a week later the answer came: 40.3%. It is proof of an unprecedented boom, and also a sign that a structure in which the national economy's volatility hangs on a single memory cycle has hardened. We repeat Issue 6's argument that now, while this surplus and tax revenue pile up, is the time to invest in diversification (system chips, equipment and materials, non-chip exports) — seven weeks of this brief's records alone show that the cycle always comes back. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.mt.co.kr/economy/2026/08/01/2026080108143948329" rel="noopener" target="_blank">Money Today (8.1)</a> · <a href="https://imnews.imbc.com/replay/2026/nw1200/article/6838897_36967.html" rel="noopener" target="_blank">MBC (8.1)</a> · <a href="https://www.sedaily.com/article/20074780" rel="noopener" target="_blank">Seoul Economic Daily</a></div>
+</article>
+<article class="card reveal">
+<h3>The 2027 the earnings call delivered — volume came into view, prices stayed private<span class="lastweek">Follow-up</span></h3>
+<div class="resolved"><b>Scorecard settled</b> — We settle the "pending" verdict from Issue 6 on "comments about 2027 on the earnings call" with this week's follow-up reports.</div>
+<div class="takeaway">◆ The answer to the question after "sold out" (2027): volume visibility secured</div>
+<div class="card-grid"><p class="facts">Putting together follow-up reports on SK hynix's earnings call: negotiations over 2027 HBM volumes and prices are "proceeding smoothly," and the company is expanding HBM output under long-term contracts with 10 customers, big tech included. The company itself forecast that Q3 revenue will top ₩100 trillion for the first time, as DRAM price increases and the full ramp of HBM4 sales land together. HBM4 yield and quality have neared HBM3E levels, and HBM4E has completed customer sample shipments and is preparing for volume production in 2027. Korea Investment &amp; Securities raised its target price to ₩4.7 million.</p>
+<div class="callout biz"><span class="lab">So what?</span>The remark to note is that "the surge in commodity DRAM could affect HBM negotiations" — the company acknowledging a transfer mechanism in which commodity prices push up the floor of HBM prices. It means the "economics of converting lines" from Issue 1 is now at work at the price negotiating table. But individual contract terms stayed private, so the real 2027 price tag will only be confirmed in next year's earnings. Volume visibility (10 long-term contracts) and technical progress (HBM4 yield) are secured — the remaining variables are price and the lifespan of the cycle. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.newspim.com/news/view/20260729000286" rel="noopener" target="_blank">Newspim, earnings call (7.29)</a> · <a href="https://www.sedaily.com/article/20073479" rel="noopener" target="_blank">Seoul Economic Daily — 10 long-term contracts, ₩100T</a> · <a href="https://www.ajunews.com/view/20260730085044364" rel="noopener" target="_blank">Aju Business Daily — KIS ₩4.7M (7.30)</a></div>
+</article>
+<article class="card reveal">
+<h3>AMD data center revenue doubles — AI demand broadens beyond Nvidia</h3>
+<div class="takeaway">◆ Diversifying accelerators means diversifying HBM customers</div>
+<div class="card-grid"><p class="facts">AMD reported Q2 revenue of $11.5 billion (+50% YoY), driven by its data center segment, which more than doubled year on year. Astera Labs, which makes AI connectivity chips, also set a record with quarterly revenue of $390 million (+104%) (weekly briefing, reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>The picture is of AI infrastructure spending spreading from one company's near-monopoly across the ecosystem. For memory, more accelerator suppliers means more HBM customers — and lower dependence on any one customer raises both bargaining power and volume stability. It is a signal in the same direction as this week's "10 long-term contracts" on the earnings call (Headline 2).</div></div>
+<div class="src">Source: <a href="https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-08-07" rel="noopener" target="_blank">Weekly briefing (8.7)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"The cycle always comes back —<br/><span>that's the deadline for diversification</span>"</blockquote>
+<div class="who">— The conclusion of this week's policy takeaway</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow reveal">
+<h3>A $30.3 billion trade surplus, 14 straight months of records — bargaining power built by concentration</h3>
+<p>The chip-driven run of surpluses changes not only tax revenue and the exchange rate but the terrain at the trade table — for Korea's export partners, Korean chips have become an "item you have to buy."</p>
+<div class="imp"><b>Policy takeaway</b> — With supplier advantage this clear, now is when the chip card can be played most dearly in trade talks (tariffs, export control consultations). But since the "nationality-based" export control trend we've tracked since Issue 1 is still under way, the card won't stay valid forever.</div>
+</div>
+<div class="krow biz reveal">
+<h3>The era of a ₩4.7 million target price — expectations start outrunning results again</h3>
+<p>After the earnings call, brokerages raised target prices across the board (KIS ₩4.7 million and others). The lesson confirmed in Issue 6 — that "record" is no safety net — will be tested again.</p>
+<div class="imp"><b>Business takeaway</b> — In a phase when consensus runs ahead, the "₩100 trillion Q3 revenue" forecast (Headline 2) becomes the new bar to clear. Because the company gave the number itself, a miss will be hard to explain away this time — mark the early-Q4 earnings season on the calendar now.</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 논문에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Signals from papers</div>
+<div class="sec-desc">Back after a week off — this week, the "map after HBM" drawn at a conference (FMS 2026).</div>
+<article class="card paper-card reveal">
+<h3>The empty slot between HBM and SSD — the HBF standard unveiled, and a concept called zHBM</h3>
+<div class="takeaway">◆ When a new slot appears in the memory hierarchy, a new value chain appears with it</div>
+<p class="facts">At FMS (Future of Memory and Storage) 2026 on August 4–6, SK hynix and SanDisk released the first standard specification for HBF (High Bandwidth Flash) through OCP (the Open Compute Project) — NAND stacked like HBM to boost bandwidth, defined at up to 512GB capacity and 0.4–3TB/s bandwidth. The spec targets the capacity bottleneck in AI inference workloads. On the same stage, Samsung Electronics unveiled its zHBM concept, which stacks memory directly on top of the GPU, claiming "8× the performance of HBM5" — but it is at the concept stage, with no product, customer or production schedule (reported).</p>
+<div aria-label="Timeline of the memory hierarchy after HBM" class="timeline">
+<div class="tl-node"><span class="yr">~2025</span><div class="lb">Concept discussion</div><div class="st">Inference bottleneck emerges</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node now"><span class="yr">2026 now</span><div class="lb">HBF standard released</div><div class="st">zHBM is a concept</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">~2028</span><div class="lb">Productization tests</div><div class="st">Ecosystem adoption hurdle</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">Around 2030</span><div class="lb">Does the tier take hold?</div><div class="st">Industry outlook</div></div>
+</div>
+<div class="callout biz"><span class="lab">What it means</span>If training was a fight over bandwidth (HBM), inference is a fight over capacity — demand to keep entire models close to memory has created an empty slot between HBM and SSD, and HBF is an attempt to claim the standard for that slot first. Note the contrast in approach: the SK hynix camp gathers an ecosystem through an open standard (OCP), while Samsung declares performance leadership with its own concept (zHBM) — déjà vu from the early days of HBM. From a process standpoint, HBF combines NAND stacking with TSVs and bonding (see Issue 5), so the back-end value chain is reused as is; for zHBM, still a concept, it is safer to take only the direction — "stacking directly on the GPU" — rather than the 8× figure. <i>(Author's interpretation)</i></div>
+<div class="src">Sources: <a href="https://news.skhynix.com/en/hbf-at-fms-2026/" rel="noopener" target="_blank">SK hynix Newsroom (official)</a> · <a href="https://www.koreaherald.com/article/10830479" rel="noopener" target="_blank">Korea Herald</a> · <a href="https://www.trendforce.com/news/2026/08/05/news-samsung-expected-to-showcase-zhbm-at-fms-2026-a-next-gen-3d-memory-architecture-with-4x-bandwidth/" rel="noopener" target="_blank">TrendForce (8.5)</a> · <a href="https://videocardz.com/newz/samsung-pitches-zhbm-with-8x-hbm5-performance-but-it-is-still-only-a-concept" rel="noopener" target="_blank">VideoCardz — noting it's a concept</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 7</div>
+<h3>Between the cutting board and the fridge — why a new shelf appears in the memory hierarchy</h3>
+<p>A computer's memory is like a kitchen. What you're chopping right now is on the cutting board (HBM — fast but small); what you bought this week is in the fridge (SSD — big but slow). When cooking was simple, those two spaces were enough. But AI inference is a dish that needs the ingredients (model parameters) by the fridgeful while the cutting board is the size of a palm — the cook spends more time running back and forth to the fridge than chopping, and that is the bottleneck in today's data centers. HBF, unveiled at FMS, proposes putting a counter shelf between the cutting board and the fridge: not as fast as the board, but much closer than the fridge; not as big as the fridge, but holding dozens of times what the board can. When a new tier appears, a whole new value chain appears with it — the devices to fill it (stacked NAND), the connections (TSVs, bonding) and the management (controllers) — which is why the fight to claim the standard is so heated.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from the details of actual system architectures.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">July chip exports</div>
+<div class="m-val up">$41.0B</div>
+<div class="m-sub">+178.8% YoY · above $40B for the 2nd straight month (MOTIE, 8.1)</div>
+</div>
+<div class="metric">
+<div class="m-lab">Chip share of total exports</div>
+<div class="m-val">40.3%</div>
+<div class="m-sub">Based on total exports of $98.9B (2nd highest ever) — the official record of concentration</div>
+</div>
+<div class="metric">
+<div class="m-lab">Q3 revenue outlook (SK hynix)</div>
+<div class="m-val">₩100T</div>
+<div class="m-sub">First time above it, forecast by the company itself (call, reported) — the next bar</div>
+</div>
+</div>
+<div class="metric-note">※ Week 7 of our own time series. No confirmed SOX close this week, so it is left out — it will be updated in an issue where it can be confirmed.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d">During August</span><span>Reports on settled Q3 contract prices — the end of Issue 2's "+13–18% vs. +20%" debate (carried over; as reported)</span></li>
+<li><span class="d">During August</span><span>Results of the first Yongin cluster apartment sale — the first real measure of housing demand (previewed in Issue 4; reported when confirmed)</span></li>
+<li><span class="d hot">Late August</span><span>Nvidia earnings — the final judge of the AI demand cycle and the source data for HBM demand (as reported; date TBD)</span></li>
+<li><span class="d">Late August</span><span>Jackson Hole meeting — the rate path as a background variable in the valuation debate (see Issue 6) (as reported)</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Memory shortage</b>The AI memory shortage enters its second year — Micron guides next quarter's revenue to about $50 billion (reported).</li>
+<li><b>Connectivity chips</b>Astera Labs quarterly revenue +104% — the supercycle reaches the "wiring" of AI clusters (reported).</li>
+<li><b>Standards race</b>HBF is an open standard, zHBM a proprietary concept — déjà vu from the early HBM days (see Signals from papers).</li>
+<li><b>Next conference</b>IEDM (December) paper acceptance season approaches — previewing the main stage for second-half "Signals from papers."</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>How much were July chip exports?</summary><p>$41.0 billion (+179%), 40.3% of total exports — above $40 billion for a second month.</p></details><details><summary>What is HBF?</summary><p>High-bandwidth flash, stacking NAND like HBM. SK hynix and Sandisk published an open standard of up to 512GB and 3TB/s.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>Long-term contract (take-or-pay)</dt><dd>A multiyear volume purchase commitment. Take-or-pay means the buyer pays even if it does not take delivery.</dd><dt>Yield</dt><dd>The share of usable chips out of all chips on a wafer.</dd><dt>HBF</dt><dd>High-bandwidth flash: stacking NAND like HBM for bandwidth. An open standard has been published.</dd><dt>Export controls</dt><dd>Rules by the US Commerce Department (BIS) and others requiring licenses to sell advanced chips and tools to certain countries.</dd><dt>Consensus</dt><dd>The average of analysts' forecasts. Results above it "beat," below it "miss."</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 12 · official-source labels: 2 · (reported) labels: 7 · author interpretation/calculation labels: 4.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue07" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens (Korean title: 공정한 시선) is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">The end of the Q3 price tag, and the start of Nvidia week</div>
+<p>The last piece of the contract price debate we've tracked since Issue 2 — and in late August, the final judge of the cycle takes the stand.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (12)</summary>
+<ul>
+<li><a href="https://www.mt.co.kr/economy/2026/08/01/2026080108143948329" rel="noopener" target="_blank">July exports $98.9B, chips +179% — Money Today (8.1)</a></li>
+<li><a href="https://imnews.imbc.com/replay/2026/nw1200/article/6838897_36967.html" rel="noopener" target="_blank">Chips at 40% — MBC (8.1)</a></li>
+<li><a href="https://www.sedaily.com/article/20074780" rel="noopener" target="_blank">Above $40B for 2 straight months — Seoul Economic Daily</a></li>
+<li><a href="https://www.newspim.com/news/view/20260729000286" rel="noopener" target="_blank">Call: HBM4 ramps — Newspim (7.29)</a></li>
+<li><a href="https://www.ajunews.com/view/20260729102002537" rel="noopener" target="_blank">Call: HBM negotiations smooth — Aju Business Daily (7.29)</a></li>
+<li><a href="https://www.sedaily.com/article/20073479" rel="noopener" target="_blank">10 long-term contracts, 3Q ₩100T — Seoul Economic Daily</a></li>
+<li><a href="https://www.ajunews.com/view/20260730085044364" rel="noopener" target="_blank">KIS target ₩4.7M — Aju Business Daily (7.30)</a></li>
+<li><a href="https://news.skhynix.com/en/hbf-at-fms-2026/" rel="noopener" target="_blank">HBF standard released — SK hynix Newsroom (official)</a></li>
+<li><a href="https://www.koreaherald.com/article/10830479" rel="noopener" target="_blank">First HBF standard — Korea Herald</a></li>
+<li><a href="https://www.trendforce.com/news/2026/08/05/news-samsung-expected-to-showcase-zhbm-at-fms-2026-a-next-gen-3d-memory-architecture-with-4x-bandwidth/" rel="noopener" target="_blank">Samsung zHBM — TrendForce (8.5)</a></li>
+<li><a href="https://videocardz.com/newz/samsung-pitches-zhbm-with-8x-hbm5-performance-but-it-is-still-only-a-concept" rel="noopener" target="_blank">zHBM is a concept — VideoCardz</a></li>
+<li><a href="https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-08-07" rel="noopener" target="_blank">AMD and Astera Labs earnings — weekly briefing (8.7)</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 7</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 10, 2026 · Signals checked as of August 10, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

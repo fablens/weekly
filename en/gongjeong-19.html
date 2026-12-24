@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>99% of Samsung Electronics — Fab Lens, Issue 19</title>
+<meta content="Fab Lens Issue 19. Samsung's DS operating profit of ₩106.5 trillion is 99% of the company total, SK hynix tops ₩100 trillion in quarterly revenue for the first time, and October's chip export share is 49% again." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="99% of Samsung Electronics — Fab Lens, Issue 19" property="og:title"/>
+<meta content="Of ₩107.4 trillion in company-wide operating profit, chips made ₩106.5 trillion. DX lost money. SK hynix earned ₩83 trillion and kept ₩40 trillion — exchange rates took ₩32 trillion. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-19.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-19.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-19.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-19.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-19.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-19.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-19.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "99% of Samsung Electronics", "datePublished": "2026-11-03T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-19.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-19.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "19"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why the big gap between SK hynix's operating and net profit?", "acceptedAnswer": {"@type": "Answer", "text": "Operating profit ₩83.3 trillion vs net ₩39.8 trillion — ₩32.6 trillion of net non-operating expense, mainly FX."}}, {"@type": "Question", "name": "What was October's chip share?", "acceptedAnswer": {"@type": "Answer", "text": "49.0%, down from September's 49.86% — stopping at the halfway line for a second month."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-19.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 19</span></div>
+<h1>99% of<br/>Samsung Electronics</h1>
+<p class="deck">Of Samsung Electronics' Q3 operating profit of ₩107.4405 trillion, the chip (DS) division made ₩106.5 trillion. That's 99% of the company. The DX division, which handles smartphones and appliances, lost ₩800 billion. SK hynix topped ₩100 trillion in quarterly revenue for the first time, but of ₩83 trillion in operating profit, only ₩40 trillion remained as net income — exchange rates and other items took ₩32 trillion. And October's chip export share was 49% again, stopping just short of half for the second month in a row.</p>
+<div class="meta"><span><b>Published</b> Tue, November 3, 2026</span>
+<span><b>Signals checked</b> as of November 3, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="Two cleanroom corridors branching off in one building. The left is packed with tools and rows of orange status lights, while the right is widely spaced, some tools under protective covers and lighting sparse. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-898664faaa3b.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Fab Note</a><a href="#s-5">Metrics</a><a href="#s-6">Calendar</a><a href="#s-7">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">Samsung Electronics DS operating profit ₩106.5 trillion — 99.1% of the company's ₩107.4405 trillion. The DX division lost ₩800 billion.<small>DS revenue ₩147.1T; operating profit up 19.4% from ₩89.2T in Q2 (author's calculation) · final results 10/29</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">SK hynix tops ₩100 trillion in quarterly revenue for the first time (₩104.6155T), with operating profit of ₩83.3338T for a 79.7% operating margin.<small>But net income was ₩39.7756T — ₩32.6T in net non-operating expenses went to exchange rates and other items</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">October chip exports $56.44 billion (+259.4%), 49.0% of total exports.<small>Down from September's 49.86%, short of the halfway mark for a second month (settling Issue 15's preview)</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>SK hynix Q3, from revenue to net profit</h4><div class="frow"><span>Revenue</span><div class="track"><span class="bar" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">₩104.6T</span></div></div><div class="frow"><span>Operating profit</span><div class="track"><span class="bar hl" style="left:0.00%;width:62.22%"></span><span class="val" style="left:62.22%">₩83.3T</span></div></div><div class="frow"><span>Net profit</span><div class="track"><span class="bar" style="left:0.00%;width:29.73%"></span><span class="val" style="left:29.73%">₩39.8T</span></div></div><div class="fnote">Source: Company results · net non-operating expense ₩32.6T</div></figure><figure class="fig"><h4>Samsung Q3 operating profit by division</h4><div class="frow"><span>Chips (DS)</span><div class="track"><span class="zero" style="left:18.43%"></span><span class="bar hl" style="left:18.43%;width:63.62%"></span><span class="val" style="right:17.95%">₩106.5T</span></div></div><div class="frow"><span>Devices (DX)</span><div class="track"><span class="zero" style="left:18.43%"></span><span class="bar" style="left:17.95%;width:0.48%"></span><span class="val" style="right:82.05%">−₩0.8T</span></div></div><div class="fnote">Source: Company results (10.29)</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>DS at ₩106.5 trillion — the quarter an electronics company became a chip company<span class="lastweek">Issues 16–18 follow-up</span></h3>
+<div class="takeaway">◆ 99% is a record of success and, at the same time, a gap in the portfolio</div>
+<div class="card-grid"><p class="facts">Samsung Electronics' final Q3 results, released October 29, are revenue of ₩195.2532 trillion and operating profit of ₩107.4405 trillion. By division, DS (chips) earned most of the company's profit, with revenue of ₩147.1 trillion and operating profit of ₩106.5 trillion. The DX (smartphones and appliances) division posted an operating loss of ₩800 billion, displays ₩1.1 trillion and Harman ₩600 billion. DS's Q2 operating profit was ₩89.2 trillion. The company said it posted its best quarter ever in memory by sharply expanding HBM4 sales and meeting demand for server SSDs, and expects strong chip demand to continue in Q4 as agentic AI adoption accelerates. About ₩76 trillion in investment is planned for the chip division (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>DS is <b>99.1%</b> of company-wide operating profit <i>(author's calculation: 106.5 ÷ 107.4405)</i>. That's the answer to "What did DS earn?" — the question we put off twice in Issues 17 and 18: effectively all of it. The number reads two ways. One is the record of the company that best captured the memory boom; the other is <b>a warning that the shock absorber is gone</b>. If the memory cycle turns, there's no other division now to absorb the blow. DX's ₩800 billion loss is a small number in itself, but it's also a signal that the rising memory costs tracked in Issues 14 and 18 are weighing on the device business — <b></b>a structure has formed in which, within the same company, part of what the device business paid for memory is booked as chip profit. So the number to watch next quarter isn't the size of DS but the size of DX's loss. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.seoul.co.kr/news/economy/industry/2026/10/29/20261029500048" rel="noopener" target="_blank">Seoul Shinmun — Samsung Electronics Q3 chip operating profit ₩106.5T (10.29)</a> · <a href="https://zdnet.co.kr/view/?no=20261029095456" rel="noopener" target="_blank">ZDNet — operating profit ₩107.4T, chips alone ₩106.5T</a></div>
+</article>
+<article class="card reveal">
+<h3>It earned ₩83 trillion and kept ₩40 trillion — the ₩32 trillion exchange rates took<span class="lastweek">Issue 17 follow-up</span></h3>
+<div class="takeaway">◆ The real risk of a company with an 80% operating margin lies outside the factory</div>
+<div class="card-grid"><p class="facts">SK hynix's Q3 results, released October 28, showed revenue of ₩104.6155 trillion — the first time quarterly revenue has topped ₩100 trillion — and record operating profit of ₩83.3338 trillion. The operating margin is 79.7% <i>(author's calculation)</i>. It beat market forecasts (₩76–77 trillion), and both the ₩78.1291 trillion consensus recorded in Issue 14 and the ₩76.964 trillion in Issue 18. But net income was only ₩39.7756 trillion — because net non-operating expenses of ₩32.6 trillion arose from foreign exchange losses and other items. Net cash at the end of Q3 rose to ₩98.7 trillion. On results day, the stock jumped 10.89% to close at ₩1,487,000.</p>
+<div class="callout biz"><span class="lab">So what?</span>The <b>stronger won</b>, cited in Issue 17's K-Radar as a reason brokerages cut their Q3 forecasts, materialized here. That means 39% of operating profit vanished outside operations <i>(author's calculation: 32.6 ÷ 83.3)</i>. Through a process lens, this isn't the fab's problem — yield, utilization and prices were all good. Memory companies receive revenue in dollars while recording costs and financial statements in won, so when the exchange rate moves during a quarter, the valuation of foreign-currency assets and liabilities shakes wholesale. The bigger the profit, the bigger the absolute size of the swing. The gap we described in Issue 17 — "exports in dollars, results and taxes in won" — showed up in a single quarter as a ₩32 trillion number. The stock's 10.89% rise means the market read this ₩32 trillion as <b>a one-off unrelated to operations</b>, and that judgment is sound in accounting terms. But the same swing can come in the opposite direction too. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.newspim.com/news/view/20261028000155" rel="noopener" target="_blank">Newspim — SK hynix Q3 operating profit ₩83T, ₩100T in shareholder returns (10.28)</a> · <a href="https://news.skhynix.co.kr/q3-2026-business-results/" rel="noopener" target="_blank">SK hynix Newsroom — Q3 2026 business results</a></div>
+</article>
+<article class="card reveal">
+<h3>49% again — stopped short of half twice<span class="lastweek">Issue 15 follow-up</span></h3>
+<div class="takeaway">◆ The share went backward because of the other items, not chips</div>
+<div class="card-grid"><p class="facts">October exports were $115.3 billion, up 93.7% year on year, the second highest ever. Chip exports rose 259.4% to $56.44 billion, a 49.0% share of total exports (up 22.6pp from 26.4% last October). Of that, memory chips were $50.14 billion (+360.5%), 88.8% of chip exports. Non-chip items also rose 34%. Cumulative January–October exports were $930 billion, topping $900 billion for the first time ever, and the October trade surplus was $42.5 billion.</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>In Issue 15 we recorded September's 49.86% share and wrote "0.14pp short of half," but in October it <b>actually fell</b> to 49.0%. Not because chips underperformed — because non-chip items rose 34%, growing the denominator too. In other words, this month's number can paradoxically be read as <b>a signal that the export structure got a little healthier</b>. But it's too early to relax. Look inside chips and memory is 88.8% while system chips are only 11.2% <i>(author's calculation)</i>. That means as much as we worry about dependence on chips, we need to look at <b>dependence on memory within chips</b>. Memory is the item with the biggest price cycle, and as Issue 15's Fab Note pointed out, much of this increase came from unit prices, not volume. With cumulative January–October exports at $930 billion, $1 trillion for the year is in sight for November, but policy should calculate next year's base effect alongside this record. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.fnnews.com/news/202611011817475807" rel="noopener" target="_blank">Financial News — October exports, chips at $56.4B (11.1)</a> · <a href="https://www.newspim.com/news/view/20261031000112" rel="noopener" target="_blank">Newspim — October exports $115.3B, second highest ever</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"Yield, utilization and prices were all good.<br/><span>The ₩32 trillion vanished outside the factory</span>"</blockquote>
+<div class="who">— The distance between ₩83 trillion in operating profit and ₩40 trillion in net income</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow biz reveal">
+<h3>₩100 trillion in shareholder returns — the company's answer to Issue 16's question<span class="lastweek">Issue 16 follow-up</span></h3>
+<p>SK hynix set this year's total shareholder returns at about ₩100 trillion: at least ₩30 trillion in cash dividends and at least ₩60 trillion in share buybacks and cancellations, including the ₩40 trillion buyback decided in August. The board approved a Q3 cash dividend of ₩14 trillion and a ₩20 trillion buyback, of which ₩10 trillion will be cancelled and ₩10 trillion used for employee compensation. The Q3 dividend per share is ₩20,000, of which ₩10,000 is a special dividend sharing investment gains from Kioxia. Samsung Electronics also announced a ₩30 trillion cash dividend (reported).</p>
+<div class="imp"><b>Business takeaway</b> — In Issue 16, covering "foreign selling even a ₩15 trillion buyback couldn't stop," we flagged the valuation discount on cyclical industries. This announcement is SK hynix's answer to that question, and the 10.89% jump is a signal the market accepted it, for now. What to note is the <b>nature</b> of the dividend. That half of the ₩20,000 per share is a special dividend from Kioxia stake gains means recurring dividend capacity and one-off funding must be viewed separately. The ₩98.7 trillion in net cash is a solid war chest, but put together with Issue 18's "tools go in once contracts are signed" strategy and demands for 10-year contracts, much of this cash is also <b>ammunition for the next expansion</b>. How it's split between returns and investment is the real thing to watch next year.</div>
+<div class="src">Source: <a href="https://www.etoday.co.kr/news/view/2641267" rel="noopener" target="_blank">Etoday — extra shareholder returns on record results, market cheers (10.28)</a></div>
+</div>
+<div class="krow reveal">
+<h3>₩76 trillion in chip investment — the real numbers behind the "tools after contracts" strategy<span class="lastweek">Issue 18 follow-up</span></h3>
+<p>Alongside its Q3 results, Samsung Electronics said it will invest about ₩76 trillion in the chip division (reported). The brokerage analysis cited in Issue 18 said "major memory suppliers will push ahead with fab construction preemptively but execute equipment investment flexibly according to customer demand."</p>
+<div class="imp"><b>Policy takeaway</b> — Check the composition more than the total. Even for the same ₩76 trillion, money spent on buildings and infrastructure and money spent on equipment have different effects on the industry. Construction investment reaches local economies and jobs first but turns into production capacity later; equipment investment leads straight to more supply but can't be undone (Issue 17 Fab Note). Laid over the Yongin ₩360 trillion blueprint's schedule of groundbreaking in 2027 and operation in October 2029 (Issue 18), today's investment announcement likely falls mostly into the former. For local governments and policymakers, <b>the timing of equipment orders</b> is the indicator for gauging when operation will actually begin, and only then will demand for power, water and people be settled.</div>
+<div class="src">Source: <a href="https://www.hankookilbo.com/news/article/A2026102906240001866" rel="noopener" target="_blank">Hankook Ilbo — ₩100T profit in Q3, ₩76T invested in chips (10.29)</a></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 19</div>
+<h3>Between 72% and 80% — why margins differ in the same boom</h3>
+<p>Put the two companies' numbers side by side this week and an interesting difference appears. SK hynix's operating margin is 79.7%, Samsung's DS division 72.4% <i>(106.5 ÷ 147.1, author's calculation)</i>. Riding the same memory boom, they're 7 percentage points apart. Not because one factory runs better, or because one has better yields. It's a difference in <b>what's inside the division</b>.<br/><br/>SK hynix is effectively memory-only. DRAM and NAND, and HBM. When memory prices rise as they are now, the whole company rides the long end of that lever (Issue 16). Samsung's DS, by contrast, holds foundry and System LSI alongside memory. And foundry is now <b>in the 2nm ramp</b> — exactly why TSMC's gross margin came down to 66.4% in Issue 17: tool depreciation has started, while yield and utilization are still coming up. The profit memory brings in is added up on the same books with foundry's early costs, so the division's overall margin is diluted.<br/><br/>So reading these 7 points as "inferiority" sees only half the picture. The same structure <b>works in reverse</b> when the cycle turns. In a phase of falling memory prices, SK hynix takes the hit with no cushion, while at Samsung, foundry and System LSI — by then done ramping, with yields up — will support the downside to some degree. The margin gap between the two companies isn't a difference in ability but <b>a difference in portfolio design</b>; in a boom, concentration wins, and in a downturn, diversification holds out.<br/><br/>One more thing. Samsung makes the HBM4 base die covered in Issue 15 in its own foundry. That means the better memory sells, the higher its own foundry's utilization — an internal loop, a structural advantage that works separately from the dilution on the books. That's why it's hard to judge a company by one number — open up the same 72% and you'll find different stories inside.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from each company's actual divisional composition and cost allocation.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Samsung DS operating profit (Q3 final)</div>
+<div class="m-val up">₩106.5T</div>
+<div class="m-sub">99.1% of the company · +19.4% from ₩89.2T in Q2 (author's calculation)</div>
+</div>
+<div class="metric">
+<div class="m-lab">SK hynix operating profit / net income</div>
+<div class="m-val">₩83.3T / ₩39.8T</div>
+<div class="m-sub">Operating margin 79.7% · net non-operating expenses ₩32.6T (exchange rates and other items)</div>
+</div>
+<div class="metric">
+<div class="m-lab">October chip export share</div>
+<div class="m-val down">49.0%</div>
+<div class="m-sub">▼about 0.9pp (September 49.86%) · exports of $56.44B, +259.4%</div>
+</div>
+</div>
+<div class="metric-note">※ Week 19 of our own time series. Final results postponed three times since Issue 14 are all settled in this issue — SK hynix beat both Issue 14's ₩78.13T and Issue 18's ₩76.96T consensus (₩83.33T), and Samsung DS gave the answer to the question posed in Issues 17–18 (99.1% of the company). TSMC's October revenue will be reflected next issue after the disclosure is checked.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d">Early November</span><span>TSMC October revenue disclosure — round 2 of the monthly tracking started in Issue 16, checking the trend after September's MoM −0.6%</span></li>
+<li><span class="d hot">During November</span><span>Whether annual exports reach $1 trillion — cumulative January–October at $930B, a first-ever record (see Headline 3)</span></li>
+<li><span class="d hot">November</span><span>IEDM 2026 program released — updated coordinates for Issue 12's materials change, Issues 16–17's High-NA and Issue 18's PIM</span></li>
+<li><span class="d">During November</span><span>Q4 memory contract price negotiations — where Issue 18's "server DRAM mid-teens, mobile 30%+" outlook gets confirmed in actual contracts</span></li>
+<li><span class="d">12/1 (Tue)</span><span>November export data — chips' share takes another run at 50%</span></li>
+<li><span class="d">December</span><span>IEDM 2026 held — the "December stage" we previewed in Issue 12</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Earnings</b>Samsung Electronics Q3 revenue ₩195.2532 trillion; display operating profit ₩1.1 trillion, Harman ₩0.6 trillion (final disclosure).</li>
+<li><b>Memory</b>Samsung posts its best memory quarter ever on expanded HBM4 sales and server SSD demand (company announcement).</li>
+<li><b>Outlook</b>Samsung expects strong chip demand to continue in Q4 as agentic AI adoption accelerates (company announcement).</li>
+<li><b>Finance</b>SK hynix net cash of ₩98.7 trillion at the end of Q3 (filing).</li>
+<li><b>Exports</b>October memory chip exports $50.14 billion (+360.5%), 88.8% of chip exports (trade ministry 11.1).</li>
+<li><b>Exports</b>Cumulative January–October exports of $930 billion, above $900 billion for the first time; October trade surplus $42.5 billion (trade ministry).</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Why the big gap between SK hynix's operating and net profit?</summary><p>Operating profit ₩83.3 trillion vs net ₩39.8 trillion — ₩32.6 trillion of net non-operating expense, mainly FX.</p></details><details><summary>What was October's chip share?</summary><p>49.0%, down from September's 49.86% — stopping at the halfway line for a second month.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>Consensus</dt><dd>The average of analysts' forecasts. Results above it "beat," below it "miss."</dd><dt>Yield</dt><dd>The share of usable chips out of all chips on a wafer.</dd><dt>Long-term contract (take-or-pay)</dt><dd>A multiyear volume purchase commitment. Take-or-pay means the buyer pays even if it does not take delivery.</dd><dt>NAND flash</dt><dd>Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).</dd><dt>2nm (N2)</dt><dd>The most advanced logic generation in production. The number is a generation name, not a real dimension.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 7 · official-source labels: 0 · (reported) labels: 4 · author interpretation/calculation labels: 12.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue19" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's divisional margins (DS 72.4%, 99.1% of company profit) and memory's share of chips (88.8%) are the author's divisions of disclosed and announced figures, not items officially announced by companies or the government. As an earnings special, this issue skipped the "Signals from technology" corner, which resumes with the release of the IEDM program in November. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">The $1 trillion month</div>
+<p>Cumulative January–October at $930 billion. The first-ever $1 trillion in annual exports will be decided in November. We'll also count which item made half that record.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (7)</summary>
+<ul>
+<li><a href="https://www.seoul.co.kr/news/economy/industry/2026/10/29/20261029500048" rel="noopener" target="_blank">Samsung Electronics Q3 chip operating profit ₩106.5T — Seoul Shinmun (10.29)</a></li>
+<li><a href="https://zdnet.co.kr/view/?no=20261029095456" rel="noopener" target="_blank">Operating profit ₩107.4T, chips alone ₩106.5T — ZDNet Korea (10.29)</a></li>
+<li><a href="https://www.hankookilbo.com/news/article/A2026102906240001866" rel="noopener" target="_blank">₩100T profit in Q3, ₩76T invested in chips — Hankook Ilbo (10.29)</a></li>
+<li><a href="https://www.newspim.com/news/view/20261028000155" rel="noopener" target="_blank">SK hynix Q3 operating profit ₩83T, ₩100T in shareholder returns — Newspim (10.28)</a></li>
+<li><a href="https://news.skhynix.co.kr/q3-2026-business-results/" rel="noopener" target="_blank">SK hynix Q3 2026 business results — company newsroom</a></li>
+<li><a href="https://www.fnnews.com/news/202611011817475807" rel="noopener" target="_blank">October exports, chips at $56.4B — Financial News (11.1)</a></li>
+<li><a href="https://www.newspim.com/news/view/20261031000112" rel="noopener" target="_blank">October exports $115.3B, second highest ever — Newspim</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 19</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 3, 2026 · Signals checked as of November 3, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

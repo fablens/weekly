@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>A ₩190 Trillion Quarter, a 52-Week Lead Time — Fab Lens, Issue 14</title>
+<meta content="Fab Lens Issue 14. Samsung and SK hynix's Q3 operating profit forecast at ₩190 trillion, server DDR5 lead times of 52 weeks, and tungsten up eightfold. Fab Note: lead times." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="A ₩190 Trillion Quarter, a 52-Week Lead Time — Fab Lens, Issue 14" property="og:title"/>
+<meta content="Korea's first ₩100 trillion quarterly operating profit is in sight, while server DRAM lead times have stretched to a year. And tungsten prices are up eightfold. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-14.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-14.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-14.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-14.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-14.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-14.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-14.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "A ₩190 trillion quarter, a 52-week lead time", "datePublished": "2026-09-28T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-14.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-14.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "14"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Q3 operating profit outlook for both?", "acceptedAnswer": {"@type": "Answer", "text": "WISEreport consensus: Samsung ₩111.4 trillion, SK hynix ₩78.1 trillion, about ₩190 trillion combined — not final."}}, {"@type": "Question", "name": "Why does tungsten matter?", "acceptedAnswer": {"@type": "Answer", "text": "APT rose from $342.50 to $2,950 per ton, over 8× — the reason to switch metals is supply chain, not just performance."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-14.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 14</span></div>
+<h1>A ₩190 trillion quarter,<br/>a 52-week lead time</h1>
+<p class="deck">Samsung Electronics and SK hynix's combined Q3 operating profit: ₩190 trillion. The first ₩100 trillion quarterly operating profit by a Korean company is in sight. Yet the same week, lead times for server DDR5 stretched to 52 weeks, and tungsten prices rose eightfold in a year and a half. The numbers of the boom and the numbers of supply constraints are growing in the same direction — in fact, they're the same story.</p>
+<div class="meta"><span><b>Published</b> Mon, September 28, 2026</span>
+<span><b>Signals checked</b> as of September 28, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="Looking up at the OHT transport rail on a fab ceiling. Wafer carriers hang in a line along the rail, stretching endlessly into the distance, while the orange status lights of the tool bays below line up in the dark. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-5f148957fa44.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from standards</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">Samsung ₩111 trillion, SK hynix ₩78 trillion — combined Q3 operating profit forecast at ₩190 trillion. A quarterly operating profit above ₩100 trillion would be a first for a Korean company.<small>Based on WISEfn consensus (reported) · Samsung on track for its fourth straight record quarter</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">Server DDR5 lead times of up to 52 weeks — eight times normal (6 weeks). It's become a market where you order and wait a year.<small>Commodity DRAM is drying up structurally as capacity goes to HBM (KB Securities, reported)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">Tungsten APT price from $342 to $2,950 a ton — eightfold in a year and seven months.<small>The second reason for the "metal swap" in Issue 12 comes to light — not just performance but the supply chain</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Tungsten APT price (per ton)</h4><div class="frow"><span>Feb 2025</span><div class="track"><span class="bar" style="left:0.00%;width:9.07%"></span><span class="val" style="left:9.07%">$342.50</span></div></div><div class="frow"><span>Sep 18, 2026</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">$2,950</span></div></div><div class="fnote">Source: Fastmarkets</div></figure><figure class="fig"><h4>Server DDR5 lead time</h4><div class="frow"><span>Normal</span><div class="track"><span class="bar" style="left:0.00%;width:9.01%"></span><span class="val" style="left:9.01%">6 weeks</span></div></div><div class="frow"><span>As of September</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">up to 52 weeks</span></div></div><div class="fnote">Source: KB Securities (reported)</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>A ₩100 trillion quarterly operating profit — a number Korean manufacturing has never reached</h3>
+<div class="takeaway">◆ When records fall four quarters running, it's no longer an event but a phase</div>
+<div class="card-grid"><p class="facts">According to WISEfn, Samsung Electronics' expected Q3 revenue is ₩204.7647 trillion and operating profit ₩111.3772 trillion (up 137.9% and 815.5% year on year, respectively). It would be the first time a Korean company has topped ₩100 trillion in quarterly operating profit, and a fourth straight record quarter, beating Q2's all-time high (₩89.4924 trillion). SK hynix is estimated at revenue of ₩99.5381 trillion and operating profit of ₩78.1291 trillion (revenue +307.1%, operating profit +586.3%). The two companies' combined operating profit is around ₩190 trillion. All are brokerage estimates; final results will be announced from October.</p>
+<div class="callout biz"><span class="lab">So what?</span>Look less at the size of the number than at where the profit comes from. Samsung's Q3 HBM4 revenue is estimated to more than triple from the previous quarter, and HBM4 is estimated to exceed 60% of total HBM revenue in the second half (reported). In other words, this profit comes from product mix, not volume — the same wafers are being made into something more expensive. Through a process lens, this structure comes at a price. Making one more HBM wafer means making one fewer commodity DRAM wafer, and the result is the very next headline. In Issues 6 and 8 we asked about "the length of the plateau," and this week's answer is: the plateau isn't over yet, but it's getting narrower. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.fnnews.com/news/202609280631163675" rel="noopener" target="_blank">News1, Financial News — record Q3 forecasts (9.28)</a></div>
+</article>
+<article class="card reveal">
+<h3>Order and wait a year — what a 52-week server DDR5 lead time says</h3>
+<div class="takeaway">◆ The shortage came not from rising demand but from giving production space to HBM</div>
+<div class="card-grid"><p class="facts">As of September, lead times for high-capacity server DDR5 have reportedly stretched to as long as 52 weeks — more than eight times a normal market lead time of 6 weeks (KB Securities head of research Kim Dong-won, reported). Behind it is a reallocation of capacity. By KB Securities' estimates, HBM's share of Samsung Electronics' total DRAM capacity rises from 27% in 2025 to 33% in 2026 and 40% in 2027, while commodity DRAM's share falls from 73% → 65% → 59%. Q3 commodity DRAM contract prices are expected to rise 13–18% from the previous quarter, and NAND 10–15% (TrendForce).</p>
+<div class="callout biz"><span class="lab">So what?</span>A 52-week lead time is a scarier number than price. Prices can be adjusted through negotiation, but <b>lead times can't physically be shortened</b> — fab capacity doesn't grow in a month, and moving tools switched to HBM lines back to commodity DRAM takes time and money too (see Fab Note). The losses of this structure fall on those below the three memory makers. Server, PC and industrial device makers, Korea's mid-sized equipment and module companies, and late-coming data centers that need to lay down AI infrastructure can't get parts even with money in hand. It means a phase has begun in which the memory boom spreads into procurement constraints for downstream industries, and it's something policy should look at too. <i>(Author's interpretation)</i></div></div>
+<div class="callout policy" style="margin-top:12px"><span class="lab">Policy takeaway</span>The indicator that exports are at a record (Issue 11) and the reality that Korea's device industry can't get memory hold true at the same time. If the fruits of the chip boom concentrate in a few large companies while the cost falls on downstream SMEs and mid-sized firms through procurement costs, support policy needs to look at "domestic allocation" and "downstream procurement" alongside "support for expansion." But this area collides with companies' freedom to sell, so providing information and improving contract practices is more realistic than intervention.</div>
+<div class="src">Source: <a href="https://www.fnnews.com/news/202609280631163675" rel="noopener" target="_blank">News1, Financial News — DDR5 lead times of 52 weeks (9.28)</a></div>
+</article>
+<article class="card reveal">
+<h3>Tungsten up eightfold — one more reason to swap metals<span class="lastweek">Issue 12 follow-up</span></h3>
+<div class="takeaway">◆ A swap meant to cut resistance by 40% is now a supply chain issue too</div>
+<div class="card-grid"><p class="facts">The price of ammonium paratungstate (APT), the international benchmark for tungsten, rose more than eightfold from $342.50 a ton in February 2025 to $2,950 a ton as of September 18, 2026 (Fastmarkets). It's the result of China's commerce ministry designating tungsten ore and cemented carbide products as dual-use military-civilian items and controlling exports to the West. China accounts for about 80% of global tungsten production (USGS). Against this backdrop, U.S.-based Elmet Group acquired a 4.99% stake in Vietnam's Masan High-Tech Materials, the world's largest tungsten processing site outside China, for about $125 million, and signed a long-term purchase agreement for 1,250 tons a year over eight years (Nikkei Asia, 9.25 local time). Elmet had earlier won, as sole bidder, a stockpiling contract worth about $2 billion from the U.S. Defense Logistics Agency.</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 12 we covered Samsung's IEDM paper on swapping NAND word line metal from tungsten (W) to molybdenum (Mo), cutting contact resistance by 40%. Then we read the swap as <b>a matter of performance</b>. This week's numbers add <b>a matter of supply chain</b> — one country holds 80% of a metal used for 30 years, and when it tightened exports, the price went up eightfold. Chip-grade tungsten is a smaller share of total demand than defense or cutting tools, so this isn't a picture of fabs stopping tomorrow. But for anyone drawing up a materials roadmap, the equation changes: the reward of 40% lower resistance gains an extra line item, "reducing dependence on China." From the standpoint of Korea's equipment and materials suppliers, it reads as a signal that the entry window on the molybdenum and ruthenium precursor side (Issue 12) has widened that much more. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.g-enews.com/article/Global-Biz/2026/09/2026092523002132780c8c1c064d_1" rel="noopener" target="_blank">Global Economic — Elmet acquires a stake in Vietnam's Masan (9.26)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"Prices can be adjusted through negotiation,<br/><span>but lead times can't be shortened</span>"</blockquote>
+<div class="who">— Why a 52-week lead time weighs more than a price tag</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow reveal">
+<h3>"There are no people" — fabs are multiplying, but there's no one to staff them<span class="lastweek">Issue 13 follow-up</span></h3>
+<p>Reports say Samsung Electronics is expanding local hiring for 2nm volume production at its Taylor fab in the U.S. Earlier, reports at home also pointed to the gap between the chip workforce needed in the coming years and actual supply. This is in the same vein as the SK hynix U.S./Japan investment talk summarized in Issue 13 and an industry official's remark that "the conditions and environment for siting a fab are demanding."</p>
+<div class="imp"><b>Policy takeaway</b> — All three headlines in this issue point to the same place. There's money (₩190 trillion) and there are orders (a 52-week wait), but there aren't enough places to make things or people to make them. It means the constraint that sets the speed of expansion has shifted from capital to people, land and power. Workforce policy takes at least three to five years to show results, so even starting now it lands in the early 2030s — something to handle as one bundle with Yongin's housing problem in Issue 9 and the power grid homework in Issue 12.</div>
+<div class="src">Source: combined reports on Samsung expanding local U.S. hiring (9.27)</div>
+</div>
+<div class="krow biz reveal">
+<h3>Glass substrate carriers ×2.5 — a domestic supplier signal from HBM4 expansion</h3>
+<p>Reports say Samsung Electronics is sharply increasing procurement of glass substrate carriers to support expanded HBM4 production, aiming to absorb about 2.5 times 2026's volume in 2027, at 50,000 sheets a month (9.22).</p>
+<div class="imp"><b>Business takeaway</b> — This procurement expansion is concrete evidence for the story that the higher the HBM generation, the more the contest is decided in packaging rather than cells (Issue 13 Fab Note). Glass substrate carriers are auxiliary materials that hold stack warpage in check during high-temperature, high-pressure bonding, and the requirements get tougher as stack height rises. Procurement volume ×2.5 means order visibility for related materials and auxiliary suppliers is secured through 2027. The trend we described in the first issue — "added value moves to the back end" — has now come down to the auxiliary-materials level.</div>
+<div class="src">Source: reports on Samsung expanding HBM4 glass substrate carrier procurement (9.22)</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 논문·표준에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Signals from standards</div>
+<div class="sec-desc">This issue we read a standards document instead of a paper. A standard comes later than a paper and earlier than a product — evidence that the industry has agreed on a direction.</div>
+<article class="card paper-card reveal">
+<h3>After HBM comes HBF — the first spec to solve the capacity bottleneck with NAND</h3>
+<div class="takeaway">◆ A declaration: capacity once stacked with expensive DRAM will be stacked with cheap NAND</div>
+<p class="facts">SK hynix and SanDisk released the first standard specification for High Bandwidth Flash (HBF) (August 2026, FMS and OCP). It defines up to 512GB in two configurations stacking NAND dies 8 and 16 high, and specifies bandwidth in three grades from about 0.4TB/s to 3.0TB/s. For the connection to the processor, it adopts the open chiplet standard UCIe so it can attach to both GPUs and CPUs. Along with electrical characteristics, the standard includes reliability and packaging guidelines for the stacking process and even software usage guidelines. Samsung Electronics and Micron reportedly haven't joined yet and are watching (reported).</p>
+<div class="pick">
+<div class="who">Why now</div>
+<h4>AI memory's bottleneck is moving from bandwidth to capacity</h4>
+<p>HBM solved the bandwidth problem, but capacity is still expensive. Because it stacks DRAM dies, cost per GB is high, and it connects to the 52-week lead time (Headline 2) in that the same DRAM capacity must be handed over to HBM. HBF's idea is to secure capacity by stacking NAND, with a far lower cost per GB, while delivering much higher bandwidth than SSDs. As long as model parameters keep growing, demand in this direction is structural.</p>
+</div>
+<div class="pick">
+<div class="who">The process view</div>
+<h4>The difficulty of stacking NAND like HBM</h4>
+<p>NAND dies are bigger and thicker than DRAM and have lower write endurance (P/E cycles). Stack them 16 high and attach them next to a processor, and heat, warpage and lifetime management all become problems at once. That's why the standards document includes stacking reliability and packaging guidelines — it means process problems are being carried along from the spec-setting stage.</p>
+</div>
+<div class="callout biz" style="margin-top:18px"><span class="lab">What it means</span>Read the timeline conservatively. Releasing a standard is <b>the start of agreement</b>, not volume production, and a spec that Samsung and Micron haven't joined isn't yet an industry standard. It usually takes two to four years from a standard's release to commercial products. But there's something notable from Korea's standpoint. Korea won in HBM because it was strong in DRAM, but HBF is a NAND game — the competitive landscape in NAND differs from DRAM, with players like SanDisk and Kioxia out front. If the HBM share reshuffle seen in Issue 13 (50% vs. 33%) happens at every generational change, HBF is <b>a transition in which not the generation but the product family itself changes</b>. The position of Korea's NAND business will be decided in this spec contest. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://biz.heraldcorp.com/article/10829955" rel="noopener" target="_blank">Herald Economy — SK hynix and SanDisk release the first HBF standard spec</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 14</div>
+<h3>A 52-week lead time — the kitchen is already full, and just changing the menu takes two months</h3>
+<p>Hearing "a one-year lead time" makes it sound like the factory is lazy, but inside the fab it's a completely different picture. The time it takes for a wafer to go in and come out as a finished product is called TAT (turn-around time). In DRAM, layers are built up over hundreds of steps, and because several layers take turns on the same tools, wafers keep waiting in line inside the fab. Pure processing time alone is short, but actual TAT including wait time is typically <b>two to three months</b>. In other words, even if you raise starts today, the results come out a quarter later.<br/><br/>Then there's a second wall. Switching capacity from HBM to commodity DRAM, or the other way, isn't a switch. When the product changes, the reticles (lithography masks) change, the recipes change and the tool settings change. After the change comes another round of checking that the first lot comes out to spec. Switching one line takes weeks to months, and production effectively stops in the meantime. So companies don't reverse course lightly — because it's <b>a nearly irreversible decision</b>.<br/><br/>A third factor piles on top. Building new capacity means building a fab, and a fab demands power, water and people (see K-Radar). In the end, the 52-week figure is less "orders are backed up" than a confession that <b>"this is simply the time unit of this industry."</b> In restaurant terms, it's not that customers have flooded in; the kitchen is already full of a pricier tasting menu, and just changing the menu takes two months. Even if AI demand flips within months, fabs can't follow at that speed. The reason supply doesn't grow in a boom and the reason production cuts come late in a bust are exactly the same.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from the current process details of any specific company.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Q3 operating profit (consensus)</div>
+<div class="m-val up">₩190T</div>
+<div class="m-sub">Samsung ₩111.4T + SK hynix ₩78.1T — not final (WISEfn, reported)</div>
+</div>
+<div class="metric">
+<div class="m-lab">Server DDR5 lead time</div>
+<div class="m-val">52 weeks</div>
+<div class="m-sub">More than 8× a normal 6 weeks (KB Securities, as of September, reported)</div>
+</div>
+<div class="metric">
+<div class="m-lab">Tungsten APT price</div>
+<div class="m-val up">$2,950/t</div>
+<div class="m-sub">From $342.50 in February 2025 → as of 9/18, more than 8× (Fastmarkets)</div>
+</div>
+</div>
+<div class="metric-note">※ Week 14 of our own time series. Micron's fiscal Q4 earnings (9/30) and September export data (10/1) fall after this issue's publication date, so they move to next issue once more — a second carry-over after Issue 13, because Monday publication and month-end events don't line up. Next issue grades both together.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d">9/28 (Mon)</span><span>Yongin non-ranked winners announced — checking whether the 126 units (Issue 13) were filled; results settled next issue</span></li>
+<li><span class="d hot">9/30 (Wed)</span><span>Micron fiscal Q4 earnings (after the U.S. close) — grading Issue 7's guidance of about $50B and Issue 11's HBM expansion plans</span></li>
+<li><span class="d hot">10/1 (Thu)</span><span>September export data — whether chips top $40B for a fourth straight month and pass a 50% share (Issue 11 follow-up)</span></li>
+<li><span class="d">10/1 (Thu)</span><span>Yongin non-ranked regular contracts</span></li>
+<li><span class="d hot">Early October</span><span>Samsung Electronics Q3 preliminary results — checking whether quarterly operating profit tops ₩100 trillion (grading Headline 1)</span></li>
+<li><span class="d">November</span><span>IEDM 2026 program released — an updated version of Issue 12's materials changeover map is booked</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>HBM</b>2026 global HBM market revenue forecast at $54.6 billion (about ₩74.6 trillion), +58% year on year — SK hynix estimate (reported).</li>
+<li><b>Supply and demand</b>Citi forecasts bit demand growth of 62% in 2027 and 69% in 2028 vs. DRAM supply growth of 19% and 22% — supply constraints to persist (reported).</li>
+<li><b>Memory</b>Intel CEO Lip-Bu Tan: "Memory shortages and soaring prices will deepen next year" (AI Infra Summit, reported).</li>
+<li><b>Policy</b>U.S. Congress moves to phase out Chinese optical transceivers — possible windfall for Korean companies (reported).</li>
+<li><b>Power</b>Texas grid restricts new connections after 474GW of speculative interconnection requests — big tech works around it with direct cash investment (reported). The U.S. version of Yongin's power homework (Issues 4–5).</li>
+<li><b>Macro</b>Oil falls on optimism over Hormuz talks, and all three major New York indices rise (9/25 local) — the "oil stability" path flagged in Issue 13 continues.</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>What is the Q3 operating profit outlook for both?</summary><p>WISEreport consensus: Samsung ₩111.4 trillion, SK hynix ₩78.1 trillion, about ₩190 trillion combined — not final.</p></details><details><summary>Why does tungsten matter?</summary><p>APT rose from $342.50 to $2,950 per ton, over 8× — the reason to switch metals is supply chain, not just performance.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Tungsten</dt><dd>A metal long used in contacts and lines. Its raw material (APT) price surge became a supply-chain issue.</dd><dt>Consensus</dt><dd>The average of analysts' forecasts. Results above it "beat," below it "miss."</dd><dt>Lead time</dt><dd>Time from order to delivery. The longer it gets, the tighter supply is.</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>Commodity DRAM</dt><dd>Standard DRAM (DDR4, DDR5, LPDDR) used across PCs, servers and phones. It shares wafers on the same lines as HBM.</dd><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 6 · official-source labels: 0 · (reported) labels: 8 · author interpretation/calculation labels: 5.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue14" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers and standards. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All Q3 earnings figures in this issue are brokerage estimates, not final results, and will be graded here when preliminary results are announced in October. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">Grading week — Micron, exports and ₩100 trillion</div>
+<p>Micron's earnings on September 30, export data on October 1, Samsung's preliminary results in early October. We open three postponed scorecards at once.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (6)</summary>
+<ul>
+<li><a href="https://www.fnnews.com/news/202609280631163675" rel="noopener" target="_blank">"Samsung ₩111T, SK hynix ₩78T": record Q3 forecasts — News1, Financial News (9.28)</a></li>
+<li><a href="https://www.g-enews.com/article/Global-Biz/2026/09/2026092523002132780c8c1c064d_1" rel="noopener" target="_blank">"Breaking China's tungsten monopoly": Elmet buys a stake in Vietnam's Masan — Global Economic (9.26)</a></li>
+<li><a href="https://www.g-enews.com/article/Global-Biz/2026/09/202609251658393730fbbec65dfb_1" rel="noopener" target="_blank">HBM share 50%, market forecast at $54.6B — Global Economic (9.25)</a></li>
+<li><a href="https://biz.heraldcorp.com/article/10829955" rel="noopener" target="_blank">SK hynix and SanDisk release the first HBF standard spec — Herald Economy</a></li>
+<li><a href="https://www.g-enews.com/article/Global-Biz/2026/09/202609220549544379fbbec65dfb_1" rel="noopener" target="_blank">Samsung raises HBM4 glass substrate carrier procurement 2.5× — Global Economic (9.22)</a></li>
+<li><a href="https://www.g-enews.com/article/Global-Biz/2026/09/2026092710535716522bd56fbc3c_1" rel="noopener" target="_blank">"There are no people": Samsung hires locally in the U.S. for 2nm — Global Economic (9.27)</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 14</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published September 28, 2026 · Signals checked as of September 28, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

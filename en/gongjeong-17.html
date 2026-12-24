@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Margin 2nm Ate — Fab Lens, Issue 17</title>
+<meta content="Fab Lens Issue 17. TSMC beat guidance, yet its gross margin came down. The culprit: the 2nm ramp. ASML posts a record, with High-NA volume production around 2030." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="The Margin 2nm Ate — Fab Lens, Issue 17" property="og:title"/>
+<meta content="With a new node, the tools arrive first and yield comes up later. The lever we saw in Issue 16, working from the other side this time. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-17.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-17.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-17.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-17.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-17.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-17.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-17.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The margin 2nm ate", "datePublished": "2026-10-19T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-17.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-17.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "17"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did TSMC's gross margin fall?", "acceptedAnswer": {"@type": "Answer", "text": "To 66.4% in Q3, due to the early 2nm ramp."}}, {"@type": "Question", "name": "When does High-NA enter production?", "acceptedAnswer": {"@type": "Answer", "text": "ASML sold one in the quarter and pointed to around 2030 for production adoption."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-17.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 17</span></div>
+<h1>The margin<br/>2nm ate</h1>
+<p class="deck">TSMC delivered a quarter 2% above the top of its guidance, yet its gross margin came down to 66.4%. The culprit is 2nm. With a new node, tools arrive first and yield comes up later — the lever we saw in Issue 16, working from the other side this time. The same week, ASML posted record revenue and pinned High-NA volume production at around 2030, and DRAM contract prices rose but their slope bent within a quarter.</p>
+<div class="meta"><span><b>Published</b> Mon, October 19, 2026</span>
+<span><b>Signals checked</b> as of October 19, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="The tool bay of a new line that has just started running. Only the tools in front are running with orange status lights on, while the rest line up in the dark under protective plastic. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-c14378306c88.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from equipment</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">TSMC Q3 revenue $46.72 billion, 2.0% above the top of guidance, net income +68.7%. Yet gross margin fell to 66.4%.<small>The effect of the early 2nm ramp — the first quarter this year to land inside the guidance range (reported)</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">Q3 DRAM and NAND contract prices each rose nearly 20%, but by less than in Q2.<small>Prices still rising, the slope bending · Bernstein sees further increases in Q4 (reported)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">ASML Q3 revenue €11.66 billion, a record, with the low end of its annual outlook raised. One High-NA tool sold in the quarter, and volume adoption was put at around 2030.<small>The answer to the High-NA timelines that split in Issue 16's "Signals from equipment"</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>TSMC Q3 revenue vs guidance</h4><div class="frow"><span>Top of guidance</span><div class="track"><span class="bar" style="left:0.00%;width:76.59%"></span><span class="val" style="right:23.41%">$45.8B</span></div></div><div class="frow"><span>Q3 actual</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">$46.72B</span></div></div><div class="fnote">Source: TSMC results (reported)</div></figure><figure class="fig"><h4>TSMC gross margin</h4><div class="frow"><span>Q3 actual</span><div class="track"><span class="bar hl" style="left:63.40%;width:1.20%"></span><span class="val" style="left:64.60%">66.4%</span></div></div><div class="frow"><span>Q4 guidance</span><div class="track"><span class="bar" style="left:50.00%;width:20.00%"></span><span class="val" style="right:30.00%">65–67%</span></div></div><div class="fnote">Source: TSMC earnings call</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>66.4% — a quarter of selling well yet shaving margin<span class="lastweek">Issue 16 follow-up</span></h3>
+<div class="takeaway">◆ A new node arrives as a cost before it brings in money</div>
+<div class="card-grid"><p class="facts">TSMC's Q3 results, released October 15, showed revenue of $46.72 billion, 2.0% above the top of its own guidance ($45.8 billion). Net income was NT$763 billion, up 68.7% year on year, and EPS was NT$29.43. But gross margin, affected by the early 2nm ramp, came down to 66.4% from the previous quarter, landing inside the guidance range for the first time this year. Q4 guidance is revenue of $52.3–54.3 billion, gross margin of 65–67% and operating margin of 56.5–58.5%. Q3 capex was about $13.8 billion, and the 2026 annual capex budget is cited at around $60–64 billion (accounts differ on whether it was kept or raised, so it needs checking). Despite beating expectations, the stock fell (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 16 we wrote that "a 55% operating margin is a number that comes from standing on the long end of the lever." This TSMC number is <b>the first scene showing how that lever tips the other way</b>. But what cut the margin here isn't a price drop — it's <b>a new node's ramp</b>: the 2nm tools are already in and depreciating, while early yields are low and output is small (see Fab Note). So this drop is closer to a scheduled cost, and indeed Q4 guidance is at a similar 65–67%. What matters is elsewhere: both TSMC and Samsung (Issue 16) fell on the day of strong results. It means what the market is buying now isn't quarterly results but <b>how long margins hold</b>, and no one has answered that question yet. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.infostockdaily.co.kr/news/articleView.html?idxno=218419" rel="noopener" target="_blank">Infostock Daily — TSMC Q3 results beat top of guidance (10.15)</a> · <a href="https://aimatters.co.kr/news-report/55425/" rel="noopener" target="_blank">AI Matters — TSMC Q3 net income up 68.7%</a></div>
+</article>
+<article class="card reveal">
+<h3>Prices are rising but the slope bent — an inflection in memory contract prices<span class="lastweek">Issue 8 follow-up</span></h3>
+<div class="takeaway">◆ Not the end of the rise but a change in its speed. The two must be read differently</div>
+<div class="card-grid"><p class="facts">Q3 DRAM and NAND flash contract prices each rose nearly 20% from the previous quarter, but the increase was smaller than in Q2. Bernstein expects contract prices to rise further in Q4 (reported). The spot market is still strong — as of October 13, the spot price of commodity DDR5 16Gb was $59.90, up 0.8% from the previous day and 10.2% from a month earlier. Meanwhile, in early October brokerages cut their Q3 operating profit forecasts for Samsung Electronics and SK hynix by 6.5–7.5% within a month, citing a stronger won and a slowing pace of DRAM price increases (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 8 we first flagged the cycle's slope, recording "a sharp slowdown from +58–63% in Q2 to 13–18% in Q3," and that trend continued for another quarter. There's a distinction to draw here. <b>Prices falling and the rate of price increases shrinking are entirely different events</b>. The former directly cuts the three memory makers' revenue; the latter keeps revenue growing while <b>raising the base for growth rates</b>, making next quarter's growth look smaller. Stocks usually react to the latter first — Issue 16's foreign selling and this week's TSMC stock drop follow the same grammar. With spot prices still rising and lead times at 52 weeks (Issue 14), it's too early to talk of a price crash, but the signal that the phase of "how fast it rises" is ending is clear. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.mt.co.kr/industry/2026/10/16/2026101523212871551" rel="noopener" target="_blank">Money Today — spot prices jumped, next year's combined profit seen at ₩964T (10.16)</a></div>
+</article>
+<article class="card reveal">
+<h3>CXMT shook the stocks but not the prices</h3>
+<div class="takeaway">◆ The spot market already knows the distance between an announcement and volume production</div>
+<div class="card-grid"><p class="facts">China's CXMT announcement of next-generation DRAM technology rattled chip stocks. Yet over the same period, DRAM spot prices actually rose (reported). Combined with Korean brokerages cutting their Q3 earnings forecasts, it was a week of shaken sentiment.</p>
+<div class="callout biz"><span class="lab">So what?</span>From the process side, this disconnect is natural. A technology announcement and volume supply are different events, and between them lies the gate called <b>qualification</b> covered in Issue 13's Fab Note. DRAM used by server and data center customers must pass ten-year reliability and system compatibility, and that queue takes several quarters per generation. That's why spot prices didn't react to the announcement — for those who need product now, supply two or three years out means nothing. But in the medium to long term it should be read differently. If CXMT takes the low-price tier of commodity DRAM, Korean companies get pushed further up into HBM and high-capacity server DRAM. That's a path that, this time from the supply side, further entrenches the "structure in which commodity DRAM dries up" seen in Issue 14. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.mt.co.kr/industry/2026/10/16/2026101523212871551" rel="noopener" target="_blank">Money Today — A Chinese DRAM offensive? Spot prices jumped (10.16)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"Prices falling and<br/><span>the rate of increase shrinking are different events</span>"</blockquote>
+<div class="who">— How to read the slope of memory contract prices</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow reveal">
+<h3>The forgotten variable, the exchange rate — the second reason forecasts were cut</h3>
+<p>Brokerages cut their Q3 operating profit forecasts for Samsung Electronics and SK hynix by 6.5–7.5% within a month, citing, alongside slowing DRAM price increases, <b>a stronger won</b> (reported).</p>
+<div class="imp"><b>Policy takeaway</b> — "Half of exports" covered in Issue 15 (September chip exports of $60.3 billion) is a number tallied in dollars. When the won strengthens, the same dollar exports convert into less won revenue, and the higher the margin, the bigger the absolute size of the translation loss. That the $1 trillion annual export target is in dollars while companies' results and tax revenue are in won is a gap seldom mentioned when celebrating records. In an export structure where chips' share has reached half, the exchange rate is an industrial policy variable too. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://www.g-enews.com/article/Industry/2026/10/20261002144245684327fa31d75c_1" rel="noopener" target="_blank">Global Economic — forecasts adjusted on a stronger won and slowing price increases (early October)</a></div>
+</div>
+<div class="krow biz reveal">
+<h3>₩964 trillion in combined operating profit next year — the bigger the number, the bigger the base</h3>
+<p>By FnGuide's tally, this year's combined operating profit consensus for Samsung Electronics and SK hynix is around ₩534 trillion, and next year it is forecast to grow to the ₩964 trillion range (reported).</p>
+<div class="imp"><b>Business takeaway</b> — If this forecast is right, next year's growth is about 80% <i>(author's calculation: 964 ÷ 534)</i>. The problem is that such consensus rests on <b>the assumption that price increases continue</b>, and as Headline 2 shows, the slope of that assumption is already flattening. The "doubts about margin durability" cited as why foreign investors sold in Issue 16 aim exactly at this point. In practice, it's better to read it this way — ₩964 trillion is merely the arithmetic result if current prices hold, and the real thing to check is whether the 2027 capex and supply plans in the two companies' late-October conference calls support or contradict that assumption.</div>
+<div class="src">Source: <a href="https://www.mt.co.kr/industry/2026/10/16/2026101523212871551" rel="noopener" target="_blank">Money Today — Samsung and SK hynix combined profit seen at ₩964T next year (10.16)</a></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 장비에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Signals from equipment</div>
+<div class="sec-desc">In Issue 16 we wrote that the three companies' choices around High-NA EUV had split. This week, the toolmaker itself spoke about the timeline.</div>
+<article class="card paper-card reveal">
+<h3>ASML — "Demand will outrun supply through 2028," High-NA volume production around 2030<span class="lastweek">Issue 16 follow-up</span></h3>
+<div class="takeaway">◆ Saying tools are short means the pace of expansion is set through 2028</div>
+<p class="facts">ASML's Q3 results, released October 14, showed record revenue of €11.662 billion, net income of €4.96 billion and gross margin of 57.5%. The 2026 annual revenue outlook was raised at the low end, from €43–45 billion to €44–45 billion, and Q4 guidance is €14.2–15.2 billion. The company said it expects <b>demand to outrun supply through at least 2028</b> and is considering expanding capacity more than previously planned. Some customers are even inquiring about orders for 2030 delivery. One High-NA EUV tool was sold in Q3 (included in €4.1 billion of EUV system sales), and the company put the timing of High-NA's adoption for volume production at <b>around 2030</b>. Reports differ on the number of EUV systems sold in Q3, 17 or 40, so it needs checking.</p>
+<div class="pick">
+<div class="who">After Issue 16's fork in the road</div>
+<h4>The toolmaker's 2030 is closer to TSMC's view</h4>
+<p>In Issue 16 we summarized that Intel will use High-NA at 14A, TSMC has no volume plans through 2029, and Samsung is preparing commercialization at 1.4nm in 2027. ASML's "volume adoption around 2030" this time is closer to TSMC's cautious view. The number of one tool sold in a quarter says the same thing — it's still a tool at the research and advanced development stage. This week made it clearer that Samsung's 2027 is a schedule well ahead of the industry average.</p>
+</div>
+<div class="pick">
+<div class="who">The real bottleneck</div>
+<h4>Not money but tool lead times set the pace of expansion</h4>
+<p>"Demand will outrun supply through 2028" sounds like a toolmaker's boast, but read from the fab side, it's a constraint. Covering the 52-week server DDR5 lead time in Issue 14 we wrote that "capacity doesn't grow in a month," and to grow that capacity you first have to receive lithography tools — and that line is full through 2028. In other words, <b>even if you decide to spend the money now, the tools arrive two to three years later.</b> Another piece of evidence from the equipment side joins Issues 14–15's diagnosis that the memory shortage is structural.</p>
+</div>
+<div class="callout biz" style="margin-top:18px"><span class="lab">What it means</span>Overlay three numbers and the picture sharpens. ASML's tool supply is tight through 2028, 75% of Micron's 2027 volume is already sold (Issue 15), and server DRAM lead times are 52 weeks (Issue 14). That no path for supply to grow is visible anywhere is the most solid fact of the current cycle. But the risk sits in the same place — around 2028, when all the tools ordered in the meantime come online at once, if demand hasn't grown by as much, oversupply arrives all at once. As memory cycles always have. For Korea's equipment and materials suppliers, 2027–2028 becomes both the peak of orders and the time to prepare for what comes after. <i>(Author's interpretation)</i></div>
+<div class="src">Sources: <a href="https://www.ddaily.co.kr/page/view/2026101415154092879" rel="noopener" target="_blank">Digital Daily — ASML Q3 revenue €11.7B, a record (10.14)</a> · <a href="https://www.hankyung.com/article/2026101421561" rel="noopener" target="_blank">Korea Economic Daily — ASML record Q3 revenue, to expand capacity further</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 17</div>
+<h3>The ramp — why a new node loses money in its first year</h3>
+<p>"Margins fell because of 2nm" sounds odd at first. It's a better process — why doesn't it make money? The answer is that costs and revenue arrive <b>at different times</b>.<br/><br/>When you open a new node, the tools come in first. From the moment lithography, etch, deposition and metrology tools are laid down on the line, depreciation begins — not a single sellable wafer has come out yet, but costs already go out monthly. Next is yield. Early yields are far below those of a mature node. With fewer dies recovered from the same wafer, cost per wafer rises. Moreover, early on the line isn't even full. While process conditions are being dialed in, lots are run through a little at a time to gather data, so expensive tools sit idle for long stretches. A stretch in which costs are 100% laid down but utilization is 30% lasts for several quarters.<br/><br/>On the floor this stretch is just called "the ramp." The yield curve usually traces an S — rising slowly at first, jumping like a step when one root cause is caught, then flattening past a certain point. The engineers' job is to pull that step forward by even one notch, and finance's job is to explain the margin shaved in the meantime. That's why the income statement of a company with leading-edge processes always has <b>two nodes overlapping</b>. It's a structure in which the money earned by mature nodes covers the losses of the new node.<br/><br/>That's why this TSMC number (Headline 1) isn't a bad signal. The margin was cut not because demand cooled but because <b>the company is buying the next generation</b>, and once 2nm yields come up, it moves in the opposite direction from the same spot. But this logic is conditional — if the assumption that enough orders flow to the new node breaks, only the depreciation laid down is left. The lever from Issue 16 works both ways at a new node too.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current process and cost structure.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">TSMC Q3 gross margin</div>
+<div class="m-val down">66.4%</div>
+<div class="m-sub">Down from the previous quarter — the effect of the 2nm ramp · Q4 guidance 65–67%</div>
+</div>
+<div class="metric">
+<div class="m-lab">TSMC Q3 revenue</div>
+<div class="m-val up">$46.72B</div>
+<div class="m-sub">+2.0% vs. the top of guidance at $45.8B (author's calculation) · net income +68.7% YoY</div>
+</div>
+<div class="metric">
+<div class="m-lab">DDR5 16Gb spot price (10/13)</div>
+<div class="m-val up">$59.9</div>
+<div class="m-sub">▲10.2% (vs. a month earlier) · +0.8% from the previous day (reported)</div>
+</div>
+</div>
+<div class="metric-note">※ Week 17 of our own time series. TSMC monthly revenue, which we began tracking in Issue 16, will be reflected next issue because October's figure is due in early November. ASML's Q3 EUV unit sales are left out of the metrics because reports differ (17 vs. 40) — we'll cover it next issue after checking primary sources.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">Late October</span><span>SK hynix final Q3 results and conference call — grading Issue 14's ₩78.1 trillion operating profit consensus, a front-page candidate for next issue</span></li>
+<li><span class="d hot">Late October</span><span>Samsung Electronics final Q3 results and conference call — DS numbers, HBM share, 2027 capex plans (see K-Radar)</span></li>
+<li><span class="d">11/1 (Sun)</span><span>October export data — checking whether chips' share tops 50% for the first time (Issue 15 follow-up)</span></li>
+<li><span class="d">Early November</span><span>TSMC October revenue disclosure — monthly tracking, round 2</span></li>
+<li><span class="d">During November</span><span>Whether annual exports reach $1 trillion</span></li>
+<li><span class="d">November</span><span>IEDM 2026 program released — an updated version of Issue 12's materials changeover map and Issues 16–17's High-NA coordinates</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Foundry</b>TSMC Q4 guidance: revenue $52.3–54.3 billion, operating margin 56.5–58.5% (filing).</li>
+<li><b>Investment</b>TSMC Q3 capex about $13.8 billion; a 2026 annual budget around $60–64 billion is cited — accounts of "kept" vs. "raised" differ by outlet.</li>
+<li><b>Equipment</b>ASML raises the low end of its 2026 revenue outlook from €43 billion to €44 billion, gross margin 57.5% (filing).</li>
+<li><b>Equipment</b>ASML: "Some customers are inquiring about orders through 2030 delivery" — reviewing how far to expand capacity (call, reported).</li>
+<li><b>Earnings</b>FnGuide's tally puts this year's combined Samsung and SK hynix operating profit consensus at ₩534 trillion (reported).</li>
+<li><b>Stocks</b>TSMC fell even after results beat expectations — the same pattern as Samsung in Issue 16 (reported).</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Why did TSMC's gross margin fall?</summary><p>To 66.4% in Q3, due to the early 2nm ramp.</p></details><details><summary>When does High-NA enter production?</summary><p>ASML sold one in the quarter and pointed to around 2030 for production adoption.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>2nm (N2)</dt><dd>The most advanced logic generation in production. The number is a generation name, not a real dimension.</dd><dt>Guidance</dt><dd>The range a company itself gives for next quarter's or year's results.</dd><dt>Gross margin</dt><dd>Revenue minus cost of goods, as a share of revenue. It tends to dip early in a new process ramp.</dd><dt>Yield</dt><dd>The share of usable chips out of all chips on a wafer.</dd><dt>High-NA EUV</dt><dd>Next-generation EUV with numerical aperture raised from 0.33 to 0.55, printing finer lines in one shot.</dd><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 6 · official-source labels: 0 · (reported) labels: 13 · author interpretation/calculation labels: 9.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue17" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. In this issue, whether TSMC's annual capex budget was kept or raised and ASML's Q3 EUV unit sales are written as reported, without a firm conclusion, because outlets differ. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">What did DS earn?</div>
+<p>Samsung and SK hynix conference calls in late October. We'll check the chip division's actual share hidden behind the company-wide numbers, and the assumptions behind next year's ₩964 trillion outlook.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (6)</summary>
+<ul>
+<li><a href="https://www.infostockdaily.co.kr/news/articleView.html?idxno=218419" rel="noopener" target="_blank">TSMC Q3 results beat top of guidance — Infostock Daily (10.15)</a></li>
+<li><a href="https://aimatters.co.kr/news-report/55425/" rel="noopener" target="_blank">TSMC Q3 net income up 68.7%, Q4 outlook — AI Matters</a></li>
+<li><a href="https://www.ddaily.co.kr/page/view/2026101415154092879" rel="noopener" target="_blank">ASML Q3 revenue €11.7B, a record — Digital Daily (10.14)</a></li>
+<li><a href="https://www.hankyung.com/article/2026101421561" rel="noopener" target="_blank">ASML record Q3 revenue, to expand capacity further — Korea Economic Daily (10.14)</a></li>
+<li><a href="https://www.mt.co.kr/industry/2026/10/16/2026101523212871551" rel="noopener" target="_blank">A Chinese DRAM offensive? Spot prices jumped, next year's combined profit ₩964T — Money Today (10.16)</a></li>
+<li><a href="https://www.g-enews.com/article/Industry/2026/10/20261002144245684327fa31d75c_1" rel="noopener" target="_blank">Forecasts adjusted on a stronger won and slowing price increases — Global Economic</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 17</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published October 19, 2026 · Signals checked as of October 19, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

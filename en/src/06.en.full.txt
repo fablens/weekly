@@ -1,0 +1,199 @@
+@@ 0
+Grading Is Done, the Test Goes On — Fab Lens, Issue 6
+@@ 1
+Fab Lens Issue 6. The light and shade of SK hynix's ₩60.5 trillion, Samsung's first device-segment loss, big tech capex verified — grading last issue's points to watch.
+@@ 2
+Grading Is Done, the Test Goes On — Fab Lens, Issue 6
+@@ 3
+The light and shade of SK hynix's ₩60.5 trillion, Samsung's first device loss, SOX +8.2% — plus a scorecard for last issue's points to watch. Korea's chip week through a process engineer's eyes.
+@@ 4
+A laser inspecting a wafer surface (AI-generated image)
+@@ 6
+Fab Lens · Issue 6
+@@ 7
+Grading is done,<br/>the test goes on
+@@ 8
+SK hynix's ₩60.5 trillion — a record, and a miss against consensus. Samsung's chip business at ₩89.2 trillion — and the first loss in finished devices. Big tech raised capex and the SOX jumped 8.2% in a day. Answer sheets to five weeks of questions came in a single week. We grade last issue's points to watch as written.
+@@ 9
+
+<span><b>Published</b> Mon, August 3, 2026</span>
+<span><b>Signals checked</b> as of August 3, 2026</span>
+<span><b>Reading time</b> about 9 min</span>
+
+@@ 10
+<a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">Scorecard</a><a href="#s-4">K-Radar</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a>
+@@ 11
+This week's top 3
+@@ 13
+SK hynix Q2 operating profit ₩60.5 trillion — a record with a 76% margin, but below consensus (₩64 trillion).<small>The "miss" forecast that triggered the plunge three weeks ago turned out right · first-half operating profit ₩98 trillion</small>
+@@ 14
+Samsung final results — chips (DS) operating profit ₩89.2 trillion vs. a ₩800 billion loss in finished devices (DX).<small>Both sides of memory pricing split inside one company's income statement · first loss for the device segment (reported)</small>
+@@ 15
+Big tech capex passes the test — Amazon raises to $180–190B a year, SOX +8.2% in a day (biggest rally in 15 months).<small>MS +16% (Azure surprise) · Micron +18.4% · but Meta fell on a sharp margin drop</small>
+@@ 16
+Global headlines
+@@ 17
+Facts kept short, interpretation kept deep.
+@@ 18
+The light and shade of ₩60.5 trillion — a record and a consensus miss can coexist<span class="lastweek">Follow-up</span>
+@@ 19
+◆ A late-supercycle signal: expectations rise faster than results
+@@ 20
+On the 29th SK hynix reported Q2 revenue of ₩79.3 trillion and operating profit of ₩60.5 trillion (+557% YoY). It was a quarterly record and the operating margin rose to 76% from 72% the previous quarter, but it fell more than 5% short of consensus (about ₩64 trillion). The company credited sales weighted toward high-value products such as HBM, AI server DRAM and eSSDs. First-half revenue totals ₩131 trillion and operating profit nearly ₩98 trillion.
+@@ 21
+<span class="lab">So what?</span>The debate over whether the 15% plunge in common shares three weeks ago was an "overreaction" or "pricing in early" (see Issues 4 and 5) ended in favor of the latter — the miss forecast was right. But look inside and it isn't bad news: a 76% margin means the "rent on a paid-off house" structure from last issue's Fab Note is working at its peak, and the size of the miss (-5%) is small next to the size of the growth (+557%). The real lesson is elsewhere: in a phase like this, when consensus runs ahead every quarter, "record" is no longer a safety net for the stock. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a href="https://biz.heraldcorp.com/article/10823749" rel="noopener" target="_blank">Herald Business (7.29)</a> · <a href="https://www.hankookilbo.com/news/article/A2026072906270004345" rel="noopener" target="_blank">Hankook Ilbo (7.29)</a>
+@@ 23
+Samsung's two faces — chips at ₩89.2 trillion, devices post their first loss<span class="lastweek">Follow-up</span>
+@@ 24
+◆ The "device cost pressure" we've tracked since Issue 1 reaches its destination
+@@ 25
+Samsung Electronics' final results revealed the divisional breakdown: of company-wide revenue of ₩171.5 trillion and operating profit of ₩89.5 trillion, the chip (DS) division earned revenue of ₩127.5 trillion and operating profit of ₩89.2 trillion — effectively all of it. The finished-device (DX) division, including mobile and appliances, posted revenue of ₩48 trillion and an operating loss of ₩800 billion (its first loss, according to reports).
+@@ 26
+<span class="lab">So what?</span>The path we've written about since Issue 2 — memory price increases → device cost pressure — has gone to the extreme. If even the device business of the company that can source memory most cheaply in the world is losing money, every device maker that buys memory faces a harder second half. Two ripple effects are likely: further increases in smartphone and PC prices, and pressure on device makers to design in less memory (spec-downs). If the latter happens, it becomes a variable in next year's demand. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-2%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">Samsung Newsroom (official)</a> · <a href="https://www.hankookilbo.com/news/article/A2026073007380001275" rel="noopener" target="_blank">Hankook Ilbo (7.30)</a> · <a href="https://biz.newdaily.co.kr/site/data/html/2026/07/30/2026073000048.html" rel="noopener" target="_blank">New Daily</a>
+@@ 28
+Capex passes the test — SOX +8.2% in a day, the biggest rally in 15 months<span class="lastweek">Follow-up</span>
+@@ 29
+◆ The logic of the rebound is confirmed by earnings — with one footnote from Meta
+@@ 30
+Big tech capex, which last issue called "expectations before verification," was confirmed in earnings. Amazon raised its 2026 capex guidance to $180–190B, Meta raised the low end from $125B to $130B ($130–145B), and Microsoft's stock jumped 16% on an Azure surprise. On the 30th the SOX rose 8.2% in a day — the biggest gain in 15 months — and Micron soared 18.4%. Meta, however, fell even after raising capex, as net income dropped 14% and operating margin slid from 43% to 31%.
+@@ 31
+<span class="lab">So what?</span>From the bear market in Issue 4 to the rebound in Issue 5 to this week's rally, the reading that July's correction cycle was "digesting expectations" is all but confirmed. For chip suppliers, the $725B spending plan (see Issue 5) firming into guidance gives visibility on 2027 demand. The remaining footnote is Meta — the first big case of AI spending visibly eating into profit, so the debate over whether capex can be recouped isn't over; it moves to next quarter. <i>(Author's interpretation)</i>
+@@ 32
+Sources: <a href="https://finance.biggo.com/news/41a3cf6d-b02e-4d91-ba2b-398d59b8a4ae" rel="noopener" target="_blank">SOX +8.2% (7.30)</a> · <a href="https://moneymorning.com/2026/07/30/magnificent-7-weekly-report-july-30-2026" rel="noopener" target="_blank">Mag7 Weekly</a> · <a href="https://www.fool.com/investing/breakfast-news/2026/07/30/breakfast-news-ai-spend-splits-meta-and-microsoft/" rel="noopener" target="_blank">Motley Fool (7.30)</a>
+@@ 33
+"'Record' is no longer<br/><span>a safety net for the stock</span>"
+@@ 35
+Scorecard for last issue's points to watch
+@@ 36
+The questions Issue 5 said would be "answered on Wednesday" — graded as written.
+@@ 37
+Missed
+@@ 38
+"Will results hold the ₩64 trillion consensus?"
+@@ 39
+At ₩60.5 trillion, more than 5% short — the "miss" forecast three weeks ago was right. But with a record and a 76% margin, "missed" and "weak" are different things (see Headline 1).
+@@ 40
+Hit
+@@ 41
+"Will big tech capex guidance validate the rebound logic?"
+@@ 42
+Amazon raised ($180–190B), Meta raised its low end, MS surprised — test passed. The market answered with SOX +8.2% (see Headline 3).
+@@ 43
+Half
+@@ 44
+"Will two-way conversion quickly close the 26% premium?"
+@@ 45
+Conversion began on the 29th, but convertible volume is only 2.5% of shares outstanding (the new shares), and the prevailing analysis is that "the gap won't close easily" (reported). Unwinding the premium became a process, not an event.
+@@ 46
+Pending
+@@ 47
+"Comments on 2027 volumes and prices on the earnings call"
+@@ 48
+We haven't been able to cross-check the details of the call enough, so the verdict is deferred — next issue will gather follow-up reports. (Not making things up is a principle of this brief.)
+@@ 49
+Sources: <a href="https://www.mt.co.kr/stock/2026/07/28/2026072817304086600" rel="noopener" target="_blank">Money Today (7.28)</a> · <a href="https://www.sedaily.com/article/20069178" rel="noopener" target="_blank">Seoul Economic Daily — 2.5% convertible volume</a>
+@@ 50
+K-Radar — the domestic ripples of earnings week
+@@ 51
+This week's radar looks at what the earnings left behind in Korea's ecosystem.
+@@ 52
+Samsung DS (Q2) plus SK hynix (first half): about ₩187 trillion in operating profit — ammunition for second-half capex is piling up
+@@ 53
+What Samsung DS's ₩89.2 trillion (Q2) and SK hynix's ₩98 trillion first half say: the "ammunition for the capex war" from Issue 3 has actually been loaded.
+@@ 54
+<b>Business takeaway</b> — When the Yongin 2027 and 2029 start schedule (see Issue 5) meets this cash flow, second-half equipment orders are likely to exceed the first half's. Suppliers' order backlogs and expansion disclosures are the leading indicators for next quarter.
+@@ 55
+A policy question from the device loss — export structure tilting toward chips
+@@ 56
+A structure in which effectively 100% of company-wide profit comes from chips (Headline 2) isn't just a company problem — Korea's export and tax revenue dependence on chips deepens in the same direction.
+@@ 57
+<b>Policy takeaway</b> — While the supercycle keeps tax revenue strong is the right time to invest in diversifying the industrial portfolio (system chips, self-reliance in equipment and materials). After the cycle turns, the same policies cost several times more. Next issue checks the chip share of the July export figures released on August 1.
+@@ 58
+Fab Note
+@@ 60
+FAB NOTE · Issue 6
+@@ 61
+Bit growth — the culprit behind an earnings miss is usually bits, not prices
+@@ 62
+Memory revenue is ultimately the product of two numbers: price per bit × bits shipped. The market sets the price, but the fab carves out the bits — there are only three ways to get more bits from the same wafer: shrinking (smaller dies), stacking (taller), and yield (throwing away less), all of them the domain of process. So when a result like "record but below consensus" (Headline 1) appears, people from the shop floor suspect bits before price. Shifting the mix toward tricky products like HBM raises margins but slows growth in bits shipped — a 76% margin together with a revenue miss is exactly that picture. One cell for the "bit growth assumption" going wrong in an analyst's spreadsheet moves consensus by trillions of won. That's why in earnings season you should look past the headlines and read for the bit story.
+@@ 63
+— This corner is a conceptual explanation based on the author's process experience and may differ from any analysis of a specific company's earnings drivers.
+@@ 64
+This week's metrics
+@@ 66
+SK hynix 2Q operating profit
+@@ 67
+₩60.5T
+@@ 68
+Record, about -5% vs. consensus (₩64T) · margin 76% (72% prior quarter)
+@@ 69
+Samsung DS operating profit
+@@ 70
+₩89.2T
+@@ 71
+Effectively all of the company's ₩89.5T — device segment -₩0.8T (reported)
+@@ 72
+SOX one-day gain (7/30)
+@@ 73
+Biggest rally in 15 months — the answer to last week's (Issue 5) "rebound awaiting verification"
+@@ 74
+※ Week 6 of our own time series — Issue 4 SOX 11,674 (bear market) → Issue 5 rebound → this week's +8.2% rally: one full turn of the cycle recorded.
+@@ 75
+This week's calendar
+@@ 77
+<span class="d">1st week of Aug.</span><span>Check the chip share in July export figures — homework for K-Radar (released 8/1)</span>
+@@ 78
+<span class="d">Early August</span><span>Reports on Q3 contract price settlements — the end of Issue 2's "+13–18% vs. +20%" debate (as reported; may change)</span>
+@@ 79
+<span class="d">Early August</span><span>First apartment sale in the Yongin cluster (previewed in Issue 4)</span>
+@@ 80
+<span class="d hot">Late August</span><span>Nvidia earnings — the final judge of the AI demand cycle (as reported; date TBD)</span>
+@@ 81
+In brief
+@@ 83
+<b>Memory</b>Micron +18.4%, SanDisk +26% — the memory chain is the rally's biggest winner (7.30, reported).
+@@ 84
+<b>Cloud</b>MS up 16% on an Azure surprise — a split between those whose AI spending comes back as revenue and those (Meta) whose doesn't.
+@@ 85
+<b>ADR</b>SKHY conversion begins — "the premium is a process, not an event" (see Scorecard).
+@@ 86
+<b>Next signal</b>"Signals from papers" takes a week off for this earnings special — it returns next issue with the IEDM preview season.
+@@ 89
+Fab Lens (Korean title: 공정한 시선) is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. As an earnings special, this issue includes a "scorecard for last issue's points to watch," and "Signals from papers" takes a week off. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.
+@@ 91
+Q3 price tags and the July export report card — plus the deferred verdicts
+@@ 92
+The outcome of contract negotiations, the chip share of export figures, and the 2027 story we deferred on the scorecard.
+@@ 93
+Show all sources (11)
+@@ 94
+<a href="https://biz.heraldcorp.com/article/10823749" rel="noopener" target="_blank">SK hynix 2Q operating profit ₩60.5T — Herald Business (7.29)</a>
+@@ 95
+<a href="https://www.hankookilbo.com/news/article/A2026072906270004345" rel="noopener" target="_blank">Below forecasts — Hankook Ilbo (7.29)</a>
+@@ 96
+<a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-2%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">Samsung Electronics final Q2 results — Samsung Newsroom (official)</a>
+@@ 97
+<a href="https://www.hankookilbo.com/news/article/A2026073007380001275" rel="noopener" target="_blank">DS ₩89.2T, device loss — Hankook Ilbo (7.30)</a>
+@@ 98
+<a href="https://biz.newdaily.co.kr/site/data/html/2026/07/30/2026073000048.html" rel="noopener" target="_blank">First device-segment loss — New Daily (7.30)</a>
+@@ 99
+<a href="https://finance.biggo.com/news/41a3cf6d-b02e-4d91-ba2b-398d59b8a4ae" rel="noopener" target="_blank">SOX +8.2%, biggest in 15 months — BigGo (7.30)</a>
+@@ 100
+<a href="https://moneymorning.com/2026/07/30/magnificent-7-weekly-report-july-30-2026" rel="noopener" target="_blank">MS and Meta capex analysis — Money Morning (7.30)</a>
+@@ 101
+<a href="https://www.fool.com/investing/breakfast-news/2026/07/30/breakfast-news-ai-spend-splits-meta-and-microsoft/" rel="noopener" target="_blank">Amazon raises to $180–190B — Motley Fool (7.30)</a>
+@@ 102
+<a href="https://finance.yahoo.com/news/meta-pops-10-135b-capex-171125951.html" rel="noopener" target="_blank">Meta capex — Yahoo Finance</a>
+@@ 103
+<a href="https://www.mt.co.kr/stock/2026/07/28/2026072817304086600" rel="noopener" target="_blank">"Gap won't close easily" — Money Today (7.28)</a>
+@@ 104
+<a href="https://www.sedaily.com/article/20069178" rel="noopener" target="_blank">2.5% convertible volume — Seoul Economic Daily</a>
+@@ 105
+
+<span>Fab Lens · Issue 6</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 3, 2026 · Signals checked as of August 3, 2026</span>

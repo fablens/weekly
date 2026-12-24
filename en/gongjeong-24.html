@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Month Chips Passed Half, NAND Turned Down — Fab Lens, Issue 24</title>
+<meta content="Fab Lens Issue 24. November chip exports hit a 51.8% share, passing half for the first time. Yet NAND fixed prices fell for the first time in 23 months, while HBM is set to double next year." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="The Month Chips Passed Half, NAND Turned Down — Fab Lens, Issue 24" property="og:title"/>
+<meta content="In the month chips passed half of the nation's exports, prices inside chips began splitting in opposite directions. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-24.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-24.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-24.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-24.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-24.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-24.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-24.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The month chips passed half, NAND turned down", "datePublished": "2026-12-07T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-24.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-24.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "24"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When did chips' export share pass half?", "acceptedAnswer": {"@type": "Answer", "text": "In November: $62.98 billion, 51.8% of total exports — the first month above half (preliminary)."}}, {"@type": "Question", "name": "NAND fell — has the cycle turned?", "acceptedAnswer": {"@type": "Answer", "text": "128Gb MLC NAND fixed prices fell 8.0%, the first drop in 23 months, but it is one item for one month. This brief uses the first month DRAM fixed prices fall as its test."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-24.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 24</span></div>
+<h1>The month chips passed half,<br/>NAND turned down</h1>
+<p class="deck">November's chip export share came in at 51.8%. It took a fifth attempt since we wrote "0.14pp short of half" in Issue 15. But other numbers came out the same week — 128Gb NAND fixed prices fell for the first time in 23 months, and commodity DRAM's rise slowed. Meanwhile, HBM prices next year are expected to more than double. In the month chips passed half of the nation's exports, prices inside chips began splitting in opposite directions.</p>
+<div class="meta"><span><b>Published</b> Mon, December 7, 2026</span>
+<span><b>Signals checked</b> as of December 7, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="A junction where an automated transport rail splits in two. One rail is packed with wafer carriers in a dense line of orange indicator lights, while on the other, carriers hang sparsely and recede into the dark. (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-9d526da0b4a4.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Fab Note</a><a href="#s-5">Metrics</a><a href="#s-6">Calendar</a><a href="#s-7">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">November chip exports $62.98 billion (+264.9%), 51.8% of total exports — passing half for the first time.<small>Total exports of $121.6 billion (+100.2%) also a monthly record · up 2.8pp from 49.0% in October (preliminary)</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">128Gb MLC NAND fixed prices fell 8.0% in November — the first drop in 23 months.<small>PC DDR4 8Gb at $28, a record for the eighth straight month, but the rise is slowing (reported)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">Meanwhile, next year's HBM average selling price is forecast to rise 122% from this year. Samsung Electronics and SK hynix's HBM volume for next year is effectively sold out.<small>TrendForce forecast — raised from the +89% cited in Issue 18 (reported)</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Chips' share: half, passed on the fifth try</h4><div class="frow"><span>Issue 7 (Jul)</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:40.30%"></span><span class="val" style="left:40.30%">40.3%</span></div></div><div class="frow"><span>Issue 15 (Sep)</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:49.86%"></span><span class="val" style="left:49.86%">49.86%</span></div></div><div class="frow"><span>Issue 19 (Oct)</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:49.00%"></span><span class="val" style="left:49.00%">49.0%</span></div></div><div class="frow"><span>Issue 21 (Nov 1–10)</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:49.70%"></span><span class="val" style="left:49.70%">49.7%</span></div></div><div class="frow"><span>Issue 22 (Nov 1–20)</span><div class="track"><span class="half"></span><span class="bar" style="left:0.00%;width:49.70%"></span><span class="val" style="left:49.70%">49.7%</span></div></div><div class="frow"><span>Issue 24 (Nov)</span><div class="track"><span class="half"></span><span class="bar hl" style="left:0.00%;width:51.80%"></span><span class="val" style="left:51.80%">51.8%</span></div></div><div class="fnote">Source: Trade ministry, Korea Customs Service (preliminary) · dashed line = half (50%)</div></figure><figure class="fig"><h4>Same fabs, prices heading different ways</h4><div class="frow"><span>128Gb MLC NAND fixed (Nov)</span><div class="track"><span class="zero" style="left:21.89%"></span><span class="bar" style="left:17.95%;width:3.94%"></span><span class="val" style="right:82.05%">-8.0%</span></div></div><div class="frow"><span>Next-year HBM ASP (outlook)</span><div class="track"><span class="zero" style="left:21.89%"></span><span class="bar hl" style="left:21.89%;width:60.16%"></span><span class="val" style="right:17.95%">+122%</span></div></div><div class="fnote">Source: Reports, TrendForce outlook</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>51.8% — passing half on the fifth attempt<span class="lastweek">Issues 15, 19, 21 &amp; 22 follow-up</span></h3>
+<div class="takeaway">◆ A number dragged out over five months finally crossed the line</div>
+<div class="card-grid"><p class="facts">November exports were $121.6 billion, up 100.2% year on year, a monthly record. Chip exports rose 264.9% to $62.98 billion, 51.8% of total exports — the first time chips' share has topped half on a monthly basis. It's up 2.8pp from 49.0% in October. Cumulative January–November exports were $1.0518 trillion, and the November trade surplus was $48.6 billion. Expanding HBM demand and more orders for enterprise SSDs (eSSDs) going into data centers, which kept unit prices high, were cited as the background. These are preliminary customs-clearance figures and may be revised until annual statistics are finalized in February 2027.</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>The "halfway threshold" this brief recorded four times — starting at Issue 7 (40.3%), then Issue 15 (49.86%), Issue 19 (49.0%), Issue 21 (49.7%) and Issue 22 (49.7%) — was crossed on the fifth. But look at how it was crossed. In Issue 22 we wrote that the share didn't rise "because non-chip items grew too, enlarging the denominator"; this month, chips grew 264.9% and overwhelmed that denominator effect. In other words, this breakthrough came from chips running far faster than non-chips. And the driver of that increase is unit price, not volume — the background the ministry itself cited is "high unit prices maintained." The structure summarized in Issue 22 has become one notch clearer: half of the nation's exports hang on the manufactured good with the greatest price volatility. 51.8% is both a record and an exposure. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.fnnews.com/news/202612010903219420" rel="noopener" target="_blank">Financial News — November exports $121.6B, chips at $63B pass half (12.1)</a> · <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view" rel="noopener" target="_blank">Trade ministry — November 2026 trade data</a></div>
+</article>
+<article class="card reveal">
+<h3>The first drop in 23 months — NAND turned first<span class="lastweek">Issues 17 &amp; 21 follow-up</span></h3>
+<div class="takeaway">◆ Beyond a slowing rise, the first item to change direction</div>
+<div class="card-grid"><p class="facts">128Gb MLC NAND flash fixed prices fell 8.0% in November, the first drop in 23 months. Over the same period, PC DDR4 8Gb fixed prices rose to $28 for an eighth straight monthly record, but the rate of increase is slowing (reported). Q4 commodity DRAM contract prices are forecast to rise 10–15% from the previous quarter, the same figure recorded in Issue 21. Meanwhile, by TrendForce's tally, Q3 global DRAM revenue rose 24.5% from the previous quarter to $192.6 billion, with Samsung Electronics and SK hynix holding a combined 66.5% share (released December 1, reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 17 we distinguished that "prices falling and the rate of increase shrinking are different events," and this time, for the first time, <b>the former happened</b>. The drop in NAND fixed prices is a change of direction, and the 23-month span also means this cycle's upswing was that long. Through a process lens, there's a structural reason NAND turns first — it's easier to add supply in NAND than in DRAM (see Fab Note). But over-reading should be guarded against. This drop is one month of a single commodity NAND item; over the same period, DRAM was still at record highs, and eSSD demand was a driver lifting November exports (Headline 1). To say the cycle has turned, you need to see <b>a month when DRAM fixed prices fall</b>. From this issue we add that number to our tracking. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-02-ko/" rel="noopener" target="_blank">VLSI.kr — NAND fixed prices fall for the first time in 23 months (12.2)</a> · <a href="https://www.famtimes.co.kr/news/articleView.html?idxno=706186" rel="noopener" target="_blank">FAM Times — Q3 DRAM revenue $192.6B, Samsung and SK 66.5%</a></div>
+</article>
+<article class="card reveal">
+<h3>HBM goes the other way — double next year, volume already sold out<span class="lastweek">Issue 18 follow-up</span></h3>
+<div class="takeaway">◆ Products from the same lines, with prices going in opposite directions</div>
+<div class="card-grid"><p class="facts">TrendForce forecast next year's HBM average selling price to rise 122% from this year, up from the +89% forecast cited in Issue 18. KB Securities sees Samsung Electronics' HBM prices rising 150% next year and analyzed that Samsung signed HBM4 contracts for next year's supply at the highest prices among the three memory makers, while Taiwan's DigiTimes expects HBM4 prices per gigabyte to rise about 94% (figures differ by source). Samsung Electronics and SK hynix's HBM supply volume for next year is reportedly effectively sold out. At AWS re:Invent on December 2, Amazon said it is working with both companies to use their HBM4 and HBM4E in Trainium4, the AI chip it will launch next year (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 21 we wrote that "commodity is slowing while the total including HBM widens — it's the mix, not the average, that's moving," and this week's numbers show that divergence has entered <b>a stage of polarization</b>. NAND falls, commodity DRAM's rise slows and HBM doubles. Considering that HBM and commodity DRAM come from the same fabs and the same tools, this is a strange picture — but through a process lens it's natural. When capacity is limited and the priciest product takes the wafers first, that product becomes scarce and rises further, while the products pushed aside become relatively plentiful. Issue 14's "structure in which commodity DRAM dries up" has now reached <b>the stage of splitting even the direction of prices</b>. What divides company results is mix more than average selling price, and the number for investors to watch is HBM's share more than company-wide ASP. The Amazon news means one more customer has been confirmed to hold up that mix through 2027. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-04-ko/" rel="noopener" target="_blank">VLSI.kr — HBM prices to double next year, Amazon Trainium4 (12.4)</a> · <a href="https://m.sedaily.com/article/20121828" rel="noopener" target="_blank">Seoul Economic Daily — less than ten days of memory inventory left, Samsung HBM prices up 150% next year</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"NAND falls, commodity slows,<br/><span>HBM doubles</span>"</blockquote>
+<div class="who">— Three products from the same fab, heading in different directions</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow biz reveal">
+<h3>Amazon joins the list — the customer base is widening<span class="lastweek">Issues 15 &amp; 19 follow-up</span></h3>
+<p>At AWS re:Invent on December 2, Amazon said it is working with Samsung Electronics and SK hynix to apply their HBM4 and HBM4E to its in-house AI chip Trainium4, slated for launch next year (reported). Following the Micron–Nvidia custom HBM covered in Issue 15 and Samsung's expanded HBM4 sales confirmed in Issue 19, it's a case of a cloud operator that makes its own chips entering the supply chain directly.</p>
+<div class="imp"><b>Business takeaway</b> — In Issue 15 we cited a brokerage comment that "customer diversification is picking up as ASICs also adopt HBM4," and one more name has joined that diversification. It matters because <b>the nature of demand changes</b>. Demand tied to one kind of GPU follows that product's cycle as is, but as more cloud operators make their own chips, demand sources spread out and volatility falls accordingly. It's also the background that makes Headline 3's "next year's volume sold out" possible. But this too cuts both ways — the more customers design their own chips, the more varied the specs they demand of memory, and while escaping the "standard products ride cycles" structure covered in Issue 22's Fab Note, suppliers take on <b>the complexity of custom production</b>.</div>
+<div class="src">Source: <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-04-ko/" rel="noopener" target="_blank">VLSI.kr — Amazon Trainium4 and Korean memory (12.4)</a></div>
+</div>
+<div class="krow reveal">
+<h3>How 51.8% is announced — the nutrition label is still separate<span class="lastweek">Issue 22 follow-up</span></h3>
+<p>In the November export announcement, the 51.8% chip share was presented as a record. The structural figures summarized in Issue 22 still hold — 8th in the world in non-chip exports for January–July (WTO and UN Comtrade), a cumulative January–October chip share of 42.7%, and memory at 88.8% of chips (October single month, Issue 19).</p>
+<div class="imp"><b>Policy takeaway</b> — In Issues 21 and 22 we wrote twice that "attaching a nutrition label when announcing a record is the most honest material." With 51.8%, that need has grown. Passing half now means <b>a single item, chips, is bigger than all other industries combined</b>, and if prices inside it have begun to split (Headlines 2–3), a single share figure can no longer explain the state of things. Three supplementary indicators are worth proposing in practice: ① a volume/unit price breakdown of chip exports ② the memory/system mix within chips ③ the growth rate of non-chip exports. Release these three numbers alongside the share, and the same announcement becomes both a warning and an achievement. <i>(Author's interpretation)</i></div>
+<div class="src">Source: <a href="https://www.sisajournal-e.com/news/articleView.html?idxno=425496" rel="noopener" target="_blank">Sisa Journal-e — AI chips pass half of exports, led by HBM and eSSD</a></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 24</div>
+<h3>Why NAND turns first — because stacking layers is easier</h3>
+<p>This isn't the first time NAND prices have sunk before DRAM. It's an order that repeats every cycle, and the reason lies not on the demand side but in <b>how hard it is to add supply</b>.<br/><br/>In Issue 23 we covered why 100 layers and 321 layers aren't the same "layer." In NAND, you drill a hole once and wrap electrodes along its wall so each layer becomes a cell, so adding layers doesn't add process steps proportionally. That's why with each generation, the bits from a single wafer leap ahead — in industry terms, bit growth is high. DRAM, by contrast, is stuck on scaling (Issue 18), and laying it down has only just begun (Issue 23). <b>In the same boom, NAND can add supply quickly and DRAM can't.</b><br/><br/>So even a slight pause in demand tips NAND into oversupply first. On top of that, NAND has one more buffer that DRAM lacks. Storage capacity <b>can be deferred.</b> When expanding servers, SSD capacity can be pushed to next quarter, but for that server to run right now, the DRAM has to be plugged in now. It's clear which orders get canceled first when demand wobbles.<br/><br/>One more thing. NAND and DRAM are priced in different places too. NAND is directly connected to the finished SSD market, so changes in consumer demand get passed through quickly, while server DRAM is tied up in long-term contracts (Issues 18, 21) and reacts slowly. That's why NAND fixed prices are often read as <b>an early warning</b> for the cycle.<br/><br/>But a warning isn't a siren. This drop is one month of a single commodity NAND item, and over the same period eSSD demand actually lifted November exports (Headline 1). Whether the first drop in 23 months is the end of the cycle or an adjustment in a single commodity product can only be told apart in the month DRAM fixed prices first fall. From this issue, we'll watch that number every week.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from each product's actual pricing structure and contract practices.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">November chip export share</div>
+<div class="m-val up">51.8%</div>
+<div class="m-sub">▲2.8pp (October 49.0%) — passing half on a monthly basis for the first time (preliminary)</div>
+</div>
+<div class="metric">
+<div class="m-lab">128Gb MLC NAND fixed price</div>
+<div class="m-val down">-8.0%</div>
+<div class="m-sub">November, the first drop in 23 months — tracked from this issue (reported)</div>
+</div>
+<div class="metric">
+<div class="m-lab">Next year's HBM average selling price outlook</div>
+<div class="m-val up">+122%</div>
+<div class="m-sub">Raised from +89% cited in Issue 18 (TrendForce forecast)</div>
+</div>
+</div>
+<div class="metric-note">※ Week 24 of our own time series. The chip export share we've tracked for five months since Issue 7 (40.3%) passed half for the first time in this issue. From this issue we add NAND and DRAM fixed prices to our tracking — because, as noted in the Fab Note, <b>the month DRAM fixed prices first fall</b> becomes the reference point for judging the cycle. Export figures are preliminary customs-clearance numbers; HBM prices are research firm forecasts.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">12/10 (Thu)</span><span>TSMC November revenue disclosure — monthly tracking round 3. Meeting Q4 guidance requires a November–December monthly average of NT$538.1–569.9B (Issue 21)</span></li>
+<li><span class="d hot">12/12–16</span><span>IEDM 2026 (San Francisco) — the slot we booked in Issue 12 as "the December stage." Grading day for 3D DRAM, materials change, High-NA and PIM</span></li>
+<li><span class="d">Late December</span><span>Q4 memory contract prices settled — Issue 21's "commodity slowing, total widening" outlook and this issue's NAND drop get confirmed in quarterly numbers</span></li>
+<li><span class="d">January 2027</span><span>Samsung Electronics and SK hynix Q4 results — checking how long-term contracts affected prices in the upswing (see Issue 21)</span></li>
+<li><span class="d">February 2027</span><span>2026 annual export data finalized — the day preliminary figures including 51.8% become the final record</span></li>
+<li><span class="d">March 2027</span><span>Expected timing of USTR's final decision (see Issue 23, as reported, subject to change)</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Exports</b>November trade surplus $48.6 billion, cumulative January–November exports $1.0518 trillion (trade ministry).</li>
+<li><b>Prices</b>PC DDR4 8Gb fixed price at $28, a record for the eighth straight month of increases — the rise is slowing (reported).</li>
+<li><b>Market</b>Q3 global DRAM revenue $192.6 billion (+24.5% QoQ), Samsung and SK hynix combined share 66.5% (TrendForce 12.1).</li>
+<li><b>HBM</b>KB Securities: "Samsung signed HBM4 contracts for next year's supply at the highest prices among the three memory makers" — forecast up 150% next year (reported).</li>
+<li><b>HBM</b>DigiTimes forecasts HBM4 prices per gigabyte up about 94% — figures vary widely by source (reported).</li>
+<li><b>Customers</b>Amazon working with Samsung and SK hynix to use their HBM4 and HBM4E in Trainium4 (AWS re:Invent 12.2, reported).</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>When did chips' export share pass half?</summary><p>In November: $62.98 billion, 51.8% of total exports — the first month above half (preliminary).</p></details><details><summary>NAND fell — has the cycle turned?</summary><p>128Gb MLC NAND fixed prices fell 8.0%, the first drop in 23 months, but it is one item for one month. This brief uses the first month DRAM fixed prices fall as its test.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>NAND flash</dt><dd>Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).</dd><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd><dt>Commodity DRAM</dt><dd>Standard DRAM (DDR4, DDR5, LPDDR) used across PCs, servers and phones. It shares wafers on the same lines as HBM.</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>ASP (average selling price)</dt><dd>The average price of products sold. It rises when the mix shifts to pricier products, even if individual prices hold.</dd><dt>eSSD</dt><dd>Enterprise SSDs that go into data center servers.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 6 · official-source labels: 0 · (reported) labels: 11 · author interpretation/calculation labels: 5.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue24" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. November export figures are preliminary customs-clearance numbers and may be revised until the annual figures are finalized in February 2027. Forecasts for next year's HBM prices vary widely by source — +94% (DigiTimes), +122% (TrendForce), +150% (KB Securities, Samsung basis) — so it's safer not to read them as a single figure. NAND and DRAM fixed prices are based on secondary reports and have not been checked against the original research firms' releases. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">The December stage opens</div>
+<p>IEDM 2026 opens December 12. Three months after we wrote "previewing the December stage" in Issue 12, we'll check how far materials change, 3D DRAM and High-NA have come at the paper stage. TSMC's November revenue comes out the same week.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (6)</summary>
+<ul>
+<li><a href="https://www.fnnews.com/news/202612010903219420" rel="noopener" target="_blank">November exports $121.6B, chips at $63B pass half — Financial News (12.1)</a></li>
+<li><a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view" rel="noopener" target="_blank">November 2026 trade data — trade ministry</a></li>
+<li><a href="https://www.sisajournal-e.com/news/articleView.html?idxno=425496" rel="noopener" target="_blank">AI chips pass half of exports, led by HBM and eSSD — Sisa Journal-e</a></li>
+<li><a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-02-ko/" rel="noopener" target="_blank">NAND fixed prices fall for the first time in 23 months — VLSI.kr (12.2)</a></li>
+<li><a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-04-ko/" rel="noopener" target="_blank">HBM prices to double next year, Amazon Trainium4 — VLSI.kr (12.4)</a></li>
+<li><a href="https://m.sedaily.com/article/20121828" rel="noopener" target="_blank">Less than ten days of memory inventory left, Samsung HBM prices up 150% next year — Seoul Economic Daily</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 24</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published December 7, 2026 · Signals checked as of December 7, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

@@ -1,0 +1,137 @@
+@@ 0
+The Tailwind Stopped at the Border — Fab Lens, Issue 10
+@@ 1
+Fab Lens Issue 10. Nvidia's +8.7% tailwind, a new headwind called chip tariffs, and a hawkish Jackson Hole — three winds blew in the same week.
+@@ 2
+The Tailwind Stopped at the Border — Fab Lens, Issue 10
+@@ 3
+Nvidia +8.7% vs. Samsung and SK hynix −3–4% — the headwinds of tariff fears and a hawkish Jackson Hole. Korea's chip week through a process engineer's eyes.
+@@ 4
+Chip shipping cases at a night-time port customs inspection bay (AI-generated image)
+@@ 6
+Fab Lens · Issue 10
+@@ 7
+The tailwind stopped<br/>at the border
+@@ 8
+Nvidia jumped 8.7% the day after earnings, breaking its "fall after the report" jinx. But that tailwind didn't cross the Pacific — on a new headwind, a review of expanded chip tariffs, Samsung Electronics fell 3.4% and SK hynix 4.5%. At Jackson Hole came hawkish remarks from the new Fed chair. One tailwind and two headwinds blew in the same week.
+@@ 9
+
+<span><b>Published</b> Mon, August 31, 2026</span>
+<span><b>Signals checked</b> as of August 31, 2026</span>
+<span><b>Reading time</b> about 9 min</span>
+
+@@ 13
+Nvidia +8.7% — a jump that broke the recent pattern of falling right after earnings. Full marks from the U.S. market.<small>The market's answer to last issue's results (DC $89B, guidance $108B) (8/27, reported)</small>
+@@ 14
+But at home the KOSPI fell 1.79%, Samsung 3.4% and SK hynix 4.5% — a U.S. review of expanded chip tariffs is the new headwind.<small>Profit-taking + reports of tariffs being considered on power equipment and chip products (8/28)</small>
+@@ 15
+A hawkish Jackson Hole — Fed Chair Warsh's "overheated inflation" remarks send bets on a September hike up to 57%.<small>Nasdaq −0.5% (8/28) · a liquidity headwind reignites the valuation debate</small>
+@@ 18
+The +8.7% that broke the jinx — full marks from the U.S.<span class="lastweek">Follow-up</span>
+@@ 19
+◆ Results overpowered fears of "expectations exhausted" — the case for the tailwind holds
+@@ 20
+Nvidia jumped 8.7% the day after reporting earnings — a reaction that broke the "fall right after the report" pattern of the last several quarters (reported). To the $96.2 billion in revenue and $108 billion guidance we reported last issue, the U.S. market answered not "already priced in" but "there's more to come."
+@@ 21
+<span class="lab">So what?</span>In Issue 6 we wrote that "record is no safety net," and in Issue 9 that the question was whether results would clear the bar — this +8.7% is an exceptional win in that game of expectations. But the real story this week is why the tailwind didn't reach Korea (Headline 2): for the first time, the earnings cycle and the trade and rate cycles pointed in opposite directions. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a {A0}>Investing.com — the jump that broke the pattern</a> · <a {A1}>Korea Economic Daily (8.28)</a>
+@@ 23
+The new headwind's name is tariffs — the next chapter of trade risk opens<span class="lastweek">Issue 1 follow-up</span>
+@@ 24
+◆ After export controls (volume) come tariffs (price) — the biggest exposure for a country whose exports are 40% chips
+@@ 25
+Despite Nvidia's jump, on the 28th the KOSPI fell 1.79% (6,788), Samsung Electronics 3.38% and SK hynix 4.45%. Alongside profit-taking, reports that the U.S. administration is considering expanding tariffs from power-sector equipment to chip-related products heightened caution over trade policy (reported).
+@@ 26
+<span class="lab">Policy takeaway</span>This brief's trade series needs an update — if the "spec-based" export controls of Issue 1, the moves to extend controls to HBM in Issue 3 and the "zero China revenue" of Issue 9 were controls on volume, tariffs are controls on price. For Korea, where chips are 40.3% of exports (Issue 7) and most of them ride the U.S.-bound AI value chain, chip tariffs are the scenario with the biggest exposure. It's still only a "review," so overreacting is premature, but it's time to prepare impact calculations by tariff scenario (direct exports vs. indirect routes after assembly in third countries) — the Fab Note explains why that calculation is hard. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a {A2}>News Tomato (8.28)</a> · <a {A3}>Newsis (8.28)</a> · <a {A4}>Korea Economic Daily (8.28)</a>
+@@ 28
+A new face at Jackson Hole — Chair Warsh debuts as a hawk<span class="lastweek">Follow-up</span>
+@@ 29
+◆ The language of rates shifted from "when to cut" to "whether to hike"
+@@ 30
+In his Jackson Hole keynote, Fed Chair Warsh said "inflation is excessively high" and that he would put price stability first (8/28). The market read it as hawkish — bets on a rate hike at the September meeting jumped to 57%, short-term Treasury yields rose and the Nasdaq closed down 0.5% (reported).
+@@ 31
+<span class="lab">So what?</span>Last issue we wrote that "the language of rates could trigger short-term volatility" — the trigger was pulled, and in a more hawkish direction than expected. A possible hike directly touches the discount rate in growth stock valuations, so the "swing of expectations" round trips recorded in Issues 4–6 could repeat this time with rates as the axis. The chip real economy (sell-outs, CapEx, guidance) is insensitive to rates, but stock prices are not — this is a stretch that again calls for reading the two clocks separately (Issue 9).
+@@ 32
+Sources: <a {A5}>Yahoo Finance (8.28)</a> · <a {A6}>Bloomberg live</a>
+@@ 33
+"The earnings cycle and the policy cycle<br/><span>pointed in opposite directions for the first time</span>"
+@@ 37
+Dissecting −4.45% — profit-taking, or tariff fear?
+@@ 38
+Half the answer is that on the same day U.S. chip stocks rose and only Korea fell — not global common variables (earnings, rates) but a Korea-specific variable (tariff exposure) has started to enter prices.
+@@ 39
+<b>Business takeaway</b> — It's time for exporters to add a "chip tariff rate X%" row to their scenario planning. But as the lesson of August shows (bear market → longest streak → tariff correction), this market's short-term direction keeps flipping on a single piece of news — treat it as a matter of preparation, not positioning.
+@@ 40
+Yongin winners announced — now the number is the contract rate
+@@ 41
+Winners for the 2.13-to-1 subscription covered last issue have been announced (8/27), and regular contracts run September 7–9.
+@@ 42
+<b>Policy takeaway</b> — The contract rate is a truer indicator of real demand than the subscription ratio. Watching how unsold and uncontracted units are handled (first-come, first-served and so on) will show where the floor of housing demand in the cluster lies. We'll report the results next issue.
+@@ 45
+FAB NOTE · Issue 10
+@@ 46
+Where does a tariff attach? — a chip's journey across three borders
+@@ 47
+"Chip tariffs" sounds simple, but once you know the supply chain on the ground, the math suddenly gets hard. Follow one chip's journey: a wafer is finished in a Korean fab, crosses to a packaging plant in Taiwan or Southeast Asia to become a chip, that chip is mounted on a server board at an assembly plant in China or Mexico, and the finished server enters a U.S. data center — across three borders, the product's name and tariff classification code change every time. So behind a declaration that "chips will be tariffed" come hard questions: at which stage? Is the origin the country that made the wafer, or the one that packaged it? Does it reach back to chips inside servers? Depending on the answers, the same tariff rate can change Korean companies' effective burden several times over. When you read tariff news, look first not at the rate but at the point of levy and the rules of origin — from the next report on, look for those two terms.
+@@ 48
+— This corner is a conceptual explanation based on the author's process experience and may differ from the details of actual trade rules.
+@@ 51
+Nvidia (8/27)
+@@ 52
+A jump that broke the pattern of falling right after earnings (reported)
+@@ 53
+SK hynix (8/28)
+@@ 54
+Samsung −3.38% · KOSPI −1.79% (6,788) — tariff fears + profit-taking
+@@ 55
+Bets on a September hike
+@@ 56
+Jumped after Chair Warsh's hawkish remarks (8/28, reported)
+@@ 57
+※ Week 10 of our own time series — a week when a tailwind (+8.7%) and a headwind (−4.45%) were recorded a day apart.
+@@ 60
+<span class="d hot">9/1 (Tue)</span><span>August export data — whether chips top $40B for a third straight month and hold a share in the 40% range (carried over from Issue 9)</span>
+@@ 61
+<span class="d">9/7–9</span><span>Yongin apartment regular contracts — after 2.13 to 1, the next data point is the contract rate (see K-Radar)</span>
+@@ 62
+<span class="d hot">9/9 (Wed)</span><span>IEDM 2026 paper acceptance notices — reading the second-half map for "Signals from papers" (booked since Issue 8)</span>
+@@ 63
+<span class="d">Mid-September</span><span>The Fed's September FOMC — the test for 57% hike bets (as reported)</span>
+@@ 66
+<b>The Fed</b>The end of the Powell era — Chair Warsh's first Jackson Hole was a declaration of "prices first" (reported).
+@@ 67
+<b>Bonds</b>Short-term Treasury yields rise — moving with hike bets, a discount-rate variable for growth stocks (reported).
+@@ 68
+<b>Trade</b>Reports of the tariff review widening from power equipment to chips — watch the distance between "review" and "levy."
+@@ 69
+<b>Paper signals</b>One week until IEDM acceptances on 9/9 — we return next issue with the second-half R&amp;D map.
+@@ 74
+September's answers — a third straight export run, contract rates and the acceptance list
+@@ 75
+August export data, the Yongin contract rate and IEDM acceptances on September 9 — answers to the questions we've stacked up arrive three days apart.
+@@ 76
+Show all sources (8)
+@@ 77
+<a {A7}>Nvidia breaks its post-earnings slide pattern — Investing.com</a>
+@@ 78
+<a {A8}>A tailwind that didn't last two days — Korea Economic Daily (8.28)</a>
+@@ 79
+<a {A9}>KOSPI −1.79% on chip tariff fears — News Tomato (8.28)</a>
+@@ 80
+<a {A10}>Chip profit-taking, closes in the 6,780s — Newsis (8.28)</a>
+@@ 81
+<a {A11}>Why Samsung and SK hynix fell — Korea Economic Daily (8.28)</a>
+@@ 82
+<a {A12}>Warsh speech, hike bets at 57% — Yahoo Finance (8.28)</a>
+@@ 83
+<a {A13}>Jackson Hole live — Bloomberg (8.28)</a>
+@@ 84
+<a {A14}>What to watch in Warsh's speech — TechTimes (8.21)</a>
+@@ 85
+
+<span>Fab Lens · Issue 10</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 31, 2026 · Signals checked as of August 31, 2026</span>

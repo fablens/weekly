@@ -1,0 +1,149 @@
+@@ 0
+Wafers Did Grow — Fab Lens, Issue 21
+@@ 1
+Fab Lens Issue 21. TSMC's October revenue hits a monthly record, $36.3 billion left to $1 trillion in exports, and Q4 memory contract prices slowing for commodity parts while rising overall.
+@@ 2
+Wafers Did Grow — Fab Lens, Issue 21
+@@ 3
+September's −0.6% was seasonal. The AI boom wasn't a price-only phenomenon. But in memory prices, it's the mix, not the average, that's moving. Korea's chip week through a process engineer's eyes.
+@@ 4
+Wafer storage shelves in a fab corridor. The carriers slotted into each compartment are sharp in front and blur further back, with orange indicator lights dotting their way off into the dark. (AI-generated image)
+@@ 6
+Fab Lens · Issue 21
+@@ 7
+Wafers<br/>did grow
+@@ 8
+The answer to the question posed in Issue 20 is in. TSMC's October revenue was NT$586.89 billion, a monthly record, up 14.7% from the previous month. September's −0.6% was a seasonal adjustment, and the AI boom wasn't a price-only phenomenon. The same week, Korea's exports were $36.3 billion short of $1 trillion, and Q4 memory contract prices rose more overall, HBM included, even as commodity parts slowed — it's the mix, not the average, that's moving.
+@@ 9
+
+<span><b>Published</b> Mon, November 16, 2026</span>
+<span><b>Signals checked</b> as of November 16, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 13
+TSMC October revenue NT$586.89 billion, a monthly record — +59.7% year on year, +14.7% month on month.<small>Previous high was August's NT$514.81 billion · driven by demand for 2nm AI chips (reported)</small>
+@@ 14
+Cumulative exports through November 10 at $963.7 billion — $36.3 billion left to $1 trillion.<small>November 1–10 chip exports $16.6 billion (+331.2%), a 49.7% share · expected to be reached around the 20th (customs preliminary)</small>
+@@ 15
+Q4 commodity DRAM contract prices +10–15%, slower than Q3 (13–18%), but overall DRAM including HBM widens to +15–20%.<small>The rising share of pricier products is lifting the average (TrendForce)</small>
+@@ 18
+TSMC's October, a monthly record — September's −0.6% was seasonal<span class="lastweek">Settling Issue 20's preview</span>
+@@ 19
+◆ The clearest evidence that the AI boom isn't a price-only phenomenon
+@@ 20
+TSMC's October revenue, disclosed November 10, was NT$586.89 billion (about ₩23.8 trillion), up 59.7% year on year and 14.7% from the previous month. It's a monthly record, beating the previous high of NT$514.81 billion in August within two months. Cumulative January–October revenue rose 43.3% year on year. Demand for AI chips made on the 2nm process is seen as the driver. To meet the company's Q4 revenue guidance ($52.3–54.3 billion), November and December would need to average about NT$538.1–569.9 billion a month, by one calculation (reported). On disclosure day, the stock rose 1.79% on the Taiwan exchange.
+@@ 21
+<span class="lab">So what?</span>When we added TSMC monthly revenue to our tracking in Issue 16, we wrote that "foundry revenue moves closer to wafer starts than to price, making it a cross-check indicator for telling whether AI demand is a price phenomenon or a volume phenomenon." With two months gathered, the answer is clear — <b>September's −0.6% was a seasonal adjustment, not a trend, and volume really is growing.</b> This number matters because of the trap flagged in Issue 15's Fab Note. Memory-side figures mix in unit price increases, making it hard to tell "how much was made," while foundry revenue carries far less of that noise. But one caveat applies — <b>this October revenue isn't the value of things made in October</b> (see Fab Note). When reading current demand from monthly revenue, the fab's lag must be factored in. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a {A0}>Asia Economy — TSMC October revenue a monthly record (11.10)</a> · <a {A1}>News1 — monthly revenue record broken again within two months</a>
+@@ 23
+$36.3 billion to $1 trillion — and chips at 49.7% again<span class="lastweek">Issues 19 & 20 follow-up</span>
+@@ 24
+◆ The record comes around the 20th. Half of it is still one item
+@@ 25
+By the customs service's preliminary tally, cumulative exports this year through November 10 were $963.7 billion, about $36.3 billion short of the first-ever $1 trillion for a year. Exports for November 1–10 were $33.5 billion, up 111.9% year on year, of which chips were $16.6 billion (+331.2%), 49.7% of the total. If the current daily average holds, exports are expected to top $1 trillion around November 19–20 (Yonhap and others). But these figures are preliminary, customs-clearance-based numbers covering only the first ten days of November, and whether the annual mark is reached will be confirmed in the mid-to-late November tallies.
+@@ 26
+<span class="lab">Policy takeaway</span>Chips' share has stopped short of half for the third time — 49.86% in September, 49.0% in October, 49.7% in early November <i>(periods and tally bases differ, so read only as a trend)</i>. Two months have passed since we wrote "0.14pp short of half" in Issue 15, and it doesn't cross the line because, as pointed out in Issue 19, non-chip items are growing too, which in itself is not a bad signal. There are other numbers to read on the day the record is announced: as confirmed in Issue 19, memory is 88.8% of chips, and as summarized in Issue 15's Fab Note, much of the increase is unit price, not volume. <b>$1 trillion is the size of exports, not the strength of the industry.</b> Attaching a "nutrition label" to the celebratory press release would give the government the most honest material to use when it has to explain next year's base effect. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a {A2}>Hankook Ilbo — November 1–10 exports $33.5B (11.11)</a> · <a {A3}>Newsway — chip exports surge 331%, $1 trillion in sight</a>
+@@ 28
+A quarter of slowing and widening at once — and the price of long-term contracts<span class="lastweek">Issues 17 & 18 follow-up</span>
+@@ 29
+◆ The average isn't rising. The share of the expensive side is growing
+@@ 30
+According to TrendForce forecasts, Q4 commodity DRAM contract prices will rise 10–15% from the previous quarter, slower than Q3's increase (13–18%). NAND flash also falls to 15–20%, below Q3 (18–23%). By contrast, <b>overall DRAM contract price growth including HBM is 15–20%</b>, actually wider than Q3 (8–13%). PC DRAM is forecast to rise 13–18% in Q4, a smaller increase than the previous quarter, and client SSDs are expected to rise less than 5%. Meanwhile, for server DRAM, some suppliers are expected to see increases below the market average because of <b>the pricing mechanisms in long-term agreements (LTAs)</b> (reported).
+@@ 31
+<span class="lab">So what?</span>In Issue 17 we wrote that "prices falling and the rate of increase shrinking are different events," and this quarter's numbers go one layer deeper. <b>Commodity slowing while the total widens</b> means the mechanism raising average prices has changed — from a stage where the same products get pricier to a stage where the share taken by pricier products (HBM) grows. The "structure in which commodity DRAM dries up" seen in Issue 14 is stamped straight onto the price statistics. More interesting is the server DRAM passage. In Issue 18 we wrote that customers are demanding 10-year supply guarantees through 2035, but <b>long-term contracts also mean suppliers get paid less in an upswing.</b> Securing supply and the price ceiling are a trade-off, and in the current phase, suppliers are paying that price. If, looking at the three memory makers' Q4 results, the question arises "prices rose, so why didn't results rise as much?", much of the answer lies here. <i>(Author's interpretation)</i>
+@@ 32
+Sources: <a {A4}>SBS Biz — memory prices rise in Q4, DRAM up to 20%</a> · <a {A5}>Reports on TrendForce: "Q4 DRAM and NAND up by double digits"</a>
+@@ 33
+"Long-term contracts also mean<br/><span>suppliers get paid less in an upswing</span>"
+@@ 34
+— The flip side of 10-year supply guarantees
+@@ 37
+₩7.6 trillion in ten days — foreign selling converges on chips again<span class="lastweek">Issues 16 & 19 follow-up</span>
+@@ 38
+On the main board from November 2–6, foreign investors net sold about ₩10.4 trillion, of which Samsung Electronics and SK hynix combined accounted for about ₩7.6 trillion, or 73% of the total (reported).
+@@ 39
+<b>Policy takeaway</b> — In Issue 16 we recorded foreign investors selling on the day of Samsung's ₩107 trillion results, and in Issue 19 the market cheering SK hynix's ₩100 trillion shareholder return announcement. Two scenes alternated within a month, and what they share is that two domestic chip stocks have become the single channel for foreign flows. That 73% of foreign net selling came from two stocks means the index moves effectively like a derivative of the chip cycle — the capital-market version of the same story as the 49% export share (Headline 2). It's an area company results or IR can't solve, so what capital market policy should look at is the concentration of market composition itself rather than individual stocks.
+@@ 40
+Source: <a {A6}>VLSI.kr — Daily Silicon (11.9) summary of foreign flows</a>
+@@ 41
+HBM4 share forecast 54% vs. 28% — when the generation changes, the numbers change<span class="lastweek">Issue 13 follow-up</span>
+@@ 42
+According to forecasts by Counterpoint Research and others, 2026 HBM4 share is expected to be SK hynix 54–55%, Samsung Electronics 28–29% and Micron 17–18% (reported). The Q2 overall HBM market share recorded in Issue 13 was SK hynix 50% and Samsung Electronics 33%.
+@@ 43
+<b>Business takeaway</b> — The two numbers <b>have different bases</b>. Issue 13's 50% vs. 33% is revenue share across all HBM generations, while this 54–55% vs. 28–29% is a forecast for the HBM4 generation alone. So you can't conclude that "the gap widened again"; it's better read as one more confirmation of Issue 13's observation that each generation has its own contest. Two things to watch in practice. ① Once the HBM4 transition is complete, which way does total share converge — per the forecasts, toward SK hynix. ② How the base die strategies covered in Issue 15 (Samsung's in-house foundry turnkey vs. SK hynix's cooperation with TSMC) show up in these numbers. Firm figures won't come until early next year, when quarterly results and research firm tallies come out.
+@@ 44
+Source: <a {A7}>VLSI.kr — HBM4 share forecast summary (11.9)</a>
+@@ 47
+FAB NOTE · Issue 21
+@@ 48
+October revenue is August's wafers — the lag in reading monthly revenue
+@@ 49
+Reading "TSMC's October revenue rose 14.7%," it's easy to think orders flooded in during October. Seen from inside the fab, that's not the case. What's booked as revenue is <b>shipped wafers</b>, and those wafers went into the line two or three months earlier.<br/><br/>It's just as we wrote covering TAT (turn-around time) in Issue 14. For a wafer to come out through hundreds of steps, pure processing time alone takes weeks, and since several layers take turns on the same tools, wait time piles on and actual TAT becomes two to three months. On top of that come back-end processing, testing and shipping prep. So the number stamped on October revenue is roughly the result of <b>orders received and start decisions made in July and August</b>.<br/><br/>Knowing this lag changes how to read monthly revenue. First, <b>you shouldn't call a trend from one month.</b> That's why in Issue 20 we wrote about September's −0.6% that "whether it's a seasonal adjustment or the start of a trend can only be judged after two more months" — starts move by the quarter while shipments are cut by the month, so it looks jagged month to month. Second, <b>today's boom is the shadow of decisions already past.</b> October's record revenue is the result of how capacity was allocated in the summer, and the answer to start decisions being made now will appear in early next year's revenue. Third, that's why <b>a turn shows up late too.</b> Even if orders cool, wafers already in the line keep coming out, so by the time the revenue chart bends, the mood on the floor changed months earlier.<br/><br/>There's always this much lag between the chart investors watch and the temperature of the line engineers feel. It's why a strange period repeats every cycle in which factories look idle when numbers are good and busy when numbers are bad. Use monthly revenue as an indicator, but don't forget it's <b>a photo from two months ago, not today's thermometer</b>.
+@@ 50
+— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current process lead times and revenue recognition standards.
+@@ 53
+TSMC October revenue
+@@ 54
+NT$586.89B
+@@ 55
+▲14.7% (September NT$511.86B) · +59.7% YoY, a monthly record
+@@ 56
+To $1 trillion in annual exports
+@@ 57
+$36.3B
+@@ 58
+Cumulative $963.7B as of 11/10 (customs preliminary) · expected around the 20th
+@@ 59
+Q4 commodity DRAM contract price
+@@ 60
+Slowing from 13–18% in Q3 — but overall, HBM included, widens to +15–20% (TrendForce)
+@@ 61
+※ Week 21 of our own time series. As the TSMC monthly revenue tracking started in Issue 16 enters its second round, a month-on-month figure was calculated for the first time (September NT$511.86B → October NT$586.89B, +14.7%). Cumulative exports are preliminary customs-clearance figures, and Q4 contract prices are research firm forecasts.
+@@ 64
+<span class="d hot">11/19–20</span><span>Expected timing for annual exports to reach $1 trillion — a first-ever record, a front-page candidate for next issue (see Headline 2)</span>
+@@ 65
+<span class="d">11/21 (Sat)</span><span>November 1–20 export data — checking chips' share and the daily average trend</span>
+@@ 67
+<span class="d">Early December</span><span>TSMC November revenue disclosure — monthly tracking round 3, the second tick mark on whether Q4 guidance is met</span>
+@@ 68
+<span class="d hot">12/12–16</span><span>IEDM 2026 (San Francisco) — grading day for the technology coordinates built up since Issue 12 (see Issue 20)</span>
+@@ 69
+<span class="d">Late December</span><span>Q4 memory contract prices settled — testing Headline 3's "slowing and widening" outlook</span>
+@@ 72
+<b>Foundry</b>TSMC January–October cumulative revenue +43.3% year on year; stock +1.79% on the Taiwan exchange on disclosure day (reported).
+@@ 73
+<b>Foundry</b>Meeting Q4 guidance ($52.3–54.3 billion) requires a November–December monthly average of NT$538.1–569.9 billion, by one calculation (reported).
+@@ 74
+<b>Memory</b>Q4 NAND flash contract prices forecast +15–20% — slowing from 18–23% in Q3 (TrendForce).
+@@ 75
+<b>Memory</b>Client SSD Q4 contract prices expected to rise less than 5% — a temperature gap with servers and PCs (TrendForce).
+@@ 76
+<b>3D DRAM</b>TSMC denies the reports of a 3D DRAM production review covered in Issue 20 (11.9, reported).
+@@ 77
+<b>Exports</b>November 1–10 total exports $33.5 billion (+111.9%), chips $16.6 billion (+331.2%) (customs preliminary).
+@@ 80
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's cumulative export figures are preliminary customs-clearance numbers reflecting only the first ten days of November, and Q4 memory contract prices and HBM4 share are all research firm forecasts, not final results. Chips' export shares (September 49.86%, October 49.0%, early November 49.7%) have different tally periods and bases and should be read only as a trend. This brief is not investment advice.
+@@ 82
+The $1 trillion day
+@@ 83
+Around November 19–20, the first-ever $1 trillion in annual exports will be recorded. We'll lay out that record's nutrition label alongside it — how much was chips, and how much of that was volume.
+@@ 85
+<a {A8}>TSMC October revenue a monthly record — Asia Economy (11.10)</a>
+@@ 86
+<a {A9}>TSMC breaks its monthly revenue record again within two months — News1</a>
+@@ 87
+<a {A10}>November 1–10 exports $33.5B, countdown to $1 trillion — Hankook Ilbo (11.11)</a>
+@@ 88
+<a {A11}>Chip exports surge 331%, $1 trillion in sight — Newsway</a>
+@@ 89
+<a {A12}>Memory prices rise in Q4, DRAM up to 20% — SBS Biz</a>
+@@ 90
+<a {A13}>Foreign flows and HBM4 share forecast summary — VLSI.kr (11.9)</a>
+@@ 91
+
+<span>Fab Lens · Issue 21</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 16, 2026 · Signals checked as of November 16, 2026</span>

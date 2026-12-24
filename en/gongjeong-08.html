@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8</title>
+<meta content="Fab Lens Issue 8. The end of the Q3 contract price debate, the SOX's longest-ever 16-day winning streak, and the first Yongin apartment subscription opening today." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8" property="og:title"/>
+<meta content="Q3 contract prices settle at +13–18%, the SOX's longest streak in 32 years, Yongin subscriptions open — Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-08.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-08.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-08.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-08.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-08.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-08.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-08.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The slope bent, but the streak goes on", "datePublished": "2026-08-18T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-08.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-08.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "8"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How did Q3 contract prices end up?", "acceptedAnswer": {"@type": "Answer", "text": "Per TrendForce, DRAM +13–18% and NAND +10–15% — the slope bent to under half of Q2's +58–63%."}}, {"@type": "Question", "name": "Why cover the first Yongin apartment lottery?", "acceptedAnswer": {"@type": "Answer", "text": "The 589-unit lottery was the first measure of residential demand around the cluster; the next issue graded the result."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-08.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 8</span></div>
+<h1>The slope bent,<br/>but the streak goes on</h1>
+<p class="deck">Q3 contract prices: DRAM +13–18% — the "slope debate" we've tracked since Issue 2 ended in a win for the gradual camp. While the price slope bent, stocks ran the other way: the SOX rose 16 straight sessions, its longest streak in 32 years. And today, subscriptions open for the first apartments in the Yongin cluster.</p>
+<div class="meta"><span><b>Published</b> Tue, August 18, 2026</span>
+<span><b>Signals checked</b> as of August 18, 2026</span>
+<span><b>Reading time</b> about 9 min</span></div>
+</div>
+<div aria-label="A wafer resting on contract papers (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-6eea4c9d6c58.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from papers</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">The Q3 contract price verdict — DRAM +13–18%, NAND +10–15% (TrendForce). Still rising, but at less than half the slope.<small>A sharp slowdown from Q2's +58–63% · "consumers reaching their limit" · the end of Issue 2's debate</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">SOX up 16 straight sessions — the longest in the index's 32-year history, +38.7% over the streak. Nvidia market cap at $4.92 trillion.<small>A reversal a month after entering a bear market in July (Issue 4) · next hurdle: Nvidia earnings on 8/26</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">Subscriptions for the first Yongin cluster apartments open today — 589 units, open nationwide in the first tier, under a price cap.<small>Special supply 8/18–19 · first tier 8/20 · winners announced 8/27 — the real measurement previewed in Issue 4 begins</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Contract price growth: the slope bent</h4><div class="frow"><span>DRAM Q2</span><div class="track"><span class="bar" style="left:80.06%;width:6.90%"></span><span class="val" style="right:13.04%">+58–63%</span></div></div><div class="frow"><span>DRAM Q3</span><div class="track"><span class="bar hl" style="left:17.94%;width:6.90%"></span><span class="val" style="left:24.84%">+13–18%</span></div></div><div class="frow"><span>NAND Q3</span><div class="track"><span class="bar" style="left:13.80%;width:6.90%"></span><span class="val" style="left:20.70%">+10–15%</span></div></div><div class="fnote">Source: TrendForce</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>The end of the contract price debate — a ceiling comes into view, and a floor with it<span class="lastweek">Issue 2 follow-up</span></h3>
+<div class="takeaway">◆ Still rising + slope slowing = the cycle's first inflection signal</div>
+<div class="card-grid"><p class="facts">TrendForce forecast Q3 contract prices at +13–18% for conventional DRAM, +8–13% for mobile DRAM and +10–15% for NAND — less than half the slope of Q2 (DRAM +58–63%, NAND +55–60%). Weaker electronics demand and "consumers' price burden reaching its limit" were cited as the background (reported). The "Samsung's +20% notice vs. TrendForce's +13–18%" debate covered in Issue 2 ended up converging on TrendForce's range.</p>
+<div class="callout biz"><span class="lab">So what?</span>This is the first week the shape of a ceiling has appeared — the "limit on the demand side" foreshadowed by Issue 6's device losses (Samsung DX −₩0.8 trillion) has begun to show up in price negotiations. But the floor is solid too: 2026 volumes sold out (Issue 3), 10 long-term contracts (Issue 7) and higher big tech CapEx (Issue 6) are holding up the bottom of demand. In short, the cycle is moving from a "vertical climb" to a "plateau" — the length of the plateau will decide the total size of this supercycle, and half the answer is in Nvidia's hands on August 26. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.sedaily.com/article/20064210" rel="noopener" target="_blank">Seoul Economic Daily — Q3 DRAM +13–18%</a> · <a href="https://www.huffingtonpost.kr/article/258505" rel="noopener" target="_blank">HuffPost Korea — increases in the 10% range</a> · <a href="https://www.mt.co.kr/industry/2026/08/07/2026080613261399240" rel="noopener" target="_blank">Money Today — mobile DRAM (8.7)</a></div>
+</article>
+<article class="card reveal">
+<h3>SOX up 16 straight sessions — a record unseen in 32 years<span class="lastweek">Follow-up</span></h3>
+<div class="takeaway">◆ An index in a bear market a month ago is on its longest-ever streak — volatility is the new normal</div>
+<div class="card-grid"><p class="facts">The Philadelphia Semiconductor Index rose for 16 straight sessions — its longest winning streak since records began in 1994, gaining 38.7% over the run (reported). Nvidia holds the world's top spot with a market cap of $4.92 trillion, and reports earnings on August 26. Prediction markets put the probability of data center revenue above $80 billion at 95% (Polymarket, a reference indicator).</p>
+<div class="callout biz"><span class="lab">So what?</span>On this brief's time series, it took exactly five weeks to go from entering a bear market in July (Issue 4) → rebound (Issue 5) → a +8.2% rally (Issue 6) → the longest streak ever (this week). It's a round trip made by the swing of expectations rather than the real economy, and that round trip itself is hardening into a feature of this cycle — stocks extending a record streak just as the price slope bends (Headline 1) means the market is betting on "the length of the plateau." The day that bet gets graded is August 26. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://finance.yahoo.com/news/semiconductor-stocks-like-nvidia-and-micron-are-on-a-remarkable-streak-150827239.html" rel="noopener" target="_blank">Yahoo Finance — longest streak</a> · <a href="https://www.startuphub.ai/ai-news/ai-stocks-daily/2026/ai-stocks-2026-08-14" rel="noopener" target="_blank">AI Stocks Daily (8.14)</a> · <a href="https://247wallst.com/investing/2026/08/13/3-semiconductor-stocks-to-buy-before-the-next-ai-earnings-wave-in-august/" rel="noopener" target="_blank">247WallSt — August earnings wave</a></div>
+</article>
+<article class="card reveal">
+<h3>Yongin's first apartment subscriptions open — the first real measure of living conditions in the cluster<span class="lastweek">Issue 4 follow-up</span></h3>
+<div class="takeaway">◆ The competition ratio is the first data on demand to "live in Yongin"</div>
+<div class="card-grid"><p class="facts">Subscriptions for 589 units in Block 1 of "Dongil Highvill Park Valley," the first apartment complex inside the Yongin semiconductor cluster industrial complex, open today (8/18) with special supply — first tier on the 20th, second tier on the 21st, winners announced on the 27th. As housing within an industrial complex, it is open to first-tier applicants nationwide regardless of residence, and a price cap applies. Block 1 is part of 1,250 units across two blocks.</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>In Issue 4 we wrote that "the real test of attracting talent is schools and hospitals" — the first report card on that test arrives within ten days. This competition ratio should be read less as a housing market indicator than as a leading indicator of "whether the people who will commute to the fab running from 2027 (see Issue 5) have actually decided to move." Opening the first tier nationwide and capping prices work as devices to draw early demand, but the same devices also mix investment demand with owner-occupier demand — the real data runs all the way to the actual move-in rate after winners are announced.</div></div>
+<div class="src">Sources: <a href="https://www.news1.kr/local/gyeonggi/6255666" rel="noopener" target="_blank">News1</a> · <a href="https://www.joongdo.co.kr/web/view.php?key=20260811010003499" rel="noopener" target="_blank">Joongdo Ilbo (8.11)</a> · <a href="https://m.news.nate.com/view/20260813n15171" rel="noopener" target="_blank">Subscription schedule (8.13)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"The market isn't betting on the rise now —<br/><span>it's betting on the length of the plateau</span>"</blockquote>
+<div class="who">— The conclusion of this week's global headlines</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow biz reveal">
+<h3>Mobile DRAM +8–13% — a little breathing room for device makers</h3>
+<p>Among Q3 increases, mobile DRAM is the most gradual (+8–13%). That means next quarter's smartphone cost pressure (see Issue 6: Samsung DX losses) eases a notch.</p>
+<div class="imp"><b>Business takeaway</b> — There is now some room for the pressure on device makers to "spec down memory" (the demand risk for next year raised in Issue 6) to ease. But the cumulative increase is so large that price hikes for second-half new products are unavoidable in themselves — how fast costs pass through to consumer prices remains a variable for next year's demand.</div>
+</div>
+<div class="krow reveal">
+<h3>The K-value chain ahead of Nvidia week — the source data for HBM demand is coming</h3>
+<p>Nvidia's August 26 earnings are not someone else's results — data center revenue and next-quarter guidance are the source data for Korea's HBM order book.</p>
+<div class="imp"><b>Business takeaway</b> — What to watch, in order: ① the absolute size of data center revenue ② mentions of the next platform (with HBM4) ③ comments on China revenue (the export control variable we've tracked since Issue 1). These three are the inputs to next issue's K-value chain outlook.</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 논문에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Signals from papers</div>
+<div class="sec-desc">This week is a trailer — the calendar for the biggest conference of the second half is out.</div>
+<article class="card paper-card reveal">
+<h3>San Francisco in December — IEDM 2026, "Devices at the Heart of the Intelligence Revolution"</h3>
+<div class="takeaway">◆ The main stage for second-half "Signals from papers" is set</div>
+<p class="facts">The 72nd IEDM (International Electron Devices Meeting) will be held December 12–16 in San Francisco, under the theme "Devices at the Heart of the Intelligence Revolution." Regular paper submissions closed in July, and the deadline for late-news papers with the latest results happens to be today (8/18). Acceptance notices go out September 9 — from then, the outline of which research takes the stage will emerge. At last year's IEDM, monolithic CFET, 3D DRAM and in-memory computing were the highlights (IEEE Spectrum).</p>
+<div aria-label="IEDM 2026 schedule" class="timeline">
+<div class="tl-node now"><span class="yr">8/18 today</span><div class="lb">Late-news deadline</div><div class="st">Latest results submitted</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">9/9</span><div class="lb">Acceptance notices</div><div class="st">Program takes shape</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">November</span><div class="lb">Preview season</div><div class="st">Key papers released</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">12/12~16</span><div class="lb">Main conference</div><div class="st">San Francisco</div></div>
+</div>
+<div class="callout biz"><span class="lab">What it means</span>Most of the next data on the signals this brief has covered — CFET (Issue 1), ferroelectrics (Issue 2), IGZO 3D DRAM (Issue 3), optical interposers (Issue 4), hybrid bonding (Issue 5) — will come from this stage. A late-news deadline of today means that right now, company labs are submitting the freshest results of the year. Once acceptances come out on September 9, we'll read the submission trends of Korea's two makers, imec, Intel and TSMC in the program to map out second-half R&amp;D — worth marking on the calendar.</div>
+<div class="src">Sources: <a href="https://ieee-iedm.org/call-for-papers-overview/" rel="noopener" target="_blank">IEDM official — Call for Papers</a> · <a href="https://www.semiconductor-digest.com/ieee-international-electron-devices-meeting-announces-2026-call-for-papers/" rel="noopener" target="_blank">Semiconductor Digest</a> · <a href="https://spectrum.ieee.org/iedm/complementary-fets-and-3d-circuits" rel="noopener" target="_blank">IEEE Spectrum — last year's highlights</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 8</div>
+<h3>A subscription and a convenience store — why contract and spot prices move separately</h3>
+<p>Let's take apart the term "contract price" that this brief has used for eight weeks straight. Memory prices have two markets — the contract price is a subscription price, where big customers commit to volumes by the quarter, and the spot price is a convenience-store price, where small lots are bought and sold as needed. Contract prices set big device makers' costs, while the "price surge" in news headlines is usually made first by spot prices. Their relationship matters because of the order: when supply dries up, spot prices jump first, and at the next quarter's contract negotiations suppliers use those spot prices to raise contract prices — that is how Q2's +63% was made. Conversely, when the cycle turns, spot prices fall first too. That's why people who connect the fab floor and the market watch for a turn in spot prices before contract price announcements — more important than this week's "+13–18%" verdict (Headline 1) is the flow of spot prices that will signal the next inflection. It's also why this brief has been meaning to add spot price tracking to the metrics corner someday.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from the details of actual contract practices.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Q3 DRAM contract price (settled forecast)</div>
+<div class="m-val up">+13~18%</div>
+<div class="m-sub">A sharp slowdown in slope from +58–63% last quarter (TrendForce) — Issue 2's debate closed</div>
+</div>
+<div class="metric">
+<div class="m-lab">SOX winning streak</div>
+<div class="m-val up">16 days</div>
+<div class="m-sub">Longest in 32 years, +38.7% over the streak (reported) — five weeks after Issue 4's bear market</div>
+</div>
+<div class="metric">
+<div class="m-lab">Nvidia market cap</div>
+<div class="m-val">$4.92T</div>
+<div class="m-sub">World No. 1 — earnings on 8/26, the day the cycle bet is graded</div>
+</div>
+</div>
+<div class="metric-note">※ Week 8 of our own time series — the contract price slope (Q2 +58–63% → Q3 +13–18%) and the SOX round trip (bear market → longest streak) are recorded as two sides of the same cycle.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d">8/20–21</span><span>First- and second-tier subscriptions for Yongin's first apartments — the competition ratio as the first real measure of housing demand (see Headline 3)</span></li>
+<li><span class="d hot">8/26 (Wed)</span><span>Nvidia Q2 earnings — the day the cycle bet is graded, the source data for HBM orders</span></li>
+<li><span class="d">8/27 (Thu)</span><span>Yongin apartment winners announced · Jackson Hole meeting opens (8/27–29) — the rate path and valuations (as reported)</span></li>
+<li><span class="d">9/9 (Wed)</span><span>IEDM 2026 paper acceptance notices — a reading of the second-half R&amp;D map is booked (see Signals from papers)</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Prediction markets</b>Polymarket puts a 95% probability on Nvidia data center revenue above $80 billion (reference indicator, reported).</li>
+<li><b>Returns</b>Before Nvidia's earnings, 10 chip stocks are already beating the S&amp;P 500 (reported).</li>
+<li><b>Conferences</b>The IEDM late-news paper deadline is today — each company's freshest results of the year are being submitted now.</li>
+<li><b>Prices</b>Mobile DRAM is the most gradual at +8–13% — see K-Radar for device makers' breathing room.</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>How did Q3 contract prices end up?</summary><p>Per TrendForce, DRAM +13–18% and NAND +10–15% — the slope bent to under half of Q2's +58–63%.</p></details><details><summary>Why cover the first Yongin apartment lottery?</summary><p>The 589-unit lottery was the first measure of residential demand around the cluster; the next issue graded the result.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd><dt>Philadelphia Semiconductor Index (SOX)</dt><dd>A stock index of 30 major US-listed chip companies.</dd><dt>NAND flash</dt><dd>Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).</dd><dt>Bear market</dt><dd>A fall of 20% or more from a peak. A 20% rise from a low is read as a bull market.</dd><dt>Commodity DRAM</dt><dd>Standard DRAM (DDR4, DDR5, LPDDR) used across PCs, servers and phones. It shares wafers on the same lines as HBM.</dd><dt>Long-term contract (take-or-pay)</dt><dd>A multiyear volume purchase commitment. Take-or-pay means the buyer pays even if it does not take delivery.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 12 · official-source labels: 0 · (reported) labels: 6 · author interpretation/calculation labels: 3.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue08" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens (Korean title: 공정한 시선) is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">Nvidia night — where August 26 will tell us the cycle stands</div>
+<p>Data center revenue, the next platform, China comments — and the Yongin subscription ratio too: we wrap up a week of real measurements.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (12)</summary>
+<ul>
+<li><a href="https://www.sedaily.com/article/20064210" rel="noopener" target="_blank">Q3 DRAM +13–18% — Seoul Economic Daily</a></li>
+<li><a href="https://www.huffingtonpost.kr/article/258505" rel="noopener" target="_blank">Q3 increases in the 10% range — HuffPost Korea</a></li>
+<li><a href="https://www.mt.co.kr/industry/2026/08/07/2026080613261399240" rel="noopener" target="_blank">Mobile DRAM +8–13% — Money Today (8.7)</a></li>
+<li><a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=441625" rel="noopener" target="_blank">Slower increases, weaker demand — BusinessPost</a></li>
+<li><a href="https://finance.yahoo.com/news/semiconductor-stocks-like-nvidia-and-micron-are-on-a-remarkable-streak-150827239.html" rel="noopener" target="_blank">SOX longest streak — Yahoo Finance</a></li>
+<li><a href="https://www.startuphub.ai/ai-news/ai-stocks-daily/2026/ai-stocks-2026-08-14" rel="noopener" target="_blank">Nvidia market cap $4.92T — AI Stocks Daily (8.14)</a></li>
+<li><a href="https://247wallst.com/investing/2026/08/13/3-semiconductor-stocks-to-buy-before-the-next-ai-earnings-wave-in-august/" rel="noopener" target="_blank">August earnings wave, Jackson Hole — 247WallSt (8.13)</a></li>
+<li><a href="https://seekingalpha.com/news/4481379-ahead-of-nvidias-earnings-these-10-semiconductor-stocks-are-already-beating-the-sp-500" rel="noopener" target="_blank">10 stocks before Nvidia earnings — Seeking Alpha</a></li>
+<li><a href="https://www.news1.kr/local/gyeonggi/6255666" rel="noopener" target="_blank">Yongin's first private apartment sale — News1</a></li>
+<li><a href="https://www.joongdo.co.kr/web/view.php?key=20260811010003499" rel="noopener" target="_blank">Subscriptions open — Joongdo Ilbo (8.11)</a></li>
+<li><a href="https://ieee-iedm.org/call-for-papers-overview/" rel="noopener" target="_blank">IEDM 2026 Call for Papers — official</a></li>
+<li><a href="https://spectrum.ieee.org/iedm/complementary-fets-and-3d-circuits" rel="noopener" target="_blank">CFET and 3D circuits — IEEE Spectrum</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 8</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 18, 2026 · Signals checked as of August 18, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

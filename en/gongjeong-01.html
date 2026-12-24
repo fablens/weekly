@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1</title>
+<meta content="Korea's chip week through a process engineer's eyes. Fab Lens explains the &quot;why&quot; behind the news from the process and materials side, then translates it into implications for companies and for policy." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1" property="og:title"/>
+<meta content="SK hynix's ₩45 trillion ADR, the HBM4 strategy split, and CFET at VLSI 2026 — Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-01.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-01.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-01.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-01.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="photo-css">.photo{margin:16px 0 12px;max-width:640px}.photo img{display:block;width:100%;height:auto}.photo figcaption{font-size:13px;color:var(--mut);margin-top:6px}.photo figcaption a{color:inherit}@media print{.photo img{max-height:70mm;width:auto}}</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-01.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-01.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-01.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Money goes to Yongin, value moves to packaging", "datePublished": "2026-07-03T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-01.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-01.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "1"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is SK hynix raising money on Nasdaq?", "acceptedAnswer": {"@type": "Answer", "text": "It is raising up to ₩45.5 trillion through ADRs for Yongin cluster Fab 1 and the Cheongju advanced packaging fab (P&T7), betting that the next contest is in packaging."}}, {"@type": "Question", "name": "How do Samsung's and SK hynix's HBM4 strategies differ?", "acceptedAnswer": {"@type": "Answer", "text": "Samsung goes for speed, SK hynix for profit. This issue reads it as the economics of line conversion: soaring commodity DRAM prices change the opportunity cost of shifting lines to HBM."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-01.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 1</span></div>
+<h1>Money goes to Yongin,<br/>value moves to packaging</h1>
+<p class="deck">SK hynix's ₩45 trillion is headed not only to fabs but to packaging. Samsung and SK hynix are taking opposite paths on HBM4, and a senior presidential aide floated building packaging plants outside the capital region. This week's signals point one way: the map of where value is added in chips is being redrawn.</p>
+<div class="meta"><span><b>Published</b> Fri, July 3, 2026</span>
+<span><b>Signals checked</b> as of July 3, 2026</span>
+<span><b>Reading time</b> about 10 min</span></div>
+</div>
+<div aria-label="Macro photo of a stacked HBM structure (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-b00b1f4294b5.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from papers</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">15-second summary</span><span class="sec-title">This week's top 3</span></div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">SK hynix to raise up to ₩45.5 trillion through a Nasdaq ADR — the money goes to the Yongin fab and a "packaging fab."<small>Listing July 10 · Yongin cluster phase 1 + Cheongju P&amp;T7 advanced packaging</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">Yongin national industrial complex now officially targets a groundbreaking this December, and Pyeongtaek P5 starts early too — Korea's cluster clock is speeding up.<small>Groundbreaking moved from June 2030 to December 2026 · Presidential policy chief Kim Yong-beom mentions "packaging in the regions" (June 24)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">HBM4 strategies diverge: Samsung races for speed, SK hynix for margin — underneath is the economics of converting lines.<small>Soaring commodity DRAM prices are flipping the opportunity cost of moving capacity to HBM</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>How much Q2 rose</h4><div class="frow"><span>Philadelphia Semiconductor Index (Q2)</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">+87.8%</span></div></div><div class="frow"><span>DRAM contract price (Q2 outlook)</span><div class="track"><span class="bar" style="left:0.00%;width:56.06%"></span><span class="val" style="left:56.06%">+63%</span></div></div><div class="frow"><span>NAND contract price (Q2 outlook, max)</span><div class="track"><span class="bar" style="left:0.00%;width:66.74%"></span><span class="val" style="right:33.26%">up to +75%</span></div></div><div class="fnote">Source: Axios (7.1), TrendForce</div></figure></div></div></section><!--/figs-->
+<!-- ================= 01 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">01</span><span class="sec-title">Global headlines</span></div>
+<div class="sec-desc">Facts kept short, interpretation kept deep. The <b style="color:var(--accent)">So what?</b> in each card is the point of this brief.</div>
+<article class="card reveal">
+<span class="tag">Capital markets × back-end</span>
+<h3>SK hynix lists ADRs on Nasdaq on July 10 — raising up to ₩45.5 trillion</h3>
+<div class="takeaway">◆ Where the money goes tells you where the HBM bottleneck is</div>
+<div class="card-grid"><p class="facts">The company will issue up to 17.79 million new shares (about 2.5% of shares outstanding) to raise up to ₩45.45 trillion. Book-building starts July 6, pricing is set on the 9th (local time) and trading begins on the 10th. Proceeds will go to the first fab of the Yongin semiconductor cluster, the Cheongju P&amp;T7 advanced packaging fab, and key production equipment.</p>
+<div class="callout biz"><span class="lab">So what?</span>The key detail is that a "packaging fab" is named alongside the front-end fab. The company itself is showing that the bottleneck in HBM supply is not wafer capacity but back-end capacity (TSV, stacking, bonding). Keeping the Korean listing while adding ADRs is an attempt to tap global capital crowding into the AI value chain directly; if it works, it sets a precedent for how large Korean manufacturers raise money.</div></div>
+<div class="src">Source: <a href="https://www.ytn.co.kr/_ln/0102_202606242247258682" rel="noopener" target="_blank">YTN (6.24)</a> and other reports</div>
+</article>
+<article class="card reveal">
+<span class="tag">Memory × HBM4</span>
+<h3>HBM4 strategies split in the memory supercycle — Samsung goes for speed, SK hynix for margin</h3>
+<div class="takeaway">◆ This is not a fight over technology lead but over the economics of converting lines</div>
+<p class="facts">Samsung's HBM4 revenue is estimated to have passed $1 billion in the first half (TrendForce, 6.23), while SK hynix has reportedly held back part of its HBM3E-to-HBM4 line conversion and is allocating capacity to commodity DRAM (DDR5), whose price has soared. Behind this is an unusual price environment: second-quarter contract prices up as much as 63% for DRAM and 75% for NAND (TrendForce). First-quarter HBM revenue share was reported at 58% for SK hynix and 21% each for Samsung and Micron (Counterpoint, 6.25).</p>
+<div class="fig">
+<svg aria-label="Chart of HBM market share and memory price increases" role="img" viewbox="0 0 700 250" xmlns="http://www.w3.org/2000/svg">
+<text fill="#1C2430" font-size="13" font-weight="700" text-anchor="middle" x="150" y="26">1Q26 HBM share (by revenue)</text>
+<g transform="rotate(-90 150 140)">
+<circle cx="150" cy="140" fill="none" r="70" stroke="#E3E7EC" stroke-width="30"></circle>
+<circle cx="150" cy="140" fill="none" r="70" stroke="#152B47" stroke-dasharray="255.1 439.8" stroke-dashoffset="0" stroke-width="30"></circle>
+<circle cx="150" cy="140" fill="none" r="70" stroke="#2E75B6" stroke-dasharray="92.4 439.8" stroke-dashoffset="-255.1" stroke-width="30"></circle>
+<circle cx="150" cy="140" fill="none" r="70" stroke="#9DB4CC" stroke-dasharray="92.4 439.8" stroke-dashoffset="-347.5" stroke-width="30"></circle>
+</g>
+<text fill="#152B47" font-size="22" font-weight="800" text-anchor="middle" x="150" y="135">58%</text>
+<text fill="#7A8494" font-size="11.5" text-anchor="middle" x="150" y="155">SK hynix</text>
+<g fill="#3A4453" font-size="11.5">
+<rect fill="#152B47" height="10" rx="2" width="10" x="70" y="228"></rect><text x="86" y="237">SK hynix 58</text>
+<rect fill="#2E75B6" height="10" rx="2" width="10" x="175" y="228"></rect><text x="191" y="237">Samsung 21</text>
+<rect fill="#9DB4CC" height="10" rx="2" width="10" x="248" y="228"></rect><text x="264" y="237">Micron 21</text>
+</g>
+<line stroke="#E3E7EC" stroke-width="1" x1="360" x2="360" y1="30" y2="230"></line>
+<text fill="#1C2430" font-size="13" font-weight="700" text-anchor="middle" x="530" y="26">2Q26 contract price increase outlook</text>
+<g fill="#3A4453" font-size="12">
+<text x="395" y="87">DRAM</text>
+<rect fill="#C0502D" height="26" opacity="0.9" rx="5" width="212" x="395" y="98"></rect>
+<text fill="#C0502D" font-size="15" font-weight="800" x="615" y="116">+63%</text>
+<text x="395" y="162">NAND</text>
+<rect fill="#152B47" height="26" opacity="0.9" rx="5" width="252" x="395" y="173"></rect>
+<text dx="260" fill="#152B47" font-size="15" font-weight="800" x="395" y="191">+75%</text>
+</g>
+<text fill="#7A8494" font-size="10.5" x="395" y="226">Upper bound · driven by capacity shifted to AI servers/HBM</text>
+</svg>
+<div class="figcap">Data: Counterpoint Research (reported 6.25), TrendForce 2Q26 outlook — figures based on secondary reports</div>
+</div>
+<div class="callout biz"><span class="lab">So what?</span>Because of its die size and TSV yield, HBM produces far fewer bits than commodity DRAM from the same capacity. With commodity prices surging, the opportunity cost of conversion is flipping. For SK hynix, the share leader, slowing down is a rational financial call; for Samsung, chasing share, it is the right moment to attack. The generational risk is elsewhere: from HBM4 the base die moves to a logic process (Samsung uses its own 4nm FinFET, SK hynix works with TSMC), so competition now also turns on access to a foundry. <i>(Author's interpretation)</i></div>
+<div class="src">Sources: <a href="https://www.trendforce.com/news/2026/06/23/news-memory-giants-split-on-hbm4-strategy-samsung-hbm4-sales-reportedly-tops-1b-sk-hynix-slows-ramp/" rel="noopener" target="_blank">TrendForce (6.23)</a> · <a href="https://www.tomshardware.com/pc-components/dram/dram-and-nand-contract-prices-to-climb-again-in-q2" rel="noopener" target="_blank">Tom's Hardware</a></div>
+</article>
+<article class="card reveal">
+<span class="tag">Geopolitics × export controls</span>
+<h3>Export controls shift from "what the chip can do" to "who owns the buyer"</h3>
+<div class="takeaway">◆ When the axis of control moves, so does the scope of compliance</div>
+<div class="card-grid"><p class="facts">On June 1 the U.S. Commerce Department confirmed that its AI chip export rules also apply to overseas subsidiaries of Chinese companies. China added 10 U.S. companies to its export control list (6.22), and Taiwan is considering tighter controls on AI chip exports to China (6.10).</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>Rules based on chip specifications can be sidestepped through third-country subsidiaries, so the test is moving to the company's nationality. Taiwan's possible participation signals that the regime is hardening from a U.S.-only effort into a coordinated one among allies, and Korea's government will be asked to state its position. For companies, compliance gets heavier across fab operations in China and the handling of Chinese customers and partners. Equipment and materials suppliers with a large share of China revenue should set up customer-nationality due diligence ahead of time.</div></div>
+<div class="src">Sources: <a href="https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china" rel="noopener" target="_blank">Al Jazeera (6.1)</a> · <a href="https://www.aljazeera.com/news/2026/6/22/china-adds-10-us-firms-including-rare-earth-miner-to-export-control-list" rel="noopener" target="_blank">Al Jazeera (6.22)</a> · <a href="https://www.taipeitimes.com/News/biz/archives/2026/06/10/2003858815" rel="noopener" target="_blank">Taipei Times (6.10)</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"The bottleneck is not the fab —<br/><span>it is the infrastructure</span>"</blockquote>
+<div class="who">— The conclusion of this week's K-Cluster Radar</div>
+</div>
+<!-- ================= 02 K-클러스터 레이더 ================= -->
+<section class="block radar-band" id="s-3">
+<div class="wrap" style="padding-bottom:56px">
+<div class="radar-head" style="margin-bottom:30px">
+<div aria-hidden="true" class="scope">
+<span class="blip" style="top:22%;left:58%"></span>
+<span class="blip" style="top:55%;left:30%"></span>
+<span class="blip" style="top:68%;left:62%"></span>
+</div>
+<div>
+<div class="sec-head" style="margin-bottom:4px"><span class="sec-num green">02</span><span class="sec-title">K-Cluster Radar</span></div>
+<div class="sec-desc">This week's moves in Korean chip investment and clusters. You can read just the <b style="color:var(--accent)">business takeaway</b> and the <b style="color:var(--policy)">policy takeaway</b> in each item.</div>
+</div>
+</div>
+<div class="fig reveal" style="background:var(--paper);border:1px solid var(--policy-line);border-radius:14px;padding:26px 22px 18px">
+<svg aria-label="Schematic map of the semiconductor clusters around Seoul" role="img" viewbox="0 0 700 330" xmlns="http://www.w3.org/2000/svg">
+<path d="M 300 38
+                 C 360 22, 430 30, 468 62
+                 C 505 92, 520 140, 512 190
+                 C 505 235, 470 272, 425 292
+                 C 380 312, 320 316, 272 300
+                 C 224 284, 190 252, 176 210
+                 C 162 168, 168 118, 196 84
+                 C 224 50, 260 46, 300 38 Z
+                 M 300 96 C 330 88, 362 98, 374 122 C 386 146, 378 176, 354 190 C 330 204, 296 200, 280 180 C 264 160, 264 128, 280 110 C 288 101, 294 98, 300 96 Z" fill="#EDF5EF" fill-rule="evenodd" stroke="#BBD6C2" stroke-width="2"></path>
+<text fill="#9AAFA0" font-size="11" text-anchor="middle" x="325" y="152">Seoul</text>
+<text fill="#9AAFA0" font-size="10.5" letter-spacing="2" x="196" y="66">K-CLUSTER BELT</text>
+<circle cx="352" cy="215" fill="#2E75B6" r="7"></circle>
+<circle cx="352" cy="215" fill="none" opacity="0.4" r="12" stroke="#2E75B6" stroke-width="1.5"></circle>
+<line opacity="0.5" stroke="#2E75B6" stroke-width="1" x1="352" x2="255" y1="215" y2="230"></line>
+<text fill="#1C2430" font-size="12.5" font-weight="700" text-anchor="end" x="250" y="226">Pangyo</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="end" x="250" y="241">3rd Pangyo fabless cluster ₩2.3T</text>
+<circle cx="420" cy="238" fill="#C0502D" r="9"></circle>
+<circle cx="420" cy="238" fill="none" opacity="0.45" r="16" stroke="#C0502D" stroke-width="1.5">
+<animate attributename="r" dur="2.6s" repeatcount="indefinite" values="12;19;12"></animate>
+<animate attributename="opacity" dur="2.6s" repeatcount="indefinite" values="0.5;0.1;0.5"></animate>
+</circle>
+<line opacity="0.5" stroke="#C0502D" stroke-width="1" x1="420" x2="520" y1="238" y2="222"></line>
+<text fill="#C0502D" font-size="13" font-weight="800" x="526" y="218">Yongin ★ this week</text>
+<text fill="#7A8494" font-size="10.5" x="526" y="234">Dec. groundbreaking target</text>
+<text fill="#7A8494" font-size="10.5" x="526" y="248">SK hynix cluster phase 1</text>
+<circle cx="472" cy="192" fill="#2E6B3A" r="7"></circle>
+<line opacity="0.5" stroke="#2E6B3A" stroke-width="1" x1="472" x2="540" y1="192" y2="172"></line>
+<text fill="#1C2430" font-size="12.5" font-weight="700" x="546" y="168">Icheon</text>
+<text fill="#7A8494" font-size="10.5" x="546" y="183">SK hynix HQ · M16</text>
+<circle cx="330" cy="296" fill="#C0502D" r="9"></circle>
+<circle cx="330" cy="296" fill="none" opacity="0.45" r="16" stroke="#C0502D" stroke-width="1.5">
+<animate attributename="r" begin="1.3s" dur="2.6s" repeatcount="indefinite" values="12;19;12"></animate>
+<animate attributename="opacity" begin="1.3s" dur="2.6s" repeatcount="indefinite" values="0.5;0.1;0.5"></animate>
+</circle>
+<line opacity="0.5" stroke="#C0502D" stroke-width="1" x1="330" x2="240" y1="296" y2="308"></line>
+<text fill="#C0502D" font-size="13" font-weight="800" text-anchor="end" x="234" y="302">Pyeongtaek ★ this week</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="end" x="234" y="317">P5 Fab 2 early start · Handeok</text>
+<g fill="#3A4453" font-size="10.5">
+<circle cx="76" cy="40" fill="#C0502D" r="5"></circle><text x="88" y="44">News this week</text>
+<circle cx="76" cy="60" fill="#2E6B3A" r="5"></circle><text x="88" y="64">Major site</text>
+</g>
+</svg>
+<div class="figcap">Schematic of semiconductor clusters around Seoul — locations and boundaries are conceptual and may differ from real geography</div>
+</div>
+<article class="card reveal">
+<span class="tag">Yongin · National complex</span>
+<h3>Yongin national complex targets groundbreaking this December — schedule cut made official</h3>
+<div class="takeaway green">◆ If groundbreaking comes sooner, the infrastructure clock has to move too</div>
+<div class="card-grid"><p class="facts">The Yongin advanced system semiconductor national industrial complex is moving to break ground in December 2026 (originally June 2030). SK hynix has pulled the completion of the last fab at its Yongin general industrial complex forward by ten years, from 2044 to 2034, and plans to expand roads, water and power to match first-fab operation in 2030. Kim Yong-beom, the presidential office's policy chief, said this "is not a relocation of capital-region plants to the provinces," but mentioned the possibility of building some facilities, such as packaging, outside the capital region (6.24).</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>Whether the cluster succeeds depends on whether power, water, transport and housing keep pace with the faster groundbreaking — the bottleneck is not the fab but the infrastructure. The remark about "packaging in the regions" is the single sentence to watch most closely in this issue. It is a siting decision made just as value in the HBM era shifts to the back-end, so it is where capital-region regulation and balanced regional development will collide head-on with industrial efficiency.</div></div>
+<div class="src">Sources: <a href="https://www.jeonmae.co.kr/news/articleView.html?idxno=1105841" rel="noopener" target="_blank">Jeonmae</a> · <a href="https://www.mt.co.kr/politics/2026/06/24/2026062416110143862" rel="noopener" target="_blank">Money Today (6.24)</a></div>
+</article>
+<article class="card reveal">
+<span class="tag">Pyeongtaek · Capex</span>
+<h3>Samsung prepares early groundbreaking for Pyeongtaek P5 Fab 2 — six months ahead of plan</h3>
+<div class="takeaway">◆ An ordering cycle is coming — watch the equipment, materials and construction chain</div>
+<div class="card-grid"><p class="facts">P5 Fab 2, the last production building on the Pyeongtaek campus, has entered groundbreaking preparation. Planned at 200,000–300,000 wafers a month, it is designed as a mixed site that can house HBM, next-generation DRAM, NAND and advanced foundry.</p>
+<div class="callout biz"><span class="lab">Business takeaway</span>This is evidence that the memory supercycle (Headline 2) is turning into real capital spending. A fab groundbreaking ripples down the value chain in order — cleanroom construction, then utilities, then equipment move-in, then volume demand for materials — so the groundbreaking date should be read as a leading indicator of orders for equipment and materials companies. Designing P5 as a "mixed site" is a move to keep capacity flexible between memory and foundry, which also hints that the product mix in supply contracts could change. <i>(Author's interpretation)</i></div></div>
+<!--photo--><figure class="photo"><img src="../img/ph-samsung-pyeongtaek-02.jpg" alt="Samsung Pyeongtaek campus fab buildings beside a landscaped pond" loading="lazy"><figcaption>Samsung Electronics Pyeongtaek campus · <a href="https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ed%8f%89%ed%83%9d-%eb%82%98%eb%85%b8%ec%8b%9c%ed%8b%b0" target="_blank" rel="noopener">Photo: Samsung Newsroom</a></figcaption></figure><!--/photo-->
+      <div class="src">Source: industry reports</div>
+</article>
+<article class="card reveal">
+<span class="tag">Pangyo · System chips</span>
+<h3>Third Pangyo Techno Valley to become a fabless-centered cluster — ₩2.3 trillion total project cost</h3>
+<div class="takeaway green">◆ Success will hinge not on land but on MPW access, IP and people</div>
+<div class="card-grid"><p class="facts">Gyeonggi Province is developing the Third Pangyo Techno Valley (about 73,000㎡ in Seongnam's Geumto district, 500,000㎡ of floor area) as an industrial cluster centered on fabless companies. A system semiconductor development support center has opened in the Second Pangyo valley.</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>Moving away from over-reliance on memory is the right direction. But a fabless ecosystem lives or dies on access to MPW (multi-project wafer) runs, design IP and talent more than on land — the trap that land-supply cluster policies keep falling into. Whether it works depends on designing foundry shuttle support, joint purchasing of IP libraries and university system-chip tracks together with the site. <i>(Author's interpretation)</i></div></div>
+<div class="src">Source: <a href="https://www.sentv.co.kr/article/view/sentv202603260208" rel="noopener" target="_blank">Seoul Economic TV</a></div>
+</article>
+<article class="card reveal">
+<span class="tag">Pyeongtaek · Materials</span>
+<h3>Handeok Chemical breaks ground on a developer plant in Pyeongtaek — quiet progress in materials localization</h3>
+<div class="takeaway">◆ A materials supply chain within reach of the fab is a cluster's real competitive edge</div>
+<div class="card-grid"><p class="facts">Handeok Chemical, Korea's only maker of semiconductor developer, held a groundbreaking ceremony for its Pyeongtaek plant.</p>
+<div class="callout biz"><span class="lab">Business takeaway</span>Developer is an essential material in photolithography and one of the vulnerable categories exposed by Japan's 2019 export restrictions. It gets little attention next to giant fab investments, but a materials plant located next to the fab has a structural advantage in logistics and quality response. With fab investment pouring in during the supercycle, now is the time for makers of similar items (photoresist, specialty gases, slurry) to expand within reach of the fabs.</div></div>
+<div class="src">Source: <a href="http://www.bizwnews.com/news/articleView.html?idxno=139072" rel="noopener" target="_blank">BizWorld</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 03 논문에서 온 신호 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Signals from papers</span></div>
+<div class="sec-desc">Stories two to three years ahead of the news — picked from VLSI Symposium 2026 (the top conference for devices and circuits), held June 14–18 in Hawaii.</div>
+<article class="card paper-card reveal">
+<span class="tag">VLSI 2026 · Devices</span>
+<h3>CFET moves from paper to silicon — triple-stacked nanosheets and Intel's 45nm gate pitch demo</h3>
+<div class="takeaway">◆ A working circuit has arrived — a signal of the shift from research to development</div>
+<p class="facts">At this year's VLSI, a 3D stacked FET with triple-stacked nanosheet channels for both n- and pFETs on the same wafer was reported for the first time (gate pitch 42nm, the smallest yet). Intel demonstrated a working CFET inverter at a 45nm gate pitch combining backside power delivery (PowerVia) with direct backside contacts, and a CFET SRAM (5T+1 structure) showing a 12.5% cell-area reduction was also presented.</p>
+<div class="fig">
+<svg aria-label="Diagram of transistor evolution from FinFET to GAA to CFET" role="img" viewbox="0 0 700 300" xmlns="http://www.w3.org/2000/svg">
+<text fill="#1C2430" font-size="13.5" font-weight="800" text-anchor="middle" x="115" y="28">FinFET</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="middle" x="115" y="45">~5nm generation</text>
+<rect fill="#D8DEE6" height="18" rx="3" width="140" x="45" y="200"></rect>
+<g fill="#152B47">
+<rect height="70" rx="2" width="16" x="70" y="130"></rect>
+<rect height="70" rx="2" width="16" x="106" y="130"></rect>
+<rect height="70" rx="2" width="16" x="142" y="130"></rect>
+</g>
+<rect fill="#C0502D" height="26" opacity="0.85" rx="4" width="114" x="58" y="118"></rect>
+<text fill="#fff" font-size="10" font-weight="700" text-anchor="middle" x="115" y="135">GATE</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="middle" x="115" y="245">Gate wraps the vertical fin on 3 sides</text>
+<path d="M 205 160 L 240 160" marker-end="url(#arw)" stroke="#9DB4CC" stroke-width="2"></path>
+<text fill="#1C2430" font-size="13.5" font-weight="800" text-anchor="middle" x="330" y="28">GAA nanosheet</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="middle" x="330" y="45">2nm generation (now)</text>
+<rect fill="#D8DEE6" height="18" rx="3" width="140" x="260" y="200"></rect>
+<rect fill="#C0502D" height="86" opacity="0.18" rx="6" width="104" x="278" y="110"></rect>
+<g fill="#152B47">
+<rect height="12" rx="3" width="80" x="290" y="124"></rect>
+<rect height="12" rx="3" width="80" x="290" y="150"></rect>
+<rect height="12" rx="3" width="80" x="290" y="176"></rect>
+</g>
+<text fill="#C0502D" font-size="10" font-weight="700" text-anchor="middle" x="330" y="105">GATE (wraps all 4 sides)</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="middle" x="330" y="245">Stacked horizontal sheets · gate on 4 sides</text>
+<path d="M 415 160 L 450 160" marker-end="url(#arw)" stroke="#9DB4CC" stroke-width="2"></path>
+<text fill="#C0502D" font-size="13.5" font-weight="800" text-anchor="middle" x="555" y="28">CFET</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="middle" x="555" y="45">Around 2030 (this paper)</text>
+<rect fill="#D8DEE6" height="14" rx="3" width="140" x="485" y="230"></rect>
+<text fill="#2E6B3A" font-size="10" font-weight="700" text-anchor="middle" x="555" y="262">▼ Backside power (PowerVia)</text>
+<rect fill="#2E75B6" height="64" opacity="0.15" rx="6" width="104" x="503" y="158"></rect>
+<g fill="#2E75B6">
+<rect height="10" rx="3" width="80" x="515" y="168"></rect>
+<rect height="10" rx="3" width="80" x="515" y="186"></rect>
+<rect height="10" rx="3" width="80" x="515" y="204"></rect>
+</g>
+<text fill="#2E75B6" font-size="10.5" font-weight="700" x="620" y="195">nMOS</text>
+<rect fill="#9DB4CC" height="7" rx="2" width="90" x="510" y="146"></rect>
+<rect fill="#C0502D" height="64" opacity="0.15" rx="6" width="104" x="503" y="72"></rect>
+<g fill="#C0502D">
+<rect height="10" rx="3" width="80" x="515" y="82"></rect>
+<rect height="10" rx="3" width="80" x="515" y="100"></rect>
+<rect height="10" rx="3" width="80" x="515" y="118"></rect>
+</g>
+<text fill="#C0502D" font-size="10.5" font-weight="700" x="620" y="108">pMOS</text>
+<text fill="#7A8494" font-size="10.5" text-anchor="middle" x="555" y="287">p stacked on n → standard cell ~½</text>
+<defs>
+<marker id="arw" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4">
+<path d="M0,0 L8,4 L0,8 Z" fill="#9DB4CC"></path>
+</marker>
+</defs>
+</svg>
+<div class="figcap">Evolution of transistor structure (concept) — the VLSI 2026 papers demonstrate "working circuits" at the CFET stage</div>
+</div>
+<div aria-label="Timeline from paper to mass production" class="timeline">
+<div class="tl-node"><span class="yr">~2025</span><div class="lb">Single devices</div><div class="st">Research demo</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node now"><span class="yr">2026 now</span><div class="lb">Working circuits + SRAM</div><div class="st">Signal of moving to development</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">~2028</span><div class="lb">Process integration</div><div class="st">Foundry PDK</div></div>
+<div class="tl-bar"></div>
+<div class="tl-node"><span class="yr">Around 2030</span><div class="lb">Volume production (1nm class)</div><div class="st">Industry consensus</div></div>
+</div>
+<div class="callout biz"><span class="lab">What it means</span>CFET stacks a pMOS vertically on top of an nMOS, effectively halving standard-cell area; it is the transistor structure after GAA (today's 2nm generation). ① CFET and backside power will sharply increase demand for wafer bonding, carrier wafers, ultra-precise CMP and new interconnect materials — a new-market signal on a five-year horizon for front-end equipment and materials companies. ② Since Samsung Foundry was the first in the world to mass-produce GAA, the CFET generation could be another chance to catch up. It is a point of reference for Korean equipment and materials companies planning products two generations out. <i>(Author's interpretation)</i></div>
+<div class="src">Sources: <a href="https://www.vlsisymposium.org/wp-content/uploads/2026/04/2026-VLSI-Technical-Tipsheet-REVISED-FINAL-4.25.26-1-1.pdf" rel="noopener" target="_blank">VLSI 2026 Technical Highlights (official)</a> · <a href="https://semiengineering.com/vlsi-2026-intel-18a-platform-momentum-from-devices-to-routed-designs/" rel="noopener" target="_blank">Semiconductor Engineering</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 04 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">04</span><span class="sec-title">Fab Note</span></div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 1</div>
+<h3>MR-MUF vs. TC-NCF — where the two schools of HBM stacking part ways</h3>
+<p>HBM is made by stacking 12 to 16 DRAM dies. There are two ways to join them. SK hynix's MR-MUF tacks the dies together first, then flows a liquid protective material (mold) to fill the gaps in one go. Samsung's TC-NCF lays a film adhesive between each pair of dies and bonds them one at a time with heat and pressure. Put in shop-floor terms, the difference is "pour it all at once, or iron each layer." The first is better for process time and heat dissipation, but controlling the flow so the material fills every thin gap is hard. The second gives precise control layer by layer, but the more layers you stack, the more cumulative time and warpage you have to manage. From 16 layers on, both approach their physical limits, which is why the industry is looking toward hybrid bonding, which joins copper directly without bumps.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from the current process details of any specific company.</div>
+</div>
+</div>
+</section>
+<!-- ================= 05 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">05</span><span class="sec-title">This week's metrics</span></div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Philadelphia Semiconductor Index</div>
+<div class="m-val up">+87.8%</div>
+<div class="m-sub">Q2 gain — the largest since records began in 1994 (Axios, 7.1)</div>
+</div>
+<div class="metric">
+<div class="m-lab">DRAM contract price (2Q outlook)</div>
+<div class="m-val up">+63%</div>
+<div class="m-sub">NAND up to +75% — capacity reallocated toward AI servers (TrendForce)</div>
+</div>
+<div class="metric">
+<div class="m-lab">HBM leader's share</div>
+<div class="m-val">58%</div>
+<div class="m-sub">SK hynix, by 1Q26 revenue (as reported by Counterpoint)</div>
+</div>
+</div>
+<div class="metric-note">※ From the next issue we will track the weekly DRAM spot price (DRAMeXchange) — the longer it runs, the more it becomes a time series you can only find here.</div>
+</div>
+</section>
+<!-- ================= 06 다음 주 캘린더 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">06</span><span class="sec-title">Next week's calendar</span></div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">7/6 (Mon)</span><span>SK hynix ADR institutional book-building begins — registration statement takes effect</span></li>
+<li><span class="d">7/7–8</span><span>Samsung Electronics expected to release preliminary Q2 results (as reported; date may change)</span></li>
+<li><span class="d hot">7/9 (Thu)</span><span>SK hynix ADR pricing (local time) — global capital's valuation of Korean memory, in numbers</span></li>
+<li><span class="d hot">7/10 (Fri)</span><span>SK hynix lists and begins trading on Nasdaq — reserved for next issue's headline</span></li>
+<li><span class="d">7/16 (Thu)</span><span>TSMC Q2 earnings (as reported) — the official thermometer of the foundry cycle</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 07 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+<div class="wrap">
+<div class="sec-head"><span class="sec-num">07</span><span class="sec-title">In brief</span></div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>Foundry</b><span>TSMC 2nm ramp on track; Samsung SF2 targets 21,000 wafers a month by year-end amid reports of 50–60% yields.</span></li>
+<li><b>Glass substrates</b><span>SK Absolics targets volume production this year; Intel shows a glass core + EMIB sample.</span></li>
+<li><b>HBM supply</b><span>2026 HBM volumes at all three makers, Micron included, are effectively sold out.</span></li>
+<li><b>Equipment</b><span>2026 equipment market forecast at $143 billion (+12%) (Counterpoint) — driven by memory capex.</span></li>
+<li><b>Packaging</b><span>TSMC roadmap puts panel-level packaging (CoPoS) into volume in 2028–29 — the race to larger packages begins.</span></li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Why is SK hynix raising money on Nasdaq?</summary><p>It is raising up to ₩45.5 trillion through ADRs for Yongin cluster Fab 1 and the Cheongju advanced packaging fab (P&amp;T7), betting that the next contest is in packaging.</p></details><details><summary>How do Samsung's and SK hynix's HBM4 strategies differ?</summary><p>Samsung goes for speed, SK hynix for profit. This issue reads it as the economics of line conversion: soaring commodity DRAM prices change the opportunity cost of shifting lines to HBM.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Advanced packaging</dt><dd>Joining finished chips into one package — now a large part of AI chip performance.</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>ADR</dt><dd>A certificate that lets a foreign company's shares trade on US markets. It can trade at a premium to the home-market shares.</dd><dt>TSV</dt><dd>Through-silicon via: a vertical wire drilled through silicon and filled with metal, linking stacked dies.</dd><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd><dt>NAND flash</dt><dd>Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 15 · official-source labels: 1 · (reported) labels: 8 · author interpretation/calculation labels: 5.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue01" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens (Korean title: 공정한 시선, "Gongjeonghan Siseon") is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," and 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">SK hynix's Nasdaq debut report card, and the second-half capex war</div>
+<p>What the July 10 listing and the offer price will tell us — how much global capital thinks Korean memory is worth.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (15)</summary>
+<ul>
+<li><a href="https://www.ytn.co.kr/_ln/0102_202606242247258682" rel="noopener" target="_blank">SK hynix Nasdaq ADR listing — YTN (6.24, Korean)</a></li>
+<li><a href="https://www.trendforce.com/news/2026/06/23/news-memory-giants-split-on-hbm4-strategy-samsung-hbm4-sales-reportedly-tops-1b-sk-hynix-slows-ramp/" rel="noopener" target="_blank">Memory Giants Split on HBM4 Strategy — TrendForce(6.23)</a></li>
+<li><a href="https://www.tomshardware.com/pc-components/dram/dram-and-nand-contract-prices-to-climb-again-in-q2" rel="noopener" target="_blank">DRAM/NAND 2Q contract price outlook — Tom's Hardware</a></li>
+<li><a href="https://www.axios.com/2026/07/01/semiconductor-ai-stocks-chips" rel="noopener" target="_blank">Chip stocks post their biggest quarterly gain — Axios (7.1)</a></li>
+<li><a href="https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china" rel="noopener" target="_blank">U.S. AI chip rules apply to Chinese firms' overseas units — Al Jazeera (6.1)</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/6/22/china-adds-10-us-firms-including-rare-earth-miner-to-export-control-list" rel="noopener" target="_blank">China adds 10 U.S. firms to export control list — Al Jazeera (6.22)</a></li>
+<li><a href="https://www.taipeitimes.com/News/biz/archives/2026/06/10/2003858815" rel="noopener" target="_blank">Taiwan considers AI chip export controls on China — Taipei Times (6.10)</a></li>
+<li><a href="https://www.jeonmae.co.kr/news/articleView.html?idxno=1105841" rel="noopener" target="_blank">Yongin national complex targets December groundbreaking — Jeonmae (Korean)</a></li>
+<li><a href="https://www.mt.co.kr/politics/2026/06/24/2026062416110143862" rel="noopener" target="_blank">Remarks by policy chief Kim Yong-beom — Money Today (6.24, Korean)</a></li>
+<li><a href="https://www.sentv.co.kr/article/view/sentv202603260208" rel="noopener" target="_blank">Third Pangyo fabless cluster — Seoul Economic TV (Korean)</a></li>
+<li><a href="http://www.bizwnews.com/news/articleView.html?idxno=139072" rel="noopener" target="_blank">Handeok Chemical breaks ground on Pyeongtaek developer plant — BizWorld (Korean)</a></li>
+<li><a href="https://www.vlsisymposium.org/wp-content/uploads/2026/04/2026-VLSI-Technical-Tipsheet-REVISED-FINAL-4.25.26-1-1.pdf" rel="noopener" target="_blank">VLSI Symposium 2026 Technical Highlights — official</a></li>
+<li><a href="https://semiengineering.com/vlsi-2026-intel-18a-platform-momentum-from-devices-to-routed-designs/" rel="noopener" target="_blank">VLSI 2026 Intel 18A/CFET — Semiconductor Engineering</a></li>
+<li><a href="https://korea.counterpointresearch.com/ai-driven-semiconductor-equipment-market-2026-outlook/" rel="noopener" target="_blank">2026 semiconductor equipment market outlook — Counterpoint</a></li>
+<li><a href="https://www.dramexchange.com/" rel="noopener" target="_blank">DRAM spot price tracking (planned) — DRAMeXchange</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 1</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published July 3, 2026 · Signals checked as of July 3, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Tailwind Stopped at the Border — Fab Lens, Issue 10</title>
+<meta content="Fab Lens Issue 10. Nvidia's +8.7% tailwind, a new headwind called chip tariffs, and a hawkish Jackson Hole — three winds blew in the same week." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="The Tailwind Stopped at the Border — Fab Lens, Issue 10" property="og:title"/>
+<meta content="Nvidia +8.7% vs. Samsung and SK hynix −3–4% — the headwinds of tariff fears and a hawkish Jackson Hole. Korea's chip week through a process engineer's eyes." property="og:description"/>
+<meta content="https://fablens.github.io/weekly/img/og-10.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
+<meta content="https://fablens.github.io/weekly/en/gongjeong-10.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://fablens.github.io/weekly/img/og-10.png" name="twitter:image"/>
+<!--icons--><link href="../img/logo.svg" rel="icon" type="image/svg+xml"/><link href="../img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="../img/apple-touch-icon.png" rel="apple-touch-icon"/><!--/icons-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&amp;family=Inter+Tight:wght@800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="en-css">.hero h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.08!important;letter-spacing:-.015em!important}body{word-break:normal;overflow-wrap:anywhere}.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 'Inter Tight','IBM Plex Sans KR',sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}</style><link href="https://fablens.github.io/weekly/gongjeong-10.html" hreflang="ko" rel="alternate"/>
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-10.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-10.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-10.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "The tailwind stopped at the border", "datePublished": "2026-08-31T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-10.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-10.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "10"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did Korean chips fall while Nvidia rose?", "acceptedAnswer": {"@type": "Answer", "text": "Nvidia gained 8.7%, but the next day KOSPI fell 1.79%, Samsung 3.4% and SK hynix 4.5% — profit-taking plus reports of wider US chip tariffs."}}, {"@type": "Question", "name": "What happened at Jackson Hole?", "acceptedAnswer": {"@type": "Answer", "text": "Fed Chair Warsh's \"overheating inflation\" remark lifted bets on a September hike to 57%."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
+<a class="langsw" href="../gongjeong-10.html" hreflang="ko" lang="ko">한국어</a>
+<div id="gauge"></div>
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+<div class="ht">
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 10</span></div>
+<h1>The tailwind stopped<br/>at the border</h1>
+<p class="deck">Nvidia jumped 8.7% the day after earnings, breaking its "fall after the report" jinx. But that tailwind didn't cross the Pacific — on a new headwind, a review of expanded chip tariffs, Samsung Electronics fell 3.4% and SK hynix 4.5%. At Jackson Hole came hawkish remarks from the new Fed chair. One tailwind and two headwinds blew in the same week.</p>
+<div class="meta"><span><b>Published</b> Mon, August 31, 2026</span>
+<span><b>Signals checked</b> as of August 31, 2026</span>
+<span><b>Reading time</b> about 9 min</span></div>
+</div>
+<div aria-label="Chip shipping cases at a night-time port customs inspection bay (AI-generated image)" class="hart" role="img" style="background-image:url(../img/p-d10940c2b7a4.jpg)"></div>
+</header>
+<nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Fab Note</a><a href="#s-5">Metrics</a><a href="#s-6">Calendar</a><a href="#s-7">Quick hits</a></nav>
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+<div class="wrap">
+<div class="sec-title">This week's top 3</div>
+<div class="sec-desc">Read this far and you have the week.</div>
+<div class="three-list">
+<div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">Nvidia +8.7% — a jump that broke the recent pattern of falling right after earnings. Full marks from the U.S. market.<small>The market's answer to last issue's results (DC $89B, guidance $108B) (8/27, reported)</small></div></div>
+<div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">But at home the KOSPI fell 1.79%, Samsung 3.4% and SK hynix 4.5% — a U.S. review of expanded chip tariffs is the new headwind.<small>Profit-taking + reports of tariffs being considered on power equipment and chip products (8/28)</small></div></div>
+<div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">A hawkish Jackson Hole — Fed Chair Warsh's "overheated inflation" remarks send bets on a September hike up to 57%.<small>Nasdaq −0.5% (8/28) · a liquidity headwind reignites the valuation debate</small></div></div>
+</div>
+</div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Same two days, opposite directions</h4><div class="frow"><span>Nvidia (8/27)</span><div class="track"><span class="zero" style="left:39.64%"></span><span class="bar hl" style="left:39.64%;width:42.41%"></span><span class="val" style="right:17.95%">+8.7%</span></div></div><div class="frow"><span>KOSPI (8/28)</span><div class="track"><span class="zero" style="left:39.64%"></span><span class="bar" style="left:30.92%;width:8.73%"></span><span class="val" style="right:69.08%">-1.79%</span></div></div><div class="frow"><span>Samsung (8/28)</span><div class="track"><span class="zero" style="left:39.64%"></span><span class="bar" style="left:23.16%;width:16.48%"></span><span class="val" style="right:76.84%">-3.38%</span></div></div><div class="frow"><span>SK hynix (8/28)</span><div class="track"><span class="zero" style="left:39.64%"></span><span class="bar" style="left:17.95%;width:21.69%"></span><span class="val" style="right:82.05%">-4.45%</span></div></div><div class="fnote">Source: As reported</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+<div class="wrap">
+<div class="sec-title">Global headlines</div>
+<div class="sec-desc">Facts kept short, interpretation kept deep.</div>
+<article class="card reveal">
+<h3>The +8.7% that broke the jinx — full marks from the U.S.<span class="lastweek">Follow-up</span></h3>
+<div class="takeaway">◆ Results overpowered fears of "expectations exhausted" — the case for the tailwind holds</div>
+<div class="card-grid"><p class="facts">Nvidia jumped 8.7% the day after reporting earnings — a reaction that broke the "fall right after the report" pattern of the last several quarters (reported). To the $96.2 billion in revenue and $108 billion guidance we reported last issue, the U.S. market answered not "already priced in" but "there's more to come."</p>
+<div class="callout biz"><span class="lab">So what?</span>In Issue 6 we wrote that "record is no safety net," and in Issue 9 that the question was whether results would clear the bar — this +8.7% is an exceptional win in that game of expectations. But the real story this week is why the tailwind didn't reach Korea (Headline 2): for the first time, the earnings cycle and the trade and rate cycles pointed in opposite directions. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://kr.investing.com/analysis/article-200458776" rel="noopener" target="_blank">Investing.com — the jump that broke the pattern</a> · <a href="https://www.hankyung.com/article/202608289148i" rel="noopener" target="_blank">Korea Economic Daily (8.28)</a></div>
+</article>
+<article class="card reveal">
+<h3>The new headwind's name is tariffs — the next chapter of trade risk opens<span class="lastweek">Issue 1 follow-up</span></h3>
+<div class="takeaway">◆ After export controls (volume) come tariffs (price) — the biggest exposure for a country whose exports are 40% chips</div>
+<div class="card-grid"><p class="facts">Despite Nvidia's jump, on the 28th the KOSPI fell 1.79% (6,788), Samsung Electronics 3.38% and SK hynix 4.45%. Alongside profit-taking, reports that the U.S. administration is considering expanding tariffs from power-sector equipment to chip-related products heightened caution over trade policy (reported).</p>
+<div class="callout policy"><span class="lab">Policy takeaway</span>This brief's trade series needs an update — if the "spec-based" export controls of Issue 1, the moves to extend controls to HBM in Issue 3 and the "zero China revenue" of Issue 9 were controls on volume, tariffs are controls on price. For Korea, where chips are 40.3% of exports (Issue 7) and most of them ride the U.S.-bound AI value chain, chip tariffs are the scenario with the biggest exposure. It's still only a "review," so overreacting is premature, but it's time to prepare impact calculations by tariff scenario (direct exports vs. indirect routes after assembly in third countries) — the Fab Note explains why that calculation is hard. <i>(Author's interpretation)</i></div></div>
+<div class="src">Sources: <a href="https://www.newstomato.com/ReadNews.aspx?no=1311813" rel="noopener" target="_blank">News Tomato (8.28)</a> · <a href="https://www.newsis.com/view/NISX20260828_0003767285" rel="noopener" target="_blank">Newsis (8.28)</a> · <a href="https://www.hankyung.com/article/2026082888336" rel="noopener" target="_blank">Korea Economic Daily (8.28)</a></div>
+</article>
+<article class="card reveal">
+<h3>A new face at Jackson Hole — Chair Warsh debuts as a hawk<span class="lastweek">Follow-up</span></h3>
+<div class="takeaway">◆ The language of rates shifted from "when to cut" to "whether to hike"</div>
+<div class="card-grid"><p class="facts">In his Jackson Hole keynote, Fed Chair Warsh said "inflation is excessively high" and that he would put price stability first (8/28). The market read it as hawkish — bets on a rate hike at the September meeting jumped to 57%, short-term Treasury yields rose and the Nasdaq closed down 0.5% (reported).</p>
+<div class="callout biz"><span class="lab">So what?</span>Last issue we wrote that "the language of rates could trigger short-term volatility" — the trigger was pulled, and in a more hawkish direction than expected. A possible hike directly touches the discount rate in growth stock valuations, so the "swing of expectations" round trips recorded in Issues 4–6 could repeat this time with rates as the axis. The chip real economy (sell-outs, CapEx, guidance) is insensitive to rates, but stock prices are not — this is a stretch that again calls for reading the two clocks separately (Issue 9).</div></div>
+<div class="src">Sources: <a href="https://finance.yahoo.com/markets/live/stock-market-today-friday-august-28-dow-sp-500-nasdaq-dip-fed-warsh-jackson-hole-speech-081514091.html" rel="noopener" target="_blank">Yahoo Finance (8.28)</a> · <a href="https://www.bloomberg.com/news/live-blog/2026-08-28/fed-meeting-at-jackson-hole-and-warsh-speech-live-updates" rel="noopener" target="_blank">Bloomberg live</a></div>
+</article>
+</div>
+</section>
+<!-- ================= 인용 ================= -->
+<div class="pull wrap reveal">
+<blockquote>"The earnings cycle and the policy cycle<br/><span>pointed in opposite directions for the first time</span>"</blockquote>
+<div class="who">— The conclusion of this week's global headlines</div>
+</div>
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-3">
+<div class="wrap">
+<div class="sec-title">K-Radar</div>
+<div class="sec-desc">This week's signals from Korea's ecosystem.</div>
+<div class="krows">
+<div class="krow biz reveal">
+<h3>Dissecting −4.45% — profit-taking, or tariff fear?</h3>
+<p>Half the answer is that on the same day U.S. chip stocks rose and only Korea fell — not global common variables (earnings, rates) but a Korea-specific variable (tariff exposure) has started to enter prices.</p>
+<div class="imp"><b>Business takeaway</b> — It's time for exporters to add a "chip tariff rate X%" row to their scenario planning. But as the lesson of August shows (bear market → longest streak → tariff correction), this market's short-term direction keeps flipping on a single piece of news — treat it as a matter of preparation, not positioning.</div>
+</div>
+<div class="krow reveal">
+<h3>Yongin winners announced — now the number is the contract rate</h3>
+<p>Winners for the 2.13-to-1 subscription covered last issue have been announced (8/27), and regular contracts run September 7–9.</p>
+<div class="imp"><b>Policy takeaway</b> — The contract rate is a truer indicator of real demand than the subscription ratio. Watching how unsold and uncontracted units are handled (first-come, first-served and so on) will show where the floor of housing demand in the cluster lies. We'll report the results next issue.</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-4">
+<div class="wrap">
+<div class="sec-title">Fab Note</div>
+<div class="sec-desc">Each issue, a former fab engineer explains one term in the language of the shop floor.</div>
+<div class="fabnote reveal">
+<div class="fn-lab">FAB NOTE · Issue 10</div>
+<h3>Where does a tariff attach? — a chip's journey across three borders</h3>
+<p>"Chip tariffs" sounds simple, but once you know the supply chain on the ground, the math suddenly gets hard. Follow one chip's journey: a wafer is finished in a Korean fab, crosses to a packaging plant in Taiwan or Southeast Asia to become a chip, that chip is mounted on a server board at an assembly plant in China or Mexico, and the finished server enters a U.S. data center — across three borders, the product's name and tariff classification code change every time. So behind a declaration that "chips will be tariffed" come hard questions: at which stage? Is the origin the country that made the wafer, or the one that packaged it? Does it reach back to chips inside servers? Depending on the answers, the same tariff rate can change Korean companies' effective burden several times over. When you read tariff news, look first not at the rate but at the point of levy and the rules of origin — from the next report on, look for those two terms.</p>
+<div class="fn-tail">— This corner is a conceptual explanation based on the author's process experience and may differ from the details of actual trade rules.</div>
+</div>
+</div>
+</section>
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-5">
+<div class="wrap">
+<div class="sec-title">This week's metrics</div>
+<div class="sec-desc">The market's temperature in three numbers.</div>
+<div class="metrics reveal">
+<div class="metric">
+<div class="m-lab">Nvidia (8/27)</div>
+<div class="m-val up">+8.7%</div>
+<div class="m-sub">A jump that broke the pattern of falling right after earnings (reported)</div>
+</div>
+<div class="metric">
+<div class="m-lab">SK hynix (8/28)</div>
+<div class="m-val down">-4.45%</div>
+<div class="m-sub">Samsung −3.38% · KOSPI −1.79% (6,788) — tariff fears + profit-taking</div>
+</div>
+<div class="metric">
+<div class="m-lab">Bets on a September hike</div>
+<div class="m-val">57%</div>
+<div class="m-sub">Jumped after Chair Warsh's hawkish remarks (8/28, reported)</div>
+</div>
+</div>
+<div class="metric-note">※ Week 10 of our own time series — a week when a tailwind (+8.7%) and a headwind (−4.45%) were recorded a day apart.</div>
+</div>
+</section>
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-6">
+<div class="wrap">
+<div class="sec-title">This week's calendar</div>
+<div class="sec-desc">Events the next issue will cover.</div>
+<ul class="cal reveal">
+<li><span class="d hot">9/1 (Tue)</span><span>August export data — whether chips top $40B for a third straight month and hold a share in the 40% range (carried over from Issue 9)</span></li>
+<li><span class="d">9/7–9</span><span>Yongin apartment regular contracts — after 2.13 to 1, the next data point is the contract rate (see K-Radar)</span></li>
+<li><span class="d hot">9/9 (Wed)</span><span>IEDM 2026 paper acceptance notices — reading the second-half map for "Signals from papers" (booked since Issue 8)</span></li>
+<li><span class="d">Mid-September</span><span>The Fed's September FOMC — the test for 57% hike bets (as reported)</span></li>
+</ul>
+</div>
+</section>
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-7">
+<div class="wrap">
+<div class="sec-title">In brief</div>
+<div class="sec-desc">The rest of the signals, one line each.</div>
+<ul class="ticker reveal">
+<li><b>The Fed</b>The end of the Powell era — Chair Warsh's first Jackson Hole was a declaration of "prices first" (reported).</li>
+<li><b>Bonds</b>Short-term Treasury yields rise — moving with hike bets, a discount-rate variable for growth stocks (reported).</li>
+<li><b>Trade</b>Reports of the tariff review widening from power equipment to chips — watch the distance between "review" and "levy."</li>
+<li><b>Paper signals</b>One week until IEDM acceptances on 9/9 — we return next issue with the second-half R&amp;D map.</li>
+</ul>
+</div>
+</section>
+<!-- 구독 -->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Why did Korean chips fall while Nvidia rose?</summary><p>Nvidia gained 8.7%, but the next day KOSPI fell 1.79%, Samsung 3.4% and SK hynix 4.5% — profit-taking plus reports of wider US chip tariffs.</p></details><details><summary>What happened at Jackson Hole?</summary><p>Fed Chair Warsh's "overheating inflation" remark lifted bets on a September hike to 57%.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Guidance</dt><dd>The range a company itself gives for next quarter's or year's results.</dd><dt>Export controls</dt><dd>Rules by the US Commerce Department (BIS) and others requiring licenses to sell advanced chips and tools to certain countries.</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>Bear market</dt><dd>A fall of 20% or more from a peak. A 20% rise from a low is read as a bull market.</dd><dt>Advanced packaging</dt><dd>Joining finished chips into one package — now a large part of AI chip performance.</dd><dt>IEDM</dt><dd>The largest semiconductor device conference, every December — technology 2–3 years before production.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 8 · official-source labels: 0 · (reported) labels: 8 · author interpretation/calculation labels: 3.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+<div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<div><b style="font-size:20px">Every Monday, by email</b><br/><span style="font-size:15px">The newsletter is currently sent in Korean. We'll send each new issue as it comes out.</span></div>
+<a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue10" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px" target="_blank">Subscribe free</a>
+</div>
+</section>
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+<div class="wrap">
+<h4>ABOUT THIS BRIEF</h4>
+<p>Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue was produced by cross-checking public news, filings and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.</p>
+<div class="next">
+<div class="nx-lab">NEXT ISSUE — Coming next week</div>
+<div class="nx-title">September's answers — a third straight export run, contract rates and the acceptance list</div>
+<p>August export data, the Yongin contract rate and IEDM acceptances on September 9 — answers to the questions we've stacked up arrive three days apart.</p>
+</div>
+<details class="srcbox">
+<summary>Show all sources (8)</summary>
+<ul>
+<li><a href="https://kr.investing.com/analysis/article-200458776" rel="noopener" target="_blank">Nvidia breaks its post-earnings slide pattern — Investing.com</a></li>
+<li><a href="https://www.hankyung.com/article/202608289148i" rel="noopener" target="_blank">A tailwind that didn't last two days — Korea Economic Daily (8.28)</a></li>
+<li><a href="https://www.newstomato.com/ReadNews.aspx?no=1311813" rel="noopener" target="_blank">KOSPI −1.79% on chip tariff fears — News Tomato (8.28)</a></li>
+<li><a href="https://www.newsis.com/view/NISX20260828_0003767285" rel="noopener" target="_blank">Chip profit-taking, closes in the 6,780s — Newsis (8.28)</a></li>
+<li><a href="https://www.hankyung.com/article/2026082888336" rel="noopener" target="_blank">Why Samsung and SK hynix fell — Korea Economic Daily (8.28)</a></li>
+<li><a href="https://finance.yahoo.com/markets/live/stock-market-today-friday-august-28-dow-sp-500-nasdaq-dip-fed-warsh-jackson-hole-speech-081514091.html" rel="noopener" target="_blank">Warsh speech, hike bets at 57% — Yahoo Finance (8.28)</a></li>
+<li><a href="https://www.bloomberg.com/news/live-blog/2026-08-28/fed-meeting-at-jackson-hole-and-warsh-speech-live-updates" rel="noopener" target="_blank">Jackson Hole live — Bloomberg (8.28)</a></li>
+<li><a href="https://www.techtimes.com/articles/325228/20260821/jackson-hole-2026-what-watch-when-warsh-steps-podium-friday.htm" rel="noopener" target="_blank">What to watch in Warsh's speech — TechTimes (8.21)</a></li>
+</ul>
+</details>
+<div class="foot"><span>Fab Lens · Issue 10</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 31, 2026 · Signals checked as of August 31, 2026</span></div>
+</div>
+</footer>
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+</html>
