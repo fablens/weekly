@@ -177,8 +177,8 @@ SPEC = {
            rows=[B('10월 말', 'End of October', 11.5, '11.50달러', '$11.50'), B('12월 16일', 'December 16', 1.5, '1.50달러', '$1.50', hl=True)],
            note_ko='16Gb 기준, 보도 집계 · 11월 고정가 51달러', note_en='16Gb basis, reported tallies · November contract price $51'),
       dict(kind='bar', ko='마이크론 매출, 전분기 대비 증가율', en="Micron revenue growth, quarter on quarter",
-           unit_ko='%', rows=[B('회계 1분기 D램 매출', 'FQ1 DRAM revenue', 17, '+17%'), B('다음 분기 가이던스(전사)', 'Next-quarter guidance (total)', 7, '약 +7%', 'about +7%', hl=True)],
-           note_ko='마이크론 발표 · 가이던스 증가율은 필자 계산', note_en="Micron release · guidance growth is author's calculation")],
+           unit_ko='%', rows=[B('이번 분기 전사 매출(542.3억→636.1억 달러)', 'This quarter, total revenue ($54.23B→$63.61B)', 17, '+17%'), B('다음 분기 가이던스(전사)', 'Next-quarter guidance (total)', 7, '약 +7%', 'about +7%', hl=True)],
+           note_ko='마이크론 발표 · 증가율은 필자 계산(직전 분기 매출은 15호)', note_en="Micron release · growth rates are author's calculation (prior-quarter revenue from Issue 15)")],
 }
 
 CSS = """<style id="figs-css">

@@ -137,21 +137,23 @@ def cycle(lang):
 
 # 예측 성적표: (전망 호, 누가, 전망 ko, en, 결과 호, 결과 ko, en, 판정)
 PRED = [
- (5, '시장', 'Market', 'SK하이닉스 2분기 영업이익, 컨센서스 약 64조 원', 'SK hynix Q2 operating profit, consensus about ₩64T', 6, '60.5조 원 — 컨센서스 하회', '₩60.5T — missed consensus', 'miss'),
+ (5, '시장', 'Market', 'SK하이닉스 2분기 영업이익, 컨센서스 약 64조 원', 'SK hynix Q2 operating profit, consensus about ₩64T', 6, '60.5조 원 — 하회(-5.5%)', '₩60.5T — below (−5.5%)', 'off'),
  (7, '회사', 'Company', 'SK하이닉스 "3분기 매출 첫 100조"', 'SK hynix: "Q3 revenue tops ₩100T for the first time"', 19, '104.6조 원', '₩104.6T', 'hit'),
  (8, '예측시장', 'Prediction market', '엔비디아 데이터센터 매출 800억 달러 상회', 'Nvidia data center revenue above $80B', 9, '890억 달러', '$89.0B', 'hit'),
- (10, '시장', 'Market', '9월 금리 인상 베팅 57%', '57% odds of a September hike', 13, '9/16 0.25%p 인상', 'Hiked 0.25pp on 9/16', 'hit'),
- (14, '컨센서스', 'Consensus', '삼성 3분기 영업이익 111.4조 원', 'Samsung Q3 operating profit ₩111.4T', 16, '107.4조 원(잠정, -3.6%)', '₩107.4T (preliminary, −3.6%)', 'miss'),
- (15, '회사', 'Company', '마이크론 다음 분기 매출 가이던스 615억 달러', 'Micron next-quarter revenue guidance $61.5B', 26, '636억 달러', '$63.6B', 'hit'),
+ (10, '시장', 'Market', '9월 금리 인상 베팅 57%', '57% odds of a September hike', 13, '9/16 0.25%p 인상 — 확률이 높던 쪽', 'Hiked 0.25pp on 9/16 — the likelier side', 'hit'),
+ (14, '컨센서스', 'Consensus', '삼성 3분기 영업이익 111.4조 원', 'Samsung Q3 operating profit ₩111.4T', 16, '107.4조 원 — 하회(잠정, -3.6%)', '₩107.4T — below (preliminary, −3.6%)', 'off'),
+ (15, '회사', 'Company', '마이크론 다음 분기 매출 가이던스 615억 달러', 'Micron next-quarter revenue guidance $61.5B', 26, '636억 달러 — 상회(+3.4%)', '$63.6B — above (+3.4%)', 'off'),
  (15, '이 브리핑', 'This brief', '반도체 수출 비중이 절반(50%)을 넘을지', "Whether chips' export share passes half (50%)", 24, '19호 49.0%로 멈춘 뒤 11월 51.8%로 돌파', 'Stalled at 49.0% (Issue 19), then 51.8% in November', 'hit'),
  (17, '증권사', 'Broker', '번스타인 "4분기 계약가 추가 상승"', 'Bernstein: "further contract price rise in Q4"', 21, '4분기 범용 D램 +10~15%', 'Q4 commodity DRAM +10–15%', 'hit'),
  (21, '관세청·업계', 'Customs/industry', '연간 수출 1조 달러, 11월 20일 전후 달성', 'Annual exports hit $1T around November 20', 22, '11월 19일 오후 2시 9분 달성', 'Reached 2:09 p.m., November 19', 'hit'),
  (21, '회사', 'Company', 'TSMC 4분기 가이던스(11·12월 월평균 5,381억~5,699억 대만달러 필요)', 'TSMC Q4 guidance (needs NT$538.1–569.9B monthly in Nov–Dec)', 25, '11월 5,619억 — 구간 안, 12월 확인 남음', 'November NT$561.9B — in range; December pending', 'open'),
  (18, '리서치', 'Research', '내년 HBM 평균판매가 +89%', 'Next-year HBM ASP +89%', 24, '+122%로 상향 — 실제 값은 2027년에 판정', 'Raised to +122% — actual judged in 2027', 'open'),
- (25, '이 브리핑', 'This brief', 'IEDM Session 11 수치(2차 출처)가 발표와 맞을지', 'Whether Session 11 figures (secondary sources) match the talks', 26, 'SK하이닉스 수치 일치, 삼성은 수치 미공개', 'SK hynix figures matched; Samsung gave none', 'hit'),
+ (25, '이 브리핑', 'This brief', 'IEDM Session 11 수치(2차 출처)가 발표와 맞을지', 'Whether Session 11 figures (secondary sources) match the talks', 26, 'SK하이닉스 수치 일치, 삼성은 수치 미공개', 'SK hynix figures matched; Samsung gave none', 'part'),
  (24, '이 브리핑', 'This brief', '기준점: D램 고정거래가가 처음 내리는 달', 'Benchmark: the first month DRAM contract prices fall', 26, '12월 고정가 발표 대기(27호)', 'Awaiting December contract prices (Issue 27)', 'open'),
 ]
-VERD = {'hit': ('적중', 'Hit', '#ffc400'), 'miss': ('빗나감', 'Miss', '#c9c9c9'), 'open': ('진행 중', 'Open', 'transparent')}
+VERD = {'hit': ('적중', 'Hit', '#ffc400'), 'part': ('부분 적중', 'Partly', '#ffe58a'), 'off': ('벗어남', 'Off', '#c9c9c9'), 'open': ('진행 중', 'Open', 'transparent')}
+RULE = ('판정 기준: 수치 전망(가이던스·컨센서스)은 결과가 ±3% 안이면 적중, 밖이면 벗어남으로 두고 상회·하회를 적습니다. 달성 여부를 묻는 전망은 달성하면 적중입니다. 확률 전망은 확률이 높던 쪽이 일어났는지로 봅니다. 일부만 확인되면 부분 적중입니다.',
+        'Rules: numeric forecasts (guidance, consensus) are a hit within ±3% of the outcome, otherwise off, with above/below noted. Yes/no forecasts are a hit if it happened. Probability forecasts are judged by whether the likelier side happened. Partly confirmed calls are partly.')
 
 def scorecard(lang):
     li = 0 if lang == 'ko' else 1
@@ -174,10 +176,15 @@ def scorecard(lang):
           'document.querySelectorAll(".vchips button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});'
           'document.querySelectorAll("tr[data-v]").forEach(function(r){r.hidden=!!f&&r.dataset.v!==f})}})</script>')
     head = ('전망 호', '누구의 전망', '전망', '결과', '판정') if lang == 'ko' else ('Issue', 'Whose', 'Forecast', 'Outcome', 'Verdict')
-    summ = (f'판정이 끝난 {len(done)}건 중 {hit}건 적중, {len(done) - hit}건 빗나감, 진행 중 {len(PRED) - len(done)}건.' if lang == 'ko'
-            else f'Of {len(done)} settled, {hit} hit and {len(done) - hit} missed; {len(PRED) - len(done)} still open.')
+    own = [p for p in PRED if p[1] == '이 브리핑']; ext = [p for p in PRED if p[1] != '이 브리핑']
+    def tally(ps):
+        c = {k: sum(1 for p in ps if p[8] == k) for k in VERD}
+        return (f"적중 {c['hit']} · 부분 {c['part']} · 벗어남 {c['off']} · 진행 중 {c['open']}" if lang == 'ko'
+                else f"{c['hit']} hit · {c['part']} partly · {c['off']} off · {c['open']} open")
+    summ = (f'이 브리핑의 예측 {len(own)}건: {tally(own)}<br>본문에 기록한 외부 전망 {len(ext)}건: {tally(ext)}' if lang == 'ko'
+            else f"This brief's own calls ({len(own)}): {tally(own)}<br>Outside forecasts recorded ({len(ext)}): {tally(ext)}")
     body = (f'<div class="box" style="font-size:18px;font-weight:700;color:var(--ink)">{summ}</div>'
-            f'<p class="refs">{"이 브리핑이 직접 한 예측만이 아니라, 본문에 기록한 회사 가이던스·컨센서스·시장 전망을 나중 호의 결과와 맞춰 봅니다. 맞은 것만 고르지 않도록 기록한 전망을 모두 올립니다." if lang == "ko" else "This tracks not only this brief\'s own calls but the company guidance, consensus and market expectations it recorded, matched against later issues. Every recorded forecast is listed, not just the hits."}</p>'
+            f'<p class="refs">{e(RULE[li])}</p><p class="refs">{"이 브리핑이 직접 한 예측만이 아니라, 본문에 기록한 회사 가이던스·컨센서스·시장 전망을 나중 호의 결과와 맞춰 봅니다. 맞은 것만 고르지 않도록 기록한 전망을 모두 올립니다." if lang == "ko" else "This tracks not only this brief\'s own calls but the company guidance, consensus and market expectations it recorded, matched against later issues. Every recorded forecast is listed, not just the hits."}</p>'
             + chips + f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14.5px;min-width:720px"><thead><tr style="border-bottom:2px solid var(--ink);text-align:left">'
             + ''.join(f'<th style="padding:6px">{h}</th>' for h in head) + f'</tr></thead><tbody>{rows}</tbody></table></div>' + js)
     t = ('예측 성적표', '지난 호에 적어 둔 전망이 나중에 맞았는지 채점합니다.') if lang == 'ko' else ('Prediction scorecard', 'Grading the forecasts recorded in past issues against what happened.')
