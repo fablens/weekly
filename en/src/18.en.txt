@@ -1,0 +1,167 @@
+@@ 0
+Servers Are Taking Phones' DRAM Too — Fab Lens, Issue 18
+@@ 1
+Fab Lens Issue 18. Next year's memory market seen at ₩2,015 trillion, mobile DRAM seen up 30% as servers fight over LPDDR, and demands for 10-year supply contracts through 2035.
+@@ 2
+Servers Are Taking Phones' DRAM Too — Fab Lens, Issue 18
+@@ 3
+In Issue 14 we wrote that commodity DRAM was drying up. Now the drought has reached phones. The phase in which the memory boom's bill goes outside the industry. Korea's chip week through a process engineer's eyes.
+@@ 4
+A close-up cross-section of a microstructure in which DRAM capacitor pillars repeat densely like a forest. Orange light glancing in from one side only forms ridges. (AI-generated image)
+@@ 6
+Fab Lens · Issue 18
+@@ 7
+Servers are taking<br/>phones' DRAM too
+@@ 8
+Daishin Securities sees the global memory market growing 60% next year to ₩2,015 trillion. Inside that outlook is one quiet sentence — server makers have joined the race to secure low-power DRAM made for mobile. Mobile DRAM prices are expected to rise more than 30% in Q1 next year alone. In Issue 14 we wrote that "commodity DRAM is drying up"; now the drought has reached phones.
+@@ 9
+
+<span><b>Published</b> Mon, October 26, 2026</span>
+<span><b>Signals checked</b> as of October 26, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 13
+Next year's global memory market forecast at $1.5188 trillion (about ₩2,015 trillion) — +60% from this year, about 7× last year.<small>Daishin Securities analyst Ryu Hyung-geun's report (10.26) · a forecast, not a certainty</small>
+@@ 14
+As server makers join the race for mobile LPDDR, mobile DRAM is forecast to rise more than 30% quarter on quarter in Q1 next year.<small>Server DRAM is also expected to rise in the mid-teens percent over two quarters, Q4 through Q1 next year</small>
+@@ 15
+Some customers are demanding contracts that guarantee supply for 10 years, through 2035.<small>Issue 15's "75% of 2027 volume pre-contracted" has stretched to a 10-year horizon (reported)</small>
+@@ 18
+7× in two years — the bigger the number, the more you need to look at the assumptions
+@@ 19
+◆ The market isn't growing; the same things are getting pricier
+@@ 20
+In a report on the 26th, Daishin Securities analyst Ryu Hyung-geun forecast the global memory chip market to grow 60% from $949.6 billion (about ₩1,260 trillion) this year to $1.5188 trillion (about ₩2,015 trillion) next year. Compared with last year's market size of $219.7 billion, that's about 7× in two years. In detail, commodity DRAM is seen growing 55% from $578.2 billion this year to $897.3 billion next year, and HBM 192% from $56.1 billion to $163.9 billion. HBM's average selling price (ASP) next year is expected to rise 89% from this year. All are brokerage forecasts.
+@@ 21
+<span class="lab">So what?</span>In Issue 15's Fab Note we wrote that "fabs make bits, not dollars." Hold this forecast against that ruler and the structure shows. While the market grows 7× in two years, the world's fabs haven't multiplied 7×, and bit growth is still in the 10–20% range per year. In other words, most of this growth is <b>price, not volume</b>, and the figure of HBM ASP +89% shows that fact plainly. This isn't only a bad thing — making more expensive products from the same wafers is also an upgrade of the industry. But it must be read differently. <b>A market that grew on price shrinks on price.</b> The slowing contract price increases seen in Issue 17 and foreign investors' "margin durability" doubts in Issue 16 all point to this one line. When citing forecasts, it's safer to check first what price the number assumes rather than the number itself. <i>(Author's interpretation)</i>
+@@ 22
+Source: <a {A0}>Financial News — Daishin Securities: "a ₩2,000 trillion memory market next year" (10.26)</a>
+@@ 23
+Servers buy phones' memory — the scramble for LPDDR<span class="lastweek">Issue 14 follow-up</span>
+@@ 24
+◆ The path by which data centers' power problem translates into smartphone parts prices
+@@ 25
+Daishin Securities analyzed that competition to buy memory will intensify as server makers join the race to secure low-power DRAM (LPDDR), mainly used in mobile devices. As a result, mobile DRAM is expected to rise more than 30% quarter on quarter in Q1 next year as new contract structures take effect. Server DRAM is also expected to rise in the mid-teens percent over two quarters, from Q4 this year through Q1 next year. Meanwhile, TrendForce analysis also found that rising memory prices are increasing memory's share of smartphone component costs (reported).
+@@ 26
+<span class="lab">So what?</span>LPDDR is DRAM originally built to save power for devices that have to last on a battery. Why are data centers buying it? Because <b>the real constraint on AI servers has become power, not performance</b>. If the power that can go into one rack is fixed, whoever attaches more memory for the same power wins. The power grid problem tracked in Issues 4 and 12 has now come down to the choice of parts. Through a process lens there's one more implication. LPDDR, server DRAM and HBM <b>all ultimately come from the same DRAM lines.</b> When demand for one grows, wafers for the others shrink — the structure we wrote about in Issue 14, in which HBM takes capacity from commodity DRAM, has spread one step further, this time in the form of servers taking mobile's capacity. So the next sentence is unavoidable: this cost ultimately goes into finished-product prices. <i>(Author's interpretation)</i>
+@@ 27
+<span class="lab">Policy takeaway</span>In Issue 15 we wrote that chips account for 49.86% of exports. On the other side of that boom is Korea's device industry — companies making smartphones, PCs, appliances and automotive electronics now receive memory at higher prices and later. It's a phase in which export statistics improve while domestic manufacturing costs rise, and that gap ultimately shows up in consumer prices. While chip support policy has focused on "support for expansion," the downstream procurement problem flagged in Issue 14 has become more concrete with this forecast. But prices are the market's domain, so providing information and improving long-term contract practices is more realistic than intervention.
+@@ 28
+Sources: <a {A1}>Financial News — Daishin Securities report (10.26)</a> · <a {A2}>Global Economic — cascading cost pressure on finished products (10.25)</a>
+@@ 29
+Ten years to 2035 — contracts are getting longer, and capacity is locked<span class="lastweek">Issues 15 & 17 follow-up</span>
+@@ 30
+◆ Suppliers not rushing to expand isn't a mistake; it's a choice
+@@ 31
+As global cloud operators race to secure AI infrastructure, they are lengthening and enlarging long-term contracts with memory suppliers, and some customers are reportedly demanding <b>contracts guaranteeing supply for 10 years, through 2035</b>. At the same time, supply isn't expected to grow easily. Analyst Ryu said, "Major memory suppliers will push ahead with fab construction preemptively, but execute the equipment investment directly tied to actual production flexibly according to customer demand." DRAM lead times have stretched to 20 weeks by TrendForce's count, and Barclays expects DRAM demand to exceed supply by 13.9% in Q4 2027 (reported).
+@@ 32
+<span class="lab">So what?</span>"Build the fabs, but install tools to match demand" is the key sentence this week. It's a strategy learned from two rounds of losses. As explained in Issue 17's Fab Note, depreciation starts the moment tools arrive, and if demand turns, only that fixed cost remains. That's how the losses of 2019 and 2023 were made. So in this cycle, suppliers make the <b>reversible investment</b> — buildings — in advance, and execute the <b>irreversible investment</b> — tools — once contracts are in hand. The demand for 10-year supply guarantees comes from the same place: customers want to buy capacity ahead of time, and suppliers won't create capacity without contracts. As a result, the shortage comes closer to an equilibrium both sides have agreed on. It's the same picture as ASML's "demand will outrun supply through 2028" in Issue 17, and as long as this structure holds, a price-crash scenario is distant. Put the other way, the signal that this equilibrium is breaking will appear first not in prices but in <b>equipment orders</b>. <i>(Author's interpretation)</i>
+@@ 33
+Sources: <a {A3}>Financial News — Daishin Securities report (10.26)</a> · <a {A4}>Money Today — lead times and supply-demand outlook (10.16)</a>
+@@ 34
+"Build the buildings in advance,<br/><span>install the tools once the contract is signed</span>"
+@@ 35
+— The expansion strategy taught by two rounds of losses
+@@ 38
+The timetable for Yongin's ₩360 trillion — groundbreaking in 2027, first operation in October 2029<span class="lastweek">Issues 5 & 9 follow-up</span>
+@@ 39
+At SEDEX 2026 in mid-October, Samsung Electronics unveiled a blueprint to invest about ₩360 trillion in the Yongin national industrial complex. Groundbreaking is in 2027, and the target for the first production line to run is October 2029. At the same event, next-generation products were also displayed, including HBM4E, zHBM and LPDDR-PIM, which puts computing functions inside memory (reported).
+@@ 40
+<b>Policy takeaway</b> — Move-in for Yongin's first apartments, tracked in Issues 9 and 13, is scheduled for January 2029. With the fab's first operation targeted for October 2029, the homes come nine months earlier. The order itself is right — people have to come first for the fab to run. The question is whether commuting, schools and shops will work in those nine months, and the 126 uncontracted units seen in Issue 13 were the market's answer to that uncertainty. The "buildings first, tools later" strategy of Headline 3 is being applied to the city side too, but a city, unlike tools, <b>can't be installed later</b>. The two years between groundbreaking in 2027 and operation in 2029 are the real deadline for policy on living conditions. <i>(Author's interpretation)</i>
+@@ 41
+Source: <a {A5}>Newspim — Samsung Electronics' ₩360T Yongin investment blueprint (10.14)</a>
+@@ 42
+Final results this week — and consensus came down again<span class="lastweek">Correcting Issue 17's preview</span>
+@@ 43
+SK hynix is scheduled to hold its final Q3 results and conference call on October 28, and Samsung Electronics on October 29 (some outlets list SK hynix on the 29th). FnGuide's consensus for SK hynix's Q3 operating profit is ₩76.964 trillion, 1.5% below the ₩78.1291 trillion recorded in Issue 14 <i>(author's calculation)</i>. Meritz Securities put it at ₩80.1 trillion. The two companies' combined Q3 operating profit forecast is reported in the ₩180–185 trillion range. Meanwhile, reports also said that with Solidigm's listing halted, funding SK hynix's new U.S. plant investment has become a challenge (10.25).
+@@ 44
+<b>Business takeaway</b> — We couldn't answer Issue 17's preview "What did DS earn?" in this issue either. The announcements are on Wednesday and Thursday and this brief comes out on Monday — <b>the third carry-over since Issue 14</b>. It means the publication day and the earnings calendar are structurally out of step, so we're considering an adjustment. We fix the items to check next issue: ① what % of the total is DS operating profit ② HBM4's revenue share and the status of supply for Vera Rubin ③ 2027 capex plans — where Headline 3's "tools go in once contracts are signed" gets confirmed in real numbers ④ the size of shareholder returns (brokerages expect at least ₩30 trillion in additional funds at SK hynix).
+@@ 45
+Sources: <a {A6}>SBS Biz — final Q3 results this week, combined operating profit seen at ₩185T</a> · <a {A7}>Global Economic — eyes on SK hynix topping ₩80T in Q3 operating profit (10.18)</a>
+@@ 47
+This issue we read products unveiled at a trade show. It's a chance to see what answer the technology roadmap gives to Headline 2's power problem.
+@@ 48
+LPDDR-PIM — memory starts computing
+@@ 49
+◆ Instead of moving data, process it where it sits
+@@ 50
+At SEDEX 2026, Samsung Electronics unveiled <b>LPDDR-PIM</b> alongside HBM4E and zHBM. PIM (Processing-In-Memory) puts simple computing functions inside the memory chip so some calculations finish inside memory without sending data all the way to the processor (reported).
+@@ 52
+Moving has become more expensive than computing
+@@ 53
+In AI computing, what uses the most power isn't multiplication but <b>moving data</b>. The energy it takes to carry bits from memory to the processor is far greater than the energy to do one calculation with those bits. If HBM is the solution of shortening the distance by stacking memory right next to the processor, PIM is the solution of <b>not moving it at all</b>. It rests on the same awareness as why servers buy LPDDR in Headline 2 — the moment power becomes the constraint, the industry turns toward efficiency rather than performance.
+@@ 55
+The difficulty of making logic in a memory process
+@@ 56
+The reason PIM has been researched for so long yet hasn't been widely used lies in process. DRAM processes are optimized for packing capacitors densely, so putting logic transistors in the same area lowers performance and loses cell space. The base die problem covered in Issue 15 — that it's hard to do memory and logic both well on one chip — repeats here. In the end, how much computing to put inside memory is a trade between area and power.
+@@ 57
+<span class="lab">What it means</span>Read the timeline conservatively. A trade show unveiling isn't volume production, and for PIM the <b>software ecosystem</b> is a bigger gate than memory-side readiness — frameworks have to know how to use PIM for performance to show. But the direction is clear. If the story running through Issues 14–18 was "memory is short," PIM is an attempt to solve that shortage by using less memory. From Korea's standpoint, it's a question of how far memory companies take logic capabilities (Issue 15's base die, Issue 17's ramp), and for equipment and materials suppliers, demand arises for metrology and inspection of hybrid processes in which logic process steps mix into memory lines. Once the IEDM program is released in November, the number of papers in this field will give a sense of actual progress. <i>(Author's interpretation)</i>
+@@ 58
+Source: <a {A8}>New Daily — Samsung Electronics unveils HBM4E and advanced packaging at SEDEX (10.14)</a>
+@@ 61
+FAB NOTE · Issue 18
+@@ 62
+Cost per bit — what got cheaper for free for 30 years has stopped
+@@ 63
+There was a hidden engine behind why electronics got better every year for the past 30 years without prices rising much: <b>cost per bit</b> fell year after year. Shrink the process and more cells come out of the same wafer; with more cells, the money it takes to make one gigabit falls. So even when memory prices rose, device makers could hold on — the next generation would make things cheaper on its own.<br/><br/>That engine is now blocked in three places at once. First, <b>scaling has slowed.</b> Make DRAM's capacitor smaller and it can't hold charge. Since density can no longer be raised just by shrinking line widths as before, the industry has turned to standing cells up (3D DRAM) or changing materials (Issue 12), and that road is expensive. Second, <b>process steps have increased.</b> With each generation, the number of lithography passes and inspection steps grows, so the processing cost of a single wafer itself rises — the margin pressure from the 2nm ramp seen in Issue 17 happens the same way in memory. Third, <b>good wafers go to HBM.</b> Making HBM on the same lines cuts the capacity available for commodity DRAM, and the reduced supply pushes up prices regardless of cost per bit.<br/><br/>That's why this cycle differs in character from the past. Past memory price spikes were temporary phenomena of demand rushing in, resolved when the next generation came. Now <b>the very mechanism that used to resolve them has weakened.</b> Device makers can no longer wait, thinking "it'll be cheaper next quarter," and the result is the cost pass-through in Headline 2. The moment consumers feel it will probably be the price tag of the next generation of smartphones, or reduced base storage at the same price. It always takes a year or two for the physics of the fab to reach the price tags on the shelf.
+@@ 67
+Next year's global memory market (forecast)
+@@ 68
+$1.5188T
+@@ 69
+About ₩2,015 trillion · +60% from this year's $949.6B (Daishin Securities forecast)
+@@ 70
+Next year's HBM market (forecast)
+@@ 71
+$163.9B
+@@ 72
++192% · ASP forecast +89% from this year (Daishin Securities)
+@@ 73
+SK hynix Q3 operating profit consensus
+@@ 74
+₩76.96T
+@@ 75
+▼1.5% (vs. Issue 14's ₩78.13T, author's calculation) · final figure announced 10/28
+@@ 76
+※ Week 18 of our own time series. Two of the three metrics this issue are brokerage forecasts — in a week when final results come after the publication date (10/28–29), we run them as a matter of principle with a clear note that they're estimates. TSMC's October revenue is due in early November and will be reflected next issue.
+@@ 79
+<span class="d hot">10/28 (Wed)</span><span>SK hynix final Q3 results and conference call — grading Issue 14's ₩78.1T consensus and the size of shareholder returns (some outlets list the 29th)</span>
+@@ 80
+<span class="d hot">10/29 (Thu)</span><span>Samsung Electronics final Q3 results and conference call — DS numbers, HBM4 share, 2027 capex plans</span>
+@@ 84
+<span class="d">November</span><span>IEDM 2026 program released — updated coordinates for materials change (Issue 12), High-NA (Issues 16–17) and PIM</span>
+@@ 87
+<b>DRAM</b>Daishin Securities forecasts next year's commodity DRAM market at $897.3 billion — +55% from this year's $578.2 billion (report).
+@@ 88
+<b>Supply and demand</b>DRAM lead times at 20 weeks per TrendForce; Barclays sees Q4 2027 demand exceeding supply by 13.9% (reported).
+@@ 89
+<b>Investment</b>With Solidigm's listing halted, funding SK hynix's new U.S. plant investment becomes a challenge (10.25, reported).
+@@ 90
+<b>Products</b>Samsung Electronics unveils HBM4E, zHBM and LPDDR-PIM at SEDEX 2026 (10.14, reported).
+@@ 91
+<b>Costs</b>TrendForce analysis finds memory's share of smartphone component costs growing as memory prices rise (reported).
+@@ 92
+<b>Earnings</b>Samsung and SK hynix combined Q3 operating profit forecasts in the ₩180–185 trillion range (tallies vary by outlet, reported).
+@@ 95
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. The market size and price figures in this issue's headlines are all Daishin Securities forecasts, not established facts. SK hynix and Samsung Electronics' final Q3 results are announced after this issue's publication (October 28–29) and will be graded next issue — the third carry-over since Issue 14, and we're considering adjusting the publication day. This brief is not investment advice.
+@@ 97
+At last, DS
+@@ 98
+The two companies' conference calls on October 28–29. We'll look at the chip division's actual share, and whether this issue's strategy — "tools go in once contracts are signed" — is confirmed in 2027 capex plans.
+@@ 100
+<a {A9}>Daishin Securities: "A ₩2,000 trillion memory market next year" — Financial News (10.26)</a>
+@@ 101
+<a {A10}>AI memory demand and cascading cost pressure on finished products — Global Economic (10.25)</a>
+@@ 102
+<a {A11}>Lead times, supply-demand outlook and next year's combined profit — Money Today (10.16)</a>
+@@ 103
+<a {A12}>Samsung Electronics' ₩360T Yongin investment blueprint — Newspim (10.14)</a>
+@@ 104
+<a {A13}>SEDEX 2026 unveils HBM4E and advanced packaging — New Daily (10.14)</a>
+@@ 105
+<a {A14}>Final Q3 results this week, combined operating profit seen at ₩185T — SBS Biz</a>
+@@ 106
+
+<span>Fab Lens · Issue 18</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published October 26, 2026 · Signals checked as of October 26, 2026</span>

@@ -1,0 +1,137 @@
+@@ 0
+Overproduction With a 52-Week Wait — Fab Lens, Issue 23
+@@ 1
+Fab Lens Issue 23. USTR named Korea for chip overproduction — while server DRAM lead times are 52 weeks. And SK hynix's 100-layer 3D DRAM roadmap.
+@@ 2
+Overproduction With a 52-Week Wait — Fab Lens, Issue 23
+@@ 3
+Two words, shortage and overproduction, point at the same industry. Between USTR's logic and the numbers on the ground. Korea's chip week through a process engineer's eyes.
+@@ 4
+A microstructure cross-section contrasting two stacked structures side by side. On the left, bands of electrodes repeat regularly along the wall of a single deep vertical hole; on the right, different blocks and wiring interlock in a complex stack on every layer. (AI-generated image)
+@@ 6
+Fab Lens · Issue 23
+@@ 7
+Overproduction<br/>with a 52-week wait
+@@ 8
+The U.S. Trade Representative named Korea for chip overproduction, citing Samsung and SK hynix's 70% DRAM share and the Honam cluster's ₩30 trillion investment over 15 years. Yet the facts this brief has recorded since Issue 14 point the opposite way — server DRAM lead times are 52 weeks, and customers are demanding contracts that guarantee supply through 2035. The same week, SK hynix put volume production of 100-layer 3D DRAM four to five years out. Shortage and overproduction: two words pointing at the same industry.
+@@ 9
+
+<span><b>Published</b> Mon, November 30, 2026</span>
+<span><b>Signals checked</b> as of November 30, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 13
+USTR's overproduction investigation, released November 25, named Korea — specifying the Honam cluster (₩30 trillion over 15 years) and citing a 70% DRAM share and 51% NAND share.<small>Proposed tariffs of up to 15%, 25% if talks fail · reports differ on the timing of a final decision (secondary reports)</small>
+@@ 14
+But DRAM, NAND, HBM and equipment were excluded from these overproduction tariffs — because another provision (Section 232) already applies.<small>The target isn't the products sold now but the fabs yet to be built (reported)</small>
+@@ 15
+SK hynix sets a first stacking target of 100 layers for 3D DRAM, with volume production four to five years out. "The technology is all done; it takes time because we have to grow together with equipment companies."<small>November 25 Seoul National University AI chip forum · the answer to Issue 20's "why can't DRAM lie down?"</small>
+@@ 18
+When an industry with 52-week lead times is called overproduction<span class="lastweek">Issues 14 & 18 follow-up</span>
+@@ 19
+◆ Looking at the same industry, one side talks of shortage and the other of overproduction
+@@ 20
+In an overproduction investigation released November 25, the Office of the U.S. Trade Representative (USTR) took issue with Korea's chip support measures. It pointed out that Samsung Electronics and SK hynix hold more than 70% of the global DRAM market and 51% of NAND flash, making memory production excessively concentrated in Korea. The Honam chip cluster plan was cited specifically, saying streamlined permitting, expanded power and water infrastructure, and ₩30 trillion in investment over 15 years could contribute to oversupply. A tariff proposal of up to 15% for Korea, rising to 25% if talks fail, was presented. Reports differ on whether a final decision comes in March 2027 or implementation in January next year. The trade ministry maintained that Korea does not engage in structural overproduction and said it would continue negotiating (all based on secondary reports).
+@@ 21
+<span class="lab">Policy takeaway</span>Let's line up the numbers from the ground that this brief has recorded. Issue 14: server DDR5 lead times of 52 weeks (eight times normal). Issue 15: more than 75% of Micron's 2027 volume already under contract. Issue 18: some customers demanding 10-year supply guarantees through 2035. Issue 21: suppliers getting less than the market average in an upswing because of long-term contracts. <b>The picture these numbers draw is chronic shortage.</b> So is USTR's logic wrong? Reading it that way misses the point. What trade authorities look at isn't current supply and demand but <b>the geographic concentration of production capacity</b>. The fact that Korean companies hold 70% of the DRAM market stays the same whether supply is short or overflowing, and from a security standpoint, the shorter it is, the bigger the problem. In other words, the word "overproduction" is less a supply-demand judgment than <b>the name of a bargaining chip</b>. What to rebut is the frame more than the numbers. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a href="https://en.sedaily.com/business/2026/11/26/us-targets-koreas-chip-subsidies-flags-25-percent-tariff" rel="noopener" target="_blank">Seoul Economic Daily — US Targets Korea's Chip Subsidies (11.26)</a> · <a href="https://en.nocutnews.co.kr/news/6613377" rel="noopener" target="_blank">NOCUTNEWS — Korean Chips Short in Supply Yet Overproduced?</a>
+@@ 23
+Memory was exempted — the target isn't products but fabs
+@@ 24
+◆ America's gaze is on the fabs yet to be built
+@@ 25
+In the same announcement, memory chips such as DRAM, NAND flash and HBM, as well as chip equipment, were excluded from these overproduction tariffs, on the grounds that another trade provision (Section 232) already applies. The investigation covered 16 economies, with proposed measures for 14 of them. President Lee Jae-myung defended the government's role in fostering industry, and the government said it has no plans to significantly change its industrial policy (reported).
+@@ 26
+<span class="lab">So what?</span>It left out the products and took issue only with support measures and expansion plans. Since it's not a picture of tariffs on DRAM being exported right now, the short-term earnings shock is limited. Instead, the direction of the pressure is clear — build the fabs planned for Honam in the U.S. In Issue 13 we covered talk of SK hynix investing in the U.S. and Japan, and in Issue 19 Samsung's ₩76 trillion chip investment announcement; this measure puts the <b>location</b> of that investment on the negotiating table. Through a process lens, the demand faces real constraints. Neither company has a memory front-end fab in the U.S., and building a new front-end fab ties up both tool lead times (Issue 17, ASML: "short supply through 2028") and people (Issues 13–14). Even if the decision were made tomorrow, wafers would come out in the 2030s. <b>Tariffs move by the quarter; fabs move by the decade</b> — that lag is the real difficulty in the negotiations. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a href="https://en.sedaily.com/world/2026/11/26/ustr-singles-out-honam-chip-cluster-warns-of-25-percent" rel="noopener" target="_blank">Seoul Economic Daily — USTR Targets Korean Memory Fabs (11.26)</a> · <a href="https://www.koreatimes.co.kr/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme" rel="noopener" target="_blank">The Korea Times — President defends state backing (11.29)</a>
+@@ 28
+100 layers, and four to five years — a schedule for laying DRAM down is out<span class="lastweek">Issue 20 follow-up</span>
+@@ 29
+◆ "The technology is all done. It takes time because we have to grow together with equipment companies"
+@@ 30
+At the "2026 Seoul National University AI Semiconductor Forum" held at SNU on November 25, SK hynix Distinguished Engineer (DE) Choi Kang-sik said the first stacking target for 3D DRAM is 100 layers. He said "combining multi-tier stacking with wafer bonding could scale up to as many as 1,000 layers," and predicted volume production of 100-layer 3D DRAM four to five years out. He went on to explain, "The technology for 3D DRAM is all done. But it takes a little time because we have to grow together with equipment companies." On China's pursuit, he said, "It's fair to say they've fully caught up in 3D NAND. We have the experience and know-how of 2D DRAM, so I think there's a barrier to entry, but they'll catch up quickly in 3D DRAM too." At the same event, Samsung Electronics VP Shim Ho-jun introduced zHBM, which stacks HBM directly on the GPU for 4–5× the bandwidth of HBM5, and the CXM prototype "MD320," which compresses memory up to 8× on an LPDDR basis.
+@@ 31
+<span class="lab">So what?</span>In Issue 20's Fab Note, covering "NAND lay down 30 years ago, so why can't DRAM?", we wrote "the question isn't whether it will happen but who gets there first" — and two weeks later, a party to the race put out a timetable. Three points matter. First, the figure of <b>four to five years</b> matches the industry assessment cited in Issue 20 that "it will take years" — meaning that even if the report of Nvidia asking TSMC for 3D DRAM (Issue 20) becomes reality, the current memory shortage won't be solved anytime soon. Second, "the technology is done and <b>we have to grow together with equipment companies</b>" dovetails exactly with ASML's "demand will outrun supply through 2028" in Issue 17 — what sets the pace of next-generation memory is equipment more than design. Third, his outlook that China "will catch up quickly" should be read alongside the trade debate in Headline 1. The fact that capacity is concentrated in Korea won't last forever. <i>(Author's interpretation)</i>
+@@ 32
+Source: <a href="https://www.fnnews.com/news/202611251503184524" rel="noopener" target="_blank">Financial News, Newsis — SK hynix: "100-layer 3D DRAM in volume within 4–5 years" (11.25)</a>
+@@ 33
+"Tariffs move by the quarter,<br/><span>fabs move by the decade</span>"
+@@ 34
+— The lag that demands for U.S. production run into
+@@ 37
+Why Honam was named — a structure in which support becomes evidence<span class="lastweek">Issue 18 follow-up</span>
+@@ 38
+The specific items in the Honam cluster plan USTR took issue with are streamlined permitting, expanded power and water infrastructure, ₩30 trillion in investment over 15 years, and tax benefits (reported). All of these items have been presented at home as the core of the Semiconductor Special Act and cluster support policy.
+@@ 39
+<b>Policy takeaway</b> — In Issue 12 we noted that under the Semiconductor Special Act enforcement decree, "the state supports up to 100% of cluster infrastructure costs," and in Issue 18 we covered Samsung's ₩360 trillion Yongin blueprint. This time those support items were <b>quoted verbatim in another country's investigation</b>. Here the dilemma policy faces comes into focus — support for power, water and permitting is the means to unblock the clusters' real bottlenecks flagged in Issues 4–5, yet in trade disputes, that same means becomes evidence of subsidies. The practical distinction to draw is that <b>infrastructure support and production subsidies are different</b>. Governments in every country lay roads, transmission lines and water pipes, and if that's defined as a subsidy, industrial complex policy itself can't exist. It means the line to defend in negotiations lies not in "whether you supported" but in "what you supported," and preparing material that explains that distinction is the immediate task. <i>(Author's interpretation)</i>
+@@ 40
+Source: <a href="https://en.sedaily.com/world/2026/11/26/ustr-singles-out-honam-chip-cluster-warns-of-25-percent" rel="noopener" target="_blank">Seoul Economic Daily — Honam cluster named (11.26)</a>
+@@ 41
+KV cache up 60× — Samsung's diagnosis and prescription
+@@ 42
+At the same forum, Samsung Electronics VP Shim Ho-jun diagnosed that "the capacity needed to store the KV cache (data that temporarily stores intermediate results of computation) per token has grown about 60× this year compared with 2024," adding that "HBM and DDR5 capacity have grown, but they're woefully short of handling it." As prescriptions, he presented zHBM, which stacks HBM directly on the GPU (4–5× the bandwidth of HBM5), a CXM prototype that compresses memory up to 8× on an LPDDR basis, and a "memory pool" in which multiple GPUs share memory (reported).
+@@ 43
+<b>Business takeaway</b> — The 60× figure explains the root cause of the phenomenon covered in Issue 18: "servers are buying even mobile DRAM." As AI inference grows, <b>the memory holding conversation context</b> grows faster than model parameters, and capacity demand explodes accordingly. The prescriptions also point in a consistent direction — Issue 18's LPDDR-PIM, Issue 14's HBF, and this week's zHBM and CXM all lean not toward "make more" but toward "move less and pack more in." From an equipment and materials standpoint, if direct stacking on the GPU (zHBM) becomes reality, requirements for hybrid bonding and thermal management go up another notch, and CXL-based memory pools open a new market for module and controller companies. But both are still at the prototype or concept stage, and Samsung said only that it "can't name specific customers."
+@@ 44
+Source: <a href="https://www.fnnews.com/news/202611251503184524" rel="noopener" target="_blank">Financial News, Newsis — SNU AI semiconductor forum (11.25)</a>
+@@ 47
+FAB NOTE · Issue 23
+@@ 48
+100 layers and 321 layers — not the same "layer"
+@@ 49
+Put "a first target of 100 layers for 3D DRAM" next to "SK hynix's 321-layer NAND" covered in Issue 12 and it looks strange. NAND is already at 321 layers and DRAM is only now targeting 100, which seems like less than a third of the level. But <b>"one layer" in the two numbers is an entirely different thing</b>.<br/><br/>A NAND layer is simple. You drill one deep hole into the wafer and wrap electrodes layer by layer along its wall, and each layer becomes a cell. The key is that <b>the hole is drilled only once</b>. Adding layers doesn't add process steps proportionally; only the burden of a deeper hole grows. That's how going past 300 layers was possible.<br/><br/>A DRAM layer is far heavier. Each cell needs both a transistor and a capacitor (see Issue 20), and the two must be connected with wiring. Stacking this vertically means <b>building new transistors on every layer</b>. It's not a structure where you drill once and you're done, like NAND; it's closer to completing one floor and then building another on top. Process steps grow almost in proportion to layer count, and thermal history piles up too — every time an upper layer is made, the lower layers are reheated and their hard-won properties change.<br/><br/>So the figure of 100 layers is a far more ambitious target than NAND's 100 layers. If an analogy is needed, NAND is <b>a construction job that sinks an elevator shaft once and hangs a door on each floor</b>, while DRAM is closer to <b>raising a building by laying new foundations and plumbing on every floor</b>. Both use the word "layer," but the process difficulty and cost structure differ.<br/><br/>That's why "the technology is all done, but we have to grow together with equipment companies" (Headline 3) is meaningful. Between stacking a few layers in the lab and getting them to work, and mass-producing 100 layers at yield, there has to be <b>equipment that can reproduce the process again and again</b>. Most of the four to five years isn't design but the time to build that equipment together. ASML's "short supply through 2028" seen in Issue 17 and this remark are the front and back of the same reality — who makes the next generation of memory first is also a question of who teams up with toolmakers first.
+@@ 50
+— This corner is a conceptual explanation based on the author's process experience and may differ from each company's actual 3D DRAM structure and process methods.
+@@ 53
+USTR's proposed tariff (Korea)
+@@ 54
+Up to 15%
+@@ 55
+25% if talks fail · memory and equipment excluded (secondary reports)
+@@ 56
+Korea's DRAM / NAND share
+@@ 57
+Samsung and SK hynix combined, figures cited by USTR (secondary reports)
+@@ 58
+3D DRAM first target / volume production
+@@ 59
+100 layers / 4–5 years
+@@ 60
+Presented by SK hynix · mentions scaling up to 1,000 layers (11/25 forum)
+@@ 61
+※ Week 23 of our own time series. None of this issue's three metrics are confirmed measurements — the tariff is a proposed measure with reports differing on the timing of a final decision, the shares are figures cited by USTR, and the 3D DRAM schedule is a company executive's public remark. November's final export figures come out December 1 and will be reflected next issue.
+@@ 64
+<span class="d hot">12/1 (Tue)</span><span>November final export data — the fourth run at a 50% monthly chip share (Issue 22 follow-up)</span>
+@@ 66
+<span class="d hot">12/12–16</span><span>IEDM 2026 (San Francisco) — grading day for the technology coordinates built up since Issue 12. The actual progress of 3D DRAM papers will be confirmed</span>
+@@ 68
+<span class="d">January 2027</span><span>Whether USTR measures take effect — a timing on which reports differ, to be checked (see Headline 1)</span>
+@@ 69
+<span class="d">March 2027</span><span>Expected timing of USTR's final decision (as reported, subject to change)</span>
+@@ 72
+<b>Trade</b>USTR's investigation covered 16 economies, with proposed measures for 14 of them (reported).
+@@ 73
+<b>Trade</b>The trade ministry maintains "it's not structural overproduction"; the government has no plans to change its industrial policy stance (reported).
+@@ 74
+<b>Technology</b>SK hynix: "It's fair to say China has fully caught up in 3D NAND, and it will catch up quickly in 3D DRAM too" (11.25 forum).
+@@ 75
+<b>Technology</b>Samsung zHBM — HBM stacked directly on the GPU, 4–5× the bandwidth of HBM5 (11.25 forum).
+@@ 76
+<b>Technology</b>Samsung CXM prototype "MD320" — LPDDR-based memory compressed up to 8×, a memory pool solution presented (11.25 forum).
+@@ 77
+<b>Demand</b>KV cache capacity per token up about 60× this year compared with 2024 (Samsung presentation, reported).
+@@ 80
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. All USTR-related content in this issue is secondary material quoting domestic and foreign press reports, and we could not check the original directly — tariff rates, scope and timing vary by report and may change before a final decision. Figures on 3D DRAM and zHBM are company executives' remarks at a public forum, not confirmed roadmaps. This brief is not investment advice.
+@@ 82
+Before the December stage
+@@ 83
+November's final export figures on December 1 and IEDM 2026 opening on the 12th. The slot we booked in Issue 12 as "the December stage" is now ten days away — and then we'll also check how far this issue's 100-layer 3D DRAM has come at the paper stage.
+@@ 85
+<a href="https://www.fnnews.com/news/202611251503184524" rel="noopener" target="_blank">SK hynix: "100-layer 3D DRAM in volume within 4–5 years" — Financial News, Newsis (11.25)</a>
+@@ 86
+
+<span>Fab Lens · Issue 23</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 30, 2026 · Signals checked as of November 30, 2026</span>

@@ -1,0 +1,143 @@
+@@ 0
+Chips Are Becoming Half of Exports — Fab Lens, Issue 11
+@@ 1
+Fab Lens Issue 11. August chip exports hit a record $46.7 billion (+209%), Micron doubles HBM output, and the story of inspection in the stacking era.
+@@ 2
+Chips Are Becoming Half of Exports — Fab Lens, Issue 11
+@@ 3
+Record chip exports of $46.7 billion and a 47.5% share, Micron joins the HBM capacity race, and defects you can only see with X-rays — Korea's chip week through a process engineer's eyes.
+@@ 4
+An X-ray inspection tool in a dark inspection room. A package substrate sits on the stage inside the open chamber, and a monitor beside it shows a black-and-white image seen through its interior. (AI-generated image)
+@@ 6
+Fab Lens · Issue 11
+@@ 7
+Chips are becoming<br/>half of exports
+@@ 8
+August chip exports hit $46.6 billion — another all-time record, just two months after the last. Up 209% year on year, with a 47.5% share of total exports. In Issue 7 we recorded "a 40% country"; a month later it is heading for half. Meanwhile Micron declared it would double HBM capacity, and TSMC raised a new worry for the stacking era — how do you find defects you can't see?
+@@ 9
+
+<span><b>Published</b> Mon, September 7, 2026</span>
+<span><b>Signals checked</b> as of September 7, 2026</span>
+<span><b>Reading time</b> about 9 min</span>
+
+@@ 13
+August chip exports $46.65 billion (+209%) — a new record, above $40 billion for the third straight month, a 47.5% share.<small>Total exports $98.25 billion (3rd highest ever) · trade surplus $34.75 billion · a "$1 trillion in exports this year" outlook appears</small>
+@@ 14
+Micron reportedly pushing to roughly double HBM capacity (100,000 wafers a month) by year-end — the capacity race among the big three begins.<small>12-high HBM4 headed for Nvidia's next platform (Vera Rubin) (reported)</small>
+@@ 15
+TSMC: "Design HBM and DRAM to be X-ray-inspection friendly" — the new homework of the stacking era is inspection.<small>IEDM acceptances Wednesday (9/9) · Yongin regular contracts begin today (9/7–9)</small>
+@@ 18
+From 40% to 47.5% — a record rewritten in two months<span class="lastweek">Issue 7 follow-up</span>
+@@ 19
+◆ The closer a "half-chip country" gets, the bigger both the blessing and the risk
+@@ 20
+According to the trade ministry, August exports were $98.25 billion (+68.7%, the third highest ever), and chips hit a record $46.65 billion (+209.0%), breaking June's previous record ($44.8 billion). It is the third straight month above $40 billion, with a 47.5% share of total exports. The trade balance showed a $34.75 billion surplus, and the possibility of $1 trillion in annual exports this year has begun to be raised officially.
+@@ 21
+<span class="lab">Policy takeaway</span>In Issue 7 we called 40.3% "the official record of concentration," and a month later it's 47.5% — at this pace, the month when chips become half of exports isn't far off. We repeat the same argument with more force: now, while boom-time tax revenue piles up, is the deadline for diversification investment, and the exposure in the tariff scenario covered in Issue 10 grows in direct proportion to this share. Half of the "$1 trillion" milestone rides on a single item — it's a number that calls for fireworks and alarms at once. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172145/view" rel="noopener" target="_blank">Trade ministry August trade data (official)</a> · <a href="https://www.mt.co.kr/economy/2026/09/01/2026090109011927244" rel="noopener" target="_blank">Money Today (9.1)</a> · <a href="https://www.seoul.co.kr/news/economy/2026/09/01/20260901500023" rel="noopener" target="_blank">Seoul Shinmun (9.1)</a>
+@@ 23
+Micron's declaration of war — double HBM capacity, 100,000 wafers a month
+@@ 24
+◆ After the era of sell-outs comes the era of expansion — the first variable in 2027 supply and demand
+@@ 25
+Reports say Micron is pushing to raise HBM capacity by year-end to about double, around 100,000 wafers a month. The plan is to sharply increase shipments of 12-high HBM4 to supply Nvidia's next AI platform (Vera Rubin) (reported).
+@@ 26
+<span class="lab">So what?</span>It's an offensive by the No. 3 in the HBM landscape we've tracked since Issue 1 (SK hynix 58%, Samsung and Micron 21% each). It should be read as aimed not at 2026, when volumes are locked by sell-outs (Issue 3) and long-term contracts (Issue 7), but at the 2027 negotiating table — if all three expand at once, the supply-side slope becomes a meaningful variable in Issue 8's "plateau" frame for the first time. For Korea's two makers, it's a phase where defending share starts to clash with managing profitability, and where that balance settles is the key thing to watch in the second half of this supercycle. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a href="https://www.ftcelectronics.com/news/electronics-weekly-news-aug-24-30,2026" rel="noopener" target="_blank">Weekly chip news (reported)</a> · <a href="https://apps.digitimes.com/topic/semiconductors/memory_chips/" rel="noopener" target="_blank">DIGITIMES memory</a>
+@@ 28
+TSMC's new worry — "design it so we can inspect it with X-rays"
+@@ 29
+◆ The deeper the stacking, the further defects slip into the dark — inspection becomes the new homework
+@@ 30
+TSMC has asked the industry to make future HBM and DRAM designs compatible with X-ray inspection — as advanced packaging gets more complex, buried defects have become harder to detect, and concerns are growing about exposing radiation-sensitive memory devices (reported).
+@@ 31
+<span class="lab">So what?</span>The fact that the top foundry publicly asked the memory industry for design cooperation is itself a signal — the moment HBM goes onto the CoWoS table (Issue 4), package defects become a shared responsibility, and in the era of 16-high stacks and hybrid bonding (Issue 5) the joints can't be seen from outside. Inspection and metrology tools and inspection-friendly design (DFI) are emerging as a new profit pool in advanced packaging, a five-year signal for companies handling X-ray and ultrasonic inspection equipment. The process story is in the Fab Note below. <i>(Author's interpretation)</i>
+@@ 32
+Source: <a href="https://www.ftcelectronics.com/news/electronics-weekly-news-aug-24-30,2026" rel="noopener" target="_blank">Weekly chip news (reported)</a>
+@@ 33
+"Half of the $1 trillion milestone<br/><span>rides on a single item</span>"
+@@ 37
+Yongin regular contracts begin today — the real report card on 2.13 to 1
+@@ 38
+Regular contracts for the subscription covered in Issue 9 (2.13 to 1 in the first tier, special supply undersubscribed) run for three days from today (9/7–9).
+@@ 39
+<b>Policy takeaway</b> — The contract rate and how uncontracted units are handled will show the floor of housing demand in the cluster. We'll report the results next issue.
+@@ 40
+China's Montage enters Samsung and SK hynix's CXL supply chain — what grows outside the controls
+@@ 41
+Reports say Chinese interconnect chipmaker Montage has entered Samsung and SK hynix's CXL 3.2 supply chain and has also begun DDR6 development.
+@@ 42
+<b>Business takeaway</b> — This is the flip side of the export control series (Issues 1, 3, 9): controls target advanced GPUs and HBM, but in the standard interface market next to them, Chinese companies are quietly entering the value chain. It's an era when China as a supply chain partner and China as a competitor must be managed item by item — blanket "de-risking" is just a slogan; in practice, things move item by item.
+@@ 45
+FAB NOTE · Issue 11
+@@ 46
+Dishes packed deep in the wardrobe after a move — how to know they're broken without unpacking
+@@ 47
+After a full-service move, how do you check whether the dishes packed deep in the wardrobe are broken? Taking everything out would tell you for sure, but then you'd be moving all over again — that is exactly the dilemma of inspection in advanced packaging. When dies were inspected one at a time, microscopes and electrical tests were enough. But once you've stacked 16 high, covered it with mold and attached it to a substrate, a tiny lift or void (air bubble) at a single joint is never visible from outside. So you look through it with X-rays, tap it with ultrasound (SAT), and if you still can't see, grind down a sample to cut a cross-section — the last method is an inspection that kills the product. That's what TSMC's request (Headline 3) targets: rather than getting good at finding defects after the fact, design things to be easy to see from the start — just as testability (DFT) is built into circuit design, build inspectability into package design. The stacking era is an era of the technology to stack, and of the technology to see through what's stacked.
+@@ 48
+— This corner is a conceptual explanation based on the author's process experience and may differ from the details of any company's current inspection processes.
+@@ 51
+August chip exports
+@@ 52
+$46.6B
+@@ 53
++209% YoY, an all-time record · ▲13.8% from the prior month ($41.0B) (MOTIE, 9.1)
+@@ 55
+▲7.2pp from 40.3% in July — nearing "a half-chip country"
+@@ 56
+Micron's HBM capacity target
+@@ 57
+100,000 wafers
+@@ 58
+Per month, pushing to roughly double by year-end (reported) — the first variable in 2027 supply and demand
+@@ 59
+※ Week 11 of our own time series — export series: July $41.0B (40.3% share) → August $46.6B (47.5%). Month-on-month figures in this table are based on our own records (Issue 7).
+@@ 62
+<span class="d hot">9/9 (Wed)</span><span>IEDM 2026 paper acceptance notices — the second-half R&amp;D map, a "Signals from papers" special booked (previewed since Issue 8)</span>
+@@ 63
+<span class="d">9/9 (Wed)</span><span>Yongin regular contracts close — awaiting reports on the contract rate (see K-Radar)</span>
+@@ 64
+<span class="d">Mid-September</span><span>The Fed's September FOMC — the test for Issue 10's "57% hike bets" (as reported)</span>
+@@ 65
+<span class="d">Late September</span><span>Micron fiscal Q4 earnings — the day its guidance of about $50B (see Issue 7) is graded (as reported)</span>
+@@ 68
+<b>Supply and demand</b>Analysis of signs of supply chain "decoupling" amid a processor–memory demand imbalance (Yole, reported).
+@@ 69
+<b>Standards</b>CXL 3.2 and DDR6 — a generational change in next-gen interfaces is quietly under way (see K-Radar).
+@@ 70
+<b>Transition</b>The market's axis shifts from HBM3E to HBM4 — the 12-high volume race is the thing to watch in Q4 (combined reports).
+@@ 71
+<b>Paper signals</b>IEDM acceptances the day after tomorrow (9/9) — next issue returns with a second-half R&amp;D map special.
+@@ 74
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue was produced by cross-checking public news, official statistics and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
+@@ 76
+The map drawn by the acceptance list — an IEDM special and the answer on contract rates
+@@ 77
+In the IEDM program released September 9, we read the submission trends of Korea's two makers, imec, Intel and TSMC, and settle the Yongin contract rate too.
+@@ 78
+Show all sources (9)
+@@ 79
+<a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172145/view" rel="noopener" target="_blank">August 2026 trade data — trade ministry (official)</a>
+@@ 80
+<a href="https://www.mt.co.kr/economy/2026/09/01/2026090109011927244" rel="noopener" target="_blank">August exports +68.7%, chips +209% — Money Today (9.1)</a>
+@@ 81
+<a href="https://www.seoul.co.kr/news/economy/2026/09/01/20260901500023" rel="noopener" target="_blank">Record chip exports, 3 straight months above $40B — Seoul Shinmun (9.1)</a>
+@@ 82
+<a href="https://view.asiae.co.kr/article/2026090112133586170" rel="noopener" target="_blank">"$1 trillion in exports possible this year" — Asia Economy (9.1)</a>
+@@ 83
+<a href="https://www.thecommoditiesnews.com/news/articleView.html?idxno=11750" rel="noopener" target="_blank">Trade surplus $34.75B — CNews (9.1)</a>
+@@ 84
+<a href="https://v.daum.net/v/20260901110010123" rel="noopener" target="_blank">Chips $46.7B, a new record — reported (9.1)</a>
+@@ 85
+<a href="https://www.ftcelectronics.com/news/electronics-weekly-news-aug-24-30,2026" rel="noopener" target="_blank">Micron doubles HBM, TSMC asks for X-ray — weekly chip news</a>
+@@ 86
+<a href="https://apps.digitimes.com/topic/semiconductors/memory_chips/" rel="noopener" target="_blank">Memory trends — DIGITIMES</a>
+@@ 87
+<a href="https://www.ig.com/en/news-and-trade-ideas/memory-chip-stocks-rally-2026-260708" rel="noopener" target="_blank">Memory supercycle analysis — IG</a>
+@@ 88
+
+<span>Fab Lens · Issue 11</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published September 7, 2026 · Signals checked as of September 7, 2026</span>

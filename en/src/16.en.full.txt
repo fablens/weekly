@@ -1,0 +1,185 @@
+@@ 0
+It Earned ₩107 Trillion and Fell 2.42% — Fab Lens, Issue 16
+@@ 1
+Fab Lens Issue 16. Samsung's Q3 operating profit of ₩107.4 trillion — and the stock fell. Eight straight sessions of foreign selling, doubts about margin durability, and a record quarter for TSMC.
+@@ 2
+It Earned ₩107 Trillion and Fell 2.42% — Fab Lens, Issue 16
+@@ 3
+₩100 trillion in quarterly operating profit, a level neither Apple nor Nvidia has reached. Yet the stock fell that day. The market wasn't asking how much it earned but how long this margin will last.
+@@ 4
+A low-angle view looking up at a giant lithography tool with its side panel open. The internal optics module is exposed under orange work lights, and an engineer in a cleanroom suit standing in front looks tiny. (AI-generated image)
+@@ 6
+Fab Lens · Issue 16
+@@ 7
+It earned ₩107 trillion<br/>and fell 2.42%
+@@ 8
+Samsung Electronics reported Q3 operating profit of ₩107.4 trillion. No tech company — not Apple, not Nvidia — had ever earned ₩100 trillion in a single quarter. Yet the same day, the stock fell 2.42%, and foreign investors sold for the eighth straight day. The market wasn't asking "how much did it earn?" but "how long will this margin last?"
+@@ 9
+
+<span><b>Published</b> Mon, October 12, 2026</span>
+<span><b>Signals checked</b> as of October 12, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 10
+<a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from equipment</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">Quick hits</a>
+@@ 13
+Samsung Electronics Q3 preliminary operating profit ₩107.4 trillion (+782.5%), revenue ₩195 trillion. The first tech company to top ₩100 trillion in quarterly operating profit.<small>Operating margin about 55% (author's calculation) · cumulative Q1–Q3 operating profit ₩254.13 trillion</small>
+@@ 14
+That day the stock fell 2.42% to ₩262,000. Foreign investors were net sellers of ₩4.1628 trillion over eight straight sessions since September 28.<small>"Not damage to the industry outlook but doubts about the durability of high margins" (Yuanta Securities, reported)</small>
+@@ 15
+TSMC Q3 revenue NT$1.49 trillion, a quarterly record (+51%), above the market forecast of NT$1.46 trillion.<small>AI demand confirmed not only in memory but in foundry too · official results October 15</small>
+@@ 18
+₩107.4 trillion — what you see when you dissect the number<span class="lastweek">Issues 14 & 15 follow-up</span>
+@@ 19
+◆ Revenue fell short of expectations, profit beat them. That gap is the whole story of this quarter
+@@ 20
+Samsung Electronics' Q3 preliminary results, disclosed October 8, are revenue of ₩195 trillion and operating profit of ₩107.4 trillion. Year on year, revenue is up 126.59% and operating profit 782.50%; from the previous quarter, up 13.70% and 20.01%. Cumulative Q1–Q3 revenue is ₩500.37 trillion and operating profit ₩254.13 trillion. It was described as the first time any global tech company, Apple and Nvidia included, had topped ₩100 trillion in quarterly operating profit (reported). These are preliminary figures before external audit, and results by business, such as chips and smartphones, were not included in this disclosure.
+@@ 21
+<span class="lab">So what?</span>The operating margin is about 55% <i>(author's calculation: 107.4 ÷ 195)</i> — a number rarely seen at a company that lays down equipment and runs factories. More notable is that revenue fell short of expectations while profit came close to them. The FnGuide consensus cited in Issue 15 was ₩201.7 trillion in revenue and ₩108.1 trillion in operating profit; the actual figures are ₩195 trillion in revenue (a miss) and ₩107.4 trillion in operating profit (close). Revenue was less than expected but the money kept was about as expected, which is just what Issue 15's Fab Note said — this quarter's growth came from price and mix, not volume. One more thing: one tally put consensus at ₩105.4 trillion and reported a "1.9% beat," while another had ₩108.1 trillion, making it a slight miss. <b></b>The same results can be a surprise or a miss depending on where you set the bar — something to keep in mind when reading this week's stock reaction. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a href="https://www.hankookilbo.com/news/article/amp/A2026100807460004362" rel="noopener" target="_blank">Hankook Ilbo — Samsung Electronics' era of ₩100T quarterly operating profit (10.8)</a> · <a href="https://www.newspost.kr/news/articleView.html?idxno=226204" rel="noopener" target="_blank">NewsPost — Q3 preliminary results disclosed (10.8)</a>
+@@ 23
+Why did foreign investors sell? — those who sell at the cycle's peak<span class="lastweek">Issue 15 follow-up</span>
+@@ 24
+◆ They didn't doubt the industry outlook; they doubted whether this margin would last
+@@ 25
+On results day, Samsung Electronics opened higher at ₩269,500 and closed down 2.42% at ₩262,000. Foreign investors were net sellers for eight straight sessions since September 28, with cumulative net selling of ₩4.1628 trillion. On the 8th alone, foreign investors net sold ₩347.9 billion and institutions ₩1.0813 trillion, while individuals net bought ₩1.3933 trillion. The KOSPI slipped to the 6,600 range. Analysts noted that even though the company is carrying out a ₩15 trillion share buyback, there weren't enough buyers to absorb the selling (Daishin Securities' Lee Kyung-min). Yuanta Securities pointed to "not damage to the chip industry outlook but doubts about whether current high margins can be sustained" as the reason for the gap in foreign demand, also citing an oil rebound on Middle East tensions, high long-term rates and weak LG Electronics results (reported).
+@@ 26
+<span class="lab">So what?</span>In Issue 15 we wrote that "the number itself and the market's reaction should be viewed separately," and that preview came true in exactly this shape. Through a process lens, foreign investors' doubts have grounds. A 55% operating margin is <b>the number you get when prices rise at a fab running at full utilization</b>, and this structure amplifies both up and down (see Fab Note). If prices fall 10%, profit falls not 10% but several times that. So "the industry is fine but I don't trust the margin" may sound contradictory, but it's a statement that pinpoints the memory industry's profit structure precisely. But the opposite facts must be weighed too — Issue 14's 52-week DDR5 lead time and Issue 15's Micron "75% of 2027 volume pre-contracted" point to a narrow path for prices to crash at least through next year. The conclusion moves to the late-October conference call. The memory cycle outlook and shareholder return plans to come out there are likely to affect the stock more than this quarter's numbers. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a href="https://m.sedaily.com/article/20099988" rel="noopener" target="_blank">Seoul Economic Daily — stock falls despite record results, eight straight sessions of foreign selling (10.8)</a> · <a href="https://www.ajunews.com/view/20261008154931854" rel="noopener" target="_blank">Aju Business Daily — market close (10.8)</a>
+@@ 28
+TSMC hits a record too — cross-checking AI demand<span class="lastweek">Issue 15 calendar settled</span>
+@@ 29
+◆ Evidence that the boom isn't on the memory side alone
+@@ 30
+TSMC's September revenue was NT$511.86 billion (about $16.07 billion), up 54.6% year on year. It fell 0.6% from the previous month but was the highest September ever, with monthly revenue above NT$500 billion for the second month running. Adding it up, Q3 revenue was NT$1.49 trillion, a quarterly record and above the market forecast of NT$1.46 trillion (+51% YoY). Cumulative January–September revenue was NT$3.8987 trillion, up 41.1% year on year. Official Q3 results are scheduled for October 15.
+@@ 31
+<span class="lab">So what?</span>This number matters because it's cross-check data. Looking only at the three memory makers' results, it's hard to tell "a boom created because memory prices rose" from "a boom created because AI demand actually grew." Foundry is different — TSMC's revenue moves closer to wafer starts than to price, so 51% growth here means <b>more chips are actually being made</b>. This number is the evidence to set against the "margin durability" doubts in Headline 2. But we also note that September revenue fell 0.6% from the previous month — you can't call a trend from one month, but from next issue we'll add this monthly revenue to our tracking. <i>(Author's interpretation)</i>
+@@ 32
+Sources: <a href="https://www.hankyung.com/article/202610081671i" rel="noopener" target="_blank">Korea Economic Daily — TSMC record Q3 revenue (10.8)</a> · <a href="https://www.sedaily.com/article/20099787" rel="noopener" target="_blank">Seoul Economic Daily — TSMC Q3 revenue jumps 51% (10.8)</a>
+@@ 33
+"They didn't doubt the industry.<br/><span>They doubted whether this margin would last</span>"
+@@ 34
+— Why foreign investors sold on the ₩107 trillion day
+@@ 37
+Selling even a ₩15 trillion buyback couldn't stop — a week that exposed the limits of shareholder returns
+@@ 38
+Samsung Electronics is carrying out a ₩15 trillion share buyback. Even so, it was individuals (₩1.3933 trillion in net buying) who absorbed the selling by foreign investors and institutions on October 8. Analysts said a gap in demand emerged as net buying by "other corporations" for the buyback was absent that day (Daishin Securities, reported). Foreign ownership of Samsung Electronics slipped into the 46% range (reported).
+@@ 39
+<b>Policy takeaway</b> — A structure in which foreign ownership falls even as record results and large shareholder returns proceed at the same time is hard to see as merely one company's IR problem. In Issue 12, covering the "silicon shield," we wrote that chip profits circulate into the domestic economy; this week's flows show foreign capital leaving the capital markets, one axis of that circulation. If an industry's margins and the capital market's valuation move separately, what policy should look at is why the valuation discount on cyclical industries never goes away.
+@@ 40
+Source: <a href="https://biz.sbs.co.kr/article/20000339237" rel="noopener" target="_blank">SBS Biz — foreign investors leave despite ₩107T in profit (10.8)</a>
+@@ 41
+Late October, the real announcement is still to come — numbers by business and the conference call
+@@ 42
+This preliminary disclosure didn't include results by business. How much chips (DS), smartphones (MX) and displays each earned will be revealed in final results and the conference call in late October. SK hynix's final Q3 results come at the same time (Issue 14 consensus ₩78.1 trillion).
+@@ 43
+<b>Business takeaway</b> — We fix the items to check in advance. ① What % of the total is DS operating profit — a number that gauges the strength of the non-chip businesses. ② HBM's revenue share and the speed of the HBM4 transition — the next quarter's direction for the share reshuffle seen in Issue 13 (50% vs. 33%). ③ 2027 capex plans — when Issue 14's 52-week DDR5 lead time eases will be decided here. ④ Shareholder return plans — the company's answer to the flow problem in Headline 2.
+@@ 44
+Source: combined reports on the preliminary disclosure (10.8) and earnings schedule
+@@ 45
+Signals from equipment
+@@ 46
+This issue we read lithography tool roadmaps. The three companies have split over High-NA EUV, and that choice is a choice of cost structure.
+@@ 47
+Buy High-NA, or use more process steps?
+@@ 48
+◆ Intel goes, TSMC delays, Samsung prepares — different answers to the same physics
+@@ 49
+ASML's High-NA EUV (numerical aperture 0.55) is a next-generation lithography tool that prints finer patterns in a single exposure than conventional EUV (0.33). The three companies' choices have split. <b>Intel</b> plans to use High-NA at the 14A node and reportedly applies it to some layers at 18A as well. <b>TSMC</b> has maintained that conventional EUV can deliver sufficient performance and yield for both A16 and A14 (2025 European Technology Symposium, Senior VP Kevin Zhang), and its 2026 roadmap reportedly has no High-NA volume production plans through 2029. But it does own research tools, and it was announced that it is jointly pursuing a transition to large photomasks for High-NA with ASML. <b>Samsung Electronics</b> is reportedly preparing to commercialize High-NA for its 1.4nm process in 2027. On the cost side, analyses are cited that using High-NA could raise production costs by up to 2.5× versus conventional EUV (all based on secondary reports).
+@@ 50
+The physical trade-off
+@@ 51
+Print it in one shot and the field shrinks by half
+@@ 52
+High-NA gains resolution at the cost of halving the area that can be exposed at once (the field). Large chips must be exposed twice and stitched together, and alignment at that seam becomes a new yield variable. The mask system changes too. Conversely, holding out with conventional EUV means increasing the number of multi-patterning passes that split one layer into several exposures, which adds both process steps and the burden of managing overlay (layer-to-layer alignment).
+@@ 53
+So the question is money
+@@ 54
+Spend it on tools, or on steps?
+@@ 55
+In the end, the choice is a matter of where to put the cost. High-NA puts a huge fixed cost — the tool purchase — up front to cut process steps; extending conventional EUV saves the fixed cost but raises the variable cost and TAT (see Issue 14) of every wafer. With very high volume, the former wins; if a node's life is short or volume uncertain, the latter is safer. It's more natural to read TSMC's delay and Intel's rush as stemming first from their different volume outlooks rather than from technical judgment.
+@@ 56
+<span class="lab">What it means</span>In Issue 12, covering imec's roadmap, we noted that the A7 generation is cited as the limit for single-exposure High-NA. This week's picture is that each company is approaching that limit at a different speed. From Korea's standpoint, note that Samsung's 2027 sits later than Intel and earlier than TSMC. Going first grabs the tool learning curve but takes on depreciation first (see Fab Note); going late saves cost but forgoes competitors' trial-and-error data. For equipment and materials suppliers, new demand arises in stitching metrology, large photomasks and managing mixed lines during the period when the two exposure methods coexist. But these items are all based on secondary reports and may differ from each company's official roadmap, so we'll check again when the IEDM program is released in November. <i>(Author's interpretation)</i>
+@@ 57
+Sources: reports on the TSMC Technology Symposium and <a href="https://www.tomshardware.com/tech-industry/semiconductors/tsmc-reiterates-it-doesnt-need-high-na-euv-for-1-4nm-class-process-technology" rel="noopener" target="_blank">Tom's Hardware — TSMC reiterates it doesn't need High-NA EUV for 1.4nm-class</a>, among other secondary reports
+@@ 60
+FAB NOTE · Issue 16
+@@ 61
+A 55% operating margin — the costs are already paid, and everything above them is kept
+@@ 62
+In manufacturing, a 55% operating margin looks like a miscalculation, but it isn't strange once you know a fab's cost structure. Most of a chip factory's costs <b>go in at the start</b>. The building, the cleanroom, hundreds of billions of won for a single lithography tool, and the depreciation that spreads the cost of those tools over several years. This fixed cost is the same whether you run one more wafer or one fewer. By contrast, the extra money for one more wafer — gases, chemicals, power, mask wear — is a small share of the total.<br/><br/>So a fab resembles an airplane. Once it's in the air, filling one more seat costs almost nothing, and after break-even the ticket price becomes almost pure profit. Now, with lines full and prices rising, is exactly that stretch. If prices rise 10%, revenue rises 10%, but extra costs are almost nil, so <b>profit rises 20–30%</b>. The fact that operating profit jumped much more steeply than revenue this quarter (+20.01% vs. +13.70%) is the proof.<br/><br/>The problem is that this lever works both ways. If prices fall 10%, not one won of depreciation goes away. Fixed costs stay put while only revenue gets cut, so profit falls several times over. That's how the memory losses of 2019 and 2023 were made. Translate why foreign investors sold in the face of record results (Headline 2) into process language and you get this — <b>the 55% you see now isn't because the factory is running especially well but because it's standing on the long end of the lever, and the lever will tip the other way someday.</b> When that happens is the whole debate in this industry.
+@@ 63
+— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current cost structure.
+@@ 66
+Samsung Q3 operating profit (preliminary)
+@@ 67
+₩107.4T
+@@ 68
+▲20.0% QoQ · −3.6% vs. Issue 14's ₩111.4T consensus (author's calculation)
+@@ 69
+Samsung Electronics share price (10/8 close)
+@@ 70
+₩262,000
+@@ 71
+▼2.42% — on results day, eight straight sessions of foreign net selling
+@@ 72
+TSMC Q3 revenue
+@@ 73
+NT$1.49T
+@@ 74
++51% YoY, a quarterly record · above the NT$1.46T forecast
+@@ 75
+※ Week 16 of our own time series. From this issue we add TSMC monthly revenue to our tracking (September NT$511.86B, MoM −0.6%). Samsung's results by business and SK hynix's final Q3 figures are due in late October and will be graded next issue.
+@@ 78
+<span class="d hot">10/15 (Thu)</span><span>TSMC official Q3 results and conference call — 2nm utilization and any mention of HBM base die volume (see Issue 15's technology corner)</span>
+@@ 79
+<span class="d hot">Late October</span><span>Samsung Electronics final Q3 results and conference call — numbers by business, memory cycle outlook, shareholder return plans (see K-Radar)</span>
+@@ 80
+<span class="d hot">Late October</span><span>SK hynix final Q3 results — grading Issue 14's ₩78.1 trillion operating profit consensus</span>
+@@ 81
+<span class="d">11/1 (Sun)</span><span>October export data — checking whether chips' share tops 50% for the first time (Issue 15 follow-up)</span>
+@@ 82
+<span class="d">During November</span><span>Whether annual exports reach $1 trillion</span>
+@@ 83
+<span class="d">November</span><span>IEDM 2026 program released — an updated version of Issue 12's materials changeover map and this issue's High-NA coordinates</span>
+@@ 86
+<b>Cumulative</b>Samsung Electronics Q1–Q3 cumulative revenue ₩500.37 trillion, operating profit ₩254.13 trillion (preliminary disclosure).
+@@ 87
+<b>Flows</b>On October 8 alone, foreign investors −₩347.9 billion and institutions −₩1.0813 trillion, individuals +₩1.3933 trillion net (reported).
+@@ 88
+<b>Foundry</b>TSMC January–September cumulative revenue NT$3.8987 trillion, +41.1% year on year (filing).
+@@ 89
+<b>Foundry</b>TSMC September revenue down 0.6% from the previous month — the highest September ever, but a slight monthly adjustment.
+@@ 90
+<b>Macro</b>Analysis that an oil rebound on Middle East tensions and high U.S. long-term rates weighed on sentiment — a reversal of the "oil stability" path recorded in Issue 15 (reported).
+@@ 91
+<b>Electronics</b>Weak LG Electronics results seen as weighing on sentiment the same week (reported).
+@@ 94
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. Samsung Electronics' Q3 results are preliminary figures before external audit, and breakdowns by business were not disclosed. The operating margin of about 55% is the author's calculation from disclosed revenue and operating profit, not an item announced by the company. The High-NA content in "Signals from equipment" is all based on secondary reports and may differ from each company's official roadmap. This brief is not investment advice.
+@@ 96
+The day the businesses open up
+@@ 97
+TSMC on October 15, Samsung and SK hynix conference calls in late October. The actual share of DS and HBM, hidden behind the company-wide numbers, comes to light.
+@@ 98
+Show all sources (7)
+@@ 99
+<a href="https://www.hankookilbo.com/news/article/amp/A2026100807460004362" rel="noopener" target="_blank">Samsung Electronics' era of ₩100T quarterly operating profit — Hankook Ilbo (10.8)</a>
+@@ 100
+<a href="https://www.newspost.kr/news/articleView.html?idxno=226204" rel="noopener" target="_blank">Samsung Electronics Q3 preliminary results disclosed — NewsPost (10.8)</a>
+@@ 101
+<a href="https://m.sedaily.com/article/20099988" rel="noopener" target="_blank">Stock falls despite record results, eight straight sessions of foreign selling — Seoul Economic Daily (10.8)</a>
+@@ 102
+<a href="https://www.ajunews.com/view/20261008154931854" rel="noopener" target="_blank">Market close, KOSPI slips to the 6,600s — Aju Business Daily (10.8)</a>
+@@ 103
+<a href="https://biz.sbs.co.kr/article/20000339237" rel="noopener" target="_blank">Foreign investors leave despite ₩107T in profit — SBS Biz (10.8)</a>
+@@ 104
+<a href="https://www.hankyung.com/article/202610081671i" rel="noopener" target="_blank">TSMC record Q3 revenue — Korea Economic Daily (10.8)</a>
+@@ 105
+<a href="https://www.sedaily.com/article/20099787" rel="noopener" target="_blank">TSMC Q3 revenue jumps 51% — Seoul Economic Daily (10.8)</a>
+@@ 106
+
+<span>Fab Lens · Issue 16</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published October 12, 2026 · Signals checked as of October 12, 2026</span>

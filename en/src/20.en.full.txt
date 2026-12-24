@@ -1,0 +1,185 @@
+@@ 0
+Foundry Eyes Memory — Fab Lens, Issue 20
+@@ 1
+Fab Lens Issue 20. Reports that Nvidia asked TSMC to make 3D DRAM, DRAM whose value per area has overtaken 2nm, and the IEDM 2026 program release.
+@@ 2
+Foundry Eyes Memory — Fab Lens, Issue 20
+@@ 3
+In Issue 15 we wrote of "an era when memory companies choose their foundry." Two months later, the question came from the opposite direction. Korea's chip week through a process engineer's eyes.
+@@ 4
+A microstructure cross-section contrasting a vertical well structure dug deep downward with a horizontal stack layered sideways. (AI-generated image)
+@@ 6
+Fab Lens · Issue 20
+@@ 7
+Foundry<br/>eyes memory
+@@ 8
+Reports said Nvidia asked TSMC to make 3D DRAM and TSMC has begun reviewing it. The company effectively drew a line, saying it "focuses on logic foundry," yet its stock fell 10% and rose 6% within two days. In Issue 15 we wrote of "an era when memory companies choose their foundry"; two months later, the exact opposite question has come up. Behind it is a single number.
+@@ 9
+
+<span><b>Published</b> Mon, November 9, 2026</span>
+<span><b>Signals checked</b> as of November 9, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 10
+<a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from conferences</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">Quick hits</a>
+@@ 13
+Reports that TSMC has begun reviewing 3D DRAM production at Nvidia's request (The Information, 11.6). Nothing has been decided.<small>TSMC: "We don't respond to market rumors; we focus on logic foundry" — some read it as a de facto denial (reported)</small>
+@@ 14
+The backdrop is price — analysis that the latest 1b DRAM's value per area exceeds TSMC's 2nm (N2) wafer price by more than 50%.<small>$0.654 per mm², an estimate based on spot prices (Kernel Insights, September analysis)</small>
+@@ 15
+The IEDM 2026 program is out — December 12–16 in San Francisco, under the theme "Devices at the Heart of the Intelligence Revolution."<small>Settling the "program released in November" preview from Issue 12</small>
+@@ 18
+Nvidia asked TSMC for DRAM<span class="lastweek">Issue 15 follow-up</span>
+@@ 19
+◆ When customers start designing the supply chain, customers draw the industry's boundaries too
+@@ 20
+The Information reported on November 6 (local time) that TSMC has begun reviewing plans to make 3D DRAM at the request of its largest customer, Nvidia. Building a new fab or buying an existing one and converting it to memory were mentioned, but no decision to start production has been made, and no investment amount, production target or volume schedule has been disclosed. TSMC said "we do not respond to market rumors or speculation" and that it is focused on its logic chip foundry business, which some outlets interpreted as a de facto denial (reports citing Tom's Hardware). Nvidia did not respond specifically. TSMC's U.S. ADRs, which fell 10.78% the day before the report, rose 6.26% on the day of the report.
+@@ 21
+<span class="lab">So what?</span>What matters in this report isn't whether TSMC will make memory — 3D DRAM isn't yet commercialized, and the prevailing view is that with heat and process integration problems still open, it will take years to achieve yields and a production system (see Fab Note). The real signal is <b>the fact that Nvidia made such a request at all</b>. It means the memory shortage and price rises tracked in Issues 14–18 have grown deep enough that the largest customer is setting out to redesign the supply chain structure. It's in the same line as the custom HBM covered in Issue 15 and the 10-year supply guarantee demands in Issue 18, only a notch stronger. For the three memory makers it's no immediate threat, but the mere spread of the message through the press that the customer "could create another option" changes the terrain of price negotiations. In negotiations, a card you can make the other side believe you'll play works more often than a card you'll actually play. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=713605" rel="noopener" target="_blank">Digital Today — TSMC reviews 3D DRAM production at Nvidia's request (11.7)</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=217136" rel="noopener" target="_blank">AI Times — TSMC effectively denies 3D DRAM development reports</a>
+@@ 23
+Value per area flipped — the moment DRAM became more expensive than 2nm<span class="lastweek">Issue 18 follow-up</span>
+@@ 24
+◆ For 30 years, leading-edge logic was the most expensive silicon. Not anymore
+@@ 25
+According to analysis firm Kernel Insights, the value per mm² of the latest 1b-generation DRAM is $0.654, more than 50% above TSMC's N2 (2nm) wafer price. But note that this is an estimate based on DRAM spot prices (September analysis, reported). In the same vein, there were also reports that TSMC is considering raising chip prices by up to 20% citing supply shortages.
+@@ 26
+<span class="lab">So what?</span>This number is the premise of Headline 1. The reason a foundry is pondering making memory is that more money comes out of the same area. Through a process lens, this reversal is less an event than a symptom. As we wrote in Issue 18's Fab Note, DRAM's engine of falling cost per bit has stopped, and as a result prices rose regardless of cost. On the logic side, by contrast, costs are rising with the 2nm ramp (Issue 17), but it's not yet fully reflected in wafer prices. Now is the point where the two trends cross. But three caveats apply. ① Spot prices are more volatile than contract prices and are now in an overheated stretch ② value per area is a number before subtracting yield and packaging costs ③ for this reversal to hold, memory prices must stay at current levels — the slowing contract price increases seen in Issue 17 were exactly a signal shaking that premise. <i>(Author's interpretation)</i>
+@@ 27
+Source: <a href="https://zdnet.co.kr/view/?no=20260924090839" rel="noopener" target="_blank">ZDNet Korea — DRAM value overtakes TSMC's leading-edge process on the AI memory boom (9.24)</a>
+@@ 28
+When a partner becomes a competitor — SK hynix's asymmetric exposure<span class="lastweek">Issue 15 follow-up</span>
+@@ 29
+◆ The risks differ between the side that outsources the base die and the side that makes it
+@@ 30
+As summarized in Issue 15, in the HBM4 generation Samsung Electronics makes the base die itself in its own foundry, while SK hynix co-develops it using TSMC's processes. If this report becomes reality, SK hynix could find itself competing in memory with TSMC, its partner in the HBM business. But analysis also came out saying there are no grounds to read this review as a change or end to existing cooperation (reported).
+@@ 31
+<span class="lab">So what?</span>In Issue 15 we framed the two companies' choices as "do it all in-house vs. hand it to whoever does it best" and wrote there was no verdict on which is better; this week's report added <b>a new axis</b> to that comparison — the possibility that a partner becomes a competitor. On this axis, Samsung's turnkey structure becomes a clear advantage. But exaggeration should be guarded against. 3D DRAM is a technology that will take years, and for TSMC, entering memory is a decision that would shake its entire relationship with the three memory makers, its customers. At this stage, the practically meaningful response is less replacing the supply chain than recalculating how much in-house share to keep for key steps like the base die. For equipment and materials suppliers, the direction raises the value of companies that handle both memory and logic processes. <i>(Author's interpretation)</i>
+@@ 32
+Sources: <a href="https://www.sedaily.com/article/20111434" rel="noopener" target="_blank">Seoul Economic Daily — TSMC reviews advanced memory entry at Nvidia's request</a> · <a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3003244" rel="noopener" target="_blank">eFocus — after HBM's bottom layer, DRAM too</a>
+@@ 33
+"In negotiations, the card you make them believe you'll play<br/><span>works more often than the card you'll actually play</span>"
+@@ 34
+— On how Nvidia's request was reported
+@@ 37
+$70 billion to $1 trillion — the record comes this month<span class="lastweek">Issue 19 preview in progress</span>
+@@ 38
+Cumulative January–October exports were $930 billion, topping $900 billion for the first time (Issue 19). About $70 billion remains to $1 trillion for the year, and given that October alone saw $115.3 billion in exports, arithmetically it's likely to be reached in November <i>(author's calculation)</i>. But as of this issue's publication, no breakthrough date has been officially confirmed.
+@@ 39
+<b>Policy takeaway</b> — We note in advance the numbers to read on the day the record is set. As confirmed in Issue 19, October's chip export share was 49.0%, and within that, memory was 88.8%. In other words, about half of $1 trillion was made by one item, and nine-tenths of that half by one product family. And as summarized in Issue 15's Fab Note, much of this increase is unit price, not volume. <b></b>Releasing the composition of the record along with the record itself would give the government the most honest material to use when explaining next year's base effect. Putting celebration and warning in the same press release is hard, but in this structure it's the right call. <i>(Author's interpretation)</i>
+@@ 40
+Source: calculated from Issue 19's record (trade ministry October trade data, 11.1)
+@@ 41
+TSMC October revenue tomorrow — the first check on Q4 guidance<span class="lastweek">Issue 16 tracking</span>
+@@ 42
+TSMC's October revenue is scheduled to be disclosed on November 10 at 1:30 p.m. Taiwan time. The Q4 revenue guidance the company gave on October 15 is $52.1–54.3 billion, and the midpoint of $53.3 billion implies an increase of about 14.1% from the previous quarter (see Issue 17). September revenue was NT$511.86 billion, down 0.6% from the previous month.
+@@ 43
+<b>Business takeaway</b> — This is why we decided in Issue 16 to add TSMC monthly revenue to our tracking. Unlike memory contract prices, foundry monthly revenue moves closer to <b>wafers actually started and shipped</b>, making it a cross-check indicator for telling whether AI demand is a price phenomenon or a volume phenomenon (Issue 16, Headline 3). Whether September's −0.6% was a seasonal adjustment or the start of a trend can only be judged after two more months, October and November. The disclosure comes a day after the publication date, so we couldn't include it this issue either; next issue covers two months together.
+@@ 44
+Source: <a href="https://www.gurufocus.com/news/9169964/tsmc-stocks-move-lower-as-november-sales-data-face-a-533-billion-quarterly-hurdle" rel="noopener" target="_blank">GuruFocus — TSMC revenue disclosure schedule and the Q4 hurdle</a>
+@@ 45
+Signals from conferences
+@@ 46
+This is the slot we booked in Issue 12: "the program is released in November." As promised, we resume this corner, which took a break in Issue 19.
+@@ 47
+IEDM 2026 — the December stage, under the theme "Devices at the Heart of the Intelligence Revolution"<span class="lastweek">Issue 12 follow-up</span>
+@@ 48
+◆ The technologies this brief has tracked since Issue 12 get graded in one place
+@@ 49
+IEEE IEDM 2026 will be held December 12–16 at the Hilton San Francisco Union Square. The official theme is "Devices at the Heart of the Intelligence Revolution," and the program covers logic, memory, power, compound semiconductors, sensors, quantum and neuromorphic devices, process integration and packaging. The regular paper deadline was July 16 and the late-news deadline August 18. One specialist guide site counted 280 papers in the final program, 59 of them (21%) from Korea, but this is a figure from a single secondary source and needs to be checked against the official program.
+@@ 50
+What to watch ①
+@@ 51
+Materials change — tungsten to molybdenum, copper to ruthenium
+@@ 52
+In Issue 12, based on a round-up of the last conference, we summed up that "chips are swapping out their metals." As covered in Issue 14, tungsten APT prices rose eightfold in a year and seven months, adding a second reason — the supply chain — to that swap. How many molybdenum word line and ruthenium interconnect papers appear at this conference will show the speed of that transition.
+@@ 53
+What to watch ②
+@@ 54
+3D DRAM and PIM — the technical roots of this week's headlines
+@@ 55
+Headline 1's 3D DRAM and the LPDDR-PIM covered in Issue 18 both fall in this conference's memory sessions. In particular, whether the assessment that 3D DRAM "will take years" is right can be checked against progress at the paper stage — look for the stack count demonstrated, yield data and thermal analysis. For gauging schedules, a conference's measured values are far more honest than a trade show's product announcements (Issue 18).
+@@ 56
+What to watch ③
+@@ 57
+CFET and High-NA — the next step on the logic roadmap
+@@ 58
+In Issue 12 we covered CFET's progress, and in Issues 16–17 the divergent choices of Intel, TSMC and Samsung around High-NA EUV. ASML put High-NA's volume adoption around 2030 (Issue 17), and this conference's CFET and lithography papers will help gauge whether they support that schedule or pull it forward.
+@@ 59
+<span class="lab">What it means</span>The technologies this brief has flagged from Issue 12 through Issue 20 are verified all at once in December. Unlike product announcements or roadmap materials, conference papers <b>disclose measured values and conditions</b>, making them the most reliable material for judging how far a technology has actually come. If the tally that Korean papers are 21% of the total is right, the next thing to look at is which sessions they're spread across — if they're concentrated on the memory side, the "skew toward memory within chips" pointed out in Issue 19 would be confirmed at the research stage too. We'll summarize the main presentations in the issue right after the conference in December. <i>(Author's interpretation)</i>
+@@ 60
+Sources: <a href="https://ieee-iedm.org/" rel="noopener" target="_blank">IEEE IEDM official website</a> · <a href="https://semiengineering.com/semi_events/iedm-2026-international-electron-devices-meeting/" rel="noopener" target="_blank">Semiconductor Engineering — IEDM 2026 guide</a>
+@@ 63
+FAB NOTE · Issue 20
+@@ 64
+3D DRAM — NAND lay down 30 years ago, so why can't DRAM?
+@@ 65
+Hearing "3D DRAM" raises a natural question. NAND has already been stacked to 321 layers (Issue 12), so why is DRAM still flat? Because the two memories <b>remember in different ways</b>.<br/><br/>NAND traps charge and barely touches it. It's a warehouse where you write once and store for a long time, so it's fine if each cell is a bit slow and leaks a little. That's why it could move to a structure that bores channels vertically and stacks layer upon layer. DRAM is the opposite. The charge stored in a capacitor escapes within tens of milliseconds, so it must <b>be refilled constantly</b> (refresh). In this structure, each cell needs enough capacitance to hold sufficient charge, and at the same time must read and write fast. Raising capacitance requires area or height, and since area can't grow on a plane, the industry's answer for the past 20 years has been <b>to dig deep downward</b>. It's a method of digging capacitors down long and vertical like wells to secure surface area, and the depth-to-width ratio of those wells is already near the limit the process can handle.<br/><br/>3D DRAM is the idea of abandoning the well and laying the cells themselves on their side to stack them layer by layer. The difficulty is threefold. First, a transistor must be made on every layer, and DRAM transistors must leak extremely little, so they're hard to stack like NAND's simple cells. Second, the more you stack, the longer the <b>thermal history</b> the lower layers endure — every time an upper layer is made, the lower layers are reheated, and the hard-won properties change in the process. Third, refreshing cells scattered across hundreds of layers on time requires wiring and power design entirely different from a planar chip.<br/><br/>So the right reaction on the floor to this week's report (Headline 1) is a calm one. Even with money and will, unwinding these three layers takes time. NAND took nearly ten years from research to volume to go from planar to vertical, and DRAM is trickier than that. But the direction itself is clear — if the well can't go deeper, someday the cells will have to lie down. The question isn't "will it happen?" but "who gets there first?", and this week's news was a signal that a foundry might sign up for that race.
+@@ 66
+— This corner is a conceptual explanation based on the author's process experience and may differ from any company's current process details or research stage.
+@@ 69
+DRAM value per area (1b generation)
+@@ 70
+More than 50% above TSMC's N2 wafer price — estimate based on spot prices (Kernel Insights)
+@@ 71
+TSMC ADR, two days around the report
+@@ 72
+The day before and the day of the 3D DRAM review report (11/6) (reported)
+@@ 73
+IEDM 2026 paper count
+@@ 74
+280 papers
+@@ 75
+Korea 59 (21%) — tallied by a single secondary source, official check needed
+@@ 76
+※ Week 20 of our own time series. None of this issue's three metrics are confirmed measurements — each is noted as an estimate, a stock move or a secondary-source tally. TSMC's October revenue is disclosed a day after the publication date (11/10), so next issue covers September and October together.
+@@ 79
+<span class="d hot">11/10 (Tue)</span><span>TSMC October revenue disclosure — monthly tracking round 2, the first check on Q4 guidance ($52.1–54.3B)</span>
+@@ 80
+<span class="d hot">During November</span><span>Annual exports reach $1 trillion — about $70B remaining, a first-ever record (see K-Radar)</span>
+@@ 81
+<span class="d">During November</span><span>Q4 memory contract price negotiation results — testing Issue 18's "server DRAM mid-teens, mobile 30%+" outlook</span>
+@@ 82
+<span class="d">12/1 (Tue)</span><span>November export data — chips' share makes a third run at 50%</span>
+@@ 83
+<span class="d hot">12/12–16</span><span>IEDM 2026 (San Francisco) — grading day for the technology coordinates built up since Issue 12</span>
+@@ 84
+<span class="d">Late December</span><span>Q4 memory prices settled and the year-end wrap-up — the last record of this year's cycle</span>
+@@ 87
+<b>Foundry</b>On reports of a 3D DRAM review, TSMC says "we don't respond to market rumors; we focus on logic foundry" (11.6–7, reported).
+@@ 88
+<b>Technology</b>3D DRAM is not yet commercialized — heat and process integration problems mean years before stable yields (industry assessment, reported).
+@@ 89
+<b>Prices</b>Reports that TSMC is considering raising chip prices by up to 20%, citing supply shortages.
+@@ 90
+<b>Conferences</b>IEDM 2026 registration and hotel booking deadline November 10; the conference runs December 12–16 in San Francisco (official).
+@@ 91
+<b>Exports</b>Cumulative January–October exports $930 billion — about $70 billion left to $1 trillion for the year (author's calculation).
+@@ 92
+<b>Landscape</b>SK hynix has outsourced the base die to TSMC since HBM4, so if this review becomes reality, cooperation and competition overlap (see Issue 15).
+@@ 95
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's Headline 1 is based on secondary material citing The Information's report and is not officially confirmed by TSMC or Nvidia. The DRAM value per area ($0.654/mm²) is an estimate based on spot prices, and the IEDM paper count is from a single secondary source and needs checking against the official program. This brief is not investment advice.
+@@ 97
+Did wafers grow?
+@@ 98
+TSMC's October revenue is disclosed. Was September's −0.6% a seasonal adjustment or the start of a trend? It's the second tick mark for telling whether the AI boom is price or volume.
+@@ 100
+<a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=713605" rel="noopener" target="_blank">TSMC reviews 3D DRAM production at Nvidia's request — Digital Today (11.7)</a>
+@@ 101
+<a href="https://www.aitimes.com/news/articleView.html?idxno=217136" rel="noopener" target="_blank">TSMC effectively denies 3D DRAM development reports — AI Times</a>
+@@ 102
+<a href="https://www.sedaily.com/article/20111434" rel="noopener" target="_blank">TSMC reviews advanced memory entry at Nvidia's request — Seoul Economic Daily</a>
+@@ 103
+<a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3003244" rel="noopener" target="_blank">After HBM's bottom layer, DRAM too — eFocus</a>
+@@ 104
+<a href="https://zdnet.co.kr/view/?no=20260924090839" rel="noopener" target="_blank">DRAM value overtakes TSMC's leading-edge process — ZDNet Korea (9.24)</a>
+@@ 105
+<a href="https://ieee-iedm.org/" rel="noopener" target="_blank">IEEE IEDM 2026 official website</a>
+@@ 106
+<a href="https://www.gurufocus.com/news/9169964/tsmc-stocks-move-lower-as-november-sales-data-face-a-533-billion-quarterly-hurdle" rel="noopener" target="_blank">TSMC revenue disclosure schedule and the Q4 hurdle — GuruFocus</a>
+@@ 107
+
+<span>Fab Lens · Issue 20</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 9, 2026 · Signals checked as of November 9, 2026</span>

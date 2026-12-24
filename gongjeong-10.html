@@ -25,6 +25,7 @@
 
 
 
+
 <!--icons--><link rel="icon" type="image/svg+xml" href="img/logo.svg"><link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><!--/icons-->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Inter+Tight:wght@800&display=swap" rel="stylesheet">
@@ -192,8 +193,9 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 
 </style>
 <style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="langsw-css">.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}@media print{.langsw{display:none}}</style><script id="langsw-js">addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");if(!a)return;const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-10.html">
 </head>
-<body>
+<body><a class="langsw" href="en/gongjeong-10.html" lang="en" hreflang="en">EN</a>
 <div id="gauge"></div>
 
 <!-- ================= 히어로 ================= -->

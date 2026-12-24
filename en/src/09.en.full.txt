@@ -1,0 +1,149 @@
+@@ 0
+Nvidia's Night, Wonsam's Morning — Fab Lens, Issue 9
+@@ 1
+Fab Lens Issue 9. The euphoria of $96.2 billion in revenue, zero China revenue in the guidance, and the reality of a 2.13-to-1 ratio at Yongin's first subscription.
+@@ 2
+Nvidia's Night, Wonsam's Morning — Fab Lens, Issue 9
+@@ 3
+Nvidia DC revenue at $89B (+117%) with zero China revenue, Yongin subscriptions at 2.13:1 — between euphoria and reality. Korea's chip week through a process engineer's eyes.
+@@ 4
+A line of FOUPs on a fab's overhead transport rail (AI-generated image)
+@@ 6
+Fab Lens · Issue 9
+@@ 7
+Nvidia's night,<br/>Wonsam's morning
+@@ 8
+Last night Nvidia reported revenue of $96.2 billion, and this morning Korean chip stocks rose about 4%. The same morning, in Wonsam-myeon, Yongin, winners were announced for the cluster's first apartments — a first-tier ratio of 2.13 to 1, with special supply undersubscribed. A record of a day when supercycle euphoria and on-the-ground reality overlapped.
+@@ 9
+
+<span><b>Published</b> Thu, August 27, 2026</span>
+<span><b>Signals checked</b> as of August 27, 2026</span>
+<span><b>Reading time</b> about 9 min</span>
+
+@@ 10
+<a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Fab Note</a><a href="#s-5">Metrics</a><a href="#s-6">Calendar</a><a href="#s-7">Quick hits</a>
+@@ 13
+Nvidia revenue $96.2 billion (+106%), data center $89 billion (+117%) — next-quarter guidance of $108 billion.<small>Beat consensus across the board · SK hynix opened +4.3% and Samsung Electronics +3.3% this morning</small>
+@@ 14
+That guidance includes zero China data center revenue — export controls have become an official number at the world's No. 1 company.<small>The endpoint of the "nationality-based" control trend tracked since Issue 1 · CEO Huang sees FY28 revenue growth of +70%</small>
+@@ 15
+Yongin's first subscription report card — 2.13 to 1 in the first tier, special supply undersubscribed. The first real measure of housing demand was cold.<small>616 applicants for 288 general units · 393 for 460 special units · winners announced today (8/27)</small>
+@@ 18
+The day the cycle bet was graded — the market won<span class="lastweek">Follow-up</span>
+@@ 19
+◆ Issue 8's "bet on the length of the plateau" passes — another +12% guided for next quarter
+@@ 20
+On the 26th (local time), Nvidia reported quarterly revenue of $96.2 billion (+106% YoY) and data center revenue of $89 billion (+117%) — beating consensus on both ($92.1 billion / $86.3 billion), and comfortably hitting the prediction-market bet on "DC above $80 billion" (95% probability) we noted last issue. Next-quarter guidance is $108 billion (±2%), and CEO Huang put next fiscal year's revenue growth at 70%, well above market estimates. Data center is 92% of total revenue. This morning SK hynix opened +4.27% and Samsung Electronics +3.25%.
+@@ 21
+<span class="lab">So what?</span>Results cleared the high bar set by the 16-day streak (Issue 8) once again — the flip side of the lesson that "record is no safety net" (Issue 6). The key from Korea's standpoint is the slope of the guidance: $96.2B→$108B (+12% QoQ) means the source data for HBM orders grows by double digits again next quarter, and it is evidence that the volume axis holds firm despite the slowing slope of Q3 contract prices (Issue 8). The "plateau" is forming at a higher altitude than expected. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a href="https://www.globenewswire.com/news-release/2026/08/26/3351702/0/en/nvidia-announces-financial-results-for-second-quarter-fiscal-2027.html" rel="noopener" target="_blank">Nvidia earnings release (official)</a> · <a href="https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html" rel="noopener" target="_blank">CNBC (8.26)</a> · <a href="https://www.newspim.com/news/view/20260827000062" rel="noopener" target="_blank">Newspim — Samsung, SK hynix rally (8.27)</a>
+@@ 23
+The zero inside the guidance — China erased from the earnings model<span class="lastweek">Issue 1 follow-up</span>
+@@ 24
+◆ The cost of geopolitics becomes an official number at the world's No. 1 company for the first time
+@@ 25
+Nvidia said its next-quarter outlook does not include China data center revenue — the $108 billion guidance is a number calculated with the world's second-largest AI market set to zero.
+@@ 26
+<span class="lab">Policy takeaway</span>We've tracked the shift from "spec-based to nationality-based" controls in Issue 1 and moves to extend controls to HBM in Issue 3 — this is where it ends up: controls have moved beyond a bargaining chip to become a constant that erases an entire market from the financial model of the world's top company. The implications for Korea cut both ways. In the short term, demand outside China is absorbing all of Korea's HBM, masking any earnings impact; in the long term, China's accelerating self-sufficiency (CXMT and others, see Issue 3) will come to fill that zero. Designing a portfolio that can withstand "zero China revenue" has become shared homework for Korean companies and policy. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a href="https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html" rel="noopener" target="_blank">CNBC — China revenue excluded (8.26)</a> · <a href="https://fortune.com/2026/08/26/nvidia-results-q2-earnings/" rel="noopener" target="_blank">Fortune (8.26)</a>
+@@ 28
+Wonsam's report card — 2.13 to 1, and special supply undersubscribed<span class="lastweek">Follow-up</span>
+@@ 29
+◆ Fab schedules can be pulled forward, but cities can't
+@@ 30
+Results are in for "Dongil Highvill Park Valley," the first apartments in the Yongin cluster — 616 people applied for 288 first-tier general units, an average of 2.13 to 1, while special supply drew 393 applicants for 460 units and failed to fill. There were also reports of low interest among local subscription account holders. Winners are announced today (8/27), and regular contracts run September 7–9.
+@@ 31
+<span class="lab">Policy takeaway</span>Even with an unusually generous design — first tier open nationwide plus a price cap — it came in at 2.13 to 1. This number is less a property indicator than a real measurement that "the people who will commute to the fab running from 2027 (Issue 5) haven't yet decided to move." Just as we wrote in Issue 4: the real test of attracting talent is not commuter buses but schools and hospitals, and Wonsam has neither yet. Through Issues 1–8 we reported news of "schedules pulled forward," but this week showed the other side for the first time — if the fab's clock speeds up while the city's clock stays put, "people's time" joins power and water on the list of constraints to solve. September's contract rate is the next data point.
+@@ 32
+Sources: <a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=275529" rel="noopener" target="_blank">BusinessKorea — 2.13 to 1</a> · <a href="https://www.straightnews.co.kr/news/articleView.html?idxno=309289" rel="noopener" target="_blank">Straight News — local accounts stay away</a>
+@@ 33
+"The fab's clock is speeding up,<br/><span>but the city's clock stays put</span>"
+@@ 37
+Samsung and SK hynix open +3–4% — calculate the lag from earnings to order books
+@@ 38
+On Nvidia's earnings surprise, SK hynix opened this morning at ₩1.76 million (+4.27%) and Samsung Electronics at ₩270,000 (+3.25%) (reported).
+@@ 39
+<b>Business takeaway</b> — Stocks react the same day, but real orders arrive with a quarter's lag: Nvidia's $108 billion guidance turns into HBM orders starting with next quarter's contracts. These results make it more likely that SK hynix clears the "first ₩100 trillion in Q3 revenue" bar (its own forecast) we noted in Issue 7 — we'll grade it in late-October earnings season.
+@@ 40
+Jackson Hole opens today — the last variable for the rally is the language of rates
+@@ 41
+The Jackson Hole symposium runs for three days from today (8/27–29). With valuations high again after the 16-day streak (Issue 8) and yesterday's earnings surprise, the Fed's comments on the rate path could trigger short-term volatility (as reported).
+@@ 42
+<b>Policy takeaway</b> — As the "round trip between correction and rally" recorded in Issues 4–6 shows, stock prices in this cycle are more sensitive to swings in expectations than to the real economy. This is a stretch that calls for practice in reading the clock of industrial policy (Yongin running 2027–29) separately from the market's clock (weekly round trips).
+@@ 45
+FAB NOTE · Issue 9
+@@ 46
+A restaurant's sales today are set by yesterday's grocery run — the process engineering of guidance
+@@ 47
+Translate last night's $108 billion guidance into fab language and you get this: that many wafers are already booked. Chips aren't a business where you stock up inventory and sell it — for one accelerator to reach a customer, foundry wafers must go in months earlier, HBM must be stacked, and everything must pass through a long pipeline to be assembled on the CoWoS table (see Issue 4). So an earnings report is really in the past tense, and guidance is in the present progressive: next quarter's outlook is less a prediction than a tally of wafers already flowing down the line. In restaurant terms, tonight's sales aren't down to luck with customers — they were already set by yesterday's early-morning grocery run. Once you see it this way, the order of reading the cycle changes — you look at capacity bookings (foundry starts, HBM long-term contracts, equipment orders) before stock prices or results, and that's why this brief has stubbornly tracked sell-outs (Issue 3), 10 long-term contracts (Issue 7) and equipment orders (Issue 4).
+@@ 48
+— This corner is a conceptual explanation based on the author's process experience and may differ from any company's actual production plans.
+@@ 51
+Nvidia data center revenue
+@@ 52
+$89.0B
+@@ 53
++117% YoY, 92% of the total — the prediction market's "above $80B" bet hit (see Issue 8)
+@@ 54
+Next-quarter guidance
+@@ 55
+$108.0B
+@@ 56
+±2% · reflects zero China DC revenue — the source data for HBM orders
+@@ 57
+Yongin's first subscription, first tier
+@@ 58
+Special supply undersubscribed (393 for 460 units) — the first real measure of housing demand
+@@ 59
+※ Week 9 of our own time series — recording euphoria (guidance of $108B) and reality (subscriptions at 2.13:1) in the same week.
+@@ 62
+<span class="d">8/28–29</span><span>Fed Chair's Jackson Hole speech — the language of rates as a valuation variable (as reported)</span>
+@@ 63
+<span class="d">9/1 (Tue)</span><span>August export data — whether chips top $40B for a third straight month and hold a share in the 40% range</span>
+@@ 64
+<span class="d">9/7–9</span><span>Yongin apartment regular contracts — after 2.13 to 1, the next data point is the contract rate (see Headline 3)</span>
+@@ 65
+<span class="d hot">9/9 (Wed)</span><span>IEDM 2026 paper acceptance notices — reading the second-half map for "Signals from papers" (booked in Issue 8)</span>
+@@ 68
+<b>Outlook</b>CEO Huang puts next fiscal year's revenue growth at 70% — well above market estimates (CNBC).
+@@ 69
+<b>Structure</b>92% of Nvidia's revenue is data center — the shift from a gaming company to an AI infrastructure company is complete.
+@@ 70
+<b>Grading</b>Issue 8's prediction-market reference (95% for DC above $80B) hit at $89B — one vote for the usefulness of prediction markets.
+@@ 71
+<b>Paper signals</b>A week off — we return with the second-half R&amp;D map alongside IEDM acceptances on 9/9.
+@@ 74
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue was produced by cross-checking public news, filings and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
+@@ 76
+Contract rates and the acceptance list — September's first data
+@@ 77
+The Yongin contract rate, August export data, and the second-half R&amp;D map that IEDM's September 9 acceptances will draw.
+@@ 78
+Show all sources (10)
+@@ 79
+<a href="https://www.globenewswire.com/news-release/2026/08/26/3351702/0/en/nvidia-announces-financial-results-for-second-quarter-fiscal-2027.html" rel="noopener" target="_blank">Nvidia Q2 (FY27) earnings — official release (8.26)</a>
+@@ 80
+<a href="https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html" rel="noopener" target="_blank">Earnings takeaways, FY28 +70% — CNBC (8.26)</a>
+@@ 81
+<a href="https://fortune.com/2026/08/26/nvidia-results-q2-earnings/" rel="noopener" target="_blank">Revenue doubles, demand accelerates — Fortune (8.26)</a>
+@@ 82
+<a href="https://www.rexshares.com/nvidia-earnings/" rel="noopener" target="_blank">DC $89B vs. $86.3B expected — REX Shares</a>
+@@ 83
+<a href="https://www.newspim.com/news/view/20260827000062" rel="noopener" target="_blank">Samsung, SK hynix up about 4% — Newspim (8.27)</a>
+@@ 84
+<a href="https://www.etoday.co.kr/news/view/2618393" rel="noopener" target="_blank">Nvidia earnings and Samsung, SK hynix — Etoday</a>
+@@ 85
+<a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=275529" rel="noopener" target="_blank">Yongin first tier 2.13 to 1 — BusinessKorea</a>
+@@ 86
+<a href="https://www.straightnews.co.kr/news/articleView.html?idxno=309289" rel="noopener" target="_blank">Local accounts stay away — Straight News</a>
+@@ 87
+<a href="https://www.getnews.co.kr/news/articleView.html?idxno=878644" rel="noopener" target="_blank">Subscriptions complete — Getnews</a>
+@@ 88
+<a href="https://247wallst.com/investing/2026/08/13/3-semiconductor-stocks-to-buy-before-the-next-ai-earnings-wave-in-august/" rel="noopener" target="_blank">Jackson Hole 8/27–29 — 247WallSt</a>
+@@ 89
+
+<span>Fab Lens · Issue 9</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 27, 2026 · Signals checked as of August 27, 2026</span>

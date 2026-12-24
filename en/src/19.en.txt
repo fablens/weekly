@@ -1,0 +1,153 @@
+@@ 0
+99% of Samsung Electronics — Fab Lens, Issue 19
+@@ 1
+Fab Lens Issue 19. Samsung's DS operating profit of ₩106.5 trillion is 99% of the company total, SK hynix tops ₩100 trillion in quarterly revenue for the first time, and October's chip export share is 49% again.
+@@ 2
+99% of Samsung Electronics — Fab Lens, Issue 19
+@@ 3
+Of ₩107.4 trillion in company-wide operating profit, chips made ₩106.5 trillion. DX lost money. SK hynix earned ₩83 trillion and kept ₩40 trillion — exchange rates took ₩32 trillion. Korea's chip week through a process engineer's eyes.
+@@ 4
+Two cleanroom corridors branching off in one building. The left is packed with tools and rows of orange status lights, while the right is widely spaced, some tools under protective covers and lighting sparse. (AI-generated image)
+@@ 6
+Fab Lens · Issue 19
+@@ 7
+99% of<br/>Samsung Electronics
+@@ 8
+Of Samsung Electronics' Q3 operating profit of ₩107.4405 trillion, the chip (DS) division made ₩106.5 trillion. That's 99% of the company. The DX division, which handles smartphones and appliances, lost ₩800 billion. SK hynix topped ₩100 trillion in quarterly revenue for the first time, but of ₩83 trillion in operating profit, only ₩40 trillion remained as net income — exchange rates and other items took ₩32 trillion. And October's chip export share was 49% again, stopping just short of half for the second month in a row.
+@@ 9
+
+<span><b>Published</b> Tue, November 3, 2026</span>
+<span><b>Signals checked</b> as of November 3, 2026</span>
+<span><b>Reading time</b> about 10 min</span>
+
+@@ 13
+Samsung Electronics DS operating profit ₩106.5 trillion — 99.1% of the company's ₩107.4405 trillion. The DX division lost ₩800 billion.<small>DS revenue ₩147.1T; operating profit up 19.4% from ₩89.2T in Q2 (author's calculation) · final results 10/29</small>
+@@ 14
+SK hynix tops ₩100 trillion in quarterly revenue for the first time (₩104.6155T), with operating profit of ₩83.3338T for a 79.7% operating margin.<small>But net income was ₩39.7756T — ₩32.6T in net non-operating expenses went to exchange rates and other items</small>
+@@ 15
+October chip exports $56.44 billion (+259.4%), 49.0% of total exports.<small>Down from September's 49.86%, short of the halfway mark for a second month (settling Issue 15's preview)</small>
+@@ 18
+DS at ₩106.5 trillion — the quarter an electronics company became a chip company<span class="lastweek">Issues 16–18 follow-up</span>
+@@ 19
+◆ 99% is a record of success and, at the same time, a gap in the portfolio
+@@ 20
+Samsung Electronics' final Q3 results, released October 29, are revenue of ₩195.2532 trillion and operating profit of ₩107.4405 trillion. By division, DS (chips) earned most of the company's profit, with revenue of ₩147.1 trillion and operating profit of ₩106.5 trillion. The DX (smartphones and appliances) division posted an operating loss of ₩800 billion, displays ₩1.1 trillion and Harman ₩600 billion. DS's Q2 operating profit was ₩89.2 trillion. The company said it posted its best quarter ever in memory by sharply expanding HBM4 sales and meeting demand for server SSDs, and expects strong chip demand to continue in Q4 as agentic AI adoption accelerates. About ₩76 trillion in investment is planned for the chip division (reported).
+@@ 21
+<span class="lab">So what?</span>DS is <b>99.1%</b> of company-wide operating profit <i>(author's calculation: 106.5 ÷ 107.4405)</i>. That's the answer to "What did DS earn?" — the question we put off twice in Issues 17 and 18: effectively all of it. The number reads two ways. One is the record of the company that best captured the memory boom; the other is <b>a warning that the shock absorber is gone</b>. If the memory cycle turns, there's no other division now to absorb the blow. DX's ₩800 billion loss is a small number in itself, but it's also a signal that the rising memory costs tracked in Issues 14 and 18 are weighing on the device business — <b></b>a structure has formed in which, within the same company, part of what the device business paid for memory is booked as chip profit. So the number to watch next quarter isn't the size of DS but the size of DX's loss. <i>(Author's interpretation)</i>
+@@ 22
+Sources: <a {A0}>Seoul Shinmun — Samsung Electronics Q3 chip operating profit ₩106.5T (10.29)</a> · <a {A1}>ZDNet — operating profit ₩107.4T, chips alone ₩106.5T</a>
+@@ 23
+It earned ₩83 trillion and kept ₩40 trillion — the ₩32 trillion exchange rates took<span class="lastweek">Issue 17 follow-up</span>
+@@ 24
+◆ The real risk of a company with an 80% operating margin lies outside the factory
+@@ 25
+SK hynix's Q3 results, released October 28, showed revenue of ₩104.6155 trillion — the first time quarterly revenue has topped ₩100 trillion — and record operating profit of ₩83.3338 trillion. The operating margin is 79.7% <i>(author's calculation)</i>. It beat market forecasts (₩76–77 trillion), and both the ₩78.1291 trillion consensus recorded in Issue 14 and the ₩76.964 trillion in Issue 18. But net income was only ₩39.7756 trillion — because net non-operating expenses of ₩32.6 trillion arose from foreign exchange losses and other items. Net cash at the end of Q3 rose to ₩98.7 trillion. On results day, the stock jumped 10.89% to close at ₩1,487,000.
+@@ 26
+<span class="lab">So what?</span>The <b>stronger won</b>, cited in Issue 17's K-Radar as a reason brokerages cut their Q3 forecasts, materialized here. That means 39% of operating profit vanished outside operations <i>(author's calculation: 32.6 ÷ 83.3)</i>. Through a process lens, this isn't the fab's problem — yield, utilization and prices were all good. Memory companies receive revenue in dollars while recording costs and financial statements in won, so when the exchange rate moves during a quarter, the valuation of foreign-currency assets and liabilities shakes wholesale. The bigger the profit, the bigger the absolute size of the swing. The gap we described in Issue 17 — "exports in dollars, results and taxes in won" — showed up in a single quarter as a ₩32 trillion number. The stock's 10.89% rise means the market read this ₩32 trillion as <b>a one-off unrelated to operations</b>, and that judgment is sound in accounting terms. But the same swing can come in the opposite direction too. <i>(Author's interpretation)</i>
+@@ 27
+Sources: <a {A2}>Newspim — SK hynix Q3 operating profit ₩83T, ₩100T in shareholder returns (10.28)</a> · <a {A3}>SK hynix Newsroom — Q3 2026 business results</a>
+@@ 28
+49% again — stopped short of half twice<span class="lastweek">Issue 15 follow-up</span>
+@@ 29
+◆ The share went backward because of the other items, not chips
+@@ 30
+October exports were $115.3 billion, up 93.7% year on year, the second highest ever. Chip exports rose 259.4% to $56.44 billion, a 49.0% share of total exports (up 22.6pp from 26.4% last October). Of that, memory chips were $50.14 billion (+360.5%), 88.8% of chip exports. Non-chip items also rose 34%. Cumulative January–October exports were $930 billion, topping $900 billion for the first time ever, and the October trade surplus was $42.5 billion.
+@@ 31
+<span class="lab">Policy takeaway</span>In Issue 15 we recorded September's 49.86% share and wrote "0.14pp short of half," but in October it <b>actually fell</b> to 49.0%. Not because chips underperformed — because non-chip items rose 34%, growing the denominator too. In other words, this month's number can paradoxically be read as <b>a signal that the export structure got a little healthier</b>. But it's too early to relax. Look inside chips and memory is 88.8% while system chips are only 11.2% <i>(author's calculation)</i>. That means as much as we worry about dependence on chips, we need to look at <b>dependence on memory within chips</b>. Memory is the item with the biggest price cycle, and as Issue 15's Fab Note pointed out, much of this increase came from unit prices, not volume. With cumulative January–October exports at $930 billion, $1 trillion for the year is in sight for November, but policy should calculate next year's base effect alongside this record. <i>(Author's interpretation)</i>
+@@ 32
+Sources: <a {A4}>Financial News — October exports, chips at $56.4B (11.1)</a> · <a {A5}>Newspim — October exports $115.3B, second highest ever</a>
+@@ 33
+"Yield, utilization and prices were all good.<br/><span>The ₩32 trillion vanished outside the factory</span>"
+@@ 34
+— The distance between ₩83 trillion in operating profit and ₩40 trillion in net income
+@@ 37
+₩100 trillion in shareholder returns — the company's answer to Issue 16's question<span class="lastweek">Issue 16 follow-up</span>
+@@ 38
+SK hynix set this year's total shareholder returns at about ₩100 trillion: at least ₩30 trillion in cash dividends and at least ₩60 trillion in share buybacks and cancellations, including the ₩40 trillion buyback decided in August. The board approved a Q3 cash dividend of ₩14 trillion and a ₩20 trillion buyback, of which ₩10 trillion will be cancelled and ₩10 trillion used for employee compensation. The Q3 dividend per share is ₩20,000, of which ₩10,000 is a special dividend sharing investment gains from Kioxia. Samsung Electronics also announced a ₩30 trillion cash dividend (reported).
+@@ 39
+<b>Business takeaway</b> — In Issue 16, covering "foreign selling even a ₩15 trillion buyback couldn't stop," we flagged the valuation discount on cyclical industries. This announcement is SK hynix's answer to that question, and the 10.89% jump is a signal the market accepted it, for now. What to note is the <b>nature</b> of the dividend. That half of the ₩20,000 per share is a special dividend from Kioxia stake gains means recurring dividend capacity and one-off funding must be viewed separately. The ₩98.7 trillion in net cash is a solid war chest, but put together with Issue 18's "tools go in once contracts are signed" strategy and demands for 10-year contracts, much of this cash is also <b>ammunition for the next expansion</b>. How it's split between returns and investment is the real thing to watch next year.
+@@ 40
+Source: <a {A6}>Etoday — extra shareholder returns on record results, market cheers (10.28)</a>
+@@ 41
+₩76 trillion in chip investment — the real numbers behind the "tools after contracts" strategy<span class="lastweek">Issue 18 follow-up</span>
+@@ 42
+Alongside its Q3 results, Samsung Electronics said it will invest about ₩76 trillion in the chip division (reported). The brokerage analysis cited in Issue 18 said "major memory suppliers will push ahead with fab construction preemptively but execute equipment investment flexibly according to customer demand."
+@@ 43
+<b>Policy takeaway</b> — Check the composition more than the total. Even for the same ₩76 trillion, money spent on buildings and infrastructure and money spent on equipment have different effects on the industry. Construction investment reaches local economies and jobs first but turns into production capacity later; equipment investment leads straight to more supply but can't be undone (Issue 17 Fab Note). Laid over the Yongin ₩360 trillion blueprint's schedule of groundbreaking in 2027 and operation in October 2029 (Issue 18), today's investment announcement likely falls mostly into the former. For local governments and policymakers, <b>the timing of equipment orders</b> is the indicator for gauging when operation will actually begin, and only then will demand for power, water and people be settled.
+@@ 44
+Source: <a {A7}>Hankook Ilbo — ₩100T profit in Q3, ₩76T invested in chips (10.29)</a>
+@@ 47
+FAB NOTE · Issue 19
+@@ 48
+Between 72% and 80% — why margins differ in the same boom
+@@ 49
+Put the two companies' numbers side by side this week and an interesting difference appears. SK hynix's operating margin is 79.7%, Samsung's DS division 72.4% <i>(106.5 ÷ 147.1, author's calculation)</i>. Riding the same memory boom, they're 7 percentage points apart. Not because one factory runs better, or because one has better yields. It's a difference in <b>what's inside the division</b>.<br/><br/>SK hynix is effectively memory-only. DRAM and NAND, and HBM. When memory prices rise as they are now, the whole company rides the long end of that lever (Issue 16). Samsung's DS, by contrast, holds foundry and System LSI alongside memory. And foundry is now <b>in the 2nm ramp</b> — exactly why TSMC's gross margin came down to 66.4% in Issue 17: tool depreciation has started, while yield and utilization are still coming up. The profit memory brings in is added up on the same books with foundry's early costs, so the division's overall margin is diluted.<br/><br/>So reading these 7 points as "inferiority" sees only half the picture. The same structure <b>works in reverse</b> when the cycle turns. In a phase of falling memory prices, SK hynix takes the hit with no cushion, while at Samsung, foundry and System LSI — by then done ramping, with yields up — will support the downside to some degree. The margin gap between the two companies isn't a difference in ability but <b>a difference in portfolio design</b>; in a boom, concentration wins, and in a downturn, diversification holds out.<br/><br/>One more thing. Samsung makes the HBM4 base die covered in Issue 15 in its own foundry. That means the better memory sells, the higher its own foundry's utilization — an internal loop, a structural advantage that works separately from the dilution on the books. That's why it's hard to judge a company by one number — open up the same 72% and you'll find different stories inside.
+@@ 50
+— This corner is a conceptual explanation based on the author's process experience and may differ from each company's actual divisional composition and cost allocation.
+@@ 53
+Samsung DS operating profit (Q3 final)
+@@ 54
+₩106.5T
+@@ 55
+99.1% of the company · +19.4% from ₩89.2T in Q2 (author's calculation)
+@@ 56
+SK hynix operating profit / net income
+@@ 57
+₩83.3T / ₩39.8T
+@@ 58
+Operating margin 79.7% · net non-operating expenses ₩32.6T (exchange rates and other items)
+@@ 59
+October chip export share
+@@ 60
+▼about 0.9pp (September 49.86%) · exports of $56.44B, +259.4%
+@@ 61
+※ Week 19 of our own time series. Final results postponed three times since Issue 14 are all settled in this issue — SK hynix beat both Issue 14's ₩78.13T and Issue 18's ₩76.96T consensus (₩83.33T), and Samsung DS gave the answer to the question posed in Issues 17–18 (99.1% of the company). TSMC's October revenue will be reflected next issue after the disclosure is checked.
+@@ 64
+<span class="d">Early November</span><span>TSMC October revenue disclosure — round 2 of the monthly tracking started in Issue 16, checking the trend after September's MoM −0.6%</span>
+@@ 65
+<span class="d hot">During November</span><span>Whether annual exports reach $1 trillion — cumulative January–October at $930B, a first-ever record (see Headline 3)</span>
+@@ 66
+<span class="d hot">November</span><span>IEDM 2026 program released — updated coordinates for Issue 12's materials change, Issues 16–17's High-NA and Issue 18's PIM</span>
+@@ 67
+<span class="d">During November</span><span>Q4 memory contract price negotiations — where Issue 18's "server DRAM mid-teens, mobile 30%+" outlook gets confirmed in actual contracts</span>
+@@ 68
+<span class="d">12/1 (Tue)</span><span>November export data — chips' share takes another run at 50%</span>
+@@ 69
+<span class="d">December</span><span>IEDM 2026 held — the "December stage" we previewed in Issue 12</span>
+@@ 72
+<b>Earnings</b>Samsung Electronics Q3 revenue ₩195.2532 trillion; display operating profit ₩1.1 trillion, Harman ₩0.6 trillion (final disclosure).
+@@ 73
+<b>Memory</b>Samsung posts its best memory quarter ever on expanded HBM4 sales and server SSD demand (company announcement).
+@@ 74
+<b>Outlook</b>Samsung expects strong chip demand to continue in Q4 as agentic AI adoption accelerates (company announcement).
+@@ 75
+<b>Finance</b>SK hynix net cash of ₩98.7 trillion at the end of Q3 (filing).
+@@ 76
+<b>Exports</b>October memory chip exports $50.14 billion (+360.5%), 88.8% of chip exports (trade ministry 11.1).
+@@ 77
+<b>Exports</b>Cumulative January–October exports of $930 billion, above $900 billion for the first time; October trade surplus $42.5 billion (trade ministry).
+@@ 80
+Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's divisional margins (DS 72.4%, 99.1% of company profit) and memory's share of chips (88.8%) are the author's divisions of disclosed and announced figures, not items officially announced by companies or the government. As an earnings special, this issue skipped the "Signals from technology" corner, which resumes with the release of the IEDM program in November. This brief is not investment advice.
+@@ 82
+The $1 trillion month
+@@ 83
+Cumulative January–October at $930 billion. The first-ever $1 trillion in annual exports will be decided in November. We'll also count which item made half that record.
+@@ 85
+<a {A8}>Samsung Electronics Q3 chip operating profit ₩106.5T — Seoul Shinmun (10.29)</a>
+@@ 86
+<a {A9}>Operating profit ₩107.4T, chips alone ₩106.5T — ZDNet Korea (10.29)</a>
+@@ 87
+<a {A10}>₩100T profit in Q3, ₩76T invested in chips — Hankook Ilbo (10.29)</a>
+@@ 88
+<a {A11}>SK hynix Q3 operating profit ₩83T, ₩100T in shareholder returns — Newspim (10.28)</a>
+@@ 89
+<a {A12}>SK hynix Q3 2026 business results — company newsroom</a>
+@@ 90
+<a {A13}>October exports, chips at $56.4B — Financial News (11.1)</a>
+@@ 91
+<a {A14}>October exports $115.3B, second highest ever — Newspim</a>
+@@ 92
+
+<span>Fab Lens · Issue 19</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published November 3, 2026 · Signals checked as of November 3, 2026</span>

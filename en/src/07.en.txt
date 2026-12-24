@@ -1,0 +1,185 @@
+@@ 0
+The Day Chips Became 40% of Exports — Fab Lens, Issue 7
+@@ 1
+Fab Lens Issue 7. Chip exports at $41 billion (+179%), the earnings call's answer on 2027, and the post-HBM map drawn at FMS 2026.
+@@ 2
+The Day Chips Became 40% of Exports — Fab Lens, Issue 7
+@@ 3
+Chip exports at $41 billion and a 40.3% share, the answer on 2027 negotiations, and the next map drawn by HBF and zHBM — Korea's chip week through a process engineer's eyes.
+@@ 4
+The memory hierarchy inside a server rack (AI-generated image)
+@@ 6
+Timeline of the memory hierarchy after HBM
+@@ 7
+Fab Lens · Issue 7
+@@ 8
+The day chips became<br/>40% of exports
+@@ 9
+Of Korea's $98.9 billion in July exports, $41 billion was chips — a 40.3% share, above $40 billion for the second month running. The same week, the earnings call gave an answer on 2027, and the FMS conference drew a memory map for after HBM. This issue puts today's numbers and tomorrow's roadmap side by side.
+@@ 10
+
+<span><b>Published</b> Mon, August 10, 2026</span>
+<span><b>Signals checked</b> as of August 10, 2026</span>
+<span><b>Reading time</b> about 9 min</span>
+
+@@ 14
+July chip exports $41 billion (+179%) — 40.3% of total exports, above $40 billion for the second month running.<small>Total exports $98.9 billion, the second highest ever · trade surplus $30.3 billion</small>
+@@ 15
+The earnings call's answer on 2027 — HBM negotiations going smoothly, long-term contracts with 10 customers including big tech, Q3 revenue seen topping ₩100 trillion for the first time.<small>Settling the "pending" verdict on last issue's scorecard · HBM4 yield nearing HBM3E levels (call)</small>
+@@ 16
+The post-HBM map drawn at FMS 2026 — the HBF standard unveiled (SK hynix, SanDisk) and Samsung's zHBM concept.<small>HBF: up to 512GB and 3TB/s, an OCP open standard · zHBM claims "8× HBM5" but is still a concept</small>
+@@ 19
+Chip exports hit $41 billion — Issue 6's question is settled in numbers<span class="lastweek">Follow-up</span>
+@@ 20
+◆ 40.3% is both a number of blessing and a number of risk
+@@ 21
+July exports reported by the trade ministry were $98.9 billion (+62.8%), the second highest ever, and chips accounted for $41.01 billion (+178.8%), or 40.3% of the total. It is the second straight month of chip exports above $40 billion and the 14th straight month of a record for the same month. The trade balance showed a $30.32 billion surplus.
+@@ 22
+<span class="lab">Policy takeaway</span>Last issue we posed "exports tilting toward chips" as a policy question, and a week later the answer came: 40.3%. It is proof of an unprecedented boom, and also a sign that a structure in which the national economy's volatility hangs on a single memory cycle has hardened. We repeat Issue 6's argument that now, while this surplus and tax revenue pile up, is the time to invest in diversification (system chips, equipment and materials, non-chip exports) — seven weeks of this brief's records alone show that the cycle always comes back. <i>(Author's interpretation)</i>
+@@ 23
+Sources: <a {A0}>Money Today (8.1)</a> · <a {A1}>MBC (8.1)</a> · <a {A2}>Seoul Economic Daily</a>
+@@ 24
+The 2027 the earnings call delivered — volume came into view, prices stayed private<span class="lastweek">Follow-up</span>
+@@ 25
+<b>Scorecard settled</b> — We settle the "pending" verdict from Issue 6 on "comments about 2027 on the earnings call" with this week's follow-up reports.
+@@ 26
+◆ The answer to the question after "sold out" (2027): volume visibility secured
+@@ 27
+Putting together follow-up reports on SK hynix's earnings call: negotiations over 2027 HBM volumes and prices are "proceeding smoothly," and the company is expanding HBM output under long-term contracts with 10 customers, big tech included. The company itself forecast that Q3 revenue will top ₩100 trillion for the first time, as DRAM price increases and the full ramp of HBM4 sales land together. HBM4 yield and quality have neared HBM3E levels, and HBM4E has completed customer sample shipments and is preparing for volume production in 2027. Korea Investment & Securities raised its target price to ₩4.7 million.
+@@ 28
+<span class="lab">So what?</span>The remark to note is that "the surge in commodity DRAM could affect HBM negotiations" — the company acknowledging a transfer mechanism in which commodity prices push up the floor of HBM prices. It means the "economics of converting lines" from Issue 1 is now at work at the price negotiating table. But individual contract terms stayed private, so the real 2027 price tag will only be confirmed in next year's earnings. Volume visibility (10 long-term contracts) and technical progress (HBM4 yield) are secured — the remaining variables are price and the lifespan of the cycle. <i>(Author's interpretation)</i>
+@@ 29
+Sources: <a {A3}>Newspim, earnings call (7.29)</a> · <a {A4}>Seoul Economic Daily — 10 long-term contracts, ₩100T</a> · <a {A5}>Aju Business Daily — KIS ₩4.7M (7.30)</a>
+@@ 30
+AMD data center revenue doubles — AI demand broadens beyond Nvidia
+@@ 31
+◆ Diversifying accelerators means diversifying HBM customers
+@@ 32
+AMD reported Q2 revenue of $11.5 billion (+50% YoY), driven by its data center segment, which more than doubled year on year. Astera Labs, which makes AI connectivity chips, also set a record with quarterly revenue of $390 million (+104%) (weekly briefing, reported).
+@@ 33
+<span class="lab">So what?</span>The picture is of AI infrastructure spending spreading from one company's near-monopoly across the ecosystem. For memory, more accelerator suppliers means more HBM customers — and lower dependence on any one customer raises both bargaining power and volume stability. It is a signal in the same direction as this week's "10 long-term contracts" on the earnings call (Headline 2).
+@@ 34
+Source: <a {A6}>Weekly briefing (8.7)</a>
+@@ 35
+"The cycle always comes back —<br/><span>that's the deadline for diversification</span>"
+@@ 36
+— The conclusion of this week's policy takeaway
+@@ 37
+K-Radar
+@@ 38
+This week's signals from Korea's ecosystem.
+@@ 39
+A $30.3 billion trade surplus, 14 straight months of records — bargaining power built by concentration
+@@ 40
+The chip-driven run of surpluses changes not only tax revenue and the exchange rate but the terrain at the trade table — for Korea's export partners, Korean chips have become an "item you have to buy."
+@@ 41
+<b>Policy takeaway</b> — With supplier advantage this clear, now is when the chip card can be played most dearly in trade talks (tariffs, export control consultations). But since the "nationality-based" export control trend we've tracked since Issue 1 is still under way, the card won't stay valid forever.
+@@ 42
+The era of a ₩4.7 million target price — expectations start outrunning results again
+@@ 43
+After the earnings call, brokerages raised target prices across the board (KIS ₩4.7 million and others). The lesson confirmed in Issue 6 — that "record" is no safety net — will be tested again.
+@@ 44
+<b>Business takeaway</b> — In a phase when consensus runs ahead, the "₩100 trillion Q3 revenue" forecast (Headline 2) becomes the new bar to clear. Because the company gave the number itself, a miss will be hard to explain away this time — mark the early-Q4 earnings season on the calendar now.
+@@ 45
+Signals from papers
+@@ 46
+Back after a week off — this week, the "map after HBM" drawn at a conference (FMS 2026).
+@@ 47
+The empty slot between HBM and SSD — the HBF standard unveiled, and a concept called zHBM
+@@ 48
+◆ When a new slot appears in the memory hierarchy, a new value chain appears with it
+@@ 49
+At FMS (Future of Memory and Storage) 2026 on August 4–6, SK hynix and SanDisk released the first standard specification for HBF (High Bandwidth Flash) through OCP (the Open Compute Project) — NAND stacked like HBM to boost bandwidth, defined at up to 512GB capacity and 0.4–3TB/s bandwidth. The spec targets the capacity bottleneck in AI inference workloads. On the same stage, Samsung Electronics unveiled its zHBM concept, which stacks memory directly on top of the GPU, claiming "8× the performance of HBM5" — but it is at the concept stage, with no product, customer or production schedule (reported).
+@@ 50
+Concept discussion
+@@ 51
+Inference bottleneck emerges
+@@ 53
+HBF standard released
+@@ 54
+zHBM is a concept
+@@ 55
+Productization tests
+@@ 56
+Ecosystem adoption hurdle
+@@ 58
+Does the tier take hold?
+@@ 60
+<span class="lab">What it means</span>If training was a fight over bandwidth (HBM), inference is a fight over capacity — demand to keep entire models close to memory has created an empty slot between HBM and SSD, and HBF is an attempt to claim the standard for that slot first. Note the contrast in approach: the SK hynix camp gathers an ecosystem through an open standard (OCP), while Samsung declares performance leadership with its own concept (zHBM) — déjà vu from the early days of HBM. From a process standpoint, HBF combines NAND stacking with TSVs and bonding (see Issue 5), so the back-end value chain is reused as is; for zHBM, still a concept, it is safer to take only the direction — "stacking directly on the GPU" — rather than the 8× figure. <i>(Author's interpretation)</i>
+@@ 61
+Sources: <a {A7}>SK hynix Newsroom (official)</a> · <a {A8}>Korea Herald</a> · <a {A9}>TrendForce (8.5)</a> · <a {A10}>VideoCardz — noting it's a concept</a>
+@@ 64
+FAB NOTE · Issue 7
+@@ 65
+Between the cutting board and the fridge — why a new shelf appears in the memory hierarchy
+@@ 66
+A computer's memory is like a kitchen. What you're chopping right now is on the cutting board (HBM — fast but small); what you bought this week is in the fridge (SSD — big but slow). When cooking was simple, those two spaces were enough. But AI inference is a dish that needs the ingredients (model parameters) by the fridgeful while the cutting board is the size of a palm — the cook spends more time running back and forth to the fridge than chopping, and that is the bottleneck in today's data centers. HBF, unveiled at FMS, proposes putting a counter shelf between the cutting board and the fridge: not as fast as the board, but much closer than the fridge; not as big as the fridge, but holding dozens of times what the board can. When a new tier appears, a whole new value chain appears with it — the devices to fill it (stacked NAND), the connections (TSVs, bonding) and the management (controllers) — which is why the fight to claim the standard is so heated.
+@@ 67
+— This corner is a conceptual explanation based on the author's process experience and may differ from the details of actual system architectures.
+@@ 70
+July chip exports
+@@ 71
+$41.0B
+@@ 72
++178.8% YoY · above $40B for the 2nd straight month (MOTIE, 8.1)
+@@ 73
+Chip share of total exports
+@@ 74
+Based on total exports of $98.9B (2nd highest ever) — the official record of concentration
+@@ 75
+Q3 revenue outlook (SK hynix)
+@@ 76
+₩100T
+@@ 77
+First time above it, forecast by the company itself (call, reported) — the next bar
+@@ 78
+※ Week 7 of our own time series. No confirmed SOX close this week, so it is left out — it will be updated in an issue where it can be confirmed.
+@@ 81
+<span class="d">During August</span><span>Reports on settled Q3 contract prices — the end of Issue 2's "+13–18% vs. +20%" debate (carried over; as reported)</span>
+@@ 82
+<span class="d">During August</span><span>Results of the first Yongin cluster apartment sale — the first real measure of housing demand (previewed in Issue 4; reported when confirmed)</span>
+@@ 83
+<span class="d hot">Late August</span><span>Nvidia earnings — the final judge of the AI demand cycle and the source data for HBM demand (as reported; date TBD)</span>
+@@ 84
+<span class="d">Late August</span><span>Jackson Hole meeting — the rate path as a background variable in the valuation debate (see Issue 6) (as reported)</span>
+@@ 87
+<b>Memory shortage</b>The AI memory shortage enters its second year — Micron guides next quarter's revenue to about $50 billion (reported).
+@@ 88
+<b>Connectivity chips</b>Astera Labs quarterly revenue +104% — the supercycle reaches the "wiring" of AI clusters (reported).
+@@ 89
+<b>Standards race</b>HBF is an open standard, zHBM a proprietary concept — déjà vu from the early HBM days (see Signals from papers).
+@@ 90
+<b>Next conference</b>IEDM (December) paper acceptance season approaches — previewing the main stage for second-half "Signals from papers."
+@@ 95
+The end of the Q3 price tag, and the start of Nvidia week
+@@ 96
+The last piece of the contract price debate we've tracked since Issue 2 — and in late August, the final judge of the cycle takes the stand.
+@@ 98
+<a {A11}>July exports $98.9B, chips +179% — Money Today (8.1)</a>
+@@ 99
+<a {A12}>Chips at 40% — MBC (8.1)</a>
+@@ 100
+<a {A13}>Above $40B for 2 straight months — Seoul Economic Daily</a>
+@@ 101
+<a {A14}>Call: HBM4 ramps — Newspim (7.29)</a>
+@@ 102
+<a {A15}>Call: HBM negotiations smooth — Aju Business Daily (7.29)</a>
+@@ 103
+<a {A16}>10 long-term contracts, 3Q ₩100T — Seoul Economic Daily</a>
+@@ 104
+<a {A17}>KIS target ₩4.7M — Aju Business Daily (7.30)</a>
+@@ 105
+<a {A18}>HBF standard released — SK hynix Newsroom (official)</a>
+@@ 106
+<a {A19}>First HBF standard — Korea Herald</a>
+@@ 107
+<a {A20}>Samsung zHBM — TrendForce (8.5)</a>
+@@ 108
+<a {A21}>zHBM is a concept — VideoCardz</a>
+@@ 109
+<a {A22}>AMD and Astera Labs earnings — weekly briefing (8.7)</a>
+@@ 110
+
+<span>Fab Lens · Issue 7</span>
+<span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
+<span>Published August 10, 2026 · Signals checked as of August 10, 2026</span>
