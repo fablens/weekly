@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /en/src/
+Sitemap: https://fablens.github.io/weekly/sitemap.xml
