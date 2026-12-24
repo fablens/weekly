@@ -11,8 +11,8 @@ e, ISS = C.e, {i['n']: i for i in C.ISS}
 PICKS = [  # (호, 고른 이유 KO, EN)
  (22, '수출 1조 달러라는 큰 숫자를 반도체를 뺀 순위로 다시 읽은 호입니다.',
       'Reads the $1 trillion export headline again, ranked without chips.'),
- (20, '엔비디아가 TSMC에 D램을 맡겼다는 보도를 면적당 가치로 따지고, 3D D램이 왜 어려운지 공정으로 풀어 본 호입니다.',
-      'Weighs the report that Nvidia asked TSMC to make DRAM by value per area, and explains in process terms why 3D DRAM is hard.'),
+ (20, '엔비디아가 TSMC에 3D D램 생산을 요청했다는 보도를 면적당 가치로 따지고, 3D D램이 왜 어려운지 공정으로 풀어 본 호입니다.',
+      'Weighs the report that Nvidia asked TSMC to consider making 3D DRAM, using value per area, and explains in process terms why 3D DRAM is hard.'),
  (25, '석 달 전에 적어 둔 네 가지 질문을 12월 IEDM 발표와 맞춰 본 호입니다.',
       'Checks four questions written down three months earlier against the December IEDM papers.'),
 ]
@@ -48,12 +48,12 @@ def build(lang):
              '전망은 확정된 계획, 업계 컨센서스, 필자 해석으로 나눠 씁니다.',
              '확인하지 못한 숫자는 싣지 않고 다음 호에서 다시 확인합니다.',
              f'본문에 단 출처 {nsrc}건은 <a href="sources.html">원문 자료실</a>에 모아 두었습니다.',
-             f'지난 호에 적은 전망은 <a href="scorecard.html">예측 성적표</a>에서 채점합니다. 지금까지 적중 {cnt["hit"]}건, 빗나감 {cnt["miss"]}건, 진행 중 {cnt["open"]}건입니다.'] if ko else \
+             f'지난 호에 기록한 회사·시장·증권사와 이 브리핑의 전망이 맞았는지 <a href="scorecard.html">예측 성적표</a>에서 채점합니다. 지금까지 적중 {cnt["hit"]}건, 빗나감 {cnt["miss"]}건, 진행 중 {cnt["open"]}건입니다.'] if ko else \
             ['Every number carries its source and date. Figures that rest on press reports are marked (reported); estimates are marked (est.).',
              'Outlooks are split into confirmed plans, industry consensus and the author\'s reading.',
              'Numbers that could not be confirmed are left out and checked again the next week.',
              f'All {nsrc} sources cited in the text are collected in the <a href="sources.html">source library</a>.',
-             f'Past calls are graded on the <a href="scorecard.html">scorecard</a>: {cnt["hit"]} hits, {cnt["miss"]} misses, {cnt["open"]} still open.']
+             f'Forecasts recorded in past issues, from companies, markets, brokers and this brief, are graded on the <a href="scorecard.html">scorecard</a>: {cnt["hit"]} hits, {cnt["miss"]} misses, {cnt["open"]} still open.']
     b += ''.join(f'<li>{r}</li>' for r in rules) + '</ul>'
     b += ('<p class="refs">공개된 자료만 씁니다. 본 발행물은 투자 권유가 아닙니다.</p>' if ko else
           '<p class="refs">Public sources only. Not investment advice.</p>')
