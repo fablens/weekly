@@ -20,7 +20,7 @@ T = dict(
            ('11월 19일 오후 2시 9분', '연간 수출 1조 달러 돌파. 미국·독일·중국에 이어 세계 네 번째.', 22),
            ('11월, 51.8%', '절반 문턱에서 네 번 멈춘 뒤 다섯 번째에 넘었다.', 24),
            ('12월 15일, IEDM 메모리 세션', 'D램을 세우고 쌓는 두 갈래가 같은 무대에 올랐다.', 25)],
-   score='판정이 끝난 {d}건 중 {h}건 적중, {m}건 빗나감, 진행 중 {o}건. 빗나간 두 건은 모두 컨센서스가 실적보다 높았던 경우다.',
+   score='판정이 끝난 {d}건 중 적중 {h}건, 부분 적중 {p}건, 벗어남 {m}건이고 진행 중은 {o}건이다. 벗어난 세 건 중 두 건은 컨센서스가 실적보다 높았고, 한 건은 실적이 회사 가이던스보다 높았다.',
    watch=[('D램 고정거래가가 처음 내리는 달', 24), ('현물−고정 차이가 0 아래로 내려가는지', 26), ('새 클린룸이 같은 반기에 열리는 2027년 하반기', 26),
           ('ISSCC 2027(2월 14~18일 잠정), VLSI 2027(6월 20~24일, 교토)', None), ('3D D램 양산 시계: 업계 발언 기준 4~5년', 23)],
    ics='2027 일정 캘린더 받기(.ics)', more='지표 대시보드', more2='예측 성적표 전체', note='숫자는 각 호 발행 시점의 잠정치·보도 기준이며 이후 확정치와 다를 수 있습니다. 본 브리핑은 투자 권유가 아닙니다.'),
@@ -34,7 +34,7 @@ T = dict(
            ('November 19, 2:09 p.m.', 'Annual exports passed $1 trillion — fourth in the world after the US, Germany and China.', 22),
            ('November, 51.8%', 'Four stops at the halfway mark, over on the fifth try.', 24),
            ('December 15, the IEDM memory session', 'Two paths to vertical and stacked DRAM on the same stage.', 25)],
-   score='Of {d} settled forecasts, {h} hit and {m} missed; {o} still open. Both misses were cases where consensus ran above actual results.',
+   score='Of {d} settled forecasts, {h} hit, {p} partly hit and {m} were off; {o} are still open. Of the three that were off, two had consensus above actual results and one had results above company guidance.',
    watch=[('The first month DRAM contract prices fall', 24), ('Whether the spot–contract gap goes below zero', 26), ('2H 2027, when new cleanrooms open in the same half-year', 26),
           ('ISSCC 2027 (Feb 14–18, tentative), VLSI 2027 (June 20–24, Kyoto)', None), ('The 3D DRAM clock: 4–5 years to volume, per industry remarks', 23)],
    ics='Download the 2027 calendar (.ics)', more='Metrics dashboard', more2='Full scorecard', note='Figures are preliminary or reported as of each issue and may differ from final data. Not investment advice.'))
@@ -57,7 +57,7 @@ def build(lang):
     scenes = ''.join(f'<div class="scene"><span class="k">{i + 1}</span><div><b>{e(a)}</b> — {e(b)} <small>{ilink(n, lang)}</small></div></div>'
                      for i, (a, b, n) in enumerate(t['scenes']))
     done = [p for p in PRED if p[8] != 'open']; hit = sum(1 for p in done if p[8] == 'hit')
-    score = t['score'].format(d=len(done), h=hit, m=len(done) - hit, o=len(PRED) - len(done))
+    score = t['score'].format(d=len(done), h=hit, p=sum(1 for x in done if x[8] == 'part'), m=sum(1 for x in done if x[8] == 'off'), o=len(PRED) - len(done))
     fabs = ''.join(f'<li>{ilink(i["n"], lang, "#s-5")} {e(i[lang]["fab"])}</li>' for i in D['issues'] if i[lang].get('fab'))
     watch = ''.join(f'<li>{e(a)}' + (f' <small>{ilink(n, lang)}</small>' if n else '') + '</li>' for a, n in t['watch'])
     pre = '' if lang == 'ko' else '../'

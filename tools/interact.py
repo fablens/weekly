@@ -41,20 +41,20 @@ def data(n, lang):
     disp = r['dko' if lang == 'ko' else 'den']
     return dict(n=n, fig=i, title=f[lang], label=r[lang], lo=lo, hi=hi, max=mx, dec=min(dec, 1) if mx > 200 else dec,
                 unit=unit(r['dko']) if lang == 'ko' else unit(r['den']), en_prefix=('$' if lang == 'en' and '$' in disp else ''),
-                disp=disp)
+                disp=disp, clue=', '.join(f"{x[lang]} {x['dko' if lang == 'ko' else 'den']}" for x in f['rows'] if x is not r)[:160])
 
 L = dict(
-    ko=dict(h='먼저 맞혀 보기', q='{label} — 얼마였을까요?', hint='막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.',
+    ko=dict(h='먼저 맞혀 보기', q='{label} — 얼마였을까요?', clue='실마리 — {c}', hint='막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.',
             btn='정답 보기', skip='맞히지 않고 보기', mine='내 예상', real='실제', again='다시 해 보기',
             exact='정확합니다. 본문과 같은 숫자예요.', close='거의 맞혔어요. 차이 {d}%.', hi='실제보다 {d}% 높게 보셨어요.', lo='실제보다 {d}% 낮게 보셨어요.'),
-    en=dict(h='Guess first', q='{label} — what was it?', hint='Drag the bar to make a guess, then press “Show answer”. One chart below stays hidden until you do.',
+    en=dict(h='Guess first', q='{label} — what was it?', clue='Clue — {c}', hint='Drag the bar to make a guess, then press “Show answer”. One chart below stays hidden until you do.',
             btn='Show answer', skip='Just show me', mine='Your guess', real='Actual', again='Try again',
             exact='Spot on — same as the text.', close='Very close — {d}% off.', hi='You guessed {d}% too high.', lo='You guessed {d}% too low.'))
 
 CSS = """<style id="guess-css">
 .guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
 .guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
-.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
+.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gc{font-size:15px;color:var(--ink);margin:0 0 6px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
 .guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
 .guess input[type=range]{width:100%;accent-color:#111;height:34px}
 .guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
@@ -110,8 +110,9 @@ def box(d, lang):
     g = dict(n=d['n'], fig=d['fig'], lo=d['lo'], hi=d['hi'], max=d['max'], dec=d['dec'], unit=d['unit'], pre=d['en_prefix'], lang=lang, t=t)
     step = 10 ** -d['dec'] if d['dec'] else max(1, d['max'] // 200)
     return (f'<!--guess--><div class="guess"><h4>{t["h"]}</h4><p class="gq">{e(d["title"])}</p><p class="gq2">{e(t["q"].format(label=d["label"]))}</p>'
+            + (f'<p class="gc">{e(t["clue"].format(c=d["clue"]))}</p>' if d.get('clue') else '') +
             f'<p class="gt">{t["hint"]}</p>'
-            f'<div class="gv" aria-live="polite"></div><input type="range" min="0" max="{d["max"]}" step="{step}" value="{d["max"] / 2:g}" aria-label="{e(t["mine"])}">'
+            f'<div class="gv" aria-live="polite"></div><input type="range" min="0" max="{d["max"]}" step="{step}" value="0" aria-label="{e(t["mine"])}">'
             f'<div class="gb"><button type="button" class="p">{t["btn"]}</button><button type="button" class="s p">{t["skip"]}</button></div>'
             f'<div class="gr"><div class="gl"><span>{t["mine"]}</span><span class="gtrack"><span class="gm"></span></span></div><div class="gl"><span></span><span class="gmv"></span></div>'
             f'<div class="gl"><span>{t["real"]}</span><span class="gtrack"><span class="ga"></span></span></div><div class="gl"><span></span><b>{e(d["disp"])}</b></div>'

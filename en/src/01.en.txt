@@ -137,7 +137,7 @@ Handeok Chemical breaks ground on a developer plant in Pyeongtaek — quiet prog
 @@ 66
 ◆ A materials supply chain within reach of the fab is a cluster's real competitive edge
 @@ 67
-Handeok Chemical, Korea's only maker of semiconductor developer, held a groundbreaking ceremony for its Pyeongtaek plant.
+Handeok Chemical, Korea's only maker of semiconductor developer (per the company), held a groundbreaking ceremony for its Pyeongtaek plant.
 @@ 68
 <span class="lab">Business takeaway</span>Developer is an essential material in photolithography and one of the vulnerable categories exposed by Japan's 2019 export restrictions. It gets little attention next to giant fab investments, but a materials plant located next to the fab has a structural advantage in logistics and quality response. With fab investment pouring in during the supercycle, now is the time for makers of similar items (photoresist, specialty gases, slurry) to expand within reach of the fabs.
 @@ 69

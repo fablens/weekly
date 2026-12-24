@@ -236,7 +236,7 @@
 "삼성전자 2분기 잠정실적 — 매출 171조, 영업이익 89.4조 원",
 "미국, HBM 대중 수출통제 확대 움직임 — 통제가 메모리로 넘어온다",
 "정부, 호남·충청 신규 클러스터 공식화 — \"용인은 그대로\"",
-"SK하이닉스 \"DRAM·NAND·HBM 2026년 물량 전량 매진\" — 글로벌 자금 집중",
+"SK하이닉스 \"DRAM·NAND·HBM 2026년 물량 전량 매진\"(보도) — 글로벌 자금 집중",
 "일본 히로시마, 'AI 메모리 클러스터'로 부상 — 라피더스+키옥시아 축",
 "커패시터 없는 D램 — IGZO 2T0C, 어레이 시연까지 왔다",
 "팹은 왜 수도꼭지가 아닌가 — 89조를 벌어도 내일 증산이 안 되는 이유"
@@ -256,7 +256,7 @@
 "Samsung Electronics' preliminary Q2 — revenue ₩171 trillion, operating profit ₩89.4 trillion",
 "U.S. moves to widen China export controls to HBM — controls are coming for memory",
 "Government makes new clusters in Honam and Chungcheong official — \"Yongin stays as is\"",
-"SK hynix: \"2026 DRAM, NAND and HBM volumes completely sold out\" — global money piles in",
+"SK hynix: \"2026 DRAM, NAND and HBM volumes completely sold out\" (reported) — global money piles in",
 "Hiroshima, Japan emerges as an \"AI memory cluster\" — built around Rapidus and Kioxia",
 "DRAM without a capacitor — IGZO 2T0C reaches array demonstrations",
 "Why a fab isn't a faucet — why ₩89 trillion in profit doesn't mean more output tomorrow"
@@ -1500,7 +1500,7 @@
 "date": "2026-11-03",
 "date_ko": "2026. 11. 3.",
 "file": "gongjeong-19.html",
-"summary_ko": "삼성 3분기 영업이익 107.4조 중 반도체가 106.5조, DX는 적자. SK하이닉스는 분기 매출 첫 100조를 넘겼지만 영업이익 83조 중 순이익은 40조뿐이었다 — 환율이 32조를 가져갔다. 10월 반도체 수출 비중은 또 49%. 공정 한 컷: 72%와 80% 사이 — 같은 호황인데 이익률이 다른 이유.",
+"summary_ko": "삼성 3분기 영업이익 107.4조 중 반도체가 106.5조, DX는 적자. SK하이닉스는 분기 매출 첫 100조를 넘겼지만 영업이익 83조 중 순이익은 40조뿐이었다 — 환율 등 영업외비용 32.6조가 빠졌다. 10월 반도체 수출 비중은 또 49%. 공정 한 컷: 72%와 80% 사이 — 같은 호황인데 이익률이 다른 이유.",
 "summary_en": "Samsung's DS operating profit of ₩106.5 trillion is 99% of the company total, SK hynix tops ₩100 trillion in quarterly revenue for the first time, and October's chip export share is 49% again.",
 "ko": {
 "title": "삼성전자의 99%",
@@ -2192,7 +2192,7 @@
 },
 {
 "q_ko": "현물과 고정가 차이 1.50달러는 무슨 뜻인가?",
-"a_ko": "16Gb D램 현물이 52.50달러로 11월 고정가 51달러에 1.50달러 차이까지 내려왔다(10월 말 11.50달러). 급하게 사려는 쪽이 사라졌다는 신호이고, 현물이 고정가 아래로 가면 장기계약의 시험이 시작된다.",
+"a_ko": "16Gb D램 현물이 52.50달러로 11월 고정가 51달러에 1.50달러 차이까지 내려왔다(10월 말 11.50달러). 급하게 사려는 쪽이 줄었다는 신호로 읽히고(필자 해석), 현물이 고정가 아래로 가면 장기계약의 시험이 시작된다.",
 "q_en": "What does the $1.50 spot–contract gap mean?",
 "a_en": "16Gb DRAM spot at $52.50 sits only $1.50 above November's $51 contract price (it was $11.50 at end-October). Urgent buyers are gone; if spot drops below contract, long-term contracts face their real test."
 }

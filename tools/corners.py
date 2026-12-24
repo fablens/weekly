@@ -37,7 +37,7 @@ T = {
             chk_line='이 호의 출처 링크 {src}건 · 공식 자료 표기 {prim}곳 · (보도) 표기 {rep}곳 · 필자 해석·계산 표기 {interp}곳.',
             chk_items=['모든 수치에 출처를 달고, 확인 못 한 값은 싣지 않고 다음 호 트래킹으로 넘깁니다.',
                        '전망은 확정 로드맵·업계 컨센서스·필자 해석으로 나눠 적습니다.',
-                       '발행 전 점검 스크립트로 태그 짝, 링크, 영어판 한글 잔존, 개인 발행 경계를 검사합니다.',
+                       '발행 전에 모든 링크와 출처 표기를 다시 확인합니다.',
                        '본 브리핑은 투자 권유가 아닙니다.'],
             more='용어 사전 전체 보기', more_href='../glossary.html'),
  'en': dict(title='Reading guide', desc='How to read this brief, plus questions and terms likely to come up in this issue.',
@@ -50,7 +50,7 @@ T = {
             chk_line='Source links in this issue: {src} · official-source labels: {prim} · (reported) labels: {rep} · author interpretation/calculation labels: {interp}.',
             chk_items=['Every figure carries a source; values we could not confirm are left out and tracked from a later issue.',
                        'Outlooks are labeled as firm roadmap, industry consensus or author\'s interpretation.',
-                       'Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.',
+                       'Every link and source label is checked again before publishing.',
                        'This brief is not investment advice.'],
             more='See the full glossary', more_href='../en/glossary.html'),
 }
