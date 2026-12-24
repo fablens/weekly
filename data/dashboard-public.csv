@@ -1,0 +1,25 @@
+series,label,value,unit,issue,source_note
+Chips' share of exports,Jul,40.3,%,7,Trade ministry monthly preliminary · dashed line = half
+Chips' share of exports,Aug,47.5,%,11,Trade ministry monthly preliminary · dashed line = half
+Chips' share of exports,Sep,49.86,%,15,Trade ministry monthly preliminary · dashed line = half
+Chips' share of exports,Oct,49.0,%,19,Trade ministry monthly preliminary · dashed line = half
+Chips' share of exports,Nov,51.8,%,24,Trade ministry monthly preliminary · dashed line = half
+Monthly chip exports,Jul,410,$100M,7,Trade ministry monthly preliminary
+Monthly chip exports,Aug,466.5,$100M,11,Trade ministry monthly preliminary
+Monthly chip exports,Sep,603,$100M,15,Trade ministry monthly preliminary
+Monthly chip exports,Oct,564.4,$100M,19,Trade ministry monthly preliminary
+Monthly chip exports,Nov,629.8,$100M,24,Trade ministry monthly preliminary
+TSMC monthly revenue,Aug,5148.1,NT$100M,21,TSMC monthly disclosures
+TSMC monthly revenue,Sep,5118.6,NT$100M,21,TSMC monthly disclosures
+TSMC monthly revenue,Oct,5868.9,NT$100M,21,TSMC monthly disclosures
+TSMC monthly revenue,Nov,5619,NT$100M,25,TSMC monthly disclosures
+Spot − contract gap,end-Oct,11.5,$,26,DDR5 16Gb spot minus the contract price at the time · reported tallies
+Spot − contract gap,12/16,1.5,$,26,DDR5 16Gb spot minus the contract price at the time · reported tallies
+DDR5 16Gb spot price,10/13,59.9,$,17,Reported tallies · vary by tracker
+DDR5 16Gb spot price,end-Nov,60,$,26,Reported tallies · vary by tracker
+DDR5 16Gb spot price,12/11,55.0,$,25,Reported tallies · vary by tracker
+DDR5 16Gb spot price,12/16,52.5,$,26,Reported tallies · vary by tracker
+DRAM contract price growth outlook,DRAM Q2,58~63,%,8,TrendForce outlook range
+DRAM contract price growth outlook,DRAM Q3,13~18,%,8,TrendForce outlook range
+DRAM contract price growth outlook,Commodity DRAM Q4,10~15,%,21,TrendForce outlook range
+DRAM contract price growth outlook,All DRAM incl. HBM Q4,15~20,%,21,TrendForce outlook range
