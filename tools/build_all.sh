@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")/.."
 for n in "$@"; do python3 tools/en_build.py build "$n"; done
-for s in common figs interact photos corners site_data related index_build collect_pages dash_pages about_page process_map stories distance signals print_style webp seo; do
+for s in common figs interact photos corners site_data related index_build collect_pages dash_pages about_page process_map stories distance signals calendar_page print_style webp seo; do
   printf '%-14s' "$s"; python3 tools/$s.py | tail -1
 done
 python3 tools/check.py
