@@ -33,7 +33,7 @@ body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sa
 b{color:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(72vh,600px)}
 .hero-inner{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
-.brand{font-size:clamp(42px,7vw,72px);font-weight:700;line-height:1.05;color:var(--yk)}
+.brand{margin:0;font-size:clamp(42px,7vw,72px);font-weight:700;line-height:1.05;color:var(--yk)}
 .brand .hanja{color:var(--yk)}
 .tagline{font-size:clamp(16px,2vw,19px);margin:18px 0 0;max-width:40ch}
 .tagline b{color:var(--yk)!important}
@@ -123,7 +123,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 20px}
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="brand">Lee Changwon<span class="hanja">.</span></div>
+    <h1 class="brand">공정한 시선<span class="hanja">.</span></h1>
     <p class="tagline">We explain the "why" behind chip news through the eyes of process (<b style="color:#fff">工程</b>) and translate it fairly (<b style="color:#fff">公正</b>) for business and policy.<br>A weekly by a former fab engineer — deeper than the news, faster than the papers.</p>
     <div class="pillars">
       <span class="pill">So what?</span>
