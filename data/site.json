@@ -119,6 +119,8 @@
 "낸드",
 "첨단 패키징",
 "BSPDN",
+"CMP",
+"웨이퍼 본딩",
 "수율",
 "클린룸",
 "수출통제"
@@ -205,6 +207,8 @@
 "커패시터",
 "낸드",
 "첨단 패키징",
+"식각",
+"증착",
 "수율"
 ],
 "faq": [
@@ -287,6 +291,7 @@
 "리프레시",
 "낸드",
 "첨단 패키징",
+"증착",
 "수율",
 "클린룸",
 "수출통제"
@@ -447,6 +452,7 @@
 "필라델피아 반도체지수",
 "약세장",
 "첨단 패키징",
+"CMP",
 "수율",
 "클린룸"
 ],
@@ -904,6 +910,7 @@
 "장기계약",
 "가이던스",
 "첨단 패키징",
+"계측",
 "IEDM",
 "수출통제"
 ],
@@ -984,6 +991,8 @@
 "몰리브덴",
 "루테늄",
 "텅스텐",
+"식각",
+"증착",
 "IEDM",
 "수율",
 "클린룸"
@@ -1064,6 +1073,7 @@
 "커패시터",
 "낸드",
 "첨단 패키징",
+"증착",
 "IEDM",
 "수율",
 "클린룸",
@@ -1148,6 +1158,8 @@
 "몰리브덴",
 "루테늄",
 "텅스텐",
+"식각",
+"레티클 한도",
 "IEDM",
 "TAT"
 ],
@@ -1308,6 +1320,8 @@
 "멀티패터닝",
 "2나노",
 "A14",
+"계측",
+"오버레이",
 "IEDM",
 "수율",
 "클린룸",
@@ -1392,6 +1406,9 @@
 "High-NA",
 "2나노",
 "낸드",
+"식각",
+"증착",
+"계측",
 "IEDM",
 "램프업",
 "수율"
@@ -1477,6 +1494,7 @@
 "LPDDR",
 "PIM",
 "첨단 패키징",
+"계측",
 "IEDM",
 "램프업"
 ],
@@ -1883,6 +1901,7 @@
 "LPDDR",
 "HBF",
 "PIM",
+"웨이퍼 본딩",
 "IEDM",
 "수율",
 "232조",
@@ -2070,6 +2089,8 @@
 "몰리브덴",
 "루테늄",
 "텅스텐",
+"식각",
+"계측",
 "IEDM",
 "램프업",
 "수율",
@@ -3038,6 +3059,112 @@
 20,
 22,
 25
+]
+},
+{
+"ko": "식각",
+"alias": [
+"식각"
+],
+"en": "Etch",
+"d_ko": "노광으로 그린 무늬대로 막을 깎아 내는 공정. 깊고 좁은 구멍을 고르게 파는 것이 3D 메모리의 관문이다.",
+"d_en": "Cutting away film along the exposed pattern. Drilling deep, narrow holes evenly is the gate for 3D memory.",
+"topic": "process",
+"issues": [
+2,
+12,
+14,
+17,
+25
+]
+},
+{
+"ko": "증착",
+"alias": [
+"증착",
+"ALD"
+],
+"en": "Deposition (incl. ALD)",
+"d_ko": "웨이퍼 위에 얇은 막을 입히는 공정. ALD는 원자 한 층씩 쌓아 깊은 구멍 안쪽까지 고르게 덮는다.",
+"d_en": "Laying thin films on the wafer. ALD builds one atomic layer at a time, coating even deep holes evenly.",
+"topic": "process",
+"issues": [
+2,
+3,
+12,
+13,
+17
+]
+},
+{
+"ko": "CMP",
+"alias": [
+"CMP"
+],
+"en": "CMP (chemical mechanical polishing)",
+"d_ko": "약액과 패드로 웨이퍼 표면을 평평하게 가는 공정. 하이브리드 본딩에서는 표면 높낮이가 접합을 좌우한다.",
+"d_en": "Polishing the wafer flat with slurry and pads. In hybrid bonding, surface height decides whether the bond holds.",
+"topic": "process",
+"issues": [
+1,
+5
+]
+},
+{
+"ko": "계측",
+"alias": [
+"계측"
+],
+"en": "Metrology",
+"d_ko": "선폭·두께·정렬을 재는 일. 재지 못하는 것은 수율을 관리할 수 없다.",
+"d_en": "Measuring line width, thickness and alignment. What cannot be measured cannot be yield-managed.",
+"topic": "process",
+"issues": [
+11,
+16,
+17,
+18,
+25
+]
+},
+{
+"ko": "오버레이",
+"alias": [
+"오버레이"
+],
+"en": "Overlay",
+"d_ko": "앞 층과 뒤 층 무늬가 얼마나 정확히 겹치는지. 나노미터 단위 어긋남이 불량이 된다.",
+"d_en": "How precisely one layer's pattern lands on the last. Nanometer misalignment becomes a defect.",
+"topic": "process",
+"issues": [
+16
+]
+},
+{
+"ko": "웨이퍼 본딩",
+"alias": [
+"웨이퍼 본딩"
+],
+"en": "Wafer bonding",
+"d_ko": "따로 만든 두 웨이퍼를 통째로 붙이는 공정. 셀과 주변 회로를 나눠 만들 때 쓴다.",
+"d_en": "Joining two separately built wafers whole, used to make memory cells and periphery circuits apart.",
+"topic": "process",
+"issues": [
+1,
+23
+]
+},
+{
+"ko": "레티클 한도",
+"alias": [
+"레티클"
+],
+"en": "Reticle limit",
+"d_ko": "노광 한 번에 찍을 수 있는 최대 면적(26×33mm, 약 858mm²). 이보다 큰 칩은 나눠 찍어 잇는다.",
+"d_en": "The largest area one exposure can print (26×33mm, about 858mm²). Bigger chips are stitched.",
+"topic": "process",
+"issues": [
+14
 ]
 },
 {
