@@ -166,6 +166,7 @@ def patch_index(lang):
     sub = 'https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=hero'
     cta = (f'<!--herocta--><div class="hcta"><a class="b1" href="gongjeong-{LATEST:02d}.html">' + (f'최신 {LATEST}호 읽기' if lang == 'ko' else f'Read Issue {LATEST}') + '</a>'
            + ('<a href="about.html">처음 오신 분께</a>' if lang == 'ko' else '<a href="about.html">New here?</a>')
+           + ('<a href="yearend-2026.html">2026 결산</a>' if lang == 'ko' else '<a href="yearend-2026.html">2026 in review</a>')
            + (f'<a href="{sub}" target="_blank" rel="noopener">무료 구독</a>' if lang == 'ko' else '<a href="feed.xml">RSS</a>') + '</div><!--/herocta-->')
     mh = re.search(r'<div class="meta">[^<]*</div>', s)
     if mh: s = s[:mh.end()] + cta + s[mh.end():]
