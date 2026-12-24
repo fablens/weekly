@@ -150,7 +150,7 @@ def card_attrs(s, lang):
     return re.sub(r'<a class="issue" href="gongjeong-(\d\d)\.html"[^>]*>', rep, s)
 
 def clean_old(s):
-    s = re.sub(r'\n?<!--tools-->[\s\S]*?<!--/tools-->\n?', '', s)
+    s = re.sub(r'\n?<!--tools-->[\s\S]*?<!--/tools-->', '', s)
     s = re.sub(r'<style id="tools-css">[\s\S]*?</style>\n?', '', s)
     s = re.sub(r'<script id="tools-js">[\s\S]*?</script>\n?', '', s)
     return s
