@@ -1,0 +1,3207 @@
+{
+"topics": [
+{
+"key": "memory",
+"ko": "메모리",
+"en": "Memory"
+},
+{
+"key": "price",
+"ko": "가격",
+"en": "Prices"
+},
+{
+"key": "foundry",
+"ko": "파운드리",
+"en": "Foundry"
+},
+{
+"key": "packaging",
+"ko": "패키징",
+"en": "Packaging"
+},
+{
+"key": "export",
+"ko": "수출",
+"en": "Exports"
+},
+{
+"key": "earnings",
+"ko": "실적·시장",
+"en": "Earnings & markets"
+},
+{
+"key": "policy",
+"ko": "정책·통상",
+"en": "Policy & trade"
+},
+{
+"key": "cluster",
+"ko": "K-클러스터",
+"en": "K-clusters"
+},
+{
+"key": "research",
+"ko": "학회·논문",
+"en": "Conferences & papers"
+}
+],
+"issues": [
+{
+"n": 1,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-01.html",
+"summary_ko": "",
+"summary_en": "Korea's chip week through a process engineer's eyes. Fab Lens explains the \"why\" behind the news from the process and materials side, then translates it into implications for companies and for policy.",
+"ko": {
+"title": "돈은 용인으로, 부가가치는 후공정으로",
+"heads": [
+"SK하이닉스, 7월 10일 나스닥 ADR 상장 — 최대 45.5조 원 조달",
+"메모리 슈퍼사이클 속 HBM4 전략 분화 — 삼성 '속도전', SK하이닉스 '수익전'",
+"수출통제, '사양 기준'에서 '국적 기준'으로",
+"용인 국가산단, 올해 12월 착공 목표 — 일정 단축 공식화",
+"삼성 평택 P5 팹2 조기 착공 준비 — 당초보다 6개월 앞당겨",
+"제3판교 테크노밸리, 팹리스 중심 클러스터로 — 총사업비 2.3조 원",
+"한덕화학, 평택 현상액 공장 착공 — 소재 국산화의 조용한 진전",
+"CFET, 종이에서 실물로 — 3중 적층 나노시트와 인텔의 45nm 게이트 피치 시연",
+"MR-MUF vs TC-NCF — HBM 적층의 두 유파는 어디서 갈리나"
+],
+"three": [
+"SK하이닉스, 나스닥 ADR로 최대 45.5조 원 조달 — 자금은 용인 팹과 '패키징 팹'으로.",
+"용인 국가산단 올해 12월 착공 목표 공식화, 평택 P5도 조기 착공 — K-클러스터 시계가 빨라졌다.",
+"HBM4 전략 분화: 삼성 '속도전' vs SK하이닉스 '수익전' — 본질은 라인 전환의 경제학."
+],
+"quote": "병목은 팹이 아니라 인프라에서 생긴다",
+"fab": "MR-MUF vs TC-NCF — HBM 적층의 두 유파는 어디서 갈리나"
+},
+"en": {
+"title": "Money goes to Yongin, value moves to packaging",
+"heads": [
+"SK hynix lists ADRs on Nasdaq on July 10 — raising up to ₩45.5 trillion",
+"HBM4 strategies split in the memory supercycle — Samsung goes for speed, SK hynix for margin",
+"Export controls shift from \"what the chip can do\" to \"who owns the buyer\"",
+"Yongin national complex targets groundbreaking this December — schedule cut made official",
+"Samsung prepares early groundbreaking for Pyeongtaek P5 Fab 2 — six months ahead of plan",
+"Third Pangyo Techno Valley to become a fabless-centered cluster — ₩2.3 trillion total project cost",
+"Handeok Chemical breaks ground on a developer plant in Pyeongtaek — quiet progress in materials localization",
+"CFET moves from paper to silicon — triple-stacked nanosheets and Intel's 45nm gate pitch demo",
+"MR-MUF vs. TC-NCF — where the two schools of HBM stacking part ways"
+],
+"three": [
+"SK hynix to raise up to ₩45.5 trillion through a Nasdaq ADR — the money goes to the Yongin fab and a \"packaging fab.\"",
+"Yongin national industrial complex now officially targets a groundbreaking this December, and Pyeongtaek P5 starts early too — Korea's cluster clock is speeding up.",
+"HBM4 strategies diverge: Samsung races for speed, SK hynix for margin — underneath is the economics of converting lines."
+],
+"quote": "The bottleneck is not the fab — it is the infrastructure",
+"fab": "MR-MUF vs. TC-NCF — where the two schools of HBM stacking part ways"
+},
+"topics": [
+"memory",
+"packaging",
+"export",
+"earnings",
+"policy",
+"cluster"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"TSV",
+"하이브리드 본딩",
+"고정거래가",
+"현물가",
+"ADR",
+"컨센서스",
+"필라델피아 반도체지수",
+"나노시트",
+"CFET",
+"낸드",
+"첨단 패키징",
+"BSPDN",
+"수율",
+"클린룸",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "SK하이닉스는 왜 나스닥에서 돈을 모으나?",
+"a_ko": "ADR로 최대 45.5조 원을 조달해 용인 클러스터 1기 팹과 청주 첨단 패키징 팹(P&T7)에 쓴다. 메모리 다음 경쟁이 패키징에서 갈린다는 판단이다.",
+"q_en": "Why is SK hynix raising money on Nasdaq?",
+"a_en": "It is raising up to ₩45.5 trillion through ADRs for Yongin cluster Fab 1 and the Cheongju advanced packaging fab (P&T7), betting that the next contest is in packaging."
+},
+{
+"q_ko": "삼성과 SK하이닉스의 HBM4 전략은 어떻게 다른가?",
+"a_ko": "삼성은 속도전, SK하이닉스는 수익전이다. 범용 D램 값이 급등하면서 라인을 HBM으로 돌리는 기회비용이 바뀌고 있다는 것이 이 호의 해석이다.",
+"q_en": "How do Samsung's and SK hynix's HBM4 strategies differ?",
+"a_en": "Samsung goes for speed, SK hynix for profit. This issue reads it as the economics of line conversion: soaring commodity DRAM prices change the opportunity cost of shifting lines to HBM."
+}
+]
+},
+{
+"n": 2,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-02.html",
+"summary_ko": "",
+"summary_en": "Samsung's Q3 DRAM price hike notice, the president's \"Yongin and Pyeongtaek are at their limit\" remark, and SK hynix's Nasdaq book-building begins.",
+"ko": {
+"title": "가격은 오르고, 지도는 넓어진다",
+"heads": [
+"삼성, 3분기 D램 가격 최대 20% 인상 추진 — \"일부 고객사에 구두 통보\"",
+"SK하이닉스 ADR 수요예측 오늘 개시 — 원주 1주를 10조각으로",
+"키옥시아, 10세대 BiCS 1Tb TLC 샘플 출하 — NAND도 세대 경쟁 재점화",
+"대통령 \"용인·평택 사이트는 한계 — 서남권 등 대규모 신규 투자\"",
+"중견·중소 소부장도 생산기반 확충 가속 — 클러스터 낙수가 시작됐다",
+"삼성전기, 글라스 기판 스케일업 행보 — 세종 파일럿 다음 단계로",
+"imec의 강유전체 메모리 진전 — D램 커패시터의 '다음'을 찾는 실험",
+"EUV 스캐너 한 대가 뭐길래 — 45조 조달 명세서에 적힌 그 장비"
+],
+"three": [
+"삼성, 3분기 D램 가격 최대 20% 인상 추진 보도 — 가격 결정권이 완전히 파는 쪽으로 넘어갔다.",
+"대통령 \"용인·평택은 한계, 서남권 대규모 신규 투자\" — K-반도체 지도 재편 논쟁 개막.",
+"SK하이닉스 ADR 수요예측 오늘 개시 — 금요일 나스닥 상장, 성적표는 다음 호에서."
+],
+"quote": "수도권이 꽉 찼다는 선언은 전력망 지도를 다시 그리자는 말이다",
+"fab": "EUV 스캐너 한 대가 뭐길래 — 45조 조달 명세서에 적힌 그 장비"
+},
+"en": {
+"title": "Prices rise, the map widens",
+"heads": [
+"Samsung seeks Q3 DRAM price increases of up to 20% — \"verbal notice to some customers\"",
+"SK hynix ADR book-building starts today — one common share cut into ten pieces",
+"Kioxia ships samples of 10th-gen BiCS 1Tb TLC — the NAND generation race reignites",
+"President: \"The Yongin and Pyeongtaek sites are at their limit — large new investment in the southwest and elsewhere\"",
+"Mid-size and small suppliers speed up capacity expansion too — the cluster trickle-down has begun",
+"Samsung Electro-Mechanics moves to scale up glass substrates — the step after the Sejong pilot",
+"imec's progress in ferroelectric memory — experiments looking for what comes after the DRAM capacitor",
+"What's so special about one EUV scanner — the tool named in a ₩45 trillion use-of-funds statement"
+],
+"three": [
+"Samsung reportedly seeks Q3 DRAM price increases of up to 20% — pricing power has moved entirely to the seller.",
+"President: \"Yongin and Pyeongtaek are at their limit; large new investment in the southwest\" — the debate over redrawing Korea's chip map opens.",
+"SK hynix ADR book-building starts today — Nasdaq listing on Friday, report card next issue."
+],
+"quote": "Declaring the capital region full means redrawing the power grid map",
+"fab": "What's so special about one EUV scanner — the tool named in a ₩45 trillion use-of-funds statement"
+},
+"topics": [
+"memory",
+"price",
+"earnings",
+"cluster",
+"research"
+],
+"terms": [
+"HBM",
+"고정거래가",
+"현물가",
+"평균판매가격",
+"ADR",
+"컨센서스",
+"필라델피아 반도체지수",
+"EUV",
+"CFET",
+"커패시터",
+"낸드",
+"첨단 패키징",
+"수율"
+],
+"faq": [
+{
+"q_ko": "3분기 D램 값은 얼마나 오르나?",
+"a_ko": "트렌드포스 전망은 +13~18%이고, 삼성은 최대 20% 인상을 추진한다는 보도가 나왔다. 가격 결정권이 파는 쪽으로 넘어갔다는 신호다.",
+"q_en": "How much will Q3 DRAM prices rise?",
+"a_en": "TrendForce forecasts +13–18%, and Samsung was reported to seek up to +20% — a sign pricing power has moved to sellers."
+},
+{
+"q_ko": "\"서남권 대규모 신규 투자\" 발언은 무슨 뜻인가?",
+"a_ko": "대통령이 용인·평택만으로는 한계라며 서남권 투자를 말했다(6.29). K-반도체 지도를 다시 그리는 논쟁의 시작으로 봤다.",
+"q_en": "What did the \"southwest region\" remark mean?",
+"a_en": "The president said Yongin and Pyeongtaek alone have limits and spoke of large new investment in the southwest (6.29) — the start of a debate over redrawing Korea's chip map."
+}
+]
+},
+{
+"n": 3,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-03.html",
+"summary_ko": "",
+"summary_en": "SK hynix's Nasdaq debut at +14%, Samsung's ₩89.4 trillion operating profit, and new clusters in Honam and Chungcheong made official.",
+"ko": {
+"title": "세계가 한국 메모리에 값을 매겼다",
+"heads": [
+"SK하이닉스 나스닥 데뷔 — 공모가 149달러, 첫 거래 170달러",
+"삼성전자 2분기 잠정실적 — 매출 171조, 영업이익 89.4조 원",
+"미국, HBM 대중 수출통제 확대 움직임 — 통제가 메모리로 넘어온다",
+"정부, 호남·충청 신규 클러스터 공식화 — \"용인은 그대로\"",
+"SK하이닉스 \"DRAM·NAND·HBM 2026년 물량 전량 매진\" — 글로벌 자금 집중",
+"일본 히로시마, 'AI 메모리 클러스터'로 부상 — 라피더스+키옥시아 축",
+"커패시터 없는 D램 — IGZO 2T0C, 어레이 시연까지 왔다",
+"팹은 왜 수도꼭지가 아닌가 — 89조를 벌어도 내일 증산이 안 되는 이유"
+],
+"three": [
+"SK하이닉스 나스닥 데뷔 성공 — 공모가 149달러, 첫 거래 170달러(약 +14%), 조달 260억 달러 이상.",
+"삼성전자 2분기 잠정 영업이익 89.4조 원 — 슈퍼사이클이 손익계산서에 처음으로 온전히 찍혔다.",
+"정부, 호남·충청 신규 클러스터 공식화 — \"용인은 그대로\". 업계는 \"증설로 충분\" 신중론."
+],
+"quote": "149달러는 가격이 아니라 슈퍼사이클 지속에 대한 투표였다",
+"fab": "팹은 왜 수도꼭지가 아닌가 — 89조를 벌어도 내일 증산이 안 되는 이유"
+},
+"en": {
+"title": "The world put a price on Korean memory",
+"heads": [
+"SK hynix debuts on Nasdaq — offer price $149, first trade $170",
+"Samsung Electronics' preliminary Q2 — revenue ₩171 trillion, operating profit ₩89.4 trillion",
+"U.S. moves to widen China export controls to HBM — controls are coming for memory",
+"Government makes new clusters in Honam and Chungcheong official — \"Yongin stays as is\"",
+"SK hynix: \"2026 DRAM, NAND and HBM volumes completely sold out\" — global money piles in",
+"Hiroshima, Japan emerges as an \"AI memory cluster\" — built around Rapidus and Kioxia",
+"DRAM without a capacitor — IGZO 2T0C reaches array demonstrations",
+"Why a fab isn't a faucet — why ₩89 trillion in profit doesn't mean more output tomorrow"
+],
+"three": [
+"SK hynix's Nasdaq debut succeeds — offer price $149, first trade $170 (about +14%), more than $26 billion raised.",
+"Samsung Electronics' preliminary Q2 operating profit hits ₩89.4 trillion — the supercycle shows up in full on the income statement for the first time.",
+"Government makes new clusters in Honam and Chungcheong official — \"Yongin stays as is.\" Industry urges caution: \"expanding existing sites is enough.\""
+],
+"quote": "$149 was not a price — it was a vote on the supercycle lasting",
+"fab": "Why a fab isn't a faucet — why ₩89 trillion in profit doesn't mean more output tomorrow"
+},
+"topics": [
+"memory",
+"export",
+"earnings",
+"policy",
+"cluster"
+],
+"terms": [
+"HBM",
+"고정거래가",
+"ADR",
+"컨센서스",
+"필라델피아 반도체지수",
+"EUV",
+"커패시터",
+"리프레시",
+"낸드",
+"첨단 패키징",
+"수율",
+"클린룸",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "SK하이닉스 ADR 첫날 성적은?",
+"a_ko": "공모가 149달러, 첫 거래 170달러로 약 14% 올랐다. 조달액 260억 달러 이상으로 2014년 알리바바(250억 달러)를 넘었다(보도).",
+"q_en": "How did SK hynix's ADR do on day one?",
+"a_en": "Priced at $149, it first traded at $170, about +14%. Raising over $26 billion, it topped Alibaba's 2014 $25 billion (reported)."
+},
+{
+"q_ko": "삼성전자 2분기 실적에서 무엇을 봐야 하나?",
+"a_ko": "잠정 영업이익 89.4조 원(전분기 대비 +56%), 매출 171조 원이다. 슈퍼사이클이 손익계산서에 처음 온전히 찍힌 분기다.",
+"q_en": "What matters in Samsung's Q2 results?",
+"a_en": "Preliminary operating profit of ₩89.4 trillion (+56% QoQ) on ₩171 trillion revenue — the first quarter the supercycle fully showed in the income statement."
+}
+]
+},
+{
+"n": 4,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-04.html",
+"summary_ko": "",
+"summary_en": "TSMC's record quarter and ASML's earnings beat — yet the SOX enters a bear market.",
+"ko": {
+"title": "숫자는 뜨겁고, 시장은 식었다",
+"heads": [
+"TSMC의 온도계는 뜨거웠다 — 사상 최대 분기, 연간 전망 40%+",
+"SOX 약세장 진입 — 최고 실적의 주에 -20%가 확정됐다",
+"ASML 어닝서프라이즈 — 가이던스 대폭 상향, High-NA는 인텔 양산 투입",
+"\"클러스터의 운명은 송전망에 달렸다\" — 용인은 장거리, 서남권은 지산지소",
+"용인 클러스터 첫 아파트, 8월 분양 — 산단이 도시가 되기 시작했다",
+"공급 부족이 용인 시계를 당긴다 — \"증설 속도 예상보다 빨라질 수도\"",
+"전기가 막히는 곳에 빛이 들어온다 — 3D 광 인터포저와 CPO의 진격",
+"CoWoS가 뭐길래 — TSMC 실적 콜마다 등장하는 그 패키징"
+],
+"three": [
+"TSMC 사상 최대 분기(매출 402억 달러, +36%) + 연간 성장 전망 40%+로 상향 — AI 수요는 실물이다.",
+"그런데 SOX는 6월 고점 대비 -20%, 약세장 진입(7/17) — \"105% 랠리의 피로\"가 실적 서프라이즈를 눌렀다.",
+"ASML 어닝서프라이즈, 연 매출 가이던스 430~450억 유로로 대폭 상향 — High-NA EUV는 인텔 양산 투입."
+],
+"quote": "주가는 2027년을 미리 사서 들고 있었던 것이다",
+"fab": "CoWoS가 뭐길래 — TSMC 실적 콜마다 등장하는 그 패키징"
+},
+"en": {
+"title": "Hot numbers, cooling market",
+"heads": [
+"TSMC's thermometer ran hot — a record quarter and a 40%+ full-year outlook",
+"SOX enters a bear market — -20% confirmed in the week of record earnings",
+"ASML beats — guidance raised sharply, High-NA enters production at Intel",
+"\"A cluster's fate depends on the grid\" — long-distance lines for Yongin, local supply for the southwest",
+"First apartments in the Yongin cluster go on sale in August — the industrial complex starts becoming a town",
+"The shortage pulls Yongin's clock forward — \"expansion may be faster than expected\"",
+"Where electricity gets stuck, light moves in — 3D optical interposers and the advance of CPO",
+"What's so special about CoWoS — the packaging that comes up on every TSMC earnings call"
+],
+"three": [
+"TSMC's record quarter (revenue $40.2 billion, +36%) and a full-year growth outlook raised to 40%+ — AI demand is real.",
+"Yet the SOX is down 20% from its June high and in a bear market (7/17) — \"fatigue from a 105% rally\" outweighed the earnings surprises.",
+"ASML beats, sharply raising full-year revenue guidance to €43–45 billion — High-NA EUV goes into production use at Intel."
+],
+"quote": "The stocks had already bought 2027 and were holding it",
+"fab": "What's so special about CoWoS — the packaging that comes up on every TSMC earnings call"
+},
+"topics": [
+"foundry",
+"packaging",
+"earnings",
+"cluster"
+],
+"terms": [
+"HBM",
+"ADR",
+"컨센서스",
+"가이던스",
+"필라델피아 반도체지수",
+"약세장",
+"EUV",
+"High-NA",
+"첨단 패키징",
+"수율"
+],
+"faq": [
+{
+"q_ko": "TSMC 실적은 좋은데 반도체 주가는 왜 내렸나?",
+"a_ko": "TSMC는 분기 매출 402억 달러로 사상 최대였고 연간 성장 전망을 40%+로 올렸다. 그런데 필라델피아 반도체지수는 6월 고점 대비 -20%로 약세장에 들어갔다. 랠리의 피로가 실적을 눌렀다는 해석이다.",
+"q_en": "Why did chip stocks fall despite strong TSMC results?",
+"a_en": "TSMC posted record revenue of $40.2B and raised its annual growth outlook to 40%+, yet the SOX fell 20% from its June high into a bear market — rally fatigue outweighed results."
+},
+{
+"q_ko": "ASML 실적이 말해 주는 것은?",
+"a_ko": "연 매출 가이던스를 430~450억 유로로 올렸고 High-NA EUV가 인텔 양산에 들어갔다. 장비까지 호황이 확인됐다.",
+"q_en": "What do ASML's results tell us?",
+"a_en": "It raised annual revenue guidance to €43–45 billion and High-NA EUV entered Intel production — the boom reaches equipment too."
+}
+]
+},
+{
+"n": 5,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-05.html",
+"summary_ko": "",
+"summary_en": "The market rebounds within a week, and on July 29 SK hynix's earnings and two-way conversion arrive on the same day.",
+"ko": {
+"title": "모든 길이 수요일로 통한다",
+"heads": [
+"약세장 일주일 만의 복귀 — \"AI 트레이드는 계속된다\"",
+"수요일의 이중 이벤트 — 실적 발표와 전환 개시가 같은 날 온다",
+"삼성, 용인 첫 팹 가동 2029년으로 — \"1~2년 앞당긴다\"",
+"2027 SK하이닉스, 2029 삼성 — 용인의 시간표가 완성되고 있다",
+"\"호남 반도체의 진짜 수혜는 소부장\" — 수혜 순서 논쟁",
+"국내 반도체주도 조정 통과 중 — 수요일이 국내 증시의 방향타",
+"범프가 사라지는 날 — 하이브리드 본딩, 450nm 피치·수율 98%까지 왔다",
+"영업이익률 75%는 어떻게 가능한가 — 다 갚은 집에서 월세 받기"
+],
+"three": [
+"SOX 하루 +5.2% 반등, 마이크론 +12.2% — 약세장 진입 일주일 만에 \"AI 트레이드는 계속된다\".",
+"수요일(7/29) 이중 이벤트 — SK하이닉스 2분기 실적(컨센 영업이익 약 64조 원)과 원주-ADR 양방향 전환이 같은 날.",
+"삼성, 용인 국가산단 첫 팹 가동을 2029년으로 1~2년 단축 — 지난 호 '증설 가속' 전망이 확정 일정이 됐다."
+],
+"quote": "수요일의 숫자 하나가 3주치 논쟁을 끝낸다",
+"fab": "영업이익률 75%는 어떻게 가능한가 — 다 갚은 집에서 월세 받기"
+},
+"en": {
+"title": "All roads lead to Wednesday",
+"heads": [
+"Back a week after the bear market — \"the AI trade goes on\"",
+"Wednesday's double event — earnings and the start of conversion on the same day",
+"Samsung moves its first Yongin fab to 2029 — \"one to two years earlier\"",
+"SK hynix in 2027, Samsung in 2029 — Yongin's timetable takes shape",
+"\"The real beneficiaries of Honam chips are suppliers\" — the debate over who benefits first",
+"Korean chip stocks also working through the correction — Wednesday sets their direction",
+"The day bumps disappear — hybrid bonding reaches 450nm pitch and 98% yield",
+"How a 75% operating margin is possible — collecting rent on a paid-off house"
+],
+"three": [
+"SOX jumps 5.2% in a day and Micron 12.2% — a week after the bear market began, \"the AI trade goes on.\"",
+"A double event on Wednesday (7/29) — SK hynix's Q2 results (consensus operating profit about ₩64 trillion) and two-way common/ADR conversion on the same day.",
+"Samsung pulls the first fab at the Yongin national complex forward 1–2 years to 2029 — last issue's \"faster expansion\" outlook becomes a set schedule."
+],
+"quote": "One number on Wednesday ends three weeks of debate",
+"fab": "How a 75% operating margin is possible — collecting rent on a paid-off house"
+},
+"topics": [
+"packaging",
+"earnings",
+"cluster"
+],
+"terms": [
+"HBM",
+"하이브리드 본딩",
+"ADR",
+"컨센서스",
+"가이던스",
+"필라델피아 반도체지수",
+"약세장",
+"첨단 패키징",
+"수율",
+"클린룸"
+],
+"faq": [
+{
+"q_ko": "7월 29일이 왜 중요했나?",
+"a_ko": "SK하이닉스 2분기 실적(컨센서스 영업이익 약 64조 원)과 원주-ADR 양방향 전환이 같은 날이었다.",
+"q_en": "Why did July 29 matter?",
+"a_en": "SK hynix's Q2 results (consensus operating profit about ₩64 trillion) and the two-way share–ADR conversion fell on the same day."
+},
+{
+"q_ko": "용인 첫 팹은 언제 돌아가나?",
+"a_ko": "보도 기준 삼성은 국가산단 첫 팹 가동을 2029년으로 당겼고(당초 2030~31년), SK하이닉스 용인 첫 팹은 2027년 가동이다.",
+"q_en": "When do the first Yongin fabs start?",
+"a_en": "Per reports, Samsung moved its first national-complex fab to 2029 (from 2030–31), and SK hynix's first Yongin fab starts in 2027."
+}
+]
+},
+{
+"n": 6,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-06.html",
+"summary_ko": "",
+"summary_en": "The light and shade of SK hynix's ₩60.5 trillion, Samsung's first device-segment loss, big tech capex verified — grading last issue's points to watch.",
+"ko": {
+"title": "채점이 끝났다, 시험은 계속된다",
+"heads": [
+"60.5조의 명암 — 사상 최대와 컨센 하회는 공존한다",
+"삼성의 두 얼굴 — 반도체 89.2조, 완제품은 첫 적자",
+"CapEx 검증 통과 — SOX 하루 +8.2%, 15개월 만의 최대 랠리",
+"상반기 두 회사 영업이익 약 190조 — 하반기 CapEx의 실탄이 쌓였다",
+"완제품 적자가 던지는 정책 질문 — 수출 구조의 반도체 쏠림",
+"비트 그로스 — 실적 미스의 범인은 대개 가격이 아니라 '비트'다"
+],
+"three": [
+"SK하이닉스 2분기 영업이익 60.5조 원 — 사상 최대·이익률 76%, 그러나 컨센서스(64조)는 하회.",
+"삼성 확정실적 — 반도체(DS) 영업이익 89.2조 vs 완제품(DX) 8,000억 적자.",
+"빅테크 CapEx 검증 통과 — 아마존 연 $180~190B로 상향, SOX 하루 +8.2% (15개월 최대 랠리)."
+],
+"quote": "'사상 최대'는 더 이상 주가의 안전판이 아니다",
+"fab": "비트 그로스 — 실적 미스의 범인은 대개 가격이 아니라 '비트'다"
+},
+"en": {
+"title": "Grading is done, the test goes on",
+"heads": [
+"The light and shade of ₩60.5 trillion — a record and a consensus miss can coexist",
+"Samsung's two faces — chips at ₩89.2 trillion, devices post their first loss",
+"Capex passes the test — SOX +8.2% in a day, the biggest rally in 15 months",
+"About ₩190 trillion in first-half operating profit at the two companies — ammunition for second-half capex is piling up",
+"A policy question from the device loss — export structure tilting toward chips",
+"Bit growth — the culprit behind an earnings miss is usually bits, not prices"
+],
+"three": [
+"SK hynix Q2 operating profit ₩60.5 trillion — a record with a 76% margin, but below consensus (₩64 trillion).",
+"Samsung final results — chips (DS) operating profit ₩89.2 trillion vs. a ₩800 billion loss in finished devices (DX).",
+"Big tech capex passes the test — Amazon raises to $180–190B a year, SOX +8.2% in a day (biggest rally in 15 months)."
+],
+"quote": "'Record' is no longer a safety net for the stock",
+"fab": "Bit growth — the culprit behind an earnings miss is usually bits, not prices"
+},
+"topics": [
+"price",
+"export",
+"earnings"
+],
+"terms": [
+"HBM",
+"고정거래가",
+"ADR",
+"컨센서스",
+"가이던스",
+"필라델피아 반도체지수",
+"약세장",
+"eSSD",
+"IEDM",
+"수율"
+],
+"faq": [
+{
+"q_ko": "SK하이닉스 2분기는 좋았나 나빴나?",
+"a_ko": "영업이익 60.5조 원, 이익률 76%로 사상 최대였지만 컨센서스 64조 원에는 못 미쳤다.",
+"q_en": "Was SK hynix's Q2 good or bad?",
+"a_en": "Operating profit of ₩60.5 trillion at a 76% margin was a record, but missed the ₩64 trillion consensus."
+},
+{
+"q_ko": "삼성 실적의 \"양면\"이란?",
+"a_ko": "반도체(DS)는 영업이익 89.2조 원, 완제품(DX)은 8,000억 원 적자였다. 메모리 값이 오르면 반도체는 벌고 완제품은 원가 부담을 진다.",
+"q_en": "What are the \"two sides\" of Samsung's results?",
+"a_en": "Chips (DS) earned ₩89.2 trillion while devices (DX) lost ₩0.8 trillion — rising memory prices help one and squeeze the other."
+}
+]
+},
+{
+"n": 7,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-07.html",
+"summary_ko": "",
+"summary_en": "Chip exports at $41 billion (+179%), the earnings call's answer on 2027, and the post-HBM map drawn at FMS 2026.",
+"ko": {
+"title": "수출의 40%가 반도체가 된 날",
+"heads": [
+"반도체 수출 410억 달러 — 6호의 질문이 숫자로 확정됐다",
+"실적 콜이 내놓은 2027년 — 물량은 보였고, 가격은 비공개 영역에 남았다",
+"AMD 데이터센터 매출 2배 — AI 수요의 폭이 엔비디아 밖으로 넓어진다",
+"무역흑자 303억 달러, 14개월 연속 동월 최대 — 쏠림이 만든 협상력",
+"목표주가 470만 원의 시대 — 눈높이가 다시 실적을 앞지르기 시작했다",
+"HBM과 SSD 사이의 빈 칸 — HBF 표준 공개, 그리고 zHBM이라는 컨셉",
+"도마와 냉장고 사이 — 메모리 계층에 새 선반이 생기는 이유"
+],
+"three": [
+"7월 반도체 수출 410억 달러(+179%) — 총수출의 40.3%, 두 달 연속 400억 달러 돌파.",
+"실적 콜의 2027년 답변 — HBM 협상 순조, 빅테크 등 10곳 장기계약, 3분기 매출 \"첫 100조\" 전망.",
+"FMS 2026이 그린 HBM 이후의 지도 — HBF 표준 공개(SK하이닉스·샌디스크), 삼성 zHBM 컨셉."
+],
+"quote": "사이클은 반드시 돌아온다 — 그게 다변화의 마감시한이다",
+"fab": "도마와 냉장고 사이 — 메모리 계층에 새 선반이 생기는 이유"
+},
+"en": {
+"title": "The day chips became 40% of exports",
+"heads": [
+"Chip exports hit $41 billion — Issue 6's question is settled in numbers",
+"The 2027 the earnings call delivered — volume came into view, prices stayed private",
+"AMD data center revenue doubles — AI demand broadens beyond Nvidia",
+"A $30.3 billion trade surplus, 14 straight months of records — bargaining power built by concentration",
+"The era of a ₩4.7 million target price — expectations start outrunning results again",
+"The empty slot between HBM and SSD — the HBF standard unveiled, and a concept called zHBM",
+"Between the cutting board and the fridge — why a new shelf appears in the memory hierarchy"
+],
+"three": [
+"July chip exports $41 billion (+179%) — 40.3% of total exports, above $40 billion for the second month running.",
+"The earnings call's answer on 2027 — HBM negotiations going smoothly, long-term contracts with 10 customers including big tech, Q3 revenue seen topping ₩100 trillion for the first time.",
+"The post-HBM map drawn at FMS 2026 — the HBF standard unveiled (SK hynix, SanDisk) and Samsung's zHBM concept."
+],
+"quote": "The cycle always comes back — that's the deadline for diversification",
+"fab": "Between the cutting board and the fridge — why a new shelf appears in the memory hierarchy"
+},
+"topics": [
+"memory",
+"price",
+"export",
+"earnings",
+"research"
+],
+"terms": [
+"HBM",
+"TSV",
+"고정거래가",
+"장기계약",
+"컨센서스",
+"가이던스",
+"필라델피아 반도체지수",
+"낸드",
+"HBF",
+"첨단 패키징",
+"IEDM",
+"수율",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "7월 반도체 수출은 얼마였나?",
+"a_ko": "410억 달러(+179%)로 총수출의 40.3%였다. 두 달 연속 400억 달러를 넘었다.",
+"q_en": "How much were July chip exports?",
+"a_en": "$41.0 billion (+179%), 40.3% of total exports — above $40 billion for a second month."
+},
+{
+"q_ko": "HBF는 무엇인가?",
+"a_ko": "낸드를 HBM처럼 쌓은 고대역폭 플래시다. SK하이닉스·샌디스크가 최대 512GB·3TB/s 오픈 표준을 공개했다.",
+"q_en": "What is HBF?",
+"a_en": "High-bandwidth flash, stacking NAND like HBM. SK hynix and Sandisk published an open standard of up to 512GB and 3TB/s."
+}
+]
+},
+{
+"n": 8,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-08.html",
+"summary_ko": "",
+"summary_en": "The end of the Q3 contract price debate, the SOX's longest-ever 16-day winning streak, and the first Yongin apartment subscription opening today.",
+"ko": {
+"title": "기울기는 꺾였는데, 연승은 계속된다",
+"heads": [
+"계약가 논쟁의 결말 — 천장이 보이기 시작했다, 바닥도 함께",
+"SOX 16거래일 연승 — 32년 역사에 없던 기록",
+"용인 첫 아파트 청약 개시 — 클러스터 정주 여건의 첫 실측",
+"모바일 D램 +8~13% — 세트 업계의 숨통이 조금 트인다",
+"엔비디아 주간을 앞둔 K-밸류체인 — HBM 수요의 원천 데이터가 온다",
+"12월 샌프란시스코 — IEDM 2026, \"지능 혁명의 심장에 있는 소자들\"",
+"정기구독과 편의점 — 계약가와 현물가는 왜 따로 노는가"
+],
+"three": [
+"3분기 계약가 결말 — D램 +13~18%, NAND +10~15% (TrendForce). 상승은 계속, 기울기는 절반 이하로.",
+"SOX 16거래일 연승 — 32년 지수 역사상 최장, 연승 기간 +38.7%. 엔비디아 시총 4.92조 달러.",
+"용인 클러스터 첫 아파트 청약, 오늘 시작 — 589가구, 전국 1순위 가능, 분양가 상한제."
+],
+"quote": "시장은 지금 상승이 아니라 고원의 길이에 베팅하고 있다",
+"fab": "정기구독과 편의점 — 계약가와 현물가는 왜 따로 노는가"
+},
+"en": {
+"title": "The slope bent, but the streak goes on",
+"heads": [
+"The end of the contract price debate — a ceiling comes into view, and a floor with it",
+"SOX up 16 straight sessions — a record unseen in 32 years",
+"Yongin's first apartment subscriptions open — the first real measure of living conditions in the cluster",
+"Mobile DRAM +8–13% — a little breathing room for device makers",
+"The K-value chain ahead of Nvidia week — the source data for HBM demand is coming",
+"San Francisco in December — IEDM 2026, \"Devices at the Heart of the Intelligence Revolution\"",
+"A subscription and a convenience store — why contract and spot prices move separately"
+],
+"three": [
+"The Q3 contract price verdict — DRAM +13–18%, NAND +10–15% (TrendForce). Still rising, but at less than half the slope.",
+"SOX up 16 straight sessions — the longest in the index's 32-year history, +38.7% over the streak. Nvidia market cap at $4.92 trillion.",
+"Subscriptions for the first Yongin cluster apartments open today — 589 units, open nationwide in the first tier, under a price cap."
+],
+"quote": "The market isn't betting on the rise now — it's betting on the length of the plateau",
+"fab": "A subscription and a convenience store — why contract and spot prices move separately"
+},
+"topics": [
+"memory",
+"price",
+"earnings",
+"cluster",
+"research"
+],
+"terms": [
+"HBM",
+"하이브리드 본딩",
+"범용 D램",
+"고정거래가",
+"현물가",
+"장기계약",
+"가이던스",
+"필라델피아 반도체지수",
+"약세장",
+"CFET",
+"낸드",
+"IEDM",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "3분기 계약가 상승은 어떻게 끝났나?",
+"a_ko": "트렌드포스 기준 D램 +13~18%, 낸드 +10~15%다. 2분기 +58~63%에서 기울기가 절반 아래로 꺾였다.",
+"q_en": "How did Q3 contract prices end up?",
+"a_en": "Per TrendForce, DRAM +13–18% and NAND +10–15% — the slope bent to under half of Q2's +58–63%."
+},
+{
+"q_ko": "용인 첫 아파트 청약은 왜 다뤘나?",
+"a_ko": "589가구 청약은 클러스터 정주 수요를 처음 재는 자리였다. 다음 호에서 결과를 채점했다.",
+"q_en": "Why cover the first Yongin apartment lottery?",
+"a_en": "The 589-unit lottery was the first measure of residential demand around the cluster; the next issue graded the result."
+}
+]
+},
+{
+"n": 9,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-09.html",
+"summary_ko": "",
+"summary_en": "The euphoria of $96.2 billion in revenue, zero China revenue in the guidance, and the reality of a 2.13-to-1 ratio at Yongin's first subscription.",
+"ko": {
+"title": "엔비디아의 밤, 원삼면의 아침",
+"heads": [
+"사이클 베팅의 채점일 — 시장이 이겼다",
+"가이던스 속의 0 — 중국이 실적 모델에서 지워졌다",
+"원삼면의 성적표 — 2.13대 1, 그리고 특별공급 미달",
+"삼전닉스 +3~4% 개장 — 실적에서 주문서까지의 시차를 계산하라",
+"잭슨홀 오늘 개막 — 랠리의 마지막 변수는 금리의 언어다",
+"식당의 오늘 매출은 어제의 장보기가 정한다 — 가이던스의 공정학"
+],
+"three": [
+"엔비디아 매출 962억 달러(+106%), 데이터센터 890억(+117%) — 다음 분기 가이던스는 1,080억 달러.",
+"그 가이던스에 중국 데이터센터 매출은 0 — 수출통제가 세계 1위 기업의 공식 숫자가 됐다.",
+"용인 첫 청약 성적표 — 1순위 2.13대 1, 특별공급은 미달. 정주 수요의 첫 실측은 냉정했다."
+],
+"quote": "팹의 시계는 당겨지는데 도시의 시계는 그대로다",
+"fab": "식당의 오늘 매출은 어제의 장보기가 정한다 — 가이던스의 공정학"
+},
+"en": {
+"title": "Nvidia's night, Wonsam's morning",
+"heads": [
+"The day the cycle bet was graded — the market won",
+"The zero inside the guidance — China erased from the earnings model",
+"Wonsam's report card — 2.13 to 1, and special supply undersubscribed",
+"Samsung and SK hynix open +3–4% — calculate the lag from earnings to order books",
+"Jackson Hole opens today — the last variable for the rally is the language of rates",
+"A restaurant's sales today are set by yesterday's grocery run — the process engineering of guidance"
+],
+"three": [
+"Nvidia revenue $96.2 billion (+106%), data center $89 billion (+117%) — next-quarter guidance of $108 billion.",
+"That guidance includes zero China data center revenue — export controls have become an official number at the world's No. 1 company.",
+"Yongin's first subscription report card — 2.13 to 1 in the first tier, special supply undersubscribed. The first real measure of housing demand was cold."
+],
+"quote": "The fab's clock is speeding up, but the city's clock stays put",
+"fab": "A restaurant's sales today are set by yesterday's grocery run — the process engineering of guidance"
+},
+"topics": [
+"export",
+"earnings",
+"policy",
+"cluster"
+],
+"terms": [
+"HBM",
+"고정거래가",
+"장기계약",
+"컨센서스",
+"가이던스",
+"IEDM",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "엔비디아 실적에서 중국은?",
+"a_ko": "다음 분기 가이던스 1,080억 달러에 중국 데이터센터 매출은 0으로 반영됐다. 수출통제가 회사 공식 숫자에 들어갔다.",
+"q_en": "Where is China in Nvidia's results?",
+"a_en": "Next-quarter guidance of $108 billion assumes zero China data center revenue — export controls are now in the official numbers."
+},
+{
+"q_ko": "용인 첫 청약 결과는?",
+"a_ko": "일반 1순위는 288가구에 616명으로 2.13대 1이었지만, 특별공급은 460가구에 393명으로 미달이었다.",
+"q_en": "How did the first Yongin lottery go?",
+"a_en": "General first-priority drew 616 applicants for 288 units (2.13:1), but special supply was undersubscribed: 393 for 460."
+}
+]
+},
+{
+"n": 10,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-10.html",
+"summary_ko": "",
+"summary_en": "Nvidia's +8.7% tailwind, a new headwind called chip tariffs, and a hawkish Jackson Hole — three winds blew in the same week.",
+"ko": {
+"title": "훈풍이 국경에서 멈췄다",
+"heads": [
+"징크스를 끊은 +8.7% — 미국의 채점은 만점이었다",
+"새 역풍의 이름은 관세 — 통상 리스크의 다음 장이 열렸다",
+"잭슨홀의 새 얼굴 — 워시 의장, 매파로 데뷔하다",
+"-4.45%의 해부 — 차익실현인가, 관세 공포인가",
+"용인 당첨자 발표 완료 — 이제 숫자는 계약률이다",
+"관세는 어디에 붙는가 — 국경을 세 번 넘는 칩의 여정"
+],
+"three": [
+"엔비디아 +8.7% — 실적 발표 직후 하락하던 최근 패턴을 끊은 급등. 미국 시장의 채점은 만점.",
+"그러나 국내는 코스피 -1.79%, 삼성 -3.4%·SK하이닉스 -4.5% — 미국의 반도체 관세 확대 검토가 새 역풍.",
+"잭슨홀의 매파 — 워시 연준 의장 \"인플레 과열\" 발언에 9월 금리 인상 베팅 57%로 급등."
+],
+"quote": "실적 사이클과 정책 사이클이 처음으로 반대를 가리켰다",
+"fab": "관세는 어디에 붙는가 — 국경을 세 번 넘는 칩의 여정"
+},
+"en": {
+"title": "The tailwind stopped at the border",
+"heads": [
+"The +8.7% that broke the jinx — full marks from the U.S.",
+"The new headwind's name is tariffs — the next chapter of trade risk opens",
+"A new face at Jackson Hole — Chair Warsh debuts as a hawk",
+"Dissecting −4.45% — profit-taking, or tariff fear?",
+"Yongin winners announced — now the number is the contract rate",
+"Where does a tariff attach? — a chip's journey across three borders"
+],
+"three": [
+"Nvidia +8.7% — a jump that broke the recent pattern of falling right after earnings. Full marks from the U.S. market.",
+"But at home the KOSPI fell 1.79%, Samsung 3.4% and SK hynix 4.5% — a U.S. review of expanded chip tariffs is the new headwind.",
+"A hawkish Jackson Hole — Fed Chair Warsh's \"overheated inflation\" remarks send bets on a September hike up to 57%."
+],
+"quote": "The earnings cycle and the policy cycle pointed in opposite directions for the first time",
+"fab": "Where does a tariff attach? — a chip's journey across three borders"
+},
+"topics": [
+"earnings",
+"policy",
+"cluster"
+],
+"terms": [
+"HBM",
+"가이던스",
+"약세장",
+"첨단 패키징",
+"IEDM",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "엔비디아는 올랐는데 한국 반도체는 왜 내렸나?",
+"a_ko": "엔비디아는 +8.7%였지만 다음 날 코스피 -1.79%, 삼성 -3.4%, SK하이닉스 -4.5%였다. 차익실현에 미국의 반도체 관세 확대 검토 보도가 겹쳤다.",
+"q_en": "Why did Korean chips fall while Nvidia rose?",
+"a_en": "Nvidia gained 8.7%, but the next day KOSPI fell 1.79%, Samsung 3.4% and SK hynix 4.5% — profit-taking plus reports of wider US chip tariffs."
+},
+{
+"q_ko": "잭슨홀에서 무슨 일이 있었나?",
+"a_ko": "워시 연준 의장의 \"인플레 과열\" 발언에 9월 금리 인상 베팅이 57%로 올랐다.",
+"q_en": "What happened at Jackson Hole?",
+"a_en": "Fed Chair Warsh's \"overheating inflation\" remark lifted bets on a September hike to 57%."
+}
+]
+},
+{
+"n": 11,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-11.html",
+"summary_ko": "",
+"summary_en": "August chip exports hit a record $46.7 billion (+209%), Micron doubles HBM output, and the story of inspection in the stacking era.",
+"ko": {
+"title": "반도체, 수출의 절반이 되어간다",
+"heads": [
+"40%에서 47.5%로 — 두 달 만에 다시 쓴 기록",
+"마이크론의 선전포고 — HBM 캐파 2배, 월 10만 장",
+"TSMC의 새 고민 — \"X-ray로 검사할 수 있게 설계해달라\"",
+"용인 정당계약 오늘 시작 — 2.13대 1의 진짜 성적표가 나온다",
+"중국 몬타지, 삼성·SK하이닉스 CXL 공급망 진입 — 통제 밖에서 자라는 것들",
+"이사 온 장롱 속 그릇 — 뜯지 않고 깨짐을 아는 법"
+],
+"three": [
+"8월 반도체 수출 466.5억 달러(+209%) — 사상 최대 경신, 3개월 연속 400억 돌파, 비중 47.5%.",
+"마이크론, HBM 캐파 연말까지 약 2배(월 10만 장) 추진 보도 — 3강 증산 경쟁의 개막.",
+"TSMC \"HBM·D램을 X-ray 검사 친화적으로 설계해달라\" — 적층 시대의 새 숙제는 검사다."
+],
+"quote": "1조 달러 이정표의 절반이 한 품목에 실려 있다",
+"fab": "이사 온 장롱 속 그릇 — 뜯지 않고 깨짐을 아는 법"
+},
+"en": {
+"title": "Chips are becoming half of exports",
+"heads": [
+"From 40% to 47.5% — a record rewritten in two months",
+"Micron's declaration of war — double HBM capacity, 100,000 wafers a month",
+"TSMC's new worry — \"design it so we can inspect it with X-rays\"",
+"Yongin regular contracts begin today — the real report card on 2.13 to 1",
+"China's Montage enters Samsung and SK hynix's CXL supply chain — what grows outside the controls",
+"Dishes packed deep in the wardrobe after a move — how to know they're broken without unpacking"
+],
+"three": [
+"August chip exports $46.65 billion (+209%) — a new record, above $40 billion for the third straight month, a 47.5% share.",
+"Micron reportedly pushing to roughly double HBM capacity (100,000 wafers a month) by year-end — the capacity race among the big three begins.",
+"TSMC: \"Design HBM and DRAM to be X-ray-inspection friendly\" — the new homework of the stacking era is inspection."
+],
+"quote": "Half of the $1 trillion milestone rides on a single item",
+"fab": "Dishes packed deep in the wardrobe after a move — how to know they're broken without unpacking"
+},
+"topics": [
+"memory",
+"foundry",
+"export",
+"cluster"
+],
+"terms": [
+"HBM",
+"하이브리드 본딩",
+"장기계약",
+"가이던스",
+"첨단 패키징",
+"IEDM",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "8월 반도체 수출 기록은?",
+"a_ko": "466.5억 달러(+209%)로 사상 최대, 총수출의 47.5%였다.",
+"q_en": "What was August's chip export record?",
+"a_en": "$46.65 billion (+209%), an all-time high and 47.5% of total exports."
+},
+{
+"q_ko": "TSMC가 메모리 업체에 요청한 것은?",
+"a_ko": "HBM·D램을 X-ray 검사가 쉽게 설계해 달라는 것이다. 적층이 높아질수록 검사가 새 숙제가 된다.",
+"q_en": "What did TSMC ask memory makers?",
+"a_en": "To design HBM and DRAM to be X-ray inspection friendly — the taller the stack, the more inspection becomes the new task."
+}
+]
+},
+{
+"n": 12,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-12.html",
+"summary_ko": "",
+"summary_en": "Reports of $950 billion in supply contracts for Samsung and SK hynix, plus an IEDM preview special — chips are now in a season of materials change.",
+"ko": {
+"title": "1,390조의 주문서, 12월의 무대",
+"heads": [
+"9,500억 달러의 주문서 — 물량 가시성 서사의 완성판",
+"'실리콘 실드' — 반도체 머니가 국내 경제의 주어가 됐다",
+"이번 주 수요일, 금리의 답 — FOMC가 온다",
+"용인 정당계약 완료(9/7~9) — 계약률 숫자를 기다린다",
+"1,600조 전망의 무게 — 지자체의 숫자가 커질수록 인프라 숙제도 커진다",
+"반도체는 지금 금속을 갈아끼우는 중이다 — 지난 무대가 알려주는 올해의 관전 포인트",
+"소금을 바꾸는 게 아니라 불을 바꾸는 것 — 팹이 금속을 교체하는 일의 무게"
+],
+"three": [
+"삼성·SK하이닉스의 빅테크 AI 반도체 공급 계약, 합산 약 9,500억 달러(1,390조 원) 보도.",
+"'실리콘 실드' — 최대 29조 원의 반도체 성과급·투자금이 지역 경제와 집값을 떠받친다는 분석.",
+"IEDM 채택 통보 완료(9/9), 공개 프로그램은 11월 — 이번 호는 지난 대회 라운드업으로 예습하는 특집."
+],
+"quote": "용인의 시간표와 전력망이 이 주문서의 진짜 담보다",
+"fab": "소금을 바꾸는 게 아니라 불을 바꾸는 것 — 팹이 금속을 교체하는 일의 무게"
+},
+"en": {
+"title": "A ₩1,390 trillion order book, a December stage",
+"heads": [
+"A $950 billion order book — the capstone of the volume visibility story",
+"A \"silicon shield\" — chip money becomes the subject of the domestic economy",
+"The answer on rates this Wednesday — the FOMC is coming",
+"Yongin regular contracts complete (9/7–9) — waiting for the contract rate",
+"The weight of a ₩1,600 trillion outlook — the bigger the local government's number, the bigger the infrastructure homework",
+"Chips are swapping out their metals — what the last stage tells us to watch this year",
+"Not changing the salt but changing the stove — the weight of a fab swapping a metal"
+],
+"three": [
+"Samsung and SK hynix's AI chip supply contracts with big tech reportedly total about $950 billion (₩1,390 trillion).",
+"A \"silicon shield\" — analysis that up to ₩29 trillion in chip bonuses and investment is holding up local economies and home prices.",
+"IEDM acceptance notices are out (9/9); the public program comes in November — this issue is a special that previews it with a round-up of the last conference."
+],
+"quote": "Yongin's timetable and the power grid are the real collateral for this order book",
+"fab": "Not changing the salt but changing the stove — the weight of a fab swapping a metal"
+},
+"topics": [
+"policy",
+"cluster",
+"research"
+],
+"terms": [
+"HBM",
+"장기계약",
+"가이던스",
+"약세장",
+"나노시트",
+"CFET",
+"A14",
+"낸드",
+"몰리브덴",
+"루테늄",
+"텅스텐",
+"IEDM",
+"수율",
+"클린룸"
+],
+"faq": [
+{
+"q_ko": "빅테크와의 공급 계약 규모는?",
+"a_ko": "삼성·SK하이닉스 합산 약 9,500억 달러(1,390조 원)로 보도됐다. 기간·조건은 공개되지 않았다.",
+"q_en": "How big are the big tech supply deals?",
+"a_en": "About $950 billion (₩1,390 trillion) combined for Samsung and SK hynix, as reported; terms were not disclosed."
+},
+{
+"q_ko": "IEDM 예습의 키워드는?",
+"a_ko": "소재 교체다. 텅스텐→몰리브덴, 구리→루테늄, 그리고 5비트 셀.",
+"q_en": "What were the IEDM preview keywords?",
+"a_en": "Materials change: tungsten to molybdenum, copper to ruthenium, and 5-bit cells."
+}
+]
+},
+{
+"n": 13,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-13.html",
+"summary_ko": "",
+"summary_en": "The Fed's first hike in three years, chips that rose anyway, an HBM gap cut in half, and 126 units left over in Yongin.",
+"ko": {
+"title": "금리는 올랐고, 격차는 좁혀졌다",
+"heads": [
+"3년 만의 인상 — '시점'의 불확실성은 끝났고, '레벨'이 남았다",
+"금리가 올랐는데 반도체가 올랐다 — 다만 오른 건 대형주뿐이었다",
+"HBM 격차가 절반으로 — 삼성이 HBM4를 먼저 냈다",
+"126세대 — 계약률은 끝내 공표되지 않았고, 미계약분은 재공급 공고로 드러났다",
+"팹은 늘어나는데 사람이 없다 — 해외 투자설이 끊이지 않는 이유",
+"DRAM의 커패시터가 한계에 닿을 때 — imec이 꺼낸 강유전체 카드",
+"퀄(qual)이라는 관문 — 다 만든 칩이 1년을 더 기다리는 이유"
+],
+"three": [
+"연준이 9월 16일 기준금리를 0.25%p 올려 3.75~4.00%로 — 2023년 7월 이후 첫 인상, 표결은 12대 0.",
+"그런데 반도체는 올랐다 — 필라델피아 반도체지수 +3.14%, 코스피는 21일 7거래일 만에 7000선 탈환.",
+"HBM 점유율 SK하이닉스 50%, 삼성전자 33% — 격차가 한 분기 만에 37%p에서 17%p로 줄었다."
+],
+"quote": "대형사는 현금으로 짓고, 협력사는 이자로 짓는다",
+"fab": "퀄(qual)이라는 관문 — 다 만든 칩이 1년을 더 기다리는 이유"
+},
+"en": {
+"title": "Rates went up, and the gap narrowed",
+"heads": [
+"The first hike in three years — uncertainty over \"timing\" is over, \"level\" remains",
+"Rates went up and chips went up — but only the large caps rose",
+"The HBM gap halves — Samsung shipped HBM4 first",
+"126 units — the contract rate was never announced; the unsold units surfaced in a re-supply notice",
+"Fabs are multiplying but people are missing — why overseas investment talk never stops",
+"When DRAM's capacitor hits its limit — imec plays the ferroelectric card",
+"The gate called qual — why a finished chip waits another year"
+],
+"three": [
+"On September 16 the Fed raised its policy rate by 0.25pp to 3.75–4.00% — the first hike since July 2023, by a 12–0 vote.",
+"And yet chips rose — the Philadelphia Semiconductor Index +3.14%, and on the 21st the KOSPI reclaimed 7,000 for the first time in seven sessions.",
+"HBM share: SK hynix 50%, Samsung Electronics 33% — the gap shrank from 37pp to 17pp in a single quarter."
+],
+"quote": "Big companies build with cash, suppliers build with interest",
+"fab": "The gate called qual — why a finished chip waits another year"
+},
+"topics": [
+"memory",
+"earnings",
+"policy",
+"research"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"현물가",
+"ADR",
+"가이던스",
+"필라델피아 반도체지수",
+"커패시터",
+"낸드",
+"첨단 패키징",
+"IEDM",
+"수율",
+"클린룸",
+"반도체특별법"
+],
+"faq": [
+{
+"q_ko": "미국 금리 인상은 반도체에 어떤 영향을 줬나?",
+"a_ko": "연준은 9월 16일 0.25%p 올려 3.75~4.00%로 했지만 같은 주 필라델피아 반도체지수는 +3.14%였다. 할인율과 주문서가 따로 움직였다.",
+"q_en": "How did the Fed hike affect chips?",
+"a_en": "The Fed raised rates 0.25pp to 3.75–4.00% on Sept 16, yet the SOX rose 3.14% that week — discount rates and order books moved separately."
+},
+{
+"q_ko": "HBM 점유율은 어떻게 바뀌었나?",
+"a_ko": "2분기 SK하이닉스 50%, 삼성 33%로 격차가 한 분기 만에 37%p에서 17%p로 줄었다(카운터포인트, 보도).",
+"q_en": "How did HBM share change?",
+"a_en": "In Q2, SK hynix 50% and Samsung 33% — the gap narrowed from 37pp to 17pp in one quarter (Counterpoint, reported)."
+}
+]
+},
+{
+"n": 14,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-14.html",
+"summary_ko": "",
+"summary_en": "Samsung and SK hynix's Q3 operating profit forecast at ₩190 trillion, server DDR5 lead times of 52 weeks, and tungsten up eightfold. Fab Note: lead times.",
+"ko": {
+"title": "190조의 분기, 52주의 납기",
+"heads": [
+"분기 영업이익 100조 — 한국 제조업이 한 번도 가보지 않은 숫자",
+"주문하고 1년 — 서버 DDR5 리드타임 52주가 말하는 것",
+"텅스텐 여덟 배 — 금속을 바꾸는 이유가 하나 더 늘었다",
+"\"사람이 없다\" — 팹은 늘어나는데 채울 인력이 없다",
+"유리기판 캐리어 2.5배 — HBM4 증산의 국내 소부장 신호",
+"HBM 다음은 HBF — 용량의 병목을 낸드로 푸는 첫 규격",
+"리드타임 52주 — 주방은 이미 꽉 찼고, 메뉴를 바꾸는 데만 두 달이 든다"
+],
+"three": [
+"삼성 111조·SK하이닉스 78조 — 3분기 합산 영업이익 190조 원 전망. 분기 영업이익 100조 돌파는 국내 기업 최초다.",
+"서버용 DDR5 리드타임 최대 52주 — 정상(6주)의 여덟 배. 주문하고 1년을 기다리는 시장이 됐다.",
+"텅스텐 APT 가격 톤당 342달러 → 2,950달러, 1년 7개월 만에 여덟 배."
+],
+"quote": "가격은 협상으로 조정되지만, 납기는 줄일 수 없다",
+"fab": "리드타임 52주 — 주방은 이미 꽉 찼고, 메뉴를 바꾸는 데만 두 달이 든다"
+},
+"en": {
+"title": "A ₩190 trillion quarter, a 52-week lead time",
+"heads": [
+"A ₩100 trillion quarterly operating profit — a number Korean manufacturing has never reached",
+"Order and wait a year — what a 52-week server DDR5 lead time says",
+"Tungsten up eightfold — one more reason to swap metals",
+"\"There are no people\" — fabs are multiplying, but there's no one to staff them",
+"Glass substrate carriers ×2.5 — a domestic supplier signal from HBM4 expansion",
+"After HBM comes HBF — the first spec to solve the capacity bottleneck with NAND",
+"A 52-week lead time — the kitchen is already full, and just changing the menu takes two months"
+],
+"three": [
+"Samsung ₩111 trillion, SK hynix ₩78 trillion — combined Q3 operating profit forecast at ₩190 trillion. A quarterly operating profit above ₩100 trillion would be a first for a Korean company.",
+"Server DDR5 lead times of up to 52 weeks — eight times normal (6 weeks). It's become a market where you order and wait a year.",
+"Tungsten APT price from $342 to $2,950 a ton — eightfold in a year and seven months."
+],
+"quote": "Prices can be adjusted through negotiation, but lead times can't be shortened",
+"fab": "A 52-week lead time — the kitchen is already full, and just changing the menu takes two months"
+},
+"topics": [
+"memory",
+"price",
+"earnings"
+],
+"terms": [
+"HBM",
+"범용 D램",
+"고정거래가",
+"컨센서스",
+"가이던스",
+"리드타임",
+"2나노",
+"낸드",
+"HBF",
+"첨단 패키징",
+"몰리브덴",
+"루테늄",
+"텅스텐",
+"IEDM",
+"TAT"
+],
+"faq": [
+{
+"q_ko": "3분기 두 회사 영업이익 전망은?",
+"a_ko": "와이즈리포트 컨센서스로 삼성 111.4조, SK하이닉스 78.1조, 합산 약 190조 원이다. 확정치가 아니다.",
+"q_en": "What is the Q3 operating profit outlook for both?",
+"a_en": "WISEreport consensus: Samsung ₩111.4 trillion, SK hynix ₩78.1 trillion, about ₩190 trillion combined — not final."
+},
+{
+"q_ko": "텅스텐 값은 왜 중요한가?",
+"a_ko": "APT 가격이 톤당 342.50달러에서 2,950달러로 8배 넘게 올랐다. 금속 교체의 이유가 성능만이 아니라 공급망이라는 뜻이다.",
+"q_en": "Why does tungsten matter?",
+"a_en": "APT rose from $342.50 to $2,950 per ton, over 8× — the reason to switch metals is supply chain, not just performance."
+}
+]
+},
+{
+"n": 15,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-15.html",
+"summary_ko": "",
+"summary_en": "September chip exports at $60.3 billion, a 49.86% share, Micron beats guidance, and the eve of Samsung's ₩100 trillion. Fab Note: bit growth and ASP.",
+"ko": {
+"title": "절반까지, 0.14%p",
+"heads": [
+"603억 달러 — 한 품목이 나라 수출의 절반에 닿았다",
+"마이크론, 채점표 통과 — 그리고 \"2027년은 이미 팔렸다\"",
+"100조의 전야 — 삼성 잠정실적은 10월 8일",
+"연간 수출 1조 달러 — 11월에 닿는다는 전망, 그리고 그 뒤",
+"용인 126세대, 정당계약 10월 1일 진행 — 결과는 또 미공표",
+"베이스 다이 — 메모리 회사가 파운드리를 고르는 시대",
+"262.8%는 물량이 아니다 — 팹은 달러가 아니라 비트를 만든다"
+],
+"three": [
+"9월 반도체 수출 603억 달러(+262.8%) — 단일 품목 최초로 월 600억 달러를 넘었다. 전체 수출 1,209.4억 달러의 49.86%.",
+"마이크론 회계 4분기 매출 542.3억 달러 — 7호가 기록한 가이던스 500억을 넘겼고, 다음 분기 가이던스는 615억이다.",
+"삼성전자 3분기 영업이익 컨센서스 108조 원 — 잠정실적 발표는 10월 8일, 100조 클럽 진입 여부는 다음 호에서 채점한다."
+],
+"quote": "공급이 부족한 게 아니라, 생산되기 전에 예약돼 사라진다",
+"fab": "262.8%는 물량이 아니다 — 팹은 달러가 아니라 비트를 만든다"
+},
+"en": {
+"title": "0.14 points short of half",
+"heads": [
+"$60.3 billion — one item reaches half the nation's exports",
+"Micron passes the scorecard — and \"2027 is already sold\"",
+"The eve of ₩100 trillion — Samsung's preliminary results on October 8",
+"$1 trillion in annual exports — an outlook of reaching it in November, and what comes after",
+"Yongin's 126 units: regular contracts held October 1 — results unannounced again",
+"The base die — an era when memory companies choose their foundry",
+"262.8% isn't volume — fabs make bits, not dollars"
+],
+"three": [
+"September chip exports $60.3 billion (+262.8%) — the first single item to top $60 billion in a month. 49.86% of total exports of $120.94 billion.",
+"Micron fiscal Q4 revenue $54.23 billion — above the $50 billion guidance recorded in Issue 7, with next-quarter guidance of $61.5 billion.",
+"Samsung Electronics Q3 operating profit consensus ₩108 trillion — preliminary results come October 8, and whether it joins the ₩100 trillion club will be graded next issue."
+],
+"quote": "Supply isn't short — it's booked and gone before it's produced",
+"fab": "262.8% isn't volume — fabs make bits, not dollars"
+},
+"topics": [
+"memory",
+"foundry",
+"export",
+"earnings",
+"cluster"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"하이브리드 본딩",
+"범용 D램",
+"평균판매가격",
+"컨센서스",
+"가이던스",
+"매출총이익률",
+"리드타임",
+"나노시트",
+"2나노",
+"첨단 패키징",
+"IEDM",
+"수율"
+],
+"faq": [
+{
+"q_ko": "9월 반도체 수출이 특별한 이유는?",
+"a_ko": "603억 달러로 단일 품목 최초 월 600억 달러를 넘었고, 비중은 49.86%로 절반까지 0.14%p 남았다.",
+"q_en": "Why was September special?",
+"a_en": "At $60.3 billion, the first single item above $60 billion a month, with a 49.86% share — 0.14pp short of half."
+},
+{
+"q_ko": "마이크론 실적의 핵심은?",
+"a_ko": "회계 4분기 매출 542.3억 달러로 가이던스 500억을 넘었고, 2027년 물량 75% 이상이 이미 계약됐다.",
+"q_en": "What was key in Micron's results?",
+"a_en": "Fiscal Q4 revenue of $54.23 billion beat $50 billion guidance, and over 75% of 2027 volume is already contracted."
+}
+]
+},
+{
+"n": 16,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-16.html",
+"summary_ko": "",
+"summary_en": "Samsung's Q3 operating profit of ₩107.4 trillion — and the stock fell. Eight straight sessions of foreign selling, doubts about margin durability, and a record quarter for TSMC.",
+"ko": {
+"title": "107조를 벌고, 2.42% 내렸다",
+"heads": [
+"107조4,000억 — 숫자를 해부하면 보이는 것",
+"외국인은 왜 팔았나 — 사이클의 정점에서 파는 사람들",
+"TSMC도 사상 최대 — AI 수요의 교차 검증",
+"15조 자사주로도 못 막은 매도 — 주주환원의 한계가 드러난 주간",
+"10월 말, 진짜 발표가 남았다 — 사업부별 숫자와 컨퍼런스콜",
+"High-NA를 살 것인가, 공정 스텝을 더 쓸 것인가",
+"영업이익률 55% — 비용은 이미 다 치렀고, 그 위는 전부 남는다"
+],
+"three": [
+"삼성전자 3분기 잠정 영업이익 107조4,000억 원(+782.5%), 매출 195조 원. 분기 영업이익 100조를 넘은 테크 기업은 처음이다.",
+"그날 주가는 2.42% 내린 26만2,000원. 외국인은 9월 28일 이후 8거래일 연속 4조1,628억 원을 순매도했다.",
+"TSMC 3분기 매출 1조4,900억 대만달러로 분기 사상 최대(+51%), 시장 전망 1조4,600억을 상회."
+],
+"quote": "업황을 의심한 게 아니다. 이 마진이 계속될지를 의심했다",
+"fab": "영업이익률 55% — 비용은 이미 다 치렀고, 그 위는 전부 남는다"
+},
+"en": {
+"title": "It earned ₩107 trillion and fell 2.42%",
+"heads": [
+"₩107.4 trillion — what you see when you dissect the number",
+"Why did foreign investors sell? — those who sell at the cycle's peak",
+"TSMC hits a record too — cross-checking AI demand",
+"Selling even a ₩15 trillion buyback couldn't stop — a week that exposed the limits of shareholder returns",
+"Late October, the real announcement is still to come — numbers by business and the conference call",
+"Buy High-NA, or use more process steps?",
+"A 55% operating margin — the costs are already paid, and everything above them is kept"
+],
+"three": [
+"Samsung Electronics Q3 preliminary operating profit ₩107.4 trillion (+782.5%), revenue ₩195 trillion. The first tech company to top ₩100 trillion in quarterly operating profit.",
+"That day the stock fell 2.42% to ₩262,000. Foreign investors were net sellers of ₩4.1628 trillion over eight straight sessions since September 28.",
+"TSMC Q3 revenue NT$1.49 trillion, a quarterly record (+51%), above the market forecast of NT$1.46 trillion."
+],
+"quote": "They didn't doubt the industry. They doubted whether this margin would last",
+"fab": "A 55% operating margin — the costs are already paid, and everything above them is kept"
+},
+"topics": [
+"foundry",
+"earnings"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"컨센서스",
+"리드타임",
+"EUV",
+"High-NA",
+"멀티패터닝",
+"2나노",
+"A14",
+"IEDM",
+"수율",
+"클린룸",
+"TAT"
+],
+"faq": [
+{
+"q_ko": "삼성 3분기 잠정실적은?",
+"a_ko": "영업이익 107.4조 원, 매출 195조 원. 분기 영업이익 100조를 넘은 첫 테크 기업이다.",
+"q_en": "What were Samsung's Q3 preliminary results?",
+"a_en": "Operating profit of ₩107.4 trillion on ₩195 trillion revenue — the first tech company above ₩100 trillion in a quarter."
+},
+{
+"q_ko": "그런데 주가는 왜 내렸나?",
+"a_ko": "그날 2.42% 내린 26만2,000원이었다. 외국인은 8거래일 연속 순매도했고, \"높은 마진의 지속성에 대한 의구심\"이라는 분석이 나왔다(보도).",
+"q_en": "Then why did the stock fall?",
+"a_en": "It fell 2.42% to ₩262,000; foreigners sold for eight straight sessions, with analysts citing doubts about how long high margins last (reported)."
+}
+]
+},
+{
+"n": 17,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-17.html",
+"summary_ko": "",
+"summary_en": "TSMC beat guidance, yet its gross margin came down. The culprit: the 2nm ramp. ASML posts a record, with High-NA volume production around 2030.",
+"ko": {
+"title": "2나노가 먹은 마진",
+"heads": [
+"66.4% — 잘 팔고도 마진이 깎이는 분기",
+"가격은 오르는데 기울기가 꺾였다 — 메모리 계약가의 변곡",
+"CXMT가 주가는 흔들었지만 가격은 못 흔들었다",
+"잊고 있던 변수, 환율 — 전망치를 깎은 두 번째 이유",
+"내년 합산 영업이익 964조 — 숫자가 커질수록 커지는 기저",
+"ASML — \"2028년까지 수요가 공급을 앞지른다\", High-NA 양산은 2030년경",
+"램프업 — 새 노드가 처음 1년 동안 돈을 까먹는 이유"
+],
+"three": [
+"TSMC 3분기 매출 467.2억 달러로 가이던스 상단을 2.0% 상회, 순이익 +68.7%. 그런데 매출총이익률은 66.4%로 하락했다.",
+"3분기 D램·낸드 계약가는 각각 20% 가까이 올랐지만, 상승폭은 2분기보다 줄었다.",
+"ASML 3분기 매출 116.6억 유로로 사상 최대, 연간 전망 하단 상향. High-NA는 분기 1대 팔렸고 양산 도입은 2030년경으로 제시됐다."
+],
+"quote": "가격이 떨어지는 것과 상승률이 줄어드는 것은 다른 사건이다",
+"fab": "램프업 — 새 노드가 처음 1년 동안 돈을 까먹는 이유"
+},
+"en": {
+"title": "The margin 2nm ate",
+"heads": [
+"66.4% — a quarter of selling well yet shaving margin",
+"Prices are rising but the slope bent — an inflection in memory contract prices",
+"CXMT shook the stocks but not the prices",
+"The forgotten variable, the exchange rate — the second reason forecasts were cut",
+"₩964 trillion in combined operating profit next year — the bigger the number, the bigger the base",
+"ASML — \"Demand will outrun supply through 2028,\" High-NA volume production around 2030",
+"The ramp — why a new node loses money in its first year"
+],
+"three": [
+"TSMC Q3 revenue $46.72 billion, 2.0% above the top of guidance, net income +68.7%. Yet gross margin fell to 66.4%.",
+"Q3 DRAM and NAND contract prices each rose nearly 20%, but by less than in Q2.",
+"ASML Q3 revenue €11.66 billion, a record, with the low end of its annual outlook raised. One High-NA tool sold in the quarter, and volume adoption was put at around 2030."
+],
+"quote": "Prices falling and the rate of increase shrinking are different events",
+"fab": "The ramp — why a new node loses money in its first year"
+},
+"topics": [
+"memory",
+"price",
+"foundry",
+"earnings"
+],
+"terms": [
+"HBM",
+"범용 D램",
+"고정거래가",
+"현물가",
+"컨센서스",
+"가이던스",
+"매출총이익률",
+"리드타임",
+"EUV",
+"High-NA",
+"2나노",
+"낸드",
+"IEDM",
+"램프업",
+"수율"
+],
+"faq": [
+{
+"q_ko": "TSMC 매출총이익률은 왜 내렸나?",
+"a_ko": "3분기 66.4%로 내려갔다. 2나노 초기 램프업 영향이다.",
+"q_en": "Why did TSMC's gross margin fall?",
+"a_en": "To 66.4% in Q3, due to the early 2nm ramp."
+},
+{
+"q_ko": "High-NA는 언제 양산에 들어가나?",
+"a_ko": "ASML은 분기 1대를 팔았고 양산 도입은 2030년경으로 제시했다.",
+"q_en": "When does High-NA enter production?",
+"a_en": "ASML sold one in the quarter and pointed to around 2030 for production adoption."
+}
+]
+},
+{
+"n": 18,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-18.html",
+"summary_ko": "",
+"summary_en": "Next year's memory market seen at ₩2,015 trillion, mobile DRAM seen up 30% as servers fight over LPDDR, and demands for 10-year supply contracts through 2035.",
+"ko": {
+"title": "서버가 폰의 D램까지 가져간다",
+"heads": [
+"2년 만에 7배 — 숫자가 클수록 전제를 봐야 한다",
+"서버가 폰의 메모리를 사간다 — LPDDR 쟁탈전",
+"2035년까지 10년 — 계약이 길어지고, 캐파는 잠겨 있다",
+"용인 360조의 시간표 — 착공 2027년, 첫 가동 2029년 10월",
+"확정 실적은 이번 주 — 그리고 컨센서스는 또 내려왔다",
+"LPDDR-PIM — 메모리가 계산을 시작한다",
+"비트당 원가 — 30년 동안 공짜로 싸지던 것이 멈췄다"
+],
+"three": [
+"내년 글로벌 메모리 시장 1조5,188억 달러(약 2,015조 원) 전망 — 올해 대비 +60%, 작년 대비 약 7배.",
+"서버 업체들이 모바일용 LPDDR 확보 경쟁에 뛰어들면서, 모바일 D램은 내년 1분기 전 분기 대비 30% 이상 상승 전망.",
+"일부 고객사는 2035년까지 10년간 공급을 보장하는 계약을 요구하고 있다."
+],
+"quote": "건물은 미리 짓고, 장비는 계약을 받고 넣는다",
+"fab": "비트당 원가 — 30년 동안 공짜로 싸지던 것이 멈췄다"
+},
+"en": {
+"title": "Servers are taking phones' DRAM too",
+"heads": [
+"7× in two years — the bigger the number, the more you need to look at the assumptions",
+"Servers buy phones' memory — the scramble for LPDDR",
+"Ten years to 2035 — contracts are getting longer, and capacity is locked",
+"The timetable for Yongin's ₩360 trillion — groundbreaking in 2027, first operation in October 2029",
+"Final results this week — and consensus came down again",
+"LPDDR-PIM — memory starts computing",
+"Cost per bit — what got cheaper for free for 30 years has stopped"
+],
+"three": [
+"Next year's global memory market forecast at $1.5188 trillion (about ₩2,015 trillion) — +60% from this year, about 7× last year.",
+"As server makers join the race for mobile LPDDR, mobile DRAM is forecast to rise more than 30% quarter on quarter in Q1 next year.",
+"Some customers are demanding contracts that guarantee supply for 10 years, through 2035."
+],
+"quote": "Build the buildings in advance, install the tools once the contract is signed",
+"fab": "Cost per bit — what got cheaper for free for 30 years has stopped"
+},
+"topics": [
+"memory",
+"earnings",
+"cluster"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"범용 D램",
+"고정거래가",
+"장기계약",
+"평균판매가격",
+"컨센서스",
+"리드타임",
+"High-NA",
+"2나노",
+"3D D램",
+"커패시터",
+"LPDDR",
+"PIM",
+"첨단 패키징",
+"IEDM",
+"램프업"
+],
+"faq": [
+{
+"q_ko": "내년 메모리 시장은 얼마나 커지나?",
+"a_ko": "대신증권 전망으로 1조5,188억 달러, 올해 9,496억 대비 +60%다. 전망치이며 확정이 아니다.",
+"q_en": "How big will next year's memory market be?",
+"a_en": "Daishin Securities forecasts $1.5188 trillion, +60% from this year's $949.6 billion — a forecast, not final."
+},
+{
+"q_ko": "10년 공급 계약이 왜 나오나?",
+"a_ko": "일부 고객사가 2035년까지 공급 보장을 요구한다. 15호의 2027년 75% 선계약이 10년 단위로 길어진 셈이다(보도).",
+"q_en": "Why are 10-year supply deals appearing?",
+"a_en": "Some customers want supply guaranteed through 2035 — the 2027 forward contracts of Issue 15 stretched to a decade (reported)."
+}
+]
+},
+{
+"n": 19,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-19.html",
+"summary_ko": "",
+"summary_en": "Samsung's DS operating profit of ₩106.5 trillion is 99% of the company total, SK hynix tops ₩100 trillion in quarterly revenue for the first time, and October's chip export share is 49% again.",
+"ko": {
+"title": "삼성전자의 99%",
+"heads": [
+"DS 106.5조 — 전자회사가 반도체 회사가 된 분기",
+"83조를 벌고 40조가 남았다 — 환율이 가져간 32조",
+"또 49% — 절반 앞에서 두 번 멈췄다",
+"주주환원 100조 — 16호의 질문에 회사가 내놓은 답",
+"반도체 76조 투자 — \"장비는 계약 받고\" 전략의 실제 숫자",
+"72%와 80% 사이 — 같은 호황인데 이익률이 다른 이유"
+],
+"three": [
+"삼성전자 DS 부문 영업이익 106조5,000억 원 — 전사 107조4,405억 원의 99.1%. DX 부문은 8,000억 원 적자였다.",
+"SK하이닉스 분기 매출 첫 100조 돌파(104조6,155억), 영업이익 83조3,338억으로 영업이익률 79.7%.",
+"10월 반도체 수출 564억4,000만 달러(+259.4%), 전체 수출의 49.0%."
+],
+"quote": "수율도 가동률도 가격도 좋았다. 32조는 공장 밖에서 사라졌다",
+"fab": "72%와 80% 사이 — 같은 호황인데 이익률이 다른 이유"
+},
+"en": {
+"title": "99% of Samsung Electronics",
+"heads": [
+"DS at ₩106.5 trillion — the quarter an electronics company became a chip company",
+"It earned ₩83 trillion and kept ₩40 trillion — the ₩32 trillion exchange rates took",
+"49% again — stopped short of half twice",
+"₩100 trillion in shareholder returns — the company's answer to Issue 16's question",
+"₩76 trillion in chip investment — the real numbers behind the \"tools after contracts\" strategy",
+"Between 72% and 80% — why margins differ in the same boom"
+],
+"three": [
+"Samsung Electronics DS operating profit ₩106.5 trillion — 99.1% of the company's ₩107.4405 trillion. The DX division lost ₩800 billion.",
+"SK hynix tops ₩100 trillion in quarterly revenue for the first time (₩104.6155T), with operating profit of ₩83.3338T for a 79.7% operating margin.",
+"October chip exports $56.44 billion (+259.4%), 49.0% of total exports."
+],
+"quote": "Yield, utilization and prices were all good. The ₩32 trillion vanished outside the factory",
+"fab": "Between 72% and 80% — why margins differ in the same boom"
+},
+"topics": [
+"export",
+"earnings"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"고정거래가",
+"장기계약",
+"컨센서스",
+"매출총이익률",
+"High-NA",
+"2나노",
+"낸드",
+"PIM",
+"IEDM",
+"램프업",
+"수율"
+],
+"faq": [
+{
+"q_ko": "SK하이닉스 영업이익과 순이익 차이는 왜 컸나?",
+"a_ko": "영업이익 83.3조, 순이익 39.8조 원이다. 순영업외비용 32.6조 원이 환율 등으로 빠졌다.",
+"q_en": "Why the big gap between SK hynix's operating and net profit?",
+"a_en": "Operating profit ₩83.3 trillion vs net ₩39.8 trillion — ₩32.6 trillion of net non-operating expense, mainly FX."
+},
+{
+"q_ko": "10월 반도체 비중은?",
+"a_ko": "49.0%로 9월 49.86%보다 내려와 두 달 연속 절반 문턱에서 멈췄다.",
+"q_en": "What was October's chip share?",
+"a_en": "49.0%, down from September's 49.86% — stopping at the halfway line for a second month."
+}
+]
+},
+{
+"n": 20,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-20.html",
+"summary_ko": "",
+"summary_en": "Reports that Nvidia asked TSMC to make 3D DRAM, DRAM whose value per area has overtaken 2nm, and the IEDM 2026 program release.",
+"ko": {
+"title": "파운드리가 메모리를 넘본다",
+"heads": [
+"엔비디아가 TSMC에 D램을 부탁했다",
+"면적당 가치가 뒤집혔다 — D램이 2나노보다 비싸진 순간",
+"협력사가 경쟁자가 될 때 — SK하이닉스의 비대칭 노출",
+"1조 달러까지 700억 — 기록은 이달 안에 나온다",
+"TSMC 10월 매출은 내일 — 4분기 가이던스의 첫 확인",
+"IEDM 2026 — 12월의 무대, 주제는 \"지능 혁명의 중심에 있는 소자\"",
+"3D D램 — 낸드는 30년 전에 누웠는데, D램은 왜 못 눕나"
+],
+"three": [
+"엔비디아 요청으로 TSMC가 3D D램 생산을 검토하기 시작했다는 보도(디인포메이션 11.6). 결정된 사안은 아니다.",
+"배경은 가격이다 — 최신 1b D램의 면적당 가치가 TSMC 2나노(N2) 웨이퍼 가격을 50% 이상 웃돈다는 분석.",
+"IEDM 2026 프로그램이 공개됐다 — 12월 12~16일 샌프란시스코, 주제는 \"지능 혁명의 중심에 있는 소자\"."
+],
+"quote": "협상에서는 실제로 쓸 카드보다 쓸 수 있다고 믿게 만드는 카드가 작동한다",
+"fab": "3D D램 — 낸드는 30년 전에 누웠는데, D램은 왜 못 눕나"
+},
+"en": {
+"title": "Foundry eyes memory",
+"heads": [
+"Nvidia asked TSMC for DRAM",
+"Value per area flipped — the moment DRAM became more expensive than 2nm",
+"When a partner becomes a competitor — SK hynix's asymmetric exposure",
+"$70 billion to $1 trillion — the record comes this month",
+"TSMC October revenue tomorrow — the first check on Q4 guidance",
+"IEDM 2026 — the December stage, under the theme \"Devices at the Heart of the Intelligence Revolution\"",
+"3D DRAM — NAND lay down 30 years ago, so why can't DRAM?"
+],
+"three": [
+"Reports that TSMC has begun reviewing 3D DRAM production at Nvidia's request (The Information, 11.6). Nothing has been decided.",
+"The backdrop is price — analysis that the latest 1b DRAM's value per area exceeds TSMC's 2nm (N2) wafer price by more than 50%.",
+"The IEDM 2026 program is out — December 12–16 in San Francisco, under the theme \"Devices at the Heart of the Intelligence Revolution.\""
+],
+"quote": "In negotiations, the card you make them believe you'll play works more often than the card you'll actually play",
+"fab": "3D DRAM — NAND lay down 30 years ago, so why can't DRAM?"
+},
+"topics": [
+"memory",
+"price",
+"foundry",
+"earnings",
+"research"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"고정거래가",
+"현물가",
+"ADR",
+"가이던스",
+"EUV",
+"High-NA",
+"CFET",
+"2나노",
+"3D D램",
+"커패시터",
+"리프레시",
+"낸드",
+"LPDDR",
+"PIM",
+"첨단 패키징",
+"몰리브덴",
+"루테늄",
+"텅스텐",
+"IEDM",
+"램프업",
+"수율"
+],
+"faq": [
+{
+"q_ko": "TSMC가 D램을 만든다는 보도는 사실인가?",
+"a_ko": "엔비디아 요청으로 검토를 시작했다는 보도(디인포메이션 11.6)이며 결정된 사안은 아니다. TSMC는 로직 파운드리에 집중한다고 답했다.",
+"q_en": "Is TSMC making DRAM?",
+"a_en": "A report (The Information, 11.6) said it began reviewing 3D DRAM at Nvidia's request; nothing is decided, and TSMC said it focuses on logic foundry."
+},
+{
+"q_ko": "왜 D램이 파운드리에 매력적인가?",
+"a_ko": "최신 1b D램의 면적당 가치가 mm²당 0.654달러로 TSMC 2나노 웨이퍼 가격을 50% 넘게 웃돈다는 분석이 있다(현물가 기준 추정).",
+"q_en": "Why would DRAM attract a foundry?",
+"a_en": "An analysis put 1b DRAM at $0.654 per mm², more than 50% above TSMC 2nm wafer value (spot-price estimate)."
+}
+]
+},
+{
+"n": 21,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-21.html",
+"summary_ko": "",
+"summary_en": "TSMC's October revenue hits a monthly record, $36.3 billion left to $1 trillion in exports, and Q4 memory contract prices slowing for commodity parts while rising overall.",
+"ko": {
+"title": "웨이퍼는 늘었다",
+"heads": [
+"TSMC 10월, 월간 사상 최대 — 9월의 -0.6%는 계절이었다",
+"1조 달러까지 363억 — 그리고 반도체는 또 49.7%",
+"둔화와 확대가 같이 온 분기 — 그리고 장기계약의 대가",
+"열흘에 7조6,000억 — 외국인 매도가 다시 반도체에 몰렸다",
+"HBM4 점유율 전망 54% 대 28% — 세대가 바뀌면 숫자도 바뀐다",
+"10월 매출은 8월의 웨이퍼다 — 월 매출을 읽을 때의 시차"
+],
+"three": [
+"TSMC 10월 매출 5,868억9,000만 대만달러로 월간 사상 최대 — 전년 동월 +59.7%, 전월 +14.7%.",
+"11월 10일까지 올해 누적 수출 9,637억 달러 — 1조 달러까지 363억 달러 남았다.",
+"4분기 범용 D램 계약가 +10~15%로 3분기(13~18%)보다 둔화, 그런데 HBM 포함 전체 D램은 +15~20%로 확대."
+],
+"quote": "장기계약은 상승기에 공급사가 덜 받는다는 뜻이기도 하다",
+"fab": "10월 매출은 8월의 웨이퍼다 — 월 매출을 읽을 때의 시차"
+},
+"en": {
+"title": "Wafers did grow",
+"heads": [
+"TSMC's October, a monthly record — September's −0.6% was seasonal",
+"$36.3 billion to $1 trillion — and chips at 49.7% again",
+"A quarter of slowing and widening at once — and the price of long-term contracts",
+"₩7.6 trillion in ten days — foreign selling converges on chips again",
+"HBM4 share forecast 54% vs. 28% — when the generation changes, the numbers change",
+"October revenue is August's wafers — the lag in reading monthly revenue"
+],
+"three": [
+"TSMC October revenue NT$586.89 billion, a monthly record — +59.7% year on year, +14.7% month on month.",
+"Cumulative exports through November 10 at $963.7 billion — $36.3 billion left to $1 trillion.",
+"Q4 commodity DRAM contract prices +10–15%, slower than Q3 (13–18%), but overall DRAM including HBM widens to +15–20%."
+],
+"quote": "Long-term contracts also mean suppliers get paid less in an upswing",
+"fab": "October revenue is August's wafers — the lag in reading monthly revenue"
+},
+"topics": [
+"memory",
+"price",
+"foundry",
+"export",
+"earnings"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"범용 D램",
+"고정거래가",
+"장기계약",
+"가이던스",
+"리드타임",
+"2나노",
+"3D D램",
+"낸드",
+"첨단 패키징",
+"IEDM",
+"TAT"
+],
+"faq": [
+{
+"q_ko": "TSMC 10월 매출은?",
+"a_ko": "5,868.9억 대만달러로 월간 사상 최대다. 전년 동월 +59.7%, 전월 +14.7%.",
+"q_en": "What was TSMC's October revenue?",
+"a_en": "NT$586.89 billion, a monthly record: +59.7% YoY, +14.7% MoM."
+},
+{
+"q_ko": "범용 D램 둔화인데 전체는 왜 확대인가?",
+"a_ko": "4분기 범용 D램은 +10~15%로 둔화했지만 HBM 포함 전체는 +15~20%다. 비싼 제품 비중이 평균을 끌어올린다.",
+"q_en": "Why does total DRAM accelerate while commodity slows?",
+"a_en": "Q4 commodity DRAM slows to +10–15%, but all DRAM including HBM is +15–20% — the pricier mix lifts the average."
+}
+]
+},
+{
+"n": 22,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-22.html",
+"summary_ko": "",
+"summary_en": "Korea becomes the fourth country to reach $1 trillion in exports — but without chips, its rank falls from 5th to 8th. Chips' share for November 1–20: 49.7%.",
+"ko": {
+"title": "반도체를 빼면 8위",
+"heads": [
+"1조 달러, 세계 네 번째",
+"반도체를 빼면 8위 — 성분표가 공개된 주간",
+"11월 1~20일 774억 달러 — 네 번째로 멈춘 49.7%",
+"반대편 사실 — 비반도체 수출도 20년 만에 가장 빨리 늘었다",
+"\"반도체 같은 업종이 또 있을지 걱정\" — 주무 장관의 자각",
+"메모리는 왜 사이클을 타나 — 다 똑같은 물건이기 때문이다"
+],
+"three": [
+"11월 19일 오후 2시 9분, 연간 수출 1조 달러 돌파 — 미국·독일·중국에 이어 세계 네 번째.",
+"반도체를 빼면 순위가 5위에서 8위로 — 1~7월 비반도체 수출 4,136억 달러로 멕시코·이탈리아·일본에 뒤진다.",
+"11월 1~20일 수출 774억 달러(+101.5%), 반도체 384억6,600만 달러(+294.4%)로 비중 49.7%."
+],
+"quote": "기록을 깎아내릴 일은 아니다. 다만 정책의 시간표는 그 다음 날부터다",
+"fab": "메모리는 왜 사이클을 타나 — 다 똑같은 물건이기 때문이다"
+},
+"en": {
+"title": "Take out chips and it's No. 8",
+"heads": [
+"$1 trillion, fourth in the world",
+"Take out chips and it's No. 8 — the week the nutrition label was published",
+"$77.4 billion for November 1–20 — 49.7%, stopped for the fourth time",
+"The other side — non-chip exports also grew at their fastest in 20 years",
+"\"I worry whether there will be another industry like chips\" — the minister in charge is aware",
+"Why does memory ride cycles? Because it's all the same thing"
+],
+"three": [
+"At 2:09 p.m. on November 19, annual exports top $1 trillion — the fourth country in the world after the U.S., Germany and China.",
+"Take out chips and the rank falls from 5th to 8th — January–July non-chip exports of $413.6 billion trail Mexico, Italy and Japan.",
+"November 1–20 exports $77.4 billion (+101.5%), chips $38.466 billion (+294.4%) for a 49.7% share."
+],
+"quote": "There's no reason to belittle the record. But policy's timetable starts the next day",
+"fab": "Why does memory ride cycles? Because it's all the same thing"
+},
+"topics": [
+"memory",
+"export"
+],
+"terms": [
+"HBM",
+"고정거래가",
+"장기계약",
+"평균판매가격",
+"매출총이익률",
+"High-NA",
+"2나노",
+"3D D램",
+"낸드",
+"PIM",
+"몰리브덴",
+"루테늄",
+"텅스텐",
+"IEDM",
+"램프업"
+],
+"faq": [
+{
+"q_ko": "수출 1조 달러는 언제 넘었나?",
+"a_ko": "11월 19일 오후 2시 9분. 미국·독일·중국에 이어 세계 네 번째다.",
+"q_en": "When did exports pass $1 trillion?",
+"a_en": "At 2:09 p.m. on November 19 — fourth in the world after the US, Germany and China."
+},
+{
+"q_ko": "반도체를 빼면 한국 수출은?",
+"a_ko": "순위가 5위에서 8위로 내려간다. 1~7월 비반도체 수출 4,136억 달러로 멕시코·이탈리아·일본에 뒤진다(WTO·UN Comtrade).",
+"q_en": "What are Korean exports without chips?",
+"a_en": "The rank drops from 5th to 8th: $413.6 billion of non-chip exports in Jan–Jul trails Mexico, Italy and Japan (WTO, UN Comtrade)."
+}
+]
+},
+{
+"n": 23,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-23.html",
+"summary_ko": "",
+"summary_en": "USTR named Korea for chip overproduction — while server DRAM lead times are 52 weeks. And SK hynix's 100-layer 3D DRAM roadmap.",
+"ko": {
+"title": "52주를 기다리는 과잉생산",
+"heads": [
+"납기가 52주인 산업을 과잉생산이라 부를 때",
+"메모리는 면제됐다 — 겨냥한 것은 제품이 아니라 공장이다",
+"100층, 그리고 4~5년 — D램을 눕히는 일정이 나왔다",
+"호남이 이름 불린 이유 — 지원책이 곧 증거가 되는 구조",
+"KV캐시 60배 — 삼성이 내놓은 진단과 처방",
+"100층과 321단 — 같은 '층'이 아니다"
+],
+"three": [
+"USTR이 11월 25일 발표한 과잉생산 조사에서 한국을 지목 — 호남 클러스터(15년 30조 원)를 명시하고 D램 점유율 70%·낸드 51%를 근거로 들었다.",
+"다만 D램·낸드·HBM과 장비는 이번 과잉생산 관세에서 제외됐다 — 이미 다른 조항(232조)이 적용된다는 이유다.",
+"SK하이닉스, 3D D램 1차 적층 목표 100층·양산 4~5년 뒤 제시. \"기술은 다 완성됐고, 장비 회사와 같이 커야 해서 시간이 걸린다\""
+],
+"quote": "관세는 분기 단위로 움직이고, 팹은 10년 단위로 움직인다",
+"fab": "100층과 321단 — 같은 '층'이 아니다"
+},
+"en": {
+"title": "Overproduction with a 52-week wait",
+"heads": [
+"When an industry with 52-week lead times is called overproduction",
+"Memory was exempted — the target isn't products but fabs",
+"100 layers, and four to five years — a schedule for laying DRAM down is out",
+"Why Honam was named — a structure in which support becomes evidence",
+"KV cache up 60× — Samsung's diagnosis and prescription",
+"100 layers and 321 layers — not the same \"layer\""
+],
+"three": [
+"USTR's overproduction investigation, released November 25, named Korea — specifying the Honam cluster (₩30 trillion over 15 years) and citing a 70% DRAM share and 51% NAND share.",
+"But DRAM, NAND, HBM and equipment were excluded from these overproduction tariffs — because another provision (Section 232) already applies.",
+"SK hynix sets a first stacking target of 100 layers for 3D DRAM, with volume production four to five years out. \"The technology is all done; it takes time because we have to grow together with equipment companies.\""
+],
+"quote": "Tariffs move by the quarter, fabs move by the decade",
+"fab": "100 layers and 321 layers — not the same \"layer\""
+},
+"topics": [
+"memory",
+"policy",
+"cluster"
+],
+"terms": [
+"HBM",
+"하이브리드 본딩",
+"고정거래가",
+"장기계약",
+"리드타임",
+"3D D램",
+"커패시터",
+"낸드",
+"LPDDR",
+"HBF",
+"PIM",
+"IEDM",
+"수율",
+"232조",
+"반도체특별법"
+],
+"faq": [
+{
+"q_ko": "USTR 조사는 한국 메모리에 관세를 매기나?",
+"a_ko": "아니다. D램·낸드·HBM과 장비는 이번 과잉생산 관세에서 빠졌다. 겨냥한 것은 앞으로 지을 공장(호남 클러스터 등)이다(보도).",
+"q_en": "Does the USTR probe tariff Korean memory?",
+"a_en": "No. DRAM, NAND, HBM and equipment are excluded; the target is fabs yet to be built, such as the Honam cluster (reported)."
+},
+{
+"q_ko": "3D D램은 언제 나오나?",
+"a_ko": "SK하이닉스는 1차 적층 목표 100층, 양산은 4~5년 뒤라고 했다(11.25 포럼).",
+"q_en": "When will 3D DRAM arrive?",
+"a_en": "SK hynix gave a first target of 100 layers and mass production in 4–5 years (11.25 forum)."
+}
+]
+},
+{
+"n": 24,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-24.html",
+"summary_ko": "",
+"summary_en": "November chip exports hit a 51.8% share, passing half for the first time. Yet NAND fixed prices fell for the first time in 23 months, while HBM is set to double next year.",
+"ko": {
+"title": "절반을 넘은 달, 낸드는 꺾였다",
+"heads": [
+"51.8% — 다섯 번째 도전 만에 넘은 절반",
+"23개월 만의 하락 — 낸드가 먼저 꺾였다",
+"HBM은 반대로 — 내년 두 배, 물량은 이미 매진",
+"아마존이 명단에 올랐다 — 고객이 넓어지는 중",
+"51.8%를 발표하는 방식 — 성분표는 아직 따로 있다",
+"낸드가 먼저 꺾이는 이유 — 층을 쌓기가 더 쉬워서"
+],
+"three": [
+"11월 반도체 수출 629억8,000만 달러(+264.9%), 전체 수출의 51.8% — 처음으로 절반을 넘었다.",
+"128Gb MLC 낸드 고정거래가가 11월 8.0% 하락 — 23개월 만의 첫 하락이다.",
+"반면 내년 HBM 평균판매가격은 올해보다 122% 오를 전망. 삼성전자·SK하이닉스의 내년 HBM 물량은 사실상 매진됐다."
+],
+"quote": "낸드는 내리고, 범용은 둔화하고, HBM은 두 배 간다",
+"fab": "낸드가 먼저 꺾이는 이유 — 층을 쌓기가 더 쉬워서"
+},
+"en": {
+"title": "The month chips passed half, NAND turned down",
+"heads": [
+"51.8% — passing half on the fifth attempt",
+"The first drop in 23 months — NAND turned first",
+"HBM goes the other way — double next year, volume already sold out",
+"Amazon joins the list — the customer base is widening",
+"How 51.8% is announced — the nutrition label is still separate",
+"Why NAND turns first — because stacking layers is easier"
+],
+"three": [
+"November chip exports $62.98 billion (+264.9%), 51.8% of total exports — passing half for the first time.",
+"128Gb MLC NAND fixed prices fell 8.0% in November — the first drop in 23 months.",
+"Meanwhile, next year's HBM average selling price is forecast to rise 122% from this year. Samsung Electronics and SK hynix's HBM volume for next year is effectively sold out."
+],
+"quote": "NAND falls, commodity slows, HBM doubles",
+"fab": "Why NAND turns first — because stacking layers is easier"
+},
+"topics": [
+"memory",
+"price",
+"export"
+],
+"terms": [
+"HBM",
+"범용 D램",
+"고정거래가",
+"장기계약",
+"평균판매가격",
+"가이던스",
+"High-NA",
+"3D D램",
+"낸드",
+"eSSD",
+"PIM",
+"IEDM"
+],
+"faq": [
+{
+"q_ko": "반도체 수출 비중이 절반을 넘은 것은 언제인가?",
+"a_ko": "11월이다. 629.8억 달러로 전체 수출의 51.8%, 월간 기준 처음 절반을 넘었다(잠정).",
+"q_en": "When did chips' export share pass half?",
+"a_en": "In November: $62.98 billion, 51.8% of total exports — the first month above half (preliminary)."
+},
+{
+"q_ko": "낸드 값이 내렸는데 사이클이 꺾인 건가?",
+"a_ko": "128Gb MLC 낸드 고정가가 23개월 만에 처음 8.0% 내렸지만, 한 품목 한 달이다. 이 브리핑은 D램 고정가가 처음 내리는 달을 판단 기준으로 삼는다.",
+"q_en": "NAND fell — has the cycle turned?",
+"a_en": "128Gb MLC NAND fixed prices fell 8.0%, the first drop in 23 months, but it is one item for one month. This brief uses the first month DRAM fixed prices fall as its test."
+}
+]
+},
+{
+"n": 25,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-25.html",
+"summary_ko": "",
+"summary_en": "IEDM 2026 opens — we check how far High-NA, materials change, 3D DRAM and PIM, booked in Issue 12, have come at the paper stage. Plus TSMC's November revenue and early-December exports.",
+"ko": {
+"title": "석 달 전의 네 질문, 12월의 답",
+"heads": [
+"무대가 열렸다 — 그리고 A14에는 연도가 붙었다",
+"TSMC 11월 — 전년 대비 63.5%, 전월 대비 -4.3%",
+"48.1%, 그러나 속도는 11월 아래",
+"High-NA 단일 노광으로 18나노 피치 — 루테늄을 직접 깎았다",
+"D램을 눕히는 두 가지 방법이 같은 세션에 올랐다",
+"읽기 전압을 6V에서 3V로, 그리고 TSV 없이 48장",
+"용인 1기 팹, 클린룸 개방이 석 달 앞당겨졌다",
+"IEDM 한국 지분 — 기업 논문 옆에 대학 논문이 있다",
+"피치 워크 — 두 번 찍으면 간격이 어긋난다"
+],
+"three": [
+"IEDM 2026 개막(12/12~16). TSMC는 A14 플랫폼의 2028년 양산을 명시했고, imec은 High-NA 단일 노광으로 18나노 피치 루테늄 배선을 전기적으로 검증했다.",
+"TSMC 11월 매출 5,619억 대만달러 — 전년 대비 63.5% 증가, 전월 대비로는 4.3% 감소했다.",
+"12월 1~10일 반도체 수출 181억 달러(+243.8%), 비중 48.1%. 그런데 달력일 기준 일평균은 18.1억 달러로 11월(21.0억)보다 낮다."
+],
+"quote": "논문은 2028년을 말하고, 가격은 이번 달을 말한다",
+"fab": "피치 워크 — 두 번 찍으면 간격이 어긋난다"
+},
+"en": {
+"title": "Four questions from three months ago, December's answers",
+"heads": [
+"The stage opened — and A14 got a year attached",
+"TSMC November — +63.5% YoY, −4.3% MoM",
+"48.1%, but the pace is below November",
+"18nm pitch with High-NA single exposure — ruthenium etched directly",
+"Two ways to lay DRAM on its side, in the same session",
+"Read voltage from 6V to 3V, and 48 dies without TSVs",
+"Yongin Fab 1's cleanroom opening moved up three months",
+"Korea's share at IEDM — university papers beside corporate ones",
+"Pitch walk — expose twice and the spacing drifts"
+],
+"three": [
+"IEDM 2026 opens (12/12–16). TSMC stated mass production of its A14 platform in 2028, and imec electrically verified 18nm-pitch ruthenium interconnects with High-NA single exposure.",
+"TSMC November revenue NT$561.9 billion — up 63.5% year on year, down 4.3% month on month.",
+"December 1–10 chip exports $18.1 billion (+243.8%), a 48.1% share. But the daily average by calendar days is $1.81 billion, lower than November ($2.10 billion)."
+],
+"quote": "Papers talk about 2028, prices talk about this month",
+"fab": "Pitch walk — expose twice and the spacing drifts"
+},
+"topics": [
+"memory",
+"foundry",
+"packaging",
+"export",
+"earnings",
+"cluster",
+"research"
+],
+"terms": [
+"HBM",
+"TSV",
+"하이브리드 본딩",
+"고정거래가",
+"현물가",
+"장기계약",
+"컨센서스",
+"가이던스",
+"EUV",
+"High-NA",
+"멀티패터닝",
+"피치 워크",
+"나노시트",
+"CFET",
+"2나노",
+"A14",
+"3D D램",
+"4F²",
+"커패시터",
+"리텐션",
+"리프레시",
+"플로팅 바디",
+"낸드",
+"QLC",
+"PIM",
+"첨단 패키징",
+"SoIC",
+"BSPDN",
+"몰리브덴",
+"루테늄",
+"텅스텐",
+"IEDM",
+"램프업",
+"수율",
+"클린룸",
+"TAT"
+],
+"faq": [
+{
+"q_ko": "IEDM 2026에서 확인된 것은?",
+"a_ko": "TSMC는 A14의 2028년 양산을 명시했고, imec은 High-NA 단일 노광으로 18나노 피치 루테늄 배선을 전기적으로 검증했다(공식 팁시트).",
+"q_en": "What did IEDM 2026 confirm?",
+"a_en": "TSMC stated A14 mass production in 2028, and imec electrically verified 18nm-pitch ruthenium lines with High-NA single exposure (official tip sheet)."
+},
+{
+"q_ko": "12월 초 수출은 좋아졌나?",
+"a_ko": "반도체 181억 달러로 기록이지만 달력일 기준 일평균은 18.1억 달러로 11월 21.0억보다 낮다(필자 계산).",
+"q_en": "Did early-December exports improve?",
+"a_en": "Chips hit a record $18.1 billion, but the calendar-day average of $1.81 billion is below November's $2.10 billion (author's calculation)."
+}
+]
+},
+{
+"n": 26,
+"date": "",
+"date_ko": "",
+"file": "gongjeong-26.html",
+"summary_ko": "",
+"summary_en": "Micron said 2027 HBM is sold out, and the same week DRAM spot prices fell to just $1.50 above contract prices. Plus a check of the IEDM memory session presentations, Samsung's Texas investment, and a Fab Note on the floating body.",
+"ko": {
+"title": "다 팔린 내년, 좁혀진 1.5달러",
+"heads": [
+"마이크론 636억 달러 — 기록인데 주가는 내렸다",
+"현물과 고정의 거리, 11.50달러에서 1.50달러로",
+"수출통제가 메모리 장부로 들어오는 길",
+"발표장에서 확인된 숫자 — 하나는 맞았고, 하나는 숫자가 없었다",
+"A14의 숫자가 나왔다 — 속도 10~15%, 전력 25~30%, 밀도 약 20%",
+"삼성, 텍사스 투자 최대 1,330억 달러 — 테일러에 팹 3개 추가",
+"정상회담 테이블에 오른 반도체 흑자",
+"반도체특별법 첫 클러스터 지정 공모 — 기반시설 비용 최대 100%",
+"경쟁사의 시계로 본 용인 — 마이크론 아이다호 첫 장비 반입",
+"플로팅 바디 — 물통 없이 물을 머금는 셀"
+],
+"three": [
+"마이크론 회계 1분기 매출 636억 달러(전년 대비 +366%), 매출총이익률 87%. 2027년 HBM은 완판, 다년 장기계약은 29건으로 늘었다.",
+"16Gb D램 현물가 52.50달러(12/16). 11월 고정거래가 51달러와의 차이가 10월 말 11.50달러에서 1.50달러로 줄었다 (보도).",
+"IEDM 메모리 세션 발표 완료. SK하이닉스 커패시터 없는 D램의 리텐션 85℃ 170초·25℃ 8,000초가 발표 보도로 확인됐고, 삼성 16층 수직 적층 D램은 수치보다 설계 과제 중심이었다."
+],
+"quote": "내년은 다 팔렸고, 이번 주는 1.5달러 남았다",
+"fab": "플로팅 바디 — 물통 없이 물을 머금는 셀"
+},
+"en": {
+"title": "Next year sold out, a gap narrowed to $1.50",
+"heads": [
+"Micron $63.6 billion — a record, yet the stock fell",
+"The distance between spot and fixed, from $11.50 to $1.50",
+"How export controls make their way into memory ledgers",
+"Numbers confirmed at the podium — one matched, one had no numbers",
+"A14's numbers are out — speed 10–15%, power 25–30%, density about 20%",
+"Samsung raises Texas investment to up to $133 billion — three more fabs in Taylor",
+"The chip surplus on the summit table",
+"First cluster designation call under the Semiconductor Special Act — up to 100% of infrastructure costs",
+"Yongin on a competitor's clock — Micron Idaho's first tool move-in",
+"Floating body — a cell that holds water without a bucket"
+],
+"three": [
+"Micron fiscal Q1 revenue $63.6 billion (+366% YoY), gross margin 87%. 2027 HBM is sold out, and multiyear long-term contracts rose to 29.",
+"16Gb DRAM spot price $52.50 (12/16). The gap over November's $51 fixed price narrowed from $11.50 at the end of October to $1.50 (reported).",
+"IEDM memory session presented. SK hynix's capacitorless DRAM retention of 170 seconds at 85°C and 8,000 seconds at 25°C was confirmed by post-presentation reports, while Samsung's 16-layer vertically stacked DRAM focused on design challenges more than figures."
+],
+"quote": "Next year is sold out, this week, $1.50 is left",
+"fab": "Floating body — a cell that holds water without a bucket"
+},
+"topics": [
+"memory",
+"price",
+"foundry",
+"export",
+"earnings",
+"policy",
+"cluster",
+"research"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"하이브리드 본딩",
+"고정거래가",
+"현물가",
+"장기계약",
+"컨센서스",
+"가이던스",
+"매출총이익률",
+"필라델피아 반도체지수",
+"EUV",
+"나노시트",
+"2나노",
+"A14",
+"3D D램",
+"4F²",
+"커패시터",
+"리텐션",
+"리프레시",
+"플로팅 바디",
+"낸드",
+"MRAM",
+"첨단 패키징",
+"SoIC",
+"IEDM",
+"램프업",
+"클린룸",
+"수출통제",
+"반도체특별법"
+],
+"faq": [
+{
+"q_ko": "마이크론은 기록을 냈는데 주가는 왜 내렸나?",
+"a_ko": "매출 636억 달러로 사상 최대였지만 다음 분기 가이던스 680억 달러는 전분기 대비 약 7% 증가로, 이번 분기 17%보다 낮다. 시장은 기울기를 봤다.",
+"q_en": "Why did Micron fall on record results?",
+"a_en": "Revenue hit $63.6 billion, but $68 billion guidance implies about 7% QoQ growth versus 17% this quarter — the market read the slope."
+},
+{
+"q_ko": "현물과 고정가 차이 1.50달러는 무슨 뜻인가?",
+"a_ko": "16Gb D램 현물이 52.50달러로 11월 고정가 51달러에 1.50달러 차이까지 내려왔다(10월 말 11.50달러). 급하게 사려는 쪽이 사라졌다는 신호이고, 현물이 고정가 아래로 가면 장기계약의 시험이 시작된다.",
+"q_en": "What does the $1.50 spot–fixed gap mean?",
+"a_en": "16Gb DRAM spot at $52.50 sits only $1.50 above November's $51 fixed price (it was $11.50 at end-October). Urgent buyers are gone; if spot drops below fixed, long-term contracts face their real test."
+}
+]
+}
+],
+"glossary": [
+{
+"ko": "HBM",
+"alias": [
+"HBM"
+],
+"en": "HBM",
+"d_ko": "D램 다이 여러 장을 수직으로 쌓고 구멍(TSV)으로 이어 대역폭을 크게 늘린 메모리. AI 가속기 옆에 붙는다.",
+"d_en": "Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.",
+"topic": "memory",
+"issues": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26
+]
+},
+{
+"ko": "베이스 다이",
+"alias": [
+"베이스 다이"
+],
+"en": "Base die",
+"d_ko": "HBM 맨 아래에서 신호를 정리하는 로직 칩. HBM4부터 파운드리 로직 공정으로 넘어갔다.",
+"d_en": "The logic chip at the bottom of an HBM stack that manages signals. From HBM4 it moved to foundry logic processes.",
+"topic": "memory",
+"issues": [
+1,
+13,
+15,
+16,
+18,
+19,
+20,
+21,
+26
+]
+},
+{
+"ko": "TSV",
+"alias": [
+"TSV"
+],
+"en": "TSV",
+"d_ko": "실리콘을 위아래로 뚫어 금속으로 채운 수직 배선. 적층 다이를 잇는 통로다.",
+"d_en": "Through-silicon via: a vertical wire drilled through silicon and filled with metal, linking stacked dies.",
+"topic": "packaging",
+"issues": [
+1,
+7,
+25
+]
+},
+{
+"ko": "하이브리드 본딩",
+"alias": [
+"하이브리드 본딩"
+],
+"en": "Hybrid bonding",
+"d_ko": "범프 없이 구리 패드와 절연막을 직접 맞붙이는 접합. 더 촘촘하게 잇는 대신 표면 평탄도가 까다롭다.",
+"d_en": "Bonding copper pads and dielectric directly without bumps — denser links, but very demanding surface flatness.",
+"topic": "packaging",
+"issues": [
+1,
+5,
+8,
+11,
+15,
+23,
+25,
+26
+]
+},
+{
+"ko": "범용 D램",
+"alias": [
+"범용 D램",
+"범용 디램"
+],
+"en": "Commodity DRAM",
+"d_ko": "PC·서버·모바일에 두루 쓰는 표준 D램(DDR4·DDR5·LPDDR). HBM과 같은 라인에서 웨이퍼를 나눠 쓴다.",
+"d_en": "Standard DRAM (DDR4, DDR5, LPDDR) used across PCs, servers and phones. It shares wafers on the same lines as HBM.",
+"topic": "memory",
+"issues": [
+8,
+14,
+15,
+17,
+18,
+21,
+24
+]
+},
+{
+"ko": "고정거래가",
+"alias": [
+"고정거래가",
+"계약가"
+],
+"en": "Fixed / contract price",
+"d_ko": "메모리 업체와 대형 고객이 월·분기 단위로 정하는 가격. 현물보다 늦게, 덜 움직인다.",
+"d_en": "Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.",
+"topic": "price",
+"issues": [
+1,
+2,
+3,
+6,
+7,
+8,
+9,
+14,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26
+]
+},
+{
+"ko": "현물가",
+"alias": [
+"현물가",
+"현물"
+],
+"en": "Spot price",
+"d_ko": "유통 시장에서 그때그때 거래되는 가격. 전체 거래의 일부지만 방향을 먼저 보여 준다.",
+"d_en": "The price traded on the open market at the moment. Only part of total trade, but it shows direction first.",
+"topic": "price",
+"issues": [
+1,
+2,
+8,
+13,
+17,
+20,
+25,
+26
+]
+},
+{
+"ko": "장기계약",
+"alias": [
+"장기계약",
+"테이크오어페이"
+],
+"en": "Long-term contract (take-or-pay)",
+"d_ko": "여러 해 동안 물량 구매를 약속하는 계약. 테이크오어페이는 안 가져가도 값을 치르는 방식이다.",
+"d_en": "A multiyear volume purchase commitment. Take-or-pay means the buyer pays even if it does not take delivery.",
+"topic": "price",
+"issues": [
+7,
+8,
+9,
+11,
+12,
+18,
+19,
+21,
+22,
+23,
+24,
+25,
+26
+]
+},
+{
+"ko": "평균판매가격",
+"alias": [
+"평균판매가격",
+"평균판매가",
+"ASP"
+],
+"en": "ASP (average selling price)",
+"d_ko": "팔린 제품 값의 평균. 비싼 제품 비중(믹스)이 커지면 개별 가격이 그대로여도 오른다.",
+"d_en": "The average price of products sold. It rises when the mix shifts to pricier products, even if individual prices hold.",
+"topic": "price",
+"issues": [
+2,
+15,
+18,
+22,
+24
+]
+},
+{
+"ko": "ADR",
+"alias": [
+"ADR"
+],
+"en": "ADR",
+"d_ko": "미국 주식시장에서 외국 회사 주식을 대신 거래하게 만든 증서. 원주와 가격 차이(프리미엄)가 생길 수 있다.",
+"d_en": "A certificate that lets a foreign company's shares trade on US markets. It can trade at a premium to the home-market shares.",
+"topic": "market",
+"issues": [
+1,
+2,
+3,
+4,
+5,
+6,
+13,
+20
+]
+},
+{
+"ko": "컨센서스",
+"alias": [
+"컨센서스"
+],
+"en": "Consensus",
+"d_ko": "증권사 전망치의 평균. 실적이 이보다 높으면 상회, 낮으면 하회라고 한다.",
+"d_en": "The average of analysts' forecasts. Results above it \"beat,\" below it \"miss.\"",
+"topic": "market",
+"issues": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+9,
+14,
+15,
+16,
+17,
+18,
+19,
+25,
+26
+]
+},
+{
+"ko": "가이던스",
+"alias": [
+"가이던스"
+],
+"en": "Guidance",
+"d_ko": "회사가 직접 내놓는 다음 분기·연간 실적 전망 범위.",
+"d_en": "The range a company itself gives for next quarter's or year's results.",
+"topic": "market",
+"issues": [
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+17,
+20,
+21,
+24,
+25,
+26
+]
+},
+{
+"ko": "매출총이익률",
+"alias": [
+"매출총이익률"
+],
+"en": "Gross margin",
+"d_ko": "매출에서 제조원가를 뺀 몫의 비율. 새 공정 램프업 초기에는 내려가기 쉽다.",
+"d_en": "Revenue minus cost of goods, as a share of revenue. It tends to dip early in a new process ramp.",
+"topic": "market",
+"issues": [
+15,
+17,
+19,
+22,
+26
+]
+},
+{
+"ko": "필라델피아 반도체지수",
+"alias": [
+"필라델피아 반도체지수",
+"SOX"
+],
+"en": "Philadelphia Semiconductor Index (SOX)",
+"d_ko": "미국에 상장된 주요 반도체 기업 30곳으로 만든 주가지수.",
+"d_en": "A stock index of 30 major US-listed chip companies.",
+"topic": "market",
+"issues": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+13,
+26
+]
+},
+{
+"ko": "약세장",
+"alias": [
+"약세장"
+],
+"en": "Bear market",
+"d_ko": "고점 대비 20% 이상 내린 상태. 저점 대비 20% 이상 오르면 강세장으로 본다.",
+"d_en": "A fall of 20% or more from a peak. A 20% rise from a low is read as a bull market.",
+"topic": "market",
+"issues": [
+4,
+5,
+6,
+8,
+10,
+12
+]
+},
+{
+"ko": "리드타임",
+"alias": [
+"리드타임"
+],
+"en": "Lead time",
+"d_ko": "주문부터 납품까지 걸리는 시간. 길어질수록 공급이 빠듯하다는 뜻이다.",
+"d_en": "Time from order to delivery. The longer it gets, the tighter supply is.",
+"topic": "price",
+"issues": [
+14,
+15,
+16,
+17,
+18,
+21,
+23
+]
+},
+{
+"ko": "EUV",
+"alias": [
+"EUV"
+],
+"en": "EUV",
+"d_ko": "파장 13.5나노의 극자외선으로 회로를 찍는 노광 기술. 장비는 ASML만 만든다.",
+"d_en": "Extreme ultraviolet lithography, printing circuits with 13.5nm light. Only ASML makes the tools.",
+"topic": "process",
+"issues": [
+2,
+3,
+4,
+16,
+17,
+20,
+25,
+26
+]
+},
+{
+"ko": "High-NA",
+"alias": [
+"High-NA"
+],
+"en": "High-NA EUV",
+"d_ko": "렌즈 개구수(NA)를 0.33에서 0.55로 키운 차세대 EUV. 더 가는 선을 한 번에 찍는다.",
+"d_en": "Next-generation EUV with numerical aperture raised from 0.33 to 0.55, printing finer lines in one shot.",
+"topic": "process",
+"issues": [
+4,
+16,
+17,
+18,
+19,
+20,
+22,
+24,
+25
+]
+},
+{
+"ko": "멀티패터닝",
+"alias": [
+"멀티패터닝"
+],
+"en": "Multipatterning",
+"d_ko": "노광기 한계보다 촘촘한 패턴을 여러 번 나눠 찍어 만드는 방법. 단계와 비용이 늘어난다.",
+"d_en": "Splitting a pattern denser than the scanner's limit into several exposures. Steps and cost go up.",
+"topic": "process",
+"issues": [
+16,
+25
+]
+},
+{
+"ko": "피치 워크",
+"alias": [
+"피치 워크"
+],
+"en": "Pitch walk",
+"d_ko": "두 번 나눠 찍을 때 정렬 오차로 선 간격이 넓다·좁다를 반복하는 현상.",
+"d_en": "When split exposures misalign, line spacing alternates wide and narrow.",
+"topic": "process",
+"issues": [
+25
+]
+},
+{
+"ko": "나노시트",
+"alias": [
+"나노시트",
+"GAA"
+],
+"en": "Nanosheet / GAA",
+"d_ko": "게이트가 채널을 사방에서 감싸는 트랜지스터 구조. 2나노부터 핀펫을 대신한다.",
+"d_en": "A transistor whose gate wraps the channel on all sides. It replaces FinFET from 2nm.",
+"topic": "process",
+"issues": [
+1,
+12,
+15,
+25,
+26
+]
+},
+{
+"ko": "CFET",
+"alias": [
+"CFET"
+],
+"en": "CFET",
+"d_ko": "N형과 P형 트랜지스터를 위아래로 포갠 구조. 나노시트 다음 세대 후보다.",
+"d_en": "Stacking N-type and P-type transistors on top of each other — a candidate after nanosheets.",
+"topic": "process",
+"issues": [
+1,
+2,
+8,
+12,
+20,
+25
+]
+},
+{
+"ko": "2나노",
+"alias": [
+"2나노",
+"N2"
+],
+"en": "2nm (N2)",
+"d_ko": "현재 가장 앞선 양산 로직 공정 세대. 숫자는 실제 치수가 아니라 세대 이름이다.",
+"d_en": "The most advanced logic generation in production. The number is a generation name, not a real dimension.",
+"topic": "process",
+"issues": [
+14,
+15,
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+25,
+26
+]
+},
+{
+"ko": "A14",
+"alias": [
+"A14"
+],
+"en": "A14",
+"d_ko": "TSMC의 2나노 다음 세대 공정. 2028년 양산 궤도라고 공식 자료에 적었다.",
+"d_en": "TSMC's process after 2nm, stated in official materials as on track for 2028 mass production.",
+"topic": "process",
+"issues": [
+12,
+16,
+25,
+26
+]
+},
+{
+"ko": "3D D램",
+"alias": [
+"3D D램",
+"3D 디램",
+"수직 적층 D램"
+],
+"en": "3D DRAM",
+"d_ko": "D램 셀을 낸드처럼 여러 층으로 쌓으려는 기술. 커패시터 정렬이 가장 큰 난관이다.",
+"d_en": "An effort to stack DRAM cells in layers like NAND. Aligning capacitors is the biggest hurdle.",
+"topic": "memory",
+"issues": [
+18,
+20,
+21,
+22,
+23,
+24,
+25,
+26
+]
+},
+{
+"ko": "4F²",
+"alias": [
+"4F²"
+],
+"en": "4F² cell",
+"d_ko": "셀 하나가 최소 선폭(F) 기준 가로세로 2F×2F를 차지하는 배치. 지금의 6F²보다 작다.",
+"d_en": "A cell layout occupying 2F×2F in minimum feature size (F) — smaller than today's 6F².",
+"topic": "memory",
+"issues": [
+25,
+26
+]
+},
+{
+"ko": "커패시터",
+"alias": [
+"커패시터"
+],
+"en": "Capacitor",
+"d_ko": "D램 셀에서 전하를 담는 물통. 미세화로 가늘고 높은 원통이 됐다.",
+"d_en": "The bucket that holds charge in a DRAM cell, now a thin, tall cylinder.",
+"topic": "memory",
+"issues": [
+2,
+3,
+13,
+18,
+20,
+23,
+25,
+26
+]
+},
+{
+"ko": "리텐션",
+"alias": [
+"리텐션"
+],
+"en": "Retention",
+"d_ko": "셀이 데이터를 잃지 않고 버티는 시간. 온도가 오르면 짧아진다.",
+"d_en": "How long a cell keeps its data. It shortens as temperature rises.",
+"topic": "memory",
+"issues": [
+25,
+26
+]
+},
+{
+"ko": "리프레시",
+"alias": [
+"리프레시"
+],
+"en": "Refresh",
+"d_ko": "새는 전하를 주기적으로 다시 채우는 D램 동작. 표준 주기는 수십 밀리초다.",
+"d_en": "DRAM periodically recharging leaking cells; the standard period is tens of milliseconds.",
+"topic": "memory",
+"issues": [
+3,
+20,
+25,
+26
+]
+},
+{
+"ko": "플로팅 바디",
+"alias": [
+"플로팅 바디"
+],
+"en": "Floating body",
+"d_ko": "트랜지스터 몸체가 기판과 끊겨 전하가 갇히는 상태. 커패시터 없는 D램의 저장 수단이다.",
+"d_en": "A transistor body cut off from the substrate so charge gets trapped — the storage medium of capacitorless DRAM.",
+"topic": "memory",
+"issues": [
+25,
+26
+]
+},
+{
+"ko": "낸드",
+"alias": [
+"낸드",
+"NAND"
+],
+"en": "NAND flash",
+"d_ko": "전원이 꺼져도 데이터가 남는 저장용 메모리. 층을 쌓아 용량을 늘린다(321단 등).",
+"d_en": "Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).",
+"topic": "memory",
+"issues": [
+1,
+2,
+3,
+7,
+8,
+12,
+13,
+14,
+17,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26
+]
+},
+{
+"ko": "QLC",
+"alias": [
+"QLC"
+],
+"en": "QLC",
+"d_ko": "셀 하나에 4비트를 담는 낸드. 용량은 크지만 수명과 속도는 줄어든다.",
+"d_en": "NAND storing 4 bits per cell — more capacity, less endurance and speed.",
+"topic": "memory",
+"issues": [
+25
+]
+},
+{
+"ko": "eSSD",
+"alias": [
+"eSSD"
+],
+"en": "eSSD",
+"d_ko": "데이터센터 서버에 들어가는 기업용 SSD.",
+"d_en": "Enterprise SSDs that go into data center servers.",
+"topic": "memory",
+"issues": [
+6,
+24
+]
+},
+{
+"ko": "LPDDR",
+"alias": [
+"LPDDR"
+],
+"en": "LPDDR",
+"d_ko": "전력을 적게 쓰는 모바일용 D램. 최근 AI 서버도 찾는다.",
+"d_en": "Low-power DRAM for phones, now also sought for AI servers.",
+"topic": "memory",
+"issues": [
+18,
+20,
+23
+]
+},
+{
+"ko": "HBF",
+"alias": [
+"HBF"
+],
+"en": "HBF",
+"d_ko": "HBM처럼 낸드를 쌓아 대역폭을 키운 고대역폭 플래시 구상. 오픈 표준이 공개됐다.",
+"d_en": "High-bandwidth flash: stacking NAND like HBM for bandwidth. An open standard has been published.",
+"topic": "memory",
+"issues": [
+7,
+14,
+23
+]
+},
+{
+"ko": "PIM",
+"alias": [
+"PIM"
+],
+"en": "PIM",
+"d_ko": "메모리 안에서 간단한 연산까지 하는 구조. 데이터 이동 전력을 줄인다.",
+"d_en": "Processing-in-memory: doing simple compute inside memory to cut data-movement power.",
+"topic": "memory",
+"issues": [
+18,
+19,
+20,
+22,
+23,
+24,
+25
+]
+},
+{
+"ko": "MRAM",
+"alias": [
+"MRAM"
+],
+"en": "MRAM",
+"d_ko": "자성으로 데이터를 저장하는 비휘발성 메모리. 로직 칩 안에 넣는 용도로 쓰인다.",
+"d_en": "Non-volatile memory storing data magnetically, embedded inside logic chips.",
+"topic": "memory",
+"issues": [
+26
+]
+},
+{
+"ko": "첨단 패키징",
+"alias": [
+"첨단 패키징",
+"후공정",
+"패키징"
+],
+"en": "Advanced packaging",
+"d_ko": "완성된 칩 여러 개를 한 덩어리로 잇는 공정. AI 칩 성능의 큰 몫을 맡게 됐다.",
+"d_en": "Joining finished chips into one package — now a large part of AI chip performance.",
+"topic": "packaging",
+"issues": [
+1,
+2,
+3,
+4,
+5,
+7,
+10,
+11,
+13,
+14,
+15,
+18,
+20,
+21,
+25,
+26
+]
+},
+{
+"ko": "SoIC",
+"alias": [
+"SoIC"
+],
+"en": "SoIC",
+"d_ko": "TSMC의 칩 위 칩 직접 접합 기술. 접합 간격(피치)이 좁을수록 촘촘히 잇는다.",
+"d_en": "TSMC's chip-on-chip direct bonding. A smaller bonding pitch means denser links.",
+"topic": "packaging",
+"issues": [
+25,
+26
+]
+},
+{
+"ko": "BSPDN",
+"alias": [
+"BSPDN",
+"후면 전력"
+],
+"en": "Backside power delivery (BSPDN)",
+"d_ko": "전력선을 웨이퍼 뒷면으로 돌려 앞면을 신호선에 내주는 구조.",
+"d_en": "Routing power lines through the wafer's back side to free the front for signals.",
+"topic": "process",
+"issues": [
+1,
+25
+]
+},
+{
+"ko": "몰리브덴",
+"alias": [
+"몰리브덴"
+],
+"en": "Molybdenum",
+"d_ko": "텅스텐을 대신할 배선·접촉 금속 후보. 가는 선에서 저항이 덜 오른다.",
+"d_en": "A candidate to replace tungsten in contacts and lines; resistance rises less in thin lines.",
+"topic": "materials",
+"issues": [
+12,
+14,
+20,
+22,
+25
+]
+},
+{
+"ko": "루테늄",
+"alias": [
+"루테늄"
+],
+"en": "Ruthenium",
+"d_ko": "구리를 대신할 배선 금속 후보. 직접 식각할 수 있어 좁은 선폭에 유리하다.",
+"d_en": "A candidate to replace copper interconnects; it can be etched directly, helping at narrow widths.",
+"topic": "materials",
+"issues": [
+12,
+14,
+20,
+22,
+25
+]
+},
+{
+"ko": "텅스텐",
+"alias": [
+"텅스텐"
+],
+"en": "Tungsten",
+"d_ko": "접촉·배선에 써 온 금속. 원료(APT) 가격이 급등해 공급망 문제가 됐다.",
+"d_en": "A metal long used in contacts and lines. Its raw material (APT) price surge became a supply-chain issue.",
+"topic": "materials",
+"issues": [
+12,
+14,
+20,
+22,
+25
+]
+},
+{
+"ko": "IEDM",
+"alias": [
+"IEDM"
+],
+"en": "IEDM",
+"d_ko": "매년 12월 열리는 세계 최대 반도체 소자 학회. 양산 2~3년 전 기술이 나온다.",
+"d_en": "The largest semiconductor device conference, every December — technology 2–3 years before production.",
+"topic": "research",
+"issues": [
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26
+]
+},
+{
+"ko": "램프업",
+"alias": [
+"램프업"
+],
+"en": "Ramp-up",
+"d_ko": "새 라인·공정의 생산량을 목표치까지 끌어올리는 기간. 수율이 함께 오른다.",
+"d_en": "The period of raising a new line or process to target output, as yield rises.",
+"topic": "process",
+"issues": [
+17,
+18,
+19,
+20,
+22,
+25,
+26
+]
+},
+{
+"ko": "수율",
+"alias": [
+"수율"
+],
+"en": "Yield",
+"d_ko": "웨이퍼에서 나온 칩 가운데 쓸 수 있는 칩의 비율.",
+"d_en": "The share of usable chips out of all chips on a wafer.",
+"topic": "process",
+"issues": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+12,
+13,
+15,
+16,
+17,
+19,
+20,
+23,
+25
+]
+},
+{
+"ko": "클린룸",
+"alias": [
+"클린룸"
+],
+"en": "Cleanroom",
+"d_ko": "먼지를 극도로 줄인 생산 공간. 개방 뒤에도 장비 반입·퀄·램프업이 남는다.",
+"d_en": "An ultra-low-dust production space. After it opens, tool move-in, qualification and ramp-up remain.",
+"topic": "cluster",
+"issues": [
+1,
+3,
+5,
+12,
+13,
+16,
+25,
+26
+]
+},
+{
+"ko": "TAT",
+"alias": [
+"TAT"
+],
+"en": "TAT (turnaround time)",
+"d_ko": "웨이퍼가 투입돼 완성되기까지 걸리는 시간. 몇 달 단위다.",
+"d_en": "Time from wafer start to finish — measured in months.",
+"topic": "process",
+"issues": [
+14,
+16,
+21,
+25
+]
+},
+{
+"ko": "수출통제",
+"alias": [
+"수출통제",
+"BIS"
+],
+"en": "Export controls",
+"d_ko": "미국 상무부(BIS) 등이 첨단 칩·장비의 특정 국가 판매를 허가제로 묶는 규제.",
+"d_en": "Rules by the US Commerce Department (BIS) and others requiring licenses to sell advanced chips and tools to certain countries.",
+"topic": "policy",
+"issues": [
+1,
+3,
+7,
+8,
+9,
+10,
+11,
+26
+]
+},
+{
+"ko": "232조",
+"alias": [
+"232조"
+],
+"en": "Section 232",
+"d_ko": "국가안보를 이유로 수입품에 관세를 매기는 미국 무역확장법 조항.",
+"d_en": "The US trade law provision allowing tariffs on imports for national security.",
+"topic": "policy",
+"issues": [
+23
+]
+},
+{
+"ko": "반도체특별법",
+"alias": [
+"반도체특별법"
+],
+"en": "Semiconductor Special Act",
+"d_ko": "반도체 클러스터 기반시설 비용 지원 등을 담은 한국 법. 첫 클러스터 지정 공모가 열렸다.",
+"d_en": "Korean law including infrastructure cost support for chip clusters; the first designation call has opened.",
+"topic": "policy",
+"issues": [
+13,
+23,
+26
+]
+}
+]
+}
