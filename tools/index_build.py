@@ -150,7 +150,7 @@ def card_attrs(s, lang):
     return re.sub(r'<a class="issue" href="gongjeong-(\d\d)\.html"[^>]*>', rep, s)
 
 def clean_old(s):
-    s = re.sub(r'<!--tools-->[\s\S]*?<!--/tools-->\n?', '', s)
+    s = re.sub(r'\n?<!--tools-->[\s\S]*?<!--/tools-->\n?', '', s)
     s = re.sub(r'<style id="tools-css">[\s\S]*?</style>\n?', '', s)
     s = re.sub(r'<script id="tools-js">[\s\S]*?</script>\n?', '', s)
     return s
@@ -204,14 +204,14 @@ def en_index(ko):
     s = re.sub(r'<a class="latest" href="gongjeong-26.html"([^>]*)aria-label="[^"]*"><span>[\s\S]*?</span></a>',
                lambda m: f'<a class="latest" href="gongjeong-{last["n"]:02d}.html"{m.group(1).replace("url(img/", "url(../img/")}aria-label="Read the latest issue"><span>Latest · Issue {last["n"]}<strong>{e(re.sub(r"<[^>]+>|\s+", " ", last["en"]["title"]))}</strong></span></a>', s)
     # 언어 버튼
-    s = re.sub(r'<a class="langsw"[^>]*>[^<]*</a>', '', s)
+    s = re.sub(r'\n?<a class="langsw"[^>]*>[^<]*</a>', '', s)
     s = s.replace('<body>', '<body>\n<a class="langsw" href="../index.html" style="position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400;font-weight:700;padding:6px 12px;text-decoration:none;font-size:14px">한국어</a>', 1)
     return s
 
 def main():
     p = os.path.join(ROOT, 'index.html')
     ko = open(p, encoding='utf-8').read()
-    ko = re.sub(r'<a class="langsw"[^>]*>[^<]*</a>', '', ko)
+    ko = re.sub(r'\n?<a class="langsw"[^>]*>[^<]*</a>', '', ko)
     ko = ko.replace('<body>', '<body>\n<a class="langsw" href="en/index.html" style="position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400;font-weight:700;padding:6px 12px;text-decoration:none;font-size:14px">EN</a>', 1)
     en = en_index(ko)
     open(p, 'w', encoding='utf-8').write(inject(ko, 'ko'))
