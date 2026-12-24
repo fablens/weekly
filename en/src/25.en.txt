@@ -1,15 +1,15 @@
 @@ 0
-Four Questions from Three Months Ago, December's Answers — Fab Lens, Issue 25
+Four Questions from Three Months Ago, December's Answers — Lee Changwon, Issue 25
 @@ 1
-Fab Lens Issue 25, Korea's chip week through a process lens. IEDM 2026 opens — we check how far High-NA, materials change, 3D DRAM and PIM, booked in Issue 12, have come at the paper stage. Plus TSMC's November revenue and early-December exports.
+Lee Changwon Issue 25, Korea's chip week through a process lens. IEDM 2026 opens — we check how far High-NA, materials change, 3D DRAM and PIM, booked in Issue 12, have come at the paper stage. Plus TSMC's November revenue and early-December exports.
 @@ 2
-Four Questions from Three Months Ago, December's Answers — Fab Lens, Issue 25
+Four Questions from Three Months Ago, December's Answers — Lee Changwon, Issue 25
 @@ 3
 The slot we booked in Issue 12 as "the December stage" has opened. Papers talk about 2028; prices talk about this month. Korea's chip week through a process engineer's eyes.
 @@ 4
 An extreme close-up of thin metal lines lined up at nearly equal spacing. The gaps alternate slightly between wide and narrow, orange light gathers in the slits, and focus softens toward the right. (AI-generated image)
 @@ 6
-Fab Lens · Issue 25
+Lee Changwon · Issue 25
 @@ 7
 Four questions from three months ago,<br/>December's answers
 @@ 8
@@ -165,7 +165,7 @@ As of 12/11 · down five straight weeks, −8.7% over 30 days (reported)
 @@ 96
 <b>Construction</b>SK hynix Yongin Fab 1 first cleanroom opening moved up three months to February next year; Fab 4 completion target 2033 (reported).
 @@ 99
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. Of this issue's IEDM content, Papers 2.1, 3.2, 11.4, 22.1, 27.5, 33.1, 38.2 and 8.4 and the focus session lineup were checked against the official IEEE IEDM tip sheet (primary source), while the 3D DRAM and QLC NAND figures from Session 11 are based on secondary sources summarizing the published program abstracts and are <b>pre-presentation</b> — that session is December 15, the day after publication, so confirmed figures will be corrected or supplemented in the next issue. Export figures are preliminary customs-clearance numbers, and the daily average is the author's calculation dividing the announced value by calendar days. Spot prices differ by tracking firm. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. Of this issue's IEDM content, Papers 2.1, 3.2, 11.4, 22.1, 27.5, 33.1, 38.2 and 8.4 and the focus session lineup were checked against the official IEEE IEDM tip sheet (primary source), while the 3D DRAM and QLC NAND figures from Session 11 are based on secondary sources summarizing the published program abstracts and are <b>pre-presentation</b> — that session is December 15, the day after publication, so confirmed figures will be corrected or supplemented in the next issue. Export figures are preliminary customs-clearance numbers, and the daily average is the author's calculation dividing the announced value by calendar days. Spot prices differ by tracking firm. This brief is not investment advice.
 @@ 101
 Numbers confirmed at the podium
 @@ 102
@@ -194,6 +194,6 @@ After the December 15 memory session ends, we check whether the 3D DRAM figures 
 <a {A33}>University of Seoul has two IEDM papers accepted — Financial News (9.30)</a>
 @@ 115
 
-<span>Fab Lens · Issue 25</span>
+<span>Lee Changwon · Issue 25</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published December 14, 2026 · Signals checked as of December 14, 2026</span>

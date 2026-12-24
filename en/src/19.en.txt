@@ -1,15 +1,15 @@
 @@ 0
-99% of Samsung Electronics — Fab Lens, Issue 19
+99% of Samsung Electronics — Lee Changwon, Issue 19
 @@ 1
-Fab Lens Issue 19. Samsung's DS operating profit of ₩106.5 trillion is 99% of the company total, SK hynix tops ₩100 trillion in quarterly revenue for the first time, and October's chip export share is 49% again.
+Lee Changwon Issue 19. Samsung's DS operating profit of ₩106.5 trillion is 99% of the company total, SK hynix tops ₩100 trillion in quarterly revenue for the first time, and October's chip export share is 49% again.
 @@ 2
-99% of Samsung Electronics — Fab Lens, Issue 19
+99% of Samsung Electronics — Lee Changwon, Issue 19
 @@ 3
 Of ₩107.4 trillion in company-wide operating profit, chips made ₩106.5 trillion. DX lost money. SK hynix earned ₩83 trillion and kept ₩40 trillion — exchange rates took ₩32 trillion. Korea's chip week through a process engineer's eyes.
 @@ 4
 Two cleanroom corridors branching off in one building. The left is packed with tools and rows of orange status lights, while the right is widely spaced, some tools under protective covers and lighting sparse. (AI-generated image)
 @@ 6
-Fab Lens · Issue 19
+Lee Changwon · Issue 19
 @@ 7
 99% of<br/>Samsung Electronics
 @@ 8
@@ -127,7 +127,7 @@ October chip export share
 @@ 77
 <b>Exports</b>Cumulative January–October exports of $930 billion, above $900 billion for the first time; October trade surplus $42.5 billion (trade ministry).
 @@ 80
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's divisional margins (DS 72.4%, 99.1% of company profit) and memory's share of chips (88.8%) are the author's divisions of disclosed and announced figures, not items officially announced by companies or the government. As an earnings special, this issue skipped the "Signals from technology" corner, which resumes with the release of the IEDM program in November. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. This issue's divisional margins (DS 72.4%, 99.1% of company profit) and memory's share of chips (88.8%) are the author's divisions of disclosed and announced figures, not items officially announced by companies or the government. As an earnings special, this issue skipped the "Signals from technology" corner, which resumes with the release of the IEDM program in November. This brief is not investment advice.
 @@ 82
 The $1 trillion month
 @@ 83
@@ -148,6 +148,6 @@ Cumulative January–October at $930 billion. The first-ever $1 trillion in annu
 <a {A14}>October exports $115.3B, second highest ever — Newspim</a>
 @@ 92
 
-<span>Fab Lens · Issue 19</span>
+<span>Lee Changwon · Issue 19</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published November 3, 2026 · Signals checked as of November 3, 2026</span>

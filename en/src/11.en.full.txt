@@ -1,15 +1,15 @@
 @@ 0
-Chips Are Becoming Half of Exports — Fab Lens, Issue 11
+Chips Are Becoming Half of Exports — Lee Changwon, Issue 11
 @@ 1
-Fab Lens Issue 11. August chip exports hit a record $46.7 billion (+209%), Micron doubles HBM output, and the story of inspection in the stacking era.
+Lee Changwon Issue 11. August chip exports hit a record $46.7 billion (+209%), Micron doubles HBM output, and the story of inspection in the stacking era.
 @@ 2
-Chips Are Becoming Half of Exports — Fab Lens, Issue 11
+Chips Are Becoming Half of Exports — Lee Changwon, Issue 11
 @@ 3
 Record chip exports of $46.7 billion and a 47.5% share, Micron joins the HBM capacity race, and defects you can only see with X-rays — Korea's chip week through a process engineer's eyes.
 @@ 4
 An X-ray inspection tool in a dark inspection room. A package substrate sits on the stage inside the open chamber, and a monitor beside it shows a black-and-white image seen through its interior. (AI-generated image)
 @@ 6
-Fab Lens · Issue 11
+Lee Changwon · Issue 11
 @@ 7
 Chips are becoming<br/>half of exports
 @@ 8
@@ -111,7 +111,7 @@ Per month, pushing to roughly double by year-end (reported) — the first variab
 @@ 71
 <b>Paper signals</b>IEDM acceptances the day after tomorrow (9/9) — next issue returns with a second-half R&amp;D map special.
 @@ 74
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue was produced by cross-checking public news, official statistics and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue was produced by cross-checking public news, official statistics and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
 @@ 76
 The map drawn by the acceptance list — an IEDM special and the answer on contract rates
 @@ 77
@@ -138,6 +138,6 @@ Show all sources (9)
 <a href="https://www.ig.com/en/news-and-trade-ideas/memory-chip-stocks-rally-2026-260708" rel="noopener" target="_blank">Memory supercycle analysis — IG</a>
 @@ 88
 
-<span>Fab Lens · Issue 11</span>
+<span>Lee Changwon · Issue 11</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published September 7, 2026 · Signals checked as of September 7, 2026</span>

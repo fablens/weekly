@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="en" data-issue="1">
 <head>
 <meta charset="utf-8"/>
 <!-- Google tag (gtag.js) -->
@@ -12,10 +12,10 @@
   gtag('config', 'G-CJ2MYKK22Q');
 </script>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1</title>
-<meta content="Korea's chip week through a process engineer's eyes. Fab Lens explains the &quot;why&quot; behind the news from the process and materials side, then translates it into implications for companies and for policy." name="description"/>
+<title>Money Goes to Yongin, Value Moves to Packaging — Lee Changwon, Issue 1</title>
+<meta content="Korea's chip week through a process engineer's eyes. This weekly explains the &quot;why&quot; behind the news from the process and materials side, then translates it into implications for companies and for policy." name="description"/>
 <meta content="article" property="og:type"/>
-<meta content="Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1" property="og:title"/>
+<meta content="Money Goes to Yongin, Value Moves to Packaging — Lee Changwon, Issue 1" property="og:title"/>
 <meta content="SK hynix's ₩45 trillion ADR, the HBM4 strategy split, and CFET at VLSI 2026 — Korea's chip week through a process engineer's eyes." property="og:description"/>
 <meta content="https://fablens.github.io/weekly/img/og-01.png" property="og:image"/>
 <meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/>
@@ -253,6 +253,22 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
 @media print{.related{display:none}}
 </style>
+<style id="stories-css">
+.stories .st{border-top:1px solid var(--line);padding:16px 0}.stories .st:first-of-type{border-top:0}
+.stories .st h4{margin:0;font-size:18px;color:var(--ink)}.stories .st h4 a{color:inherit;text-decoration:none;border-bottom:2px solid #ffc400}
+.stories .st .meta{font-size:13px;color:var(--mut);margin:2px 0 10px}
+.st-dots{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.st-dots a{display:inline-block;min-width:44px;padding:5px 8px;font-size:13px;font-weight:600;text-align:center;border:1px solid var(--line);color:var(--body);text-decoration:none;background:var(--bg)}
+.st-dots a.rd{background:light-dark(#f1efe8,#26241e);color:var(--mut)}
+.st-dots a.rd::after{content:' ✓'}
+.st-dots a.cur{background:#ffc400;color:#111;border-color:#111}
+.st-next{margin:10px 0 0;font-size:15px}.st-next[hidden]{display:none}.st-next a{font-weight:700;color:var(--ink)}
+.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{margin-top:14px;font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.sharebtn .ok{font-weight:400;margin-left:6px}
+@media print{.stories,.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{display:none}}
+</style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
 html[lang=en] .printbtn{right:84px}
@@ -285,7 +301,7 @@ html[lang=en] .printbtn{right:84px}
 }
 </style>
 <script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
-<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-01.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-01.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-01.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Money goes to Yongin, value moves to packaging", "datePublished": "2026-07-03T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-01.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-01.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Fab Lens", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Fab Lens"}, "issueNumber": "1"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is SK hynix raising money on Nasdaq?", "acceptedAnswer": {"@type": "Answer", "text": "It is raising up to ₩45.5 trillion through ADRs for Yongin cluster Fab 1 and the Cheongju advanced packaging fab (P&T7), betting that the next contest is in packaging."}}, {"@type": "Question", "name": "How do Samsung's and SK hynix's HBM4 strategies differ?", "acceptedAnswer": {"@type": "Answer", "text": "Samsung goes for speed, SK hynix for profit. This issue reads it as the economics of line conversion: soaring commodity DRAM prices change the opportunity cost of shifting lines to HBM."}}]}</script><!--/seo-->
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/en/gongjeong-01.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-01.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-01.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/en/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Money goes to Yongin, value moves to packaging", "datePublished": "2026-07-03T07:00:00+09:00", "dateModified": "2026-12-25T10:30:00+09:00", "inLanguage": "en", "image": ["https://fablens.github.io/weekly/img/og-01.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/en/gongjeong-01.html", "author": {"@type": "Person", "name": "Lee Changwon"}, "publisher": {"@type": "Organization", "name": "Lee Changwon", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "Lee Changwon"}, "issueNumber": "1"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is SK hynix raising money on Nasdaq?", "acceptedAnswer": {"@type": "Answer", "text": "It is raising up to ₩45.5 trillion through ADRs for Yongin cluster Fab 1 and the Cheongju advanced packaging fab (P&T7), betting that the next contest is in packaging."}}, {"@type": "Question", "name": "How do Samsung's and SK hynix's HBM4 strategies differ?", "acceptedAnswer": {"@type": "Answer", "text": "Samsung goes for speed, SK hynix for profit. This issue reads it as the economics of line conversion: soaring commodity DRAM prices change the opportunity cost of shifting lines to HBM."}}]}</script><!--/seo-->
 </head>
 <body>
 <button type="button" class="printbtn" onclick="window.print()" aria-label="Print / PDF">Print / PDF</button>
@@ -294,7 +310,7 @@ html[lang=en] .printbtn{right:84px}
 <!-- ================= 히어로 ================= -->
 <header class="hero">
 <div class="ht">
-<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Fab Lens · Issue 1</span></div>
+<div class="kicker"><img alt="" class="lg" height="34" src="../img/logo.svg" width="34"/><span>Lee Changwon · Issue 1</span></div>
 <h1>Money goes to Yongin,<br/>value moves to packaging</h1>
 <p class="deck">SK hynix's ₩45 trillion is headed not only to fabs but to packaging. Samsung and SK hynix are taking opposite paths on HBM4, and a senior presidential aide floated building packaging plants outside the capital region. This week's signals point one way: the map of where value is added in chips is being redrawn.</p>
 <div class="meta"><span><b>Published</b> Fri, July 3, 2026</span>
@@ -306,7 +322,7 @@ html[lang=en] .printbtn{right:84px}
 <nav aria-label="Jump to section" class="scroll"><a href="#s-1">Top 3</a><a href="#s-2">Global headlines</a><a href="#s-3">K-Radar</a><a href="#s-4">Signals from papers</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a></nav>
 <!-- ================= 핵심 3줄 ================= -->
 <section class="block three" id="s-1">
-<div class="wrap">
+<div class="wrap"><!--sttop--><p class="st-top">This issue is part 1 of the story &quot;Yongin&#x27;s timetable&quot;. <a href="#s-story">All parts</a></p><!--/sttop-->
 <div class="sec-head"><span class="sec-num">15-second summary</span><span class="sec-title">This week's top 3</span></div>
 <div class="sec-desc">Read this far and you have the week.</div>
 <div class="three-list">
@@ -381,7 +397,7 @@ html[lang=en] .printbtn{right:84px}
 <!-- ================= 인용 ================= -->
 <div class="pull wrap reveal">
 <blockquote>"The bottleneck is not the fab —<br/><span>it is the infrastructure</span>"</blockquote>
-<div class="who">— The conclusion of this week's K-Cluster Radar</div>
+<div class="who">— The conclusion of this week's K-Cluster Radar</div><!--share--><button type="button" class="sharebtn" data-text="&quot;The bottleneck is not the fab — it is the infrastructure&quot;" data-ok="Link copied">Share this week's line<span class="ok" aria-live="polite"></span></button><!--/share-->
 </div>
 <!-- ================= 02 K-클러스터 레이더 ================= -->
 <section class="block radar-band" id="s-3">
@@ -623,6 +639,7 @@ html[lang=en] .printbtn{right:84px}
 </div>
 </section>
 <!-- 구독 -->
+<!--stories--><section class="block stories" id="s-story"><div class="wrap"><div class="sec-title">Stories this issue belongs to</div><div class="st" data-ns="[1, 3, 4, 5, 8, 9, 13, 18, 25]"><h4><a href="stories.html#yongin">Yongin&#x27;s timetable</a></h4><div class="meta">Part 1 of 9 · <span class="cnt" data-f="{r} of {m} read"></span></div><ol class="st-dots"><li><a href="gongjeong-01.html" data-rd="1" title="Issue 1 · Money goes to Yongin, value moves to packaging" class="cur" aria-current="page">1</a></li><li><a href="gongjeong-03.html" data-rd="3" title="Issue 3 · The world put a price on Korean memory">3</a></li><li><a href="gongjeong-04.html" data-rd="4" title="Issue 4 · Hot numbers, cooling market">4</a></li><li><a href="gongjeong-05.html" data-rd="5" title="Issue 5 · All roads lead to Wednesday">5</a></li><li><a href="gongjeong-08.html" data-rd="8" title="Issue 8 · The slope bent, but the streak goes on">8</a></li><li><a href="gongjeong-09.html" data-rd="9" title="Issue 9 · Nvidia&#x27;s night, Wonsam&#x27;s morning">9</a></li><li><a href="gongjeong-13.html" data-rd="13" title="Issue 13 · Rates went up, and the gap narrowed">13</a></li><li><a href="gongjeong-18.html" data-rd="18" title="Issue 18 · Servers are taking phones&#x27; DRAM too">18</a></li><li><a href="gongjeong-25.html" data-rd="25" title="Issue 25 · Four questions from three months ago, December&#x27;s answers">25</a></li></ol><p class="st-next" hidden>Next unread in this story: <a href="#"></a></p></div><div class="st" data-ns="[1, 2, 3, 5]"><h4><a href="stories.html#adr">SK hynix&#x27;s Nasdaq listing</a></h4><div class="meta">Part 1 of 4 · <span class="cnt" data-f="{r} of {m} read"></span></div><ol class="st-dots"><li><a href="gongjeong-01.html" data-rd="1" title="Issue 1 · Money goes to Yongin, value moves to packaging" class="cur" aria-current="page">1</a></li><li><a href="gongjeong-02.html" data-rd="2" title="Issue 2 · Prices rise, the map widens">2</a></li><li><a href="gongjeong-03.html" data-rd="3" title="Issue 3 · The world put a price on Korean memory">3</a></li><li><a href="gongjeong-05.html" data-rd="5" title="Issue 5 · All roads lead to Wednesday">5</a></li></ol><p class="st-next" hidden>Next unread in this story: <a href="#"></a></p></div><p class="refs"><a href="stories.html">See the whole story →</a></p></div></section><!--/stories-->
 <!--related--><section class="block related" id="s-rel"><div class="wrap"><div class="sec-title">Read with this issue</div><div class="rgrid"><a class="rc" href="gongjeong-03.html"><small>Issue 3 · 2026-07-13</small><b>The world put a price on Korean memory</b></a><a class="rc" href="gongjeong-25.html"><small>Issue 25 · 2026-12-14</small><b>Four questions from three months ago, December's answers</b></a><a class="rc" href="gongjeong-26.html"><small>Issue 26 · 2026-12-21</small><b>Next year sold out, a gap narrowed to $1.50</b></a></div><div class="rnav"><span></span><a href="gongjeong-02.html">Next issue →</a></div></div></section><!--/related-->
 <!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">Reading guide</div><div class="sec-desc">How to read this brief, plus questions and terms likely to come up in this issue.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>How to read</h4><ul><li>Reading just the <b>Top 3</b> keeps you up with the week.</li><li><b>So what?</b> translates the news into fab reality; <b>Business</b> and <b>Policy takeaways</b> are conclusions for decisions.</li><li><b>(reported)</b> means based on secondary reports; <b>(Author's interpretation)</b> is a personal view on public information; <b>(author's calculation)</b> is computed from announced figures.</li><li>Cards with a <b>follow-up</b> badge pick up a preview or question from an earlier issue.</li><li><b>Fab Note</b> explains one term with an analogy from the fab floor.</li></ul></div><div class="hbox"><h4><i>2</i>Likely questions</h4><details><summary>Why is SK hynix raising money on Nasdaq?</summary><p>It is raising up to ₩45.5 trillion through ADRs for Yongin cluster Fab 1 and the Cheongju advanced packaging fab (P&amp;T7), betting that the next contest is in packaging.</p></details><details><summary>How do Samsung's and SK hynix's HBM4 strategies differ?</summary><p>Samsung goes for speed, SK hynix for profit. This issue reads it as the economics of line conversion: soaring commodity DRAM prices change the opportunity cost of shifting lines to HBM.</p></details></div><div class="hbox"><h4><i>3</i>Terms</h4><dl><dt>Advanced packaging</dt><dd>Joining finished chips into one package — now a large part of AI chip performance.</dd><dt>HBM</dt><dd>Memory that stacks several DRAM dies vertically and links them through holes (TSVs) for far higher bandwidth. It sits next to AI accelerators.</dd><dt>ADR</dt><dd>A certificate that lets a foreign company's shares trade on US markets. It can trade at a premium to the home-market shares.</dd><dt>TSV</dt><dd>Through-silicon via: a vertical wire drilled through silicon and filled with metal, linking stacked dies.</dd><dt>Fixed / contract price</dt><dd>Prices set monthly or quarterly between memory makers and large customers. They move later and less than spot.</dd><dt>NAND flash</dt><dd>Storage memory that keeps data without power. Capacity grows by stacking layers (e.g., 321).</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">See the full glossary →</a></p></div><div class="hbox"><h4><i>4</i>How we check</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">Source links in this issue: 15 · official-source labels: 1 · (reported) labels: 8 · author interpretation/calculation labels: 5.</p><ul><li>Every figure carries a source; values we could not confirm are left out and tracked from a later issue.</li><li>Outlooks are labeled as firm roadmap, industry consensus or author's interpretation.</li><li>Before publishing, a check script tests tag pairs, links, leftover Korean in the English edition and the personal-publication boundary.</li><li>This brief is not investment advice.</li></ul></div></div></div></section><!--/corners-->
 <section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
@@ -635,7 +652,7 @@ html[lang=en] .printbtn{right:84px}
 <footer class="colophon">
 <div class="wrap">
 <h4>ABOUT THIS BRIEF</h4>
-<p>Fab Lens (Korean title: 공정한 시선, "Gongjeonghan Siseon") is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," and 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.</p>
+<p>Lee Changwon\'s semiconductor weekly (Korean title: 공정한 시선, "Gongjeonghan Siseon") is written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," and 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.</p>
 <div class="next">
 <div class="nx-lab">NEXT ISSUE — Coming next week</div>
 <div class="nx-title">SK hynix's Nasdaq debut report card, and the second-half capex war</div>
@@ -661,7 +678,7 @@ html[lang=en] .printbtn{right:84px}
 <li><a href="https://www.dramexchange.com/" rel="noopener" target="_blank">DRAM spot price tracking (planned) — DRAMeXchange</a></li>
 </ul>
 </details>
-<div class="foot"><span>Fab Lens · Issue 1</span>
+<div class="foot"><span>Lee Changwon · Issue 1</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published July 3, 2026 · Signals checked as of July 3, 2026</span></div>
 </div>
@@ -693,5 +710,22 @@ b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').on
 b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
 })();
 </script>
+<script id="stories-js">(function(){var K='gj-read',r=[];try{r=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+var N=+(document.documentElement.dataset.issue||0);
+function save(){try{localStorage.setItem(K,JSON.stringify(r))}catch(e){}}
+function has(n){return r.indexOf(n)>=0}
+function paint(){document.querySelectorAll('[data-rd]').forEach(function(a){if(has(+a.dataset.rd))a.classList.add('rd')});
+document.querySelectorAll('.st[data-ns]').forEach(function(st){var ns=JSON.parse(st.dataset.ns),c=ns.filter(has).length,m=st.querySelector('.cnt');
+if(m)m.textContent=m.dataset.f.replace('{r}',c).replace('{m}',ns.length);
+var nx=st.querySelector('.st-next');if(nx){var i=ns.indexOf(N),t=null;for(var k=1;k<ns.length;k++){var q=ns[(i+k)%ns.length];if(!has(q)&&q!==N){t=q;break}}
+if(t){var a=st.querySelector('[data-rd="'+t+'"]');nx.querySelector('a').href=a.getAttribute('href');nx.querySelector('a').textContent=a.title;nx.hidden=false}else nx.hidden=true}
+var go=st.querySelector('.go');if(go){var u=ns.filter(function(q){return !has(q)})[0];if(c&&u){go.href=st.querySelector('[data-rd="'+u+'"]').getAttribute('href');go.textContent=go.dataset.cont}else if(!u){go.textContent=go.dataset.done}}});
+var tot=document.querySelector('.st-total');if(tot){var ns=JSON.parse(tot.dataset.all),c=ns.filter(has).length;tot.textContent=c?tot.dataset.f.replace('{r}',c).replace('{t}',ns.length):''}}
+function mark(){if(N&&!has(N)){r.push(N);save();paint();if(window.gtag)gtag('event','issue_read',{issue:N})}}
+if(N){setTimeout(mark,40000);addEventListener('scroll',function(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.6)mark()},{passive:true})}
+document.querySelectorAll('.sharebtn').forEach(function(b){b.addEventListener('click',function(){var u=location.href.split('#')[0].split('?')[0]+'?utm_source=share&utm_medium=web&utm_campaign=issue'+(N<10?'0':'')+N,t=b.dataset.text+' — '+document.title;
+if(window.gtag)gtag('event','share',{issue:N});if(navigator.share){navigator.share({title:document.title,text:b.dataset.text,url:u}).catch(function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(t+' '+u).then(function(){b.querySelector('.ok').textContent=b.dataset.ok})}})});
+paint()})();</script>
 </body>
 </html>

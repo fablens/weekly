@@ -1,9 +1,9 @@
 @@ 0
-The Day Chips Became 40% of Exports — Fab Lens, Issue 7
+The Day Chips Became 40% of Exports — Lee Changwon, Issue 7
 @@ 1
-Fab Lens Issue 7. Chip exports at $41 billion (+179%), the earnings call's answer on 2027, and the post-HBM map drawn at FMS 2026.
+Lee Changwon Issue 7. Chip exports at $41 billion (+179%), the earnings call's answer on 2027, and the post-HBM map drawn at FMS 2026.
 @@ 2
-The Day Chips Became 40% of Exports — Fab Lens, Issue 7
+The Day Chips Became 40% of Exports — Lee Changwon, Issue 7
 @@ 3
 Chip exports at $41 billion and a 40.3% share, the answer on 2027 negotiations, and the next map drawn by HBF and zHBM — Korea's chip week through a process engineer's eyes.
 @@ 4
@@ -11,7 +11,7 @@ The memory hierarchy inside a server rack (AI-generated image)
 @@ 6
 Timeline of the memory hierarchy after HBM
 @@ 7
-Fab Lens · Issue 7
+Lee Changwon · Issue 7
 @@ 8
 The day chips became<br/>40% of exports
 @@ 9
@@ -180,6 +180,6 @@ The last piece of the contract price debate we've tracked since Issue 2 — and 
 <a {A22}>AMD and Astera Labs earnings — weekly briefing (8.7)</a>
 @@ 110
 
-<span>Fab Lens · Issue 7</span>
+<span>Lee Changwon · Issue 7</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published August 10, 2026 · Signals checked as of August 10, 2026</span>

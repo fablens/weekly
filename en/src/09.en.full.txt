@@ -1,15 +1,15 @@
 @@ 0
-Nvidia's Night, Wonsam's Morning — Fab Lens, Issue 9
+Nvidia's Night, Wonsam's Morning — Lee Changwon, Issue 9
 @@ 1
-Fab Lens Issue 9. The euphoria of $96.2 billion in revenue, zero China revenue in the guidance, and the reality of a 2.13-to-1 ratio at Yongin's first subscription.
+Lee Changwon Issue 9. The euphoria of $96.2 billion in revenue, zero China revenue in the guidance, and the reality of a 2.13-to-1 ratio at Yongin's first subscription.
 @@ 2
-Nvidia's Night, Wonsam's Morning — Fab Lens, Issue 9
+Nvidia's Night, Wonsam's Morning — Lee Changwon, Issue 9
 @@ 3
 Nvidia DC revenue at $89B (+117%) with zero China revenue, Yongin subscriptions at 2.13:1 — between euphoria and reality. Korea's chip week through a process engineer's eyes.
 @@ 4
 A line of FOUPs on a fab's overhead transport rail (AI-generated image)
 @@ 6
-Fab Lens · Issue 9
+Lee Changwon · Issue 9
 @@ 7
 Nvidia's night,<br/>Wonsam's morning
 @@ 8
@@ -115,7 +115,7 @@ Special supply undersubscribed (393 for 460 units) — the first real measure of
 @@ 71
 <b>Paper signals</b>A week off — we return with the second-half R&amp;D map alongside IEDM acceptances on 9/9.
 @@ 74
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue was produced by cross-checking public news, filings and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals from conferences and papers two to three years ahead of the news. This issue was produced by cross-checking public news, filings and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. This brief is not investment advice.
 @@ 76
 Contract rates and the acceptance list — September's first data
 @@ 77
@@ -144,6 +144,6 @@ Show all sources (10)
 <a href="https://247wallst.com/investing/2026/08/13/3-semiconductor-stocks-to-buy-before-the-next-ai-earnings-wave-in-august/" rel="noopener" target="_blank">Jackson Hole 8/27–29 — 247WallSt</a>
 @@ 89
 
-<span>Fab Lens · Issue 9</span>
+<span>Lee Changwon · Issue 9</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published August 27, 2026 · Signals checked as of August 27, 2026</span>

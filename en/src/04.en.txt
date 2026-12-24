@@ -1,9 +1,9 @@
 @@ 0
-Hot Numbers, Cooling Market — Fab Lens, Issue 4
+Hot Numbers, Cooling Market — Lee Changwon, Issue 4
 @@ 1
-Fab Lens Issue 4. TSMC's record quarter and ASML's earnings beat — yet the SOX enters a bear market.
+Lee Changwon Issue 4. TSMC's record quarter and ASML's earnings beat — yet the SOX enters a bear market.
 @@ 2
-Hot Numbers, Cooling Market — Fab Lens, Issue 4
+Hot Numbers, Cooling Market — Lee Changwon, Issue 4
 @@ 3
 TSMC's record quarter and ASML's surprise vs. the SOX entering a bear market, and SKHY's roller coaster — Korea's chip week through a process engineer's eyes.
 @@ 4
@@ -11,7 +11,7 @@ Overhead view of an AI accelerator package — the seating plan of processor and
 @@ 6
 Timeline of optical interconnects
 @@ 7
-Fab Lens · Issue 4
+Lee Changwon · Issue 4
 @@ 8
 Hot numbers,<br/>cooling market
 @@ 9
@@ -206,6 +206,6 @@ Show all sources (14)
 <a {A28}>Optical interconnect outlook — Semiconductor Engineering</a>
 @@ 126
 
-<span>Fab Lens · Issue 4</span>
+<span>Lee Changwon · Issue 4</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published July 20, 2026 · Signals checked as of July 20, 2026</span>

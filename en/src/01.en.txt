@@ -1,9 +1,9 @@
 @@ 0
-Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1
+Money Goes to Yongin, Value Moves to Packaging — Lee Changwon, Issue 1
 @@ 1
-Korea's chip week through a process engineer's eyes. Fab Lens explains the "why" behind the news from the process and materials side, then translates it into implications for companies and for policy.
+Korea's chip week through a process engineer's eyes. This weekly explains the "why" behind the news from the process and materials side, then translates it into implications for companies and for policy.
 @@ 2
-Money Goes to Yongin, Value Moves to Packaging — Fab Lens, Issue 1
+Money Goes to Yongin, Value Moves to Packaging — Lee Changwon, Issue 1
 @@ 3
 SK hynix's ₩45 trillion ADR, the HBM4 strategy split, and CFET at VLSI 2026 — Korea's chip week through a process engineer's eyes.
 @@ 4
@@ -19,7 +19,7 @@ Diagram of transistor evolution from FinFET to GAA to CFET
 @@ 9
 Timeline from paper to mass production
 @@ 10
-Fab Lens · Issue 1
+Lee Changwon · Issue 1
 @@ 11
 Money goes to Yongin,<br/>value moves to packaging
 @@ 12
@@ -243,7 +243,7 @@ The rest of the signals, one line each.
 @@ 119
 Subscribe free
 @@ 120
-Fab Lens (Korean title: 공정한 시선, "Gongjeonghan Siseon") is a weekly brief written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," and 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.
+Lee Changwon\'s semiconductor weekly (Korean title: 공정한 시선, "Gongjeonghan Siseon") is written by an author with hands-on experience in semiconductor process development. The Korean title is a pun: 工程 (gongjeong) means "process," and 公正 (gongjeong) means "fair." Instead of listing global chip news, it explains the "why" through the lens of process and materials (工程), translates it into the implications that companies and policymakers each need (公正), and digs up signals from conferences and papers that run two to three years ahead of the news. This issue was produced by cross-checking public news, conference presentations and market research available as of the publication date. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against the original source; "author's interpretation" marks the author's personal view of public information. This brief is not investment advice. The English edition is a pilot translation of the Korean original; where they differ, the Korean text prevails.
 @@ 121
 NEXT ISSUE — Coming next week
 @@ 122
@@ -280,7 +280,7 @@ Show all sources (15)
 <a href="https://www.dramexchange.com/" rel="noopener" target="_blank">DRAM spot price tracking (planned) — DRAMeXchange</a>
 @@ 138
 
-<span>Fab Lens · Issue 1</span>
+<span>Lee Changwon · Issue 1</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published July 3, 2026 · Signals checked as of July 3, 2026</span>
 @@ 139

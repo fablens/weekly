@@ -1,15 +1,15 @@
 @@ 0
-The Margin 2nm Ate — Fab Lens, Issue 17
+The Margin 2nm Ate — Lee Changwon, Issue 17
 @@ 1
-Fab Lens Issue 17. TSMC beat guidance, yet its gross margin came down. The culprit: the 2nm ramp. ASML posts a record, with High-NA volume production around 2030.
+Lee Changwon Issue 17. TSMC beat guidance, yet its gross margin came down. The culprit: the 2nm ramp. ASML posts a record, with High-NA volume production around 2030.
 @@ 2
-The Margin 2nm Ate — Fab Lens, Issue 17
+The Margin 2nm Ate — Lee Changwon, Issue 17
 @@ 3
 With a new node, the tools arrive first and yield comes up later. The lever we saw in Issue 16, working from the other side this time. Korea's chip week through a process engineer's eyes.
 @@ 4
 The tool bay of a new line that has just started running. Only the tools in front are running with orange status lights on, while the rest line up in the dark under protective plastic. (AI-generated image)
 @@ 6
-Fab Lens · Issue 17
+Lee Changwon · Issue 17
 @@ 7
 The margin<br/>2nm ate
 @@ 8
@@ -143,7 +143,7 @@ DDR5 16Gb spot price (10/13)
 @@ 89
 <b>Stocks</b>TSMC fell even after results beat expectations — the same pattern as Samsung in Issue 16 (reported).
 @@ 92
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. In this issue, whether TSMC's annual capex budget was kept or raised and ASML's Q3 EUV unit sales are written as reported, without a firm conclusion, because outlets differ. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" and "author's calculation" are personal views and arithmetic on public information. In this issue, whether TSMC's annual capex budget was kept or raised and ASML's Q3 EUV unit sales are written as reported, without a firm conclusion, because outlets differ. This brief is not investment advice.
 @@ 94
 What did DS earn?
 @@ 95
@@ -162,6 +162,6 @@ Samsung and SK hynix conference calls in late October. We'll check the chip divi
 <a href="https://www.g-enews.com/article/Industry/2026/10/20261002144245684327fa31d75c_1" rel="noopener" target="_blank">Forecasts adjusted on a stronger won and slowing price increases — Global Economic</a>
 @@ 103
 
-<span>Fab Lens · Issue 17</span>
+<span>Lee Changwon · Issue 17</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published October 19, 2026 · Signals checked as of October 19, 2026</span>

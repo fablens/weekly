@@ -1,15 +1,15 @@
 @@ 0
-Next Year Sold Out, a Gap Narrowed to $1.50 — Fab Lens, Issue 26
+Next Year Sold Out, a Gap Narrowed to $1.50 — Lee Changwon, Issue 26
 @@ 1
-Fab Lens Issue 26, Korea's chip week through a process lens. Micron said 2027 HBM is sold out, and the same week DRAM spot prices fell to just $1.50 above contract prices. Plus a check of the IEDM memory session presentations, Samsung's Texas investment, and a Fab Note on the floating body.
+Lee Changwon Issue 26, Korea's chip week through a process lens. Micron said 2027 HBM is sold out, and the same week DRAM spot prices fell to just $1.50 above contract prices. Plus a check of the IEDM memory session presentations, Samsung's Texas investment, and a Fab Note on the floating body.
 @@ 2
-Next Year Sold Out, a Gap Narrowed to $1.50 — Fab Lens, Issue 26
+Next Year Sold Out, a Gap Narrowed to $1.50 — Lee Changwon, Issue 26
 @@ 3
 Next year is sold out; this week, $1.50 is left. Twenty-nine long-term contracts and reports of contract cuts came out the same week. Korea's chip week through a process engineer's eyes.
 @@ 4
 A gloved hand holds a wafer fragment with tweezers. In the middle of its grid-patterned surface, a single point of orange light beads like a droplet, while the tools in the background blur into navy darkness. (AI-generated image)
 @@ 6
-Fab Lens · Issue 26
+Lee Changwon · Issue 26
 @@ 7
 Next year sold out,<br/>a gap narrowed to $1.50
 @@ 8
@@ -163,7 +163,7 @@ Spot − contract price gap
 @@ 98
 <b>Prices</b>512Gb TLC NAND wafer spot at $9.375, down 6.89% in a week — TrendForce expects further declines to narrow sharply.
 @@ 101
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation," "author's calculation" and "author's rough estimate" are personal views and calculations on public information. Outlooks are labeled as ① firm roadmap ② industry consensus ③ author's interpretation. Micron figures were checked against the company's released materials (primary), while DRAM spot and contract prices and the gap between them are based on reported tallies and vary by tracking firm. The China big tech long-term contract cuts are a report based on anonymous sources, before confirmation by the parties. <b>Issue 25 corrections and additions</b>: the SK hynix capacitorless DRAM retention figures that Issue 25 took from the program abstract (a secondary source) matched post-presentation reports, and for Samsung's VS-DRAM paper, specific performance figures were not confirmed in public reports. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation," "author's calculation" and "author's rough estimate" are personal views and calculations on public information. Outlooks are labeled as ① firm roadmap ② industry consensus ③ author's interpretation. Micron figures were checked against the company's released materials (primary), while DRAM spot and contract prices and the gap between them are based on reported tallies and vary by tracking firm. The China big tech long-term contract cuts are a report based on anonymous sources, before confirmation by the parties. <b>Issue 25 corrections and additions</b>: the SK hynix capacitorless DRAM retention figures that Issue 25 took from the program abstract (a secondary source) matched post-presentation reports, and for Samsung's VS-DRAM paper, specific performance figures were not confirmed in public reports. This brief is not investment advice.
 @@ 103
 The month contract prices first stop
 @@ 104
@@ -192,6 +192,6 @@ Show all sources (16)
 <a {A29}>Philly semiconductor index enters new bull market, up 21% from November low — SBS Biz (12.18)</a>
 @@ 116
 
-<span>Fab Lens · Issue 26</span>
+<span>Lee Changwon · Issue 26</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published December 21, 2026 · Signals checked as of December 20, 2026</span>

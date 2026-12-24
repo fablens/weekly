@@ -22,12 +22,12 @@ def ino(n, lang):
     return f'{n}호' if lang == 'ko' else f'Issue {n}'
 
 NAV = {
- 'ko': [('index.html', '대문'), ('about.html', '소개'), ('glossary.html', '용어 사전'), ('topics.html', '주제별'), ('companies.html', '기업별'), ('map.html', '클러스터 지도'),
+ 'ko': [('index.html', '대문'), ('about.html', '소개'), ('stories.html', '이야기'), ('glossary.html', '용어 사전'), ('topics.html', '주제별'), ('companies.html', '기업별'), ('map.html', '클러스터 지도'),
         ('graph.html', '관계도'), ('sources.html', '원문 자료실'), ('dashboard.html', '지표'), ('scorecard.html', '성적표')],
- 'en': [('index.html', 'Home'), ('about.html', 'About'), ('glossary.html', 'Glossary'), ('topics.html', 'Topics'), ('companies.html', 'Companies'), ('map.html', 'Cluster map'),
+ 'en': [('index.html', 'Home'), ('about.html', 'About'), ('stories.html', 'Stories'), ('glossary.html', 'Glossary'), ('topics.html', 'Topics'), ('companies.html', 'Companies'), ('map.html', 'Cluster map'),
         ('graph.html', 'Graph'), ('sources.html', 'Sources'), ('dashboard.html', 'Metrics'), ('scorecard.html', 'Scorecard')],
 }
-BRAND = {'ko': '공정한 시선', 'en': 'Fab Lens'}
+BRAND = {'ko': '공정한 시선', 'en': 'Lee Changwon'}
 
 CSS = """:root{color-scheme:light dark;--y:#ffc400;--bg:light-dark(#fff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);--mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--panel:light-dark(#f5f5f3,#1d1c17);--soft:light-dark(#fff6d6,#2a2510)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--body);font-family:'IBM Plex Sans KR','Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;line-height:1.7;word-break:keep-all}
@@ -91,7 +91,7 @@ def page(lang, slug, title, lead, body, extra_head=''):
 <p class="lead">{e(lead)}</p>
 {body}
 </main>
-<footer><div class="wrap">{'공정한 시선 · 발행인 이창원 · 본 발행물은 투자 권유가 아닙니다' if lang == 'ko' else 'Fab Lens · Publisher: Lee Changwon · Not investment advice'}</div></footer>
+<footer><div class="wrap">{'공정한 시선 · 발행인 이창원 · 본 발행물은 투자 권유가 아닙니다' if lang == 'ko' else 'Lee Changwon · Semiconductor Weekly · Not investment advice'}</div></footer>
 </body>
 </html>
 """

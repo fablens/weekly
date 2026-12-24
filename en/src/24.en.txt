@@ -1,15 +1,15 @@
 @@ 0
-The Month Chips Passed Half, NAND Turned Down — Fab Lens, Issue 24
+The Month Chips Passed Half, NAND Turned Down — Lee Changwon, Issue 24
 @@ 1
-Fab Lens Issue 24. November chip exports hit a 51.8% share, passing half for the first time. Yet NAND contract prices fell for the first time in 23 months, while HBM is set to double next year.
+Lee Changwon Issue 24. November chip exports hit a 51.8% share, passing half for the first time. Yet NAND contract prices fell for the first time in 23 months, while HBM is set to double next year.
 @@ 2
-The Month Chips Passed Half, NAND Turned Down — Fab Lens, Issue 24
+The Month Chips Passed Half, NAND Turned Down — Lee Changwon, Issue 24
 @@ 3
 In the month chips passed half of the nation's exports, prices inside chips began splitting in opposite directions. Korea's chip week through a process engineer's eyes.
 @@ 4
 A junction where an automated transport rail splits in two. One rail is packed with wafer carriers in a dense line of orange indicator lights, while on the other, carriers hang sparsely and recede into the dark. (AI-generated image)
 @@ 6
-Fab Lens · Issue 24
+Lee Changwon · Issue 24
 @@ 7
 The month chips passed half,<br/>NAND turned down
 @@ 8
@@ -121,7 +121,7 @@ Raised from +89% cited in Issue 18 (TrendForce forecast)
 @@ 75
 <b>Customers</b>Amazon working with Samsung and SK hynix to use their HBM4 and HBM4E in Trainium4 (AWS re:Invent 12.2, reported).
 @@ 78
-Fab Lens is a weekly brief published by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. November export figures are preliminary customs-clearance numbers and may be revised until the annual figures are finalized in February 2027. Forecasts for next year's HBM prices vary widely by source — +94% (DigiTimes), +122% (TrendForce), +150% (KB Securities, Samsung basis) — so it's safer not to read them as a single figure. NAND and DRAM contract prices are based on secondary reports and have not been checked against the original research firms' releases. This brief is not investment advice.
+This semiconductor weekly by Lee Changwon is written by an author with hands-on experience in semiconductor process development. Instead of listing global chip news, it explains the "why" through the eyes of process and materials (工程, gongjeong), translates it into the takeaways that business decisions and policy decisions each need (公正, gongjeong — fairness), and digs up signals ahead of the news from conferences, papers, standards and roadmaps. Figures marked (reported) or (estimated) are based on secondary reports and have not been checked against original data; "Author's interpretation" is a personal view on public information. November export figures are preliminary customs-clearance numbers and may be revised until the annual figures are finalized in February 2027. Forecasts for next year's HBM prices vary widely by source — +94% (DigiTimes), +122% (TrendForce), +150% (KB Securities, Samsung basis) — so it's safer not to read them as a single figure. NAND and DRAM contract prices are based on secondary reports and have not been checked against the original research firms' releases. This brief is not investment advice.
 @@ 80
 The December stage opens
 @@ 81
@@ -140,6 +140,6 @@ IEDM 2026 opens December 12. Three months after we wrote "previewing the Decembe
 <a {A13}>Less than ten days of memory inventory left, Samsung HBM prices up 150% next year — Seoul Economic Daily</a>
 @@ 89
 
-<span>Fab Lens · Issue 24</span>
+<span>Lee Changwon · Issue 24</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published December 7, 2026 · Signals checked as of December 7, 2026</span>

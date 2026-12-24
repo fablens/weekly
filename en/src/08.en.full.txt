@@ -1,9 +1,9 @@
 @@ 0
-The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8
+The Slope Bent, but the Winning Streak Goes On — Lee Changwon, Issue 8
 @@ 1
-Fab Lens Issue 8. The end of the Q3 contract price debate, the SOX's longest-ever 16-day winning streak, and the first Yongin apartment subscription opening today.
+Lee Changwon Issue 8. The end of the Q3 contract price debate, the SOX's longest-ever 16-day winning streak, and the first Yongin apartment subscription opening today.
 @@ 2
-The Slope Bent, but the Winning Streak Goes On — Fab Lens, Issue 8
+The Slope Bent, but the Winning Streak Goes On — Lee Changwon, Issue 8
 @@ 3
 Q3 contract prices settle at +13–18%, the SOX's longest streak in 32 years, Yongin subscriptions open — Korea's chip week through a process engineer's eyes.
 @@ 4
@@ -11,7 +11,7 @@ A wafer resting on contract papers (AI-generated image)
 @@ 6
 IEDM 2026 schedule
 @@ 7
-Fab Lens · Issue 8
+Lee Changwon · Issue 8
 @@ 8
 The slope bent,<br/>but the streak goes on
 @@ 9
@@ -174,6 +174,6 @@ Data center revenue, the next platform, China comments — and the Yongin subscr
 <a href="https://spectrum.ieee.org/iedm/complementary-fets-and-3d-circuits" rel="noopener" target="_blank">CFET and 3D circuits — IEEE Spectrum</a>
 @@ 108
 
-<span>Fab Lens · Issue 8</span>
+<span>Lee Changwon · Issue 8</span>
 <span>Publisher: Lee Changwon · Newsletter: manufacturinginsight.substack.com</span>
 <span>Published August 18, 2026 · Signals checked as of August 18, 2026</span>

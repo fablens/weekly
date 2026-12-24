@@ -27,7 +27,7 @@ def build(lang):
     cnt = {k: sum(1 for p in DP.PRED if p[-1] == k) for k in ('hit', 'miss', 'open')}
     nsrc = len(re.findall(r'<div class="src">', open(os.path.join(C.ROOT, 'sources.html' if ko else 'en/sources.html'), encoding='utf-8').read()))
     corners = [('So what? 해설', '이미 아는 뉴스를 팹의 현실로 옮겨 "그래서 무엇이 달라지나"를 씁니다.'),
-               ('K-클러스터 레이더', '용인·평택·이천 등 국내 투자 소식을 기업 시사점과 정책 시사점으로 나눠 답니다.'),
+               ('K-클러스터 레이더', '용인·평택·이천 등 국내 투자 소식을 기업 시사점과 정책 시사점으로 나눠 씁니다.'),
                ('논문에서 온 신호', '학회와 논문에서 뉴스보다 2~3년 빠른 신호를 골라 양산까지의 시간표와 함께 풉니다.'),
                ('공정 한 컷', '매호 공정 하나를 현장의 비유 하나로 설명합니다.')] if ko else \
               [('So what?', 'Turns news you already know into what it means on the fab floor.'),
@@ -46,11 +46,13 @@ def build(lang):
     b += '<h2>' + ('숫자를 확인하는 방법' if ko else 'How the numbers are checked') + '</h2><ul>'
     rules = [f'모든 수치에 기관과 날짜를 붙입니다. 보도에 기댄 수치는 (보도), 추정은 (추정)으로 표시합니다.',
              '전망은 확정된 계획, 업계 컨센서스, 필자 해석으로 나눠 씁니다.',
+             '발표 수치로 직접 계산한 값에는 (필자 계산)을 붙입니다.',
              '확인하지 못한 숫자는 싣지 않고 다음 호에서 다시 확인합니다.',
              f'본문에 단 출처 {nsrc}건은 <a href="sources.html">원문 자료실</a>에 모아 두었습니다.',
              f'지난 호에 기록한 회사·시장·증권사와 이 브리핑의 전망이 맞았는지 <a href="scorecard.html">예측 성적표</a>에서 채점합니다. 지금까지 적중 {cnt["hit"]}건, 빗나감 {cnt["miss"]}건, 진행 중 {cnt["open"]}건입니다.'] if ko else \
             ['Every number carries its source and date. Figures that rest on press reports are marked (reported); estimates are marked (est.).',
              'Outlooks are split into confirmed plans, industry consensus and the author\'s reading.',
+             'Values the author calculated from published figures are marked (author\'s calculation).',
              'Numbers that could not be confirmed are left out and checked again the next week.',
              f'All {nsrc} sources cited in the text are collected in the <a href="sources.html">source library</a>.',
              f'Forecasts recorded in past issues, from companies, markets, brokers and this brief, are graded on the <a href="scorecard.html">scorecard</a>: {cnt["hit"]} hits, {cnt["miss"]} misses, {cnt["open"]} still open.']
@@ -60,8 +62,8 @@ def build(lang):
     b += '<h2>' + ('받아 보기' if ko else 'Follow') + '</h2>'
     b += (f'<p><a href="{SUB}" target="_blank" rel="noopener">Substack에서 구독하기</a> · <a href="feed.xml">RSS</a> · <a href="index.html">지난 호 전체</a></p>' if ko else
           f'<p><a href="{SUB}" target="_blank" rel="noopener">Subscribe on Substack</a> (Korean) · <a href="feed.xml">RSS</a> · <a href="index.html">All issues</a></p>')
-    t = ('처음 오셨다면', '「공정한 시선」이 어떤 발행물인지, 무엇부터 읽으면 좋은지, 숫자를 어떻게 확인하는지 한 쪽에 모았습니다.') if ko else \
-        ('New here?', 'What Fab Lens is, where to start, and how its numbers are checked, on one page.')
+    t = ('처음 오신 분께', '「공정한 시선」이 어떤 발행물인지, 무엇부터 읽으면 좋은지, 숫자를 어떻게 확인하는지 한 쪽에 모았습니다.') if ko else \
+        ('New here?', 'What this weekly is, where to start, and how its numbers are checked, on one page.')
     C.write(lang, 'about.html', C.page(lang, 'about.html', t[0], t[1], b))
 
 if __name__ == '__main__':

@@ -17,7 +17,7 @@ L = {
             hold='이 브리핑에서 근거를 찾지 못해 답을 보류합니다. 아래 검색 결과에서 직접 확인해 주세요.',
             basis='근거', topic='주제', period='기간', all='전체', bm_only='북마크만', bm='북마크', reset='필터 초기화',
             more='모아보기', count='{n}개 호', none='조건에 맞는 호가 없습니다.',
-            links=[('about.html', '처음 오셨다면'), ('glossary.html', '용어 사전'), ('topics.html', '주제별 모아보기'), ('companies.html', '기업별 타임라인'),
+            links=[('about.html', '처음 오신 분께'), ('stories.html', '이야기로 읽기'), ('glossary.html', '용어 사전'), ('topics.html', '주제별 모아보기'), ('companies.html', '기업별 타임라인'),
                    ('map.html', 'K-클러스터 지도'), ('graph.html', '주제 관계도'), ('sources.html', '원문 자료실'),
                    ('dashboard.html', '지표 대시보드'), ('scorecard.html', '예측 성적표')]),
  'en': dict(quote='Line of the week', search='Search', search_ph='e.g. HBM, Yongin, contract price, Micron', ask='Ask box',
@@ -26,7 +26,7 @@ L = {
             hold='No support found in this brief, so we withhold an answer. Please check the search results below.',
             basis='Source', topic='Topic', period='Period', all='All', bm_only='Bookmarks only', bm='Bookmark', reset='Reset filters',
             more='Collections', count='{n} issues', none='No issues match.',
-            links=[('about.html', 'New here?'), ('glossary.html', 'Glossary'), ('topics.html', 'By topic'), ('companies.html', 'Company timelines'),
+            links=[('about.html', 'New here?'), ('stories.html', 'Read by story'), ('glossary.html', 'Glossary'), ('topics.html', 'By topic'), ('companies.html', 'Company timelines'),
                    ('map.html', 'K-cluster map'), ('graph.html', 'Topic graph'), ('sources.html', 'Source library'),
                    ('dashboard.html', 'Metrics dashboard'), ('scorecard.html', 'Prediction scorecard')]),
 }
@@ -173,22 +173,22 @@ def en_index(ko):
     s = clean_old(ko)
     s = s.replace('<html lang="ko">', '<html lang="en">')
     rep = [
-     ('<title>공정한 시선 — 工程의 눈으로 읽는 반도체 위클리</title>', '<title>Fab Lens — Korea\'s chip week through a process lens</title>'),
-     ('<div class="brand">공정한 시선<span class="hanja">.</span></div>', '<div class="brand">Fab Lens<span class="hanja">.</span></div>'),
+     ('<title>공정한 시선 — 工程의 눈으로 읽는 반도체 위클리</title>', '<title>Lee Changwon — Korea\'s chip week through a process lens</title>'),
+     ('<div class="brand">공정한 시선<span class="hanja">.</span></div>', '<div class="brand">Lee Changwon<span class="hanja">.</span></div>'),
      ('<b style="color:#fff">工程</b>의 눈으로 뉴스의 \'왜\'를 해설하고, 기업과 정책 양쪽에 <b style="color:#fff">公正</b>하게 번역합니다.<br>전직 팹 엔지니어가 쓰는 반도체 위클리 — 뉴스보다 깊게, 논문보다 빠르게.',
       'We explain the "why" behind chip news through the eyes of process (<b style="color:#fff">工程</b>) and translate it fairly (<b style="color:#fff">公正</b>) for business and policy.<br>A weekly by a former fab engineer — deeper than the news, faster than the papers.'),
      ('So what? 해설', 'So what?'), ('K-클러스터 레이더', 'K-Radar'), ('논문에서 온 신호', 'Signals from papers'), ('공정 한 컷', 'Fab Note'),
      ('매주 발행 · 읽는 시간 10분 · 본 발행물은 투자 권유가 아닙니다', 'Weekly · about 10 min · not investment advice'),
      ('<div class="sec-title">지난 호 보기</div>', '<div class="sec-title">All issues</div>'),
      ('<div class="sec-title" style="padding-top:32px">이 브리핑은</div>', '<div class="sec-title" style="padding-top:32px">About</div>'),
-     ('<span>공정한 시선 © 2026</span>', '<span>Fab Lens © 2026</span>'), ('<span>발행인: 이창원</span>', '<span>Publisher: Lee Changwon</span>'),
+     ('<span>공정한 시선 © 2026</span>', '<span>Lee Changwon © 2026</span>'), ('<span>발행인: 이창원</span>', '<span>Publisher: Lee Changwon</span>'),
      ('<h3>매주 받아보기</h3>', '<h3>Get it weekly</h3>'), ('<p>새 호가 나오면 이메일로 보내드립니다. 매주 월요일 발간.</p>', '<p>New issues by email, every Monday. The newsletter is in Korean; the English edition lives here.</p>'),
      ('>무료로 구독하기<', '>Subscribe free<'),
     ]
     for a, b in rep: s = s.replace(a, b)
     # 소개 문단 교체
     s = re.sub(r'(<div class="sec-title" style="padding-top:32px">About</div>)[\s\S]*?(<div class="subscribe">)',
-               r'\1<p>Chip news is everywhere. What\'s missing is an answer to <b>"so why does it matter?"</b> Fab Lens is written by an author with hands-on experience in semiconductor process development, who picks the week\'s key issues and translates them into fab reality.</p>'
+               r'\1<p>Chip news is everywhere. What\'s missing is an answer to <b>"so why does it matter?"</b> This weekly is written by an author with hands-on experience in semiconductor process development, who picks the week\'s key issues and translates them into fab reality.</p>'
                r'<p>Four fixed lenses: the <b>So what?</b> behind global headlines, <b>K-Radar</b> reading Korean investment and clusters as business and policy takeaways, <b>Signals from papers</b> 2–3 years ahead of the news, and <b>Fab Note</b>, one process term explained with a fab-floor analogy.</p>'
                r'<p style="font-size:13px;color:var(--muted)">Every figure carries a source; (reported) marks secondary reports and (Author\'s interpretation) marks personal views.</p>\n    \2', s)
     # 상대 경로: en/ 안이므로 이미지·아이콘은 ../

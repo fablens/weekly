@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-issue="9">
 <head>
 <meta charset="UTF-8">
 <!-- Google tag (gtag.js) -->
@@ -251,6 +251,22 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
 @media print{.related{display:none}}
 </style>
+<style id="stories-css">
+.stories .st{border-top:1px solid var(--line);padding:16px 0}.stories .st:first-of-type{border-top:0}
+.stories .st h4{margin:0;font-size:18px;color:var(--ink)}.stories .st h4 a{color:inherit;text-decoration:none;border-bottom:2px solid #ffc400}
+.stories .st .meta{font-size:13px;color:var(--mut);margin:2px 0 10px}
+.st-dots{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.st-dots a{display:inline-block;min-width:44px;padding:5px 8px;font-size:13px;font-weight:600;text-align:center;border:1px solid var(--line);color:var(--body);text-decoration:none;background:var(--bg)}
+.st-dots a.rd{background:light-dark(#f1efe8,#26241e);color:var(--mut)}
+.st-dots a.rd::after{content:' ✓'}
+.st-dots a.cur{background:#ffc400;color:#111;border-color:#111}
+.st-next{margin:10px 0 0;font-size:15px}.st-next[hidden]{display:none}.st-next a{font-weight:700;color:var(--ink)}
+.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{margin-top:14px;font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.sharebtn .ok{font-weight:400;margin-left:6px}
+@media print{.stories,.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{display:none}}
+</style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
 html[lang=en] .printbtn{right:84px}
@@ -310,7 +326,7 @@ html[lang=en] .printbtn{right:84px}
 
 <!-- ================= 핵심 3줄 ================= -->
 <section class="block three" id="s-1">
-  <div class="wrap">
+  <div class="wrap"><!--sttop--><p class="st-top">이 호는 「용인 클러스터의 시간표」 이야기의 6번째 편입니다. <a href="gongjeong-01.html">처음부터 보기</a> · <a href="#s-story">줄기 전체</a></p><!--/sttop-->
     <div class="sec-title">이번 주 핵심 3줄</div>
     <div class="sec-desc">여기까지만 읽어도 이번 주는 따라갑니다.</div>
     <div class="three-list">
@@ -356,7 +372,7 @@ html[lang=en] .printbtn{right:84px}
 <!-- ================= 인용 ================= -->
 <div class="pull wrap reveal">
   <blockquote>"팹의 시계는 당겨지는데<br><span>도시의 시계는 그대로다</span>"</blockquote>
-  <div class="who">— 이번 주 정책 시사점의 결론</div>
+  <div class="who">— 이번 주 정책 시사점의 결론</div><!--share--><button type="button" class="sharebtn" data-text="&quot;팹의 시계는 당겨지는데 도시의 시계는 그대로다&quot;" data-ok="링크를 복사했어요">이번 주 한마디 공유하기<span class="ok" aria-live="polite"></span></button><!--/share-->
 </div>
 
 <!-- ================= K-레이더 ================= -->
@@ -452,6 +468,7 @@ html[lang=en] .printbtn{right:84px}
 </section>
 
 <!-- 구독 -->
+<!--stories--><section class="block stories" id="s-story"><div class="wrap"><div class="sec-title">이 호가 들어 있는 이야기</div><div class="st" data-ns="[1, 3, 4, 5, 8, 9, 13, 18, 25]"><h4><a href="stories.html#yongin">용인 클러스터의 시간표</a></h4><div class="meta">6번째 / 전체 9편 · <span class="cnt" data-f="{r}/{m}편 읽음"></span></div><ol class="st-dots"><li><a href="gongjeong-01.html" data-rd="1" title="1호 · 돈은 용인으로, 부가가치는 후공정으로">1</a></li><li><a href="gongjeong-03.html" data-rd="3" title="3호 · 세계가 한국 메모리에 값을 매겼다">3</a></li><li><a href="gongjeong-04.html" data-rd="4" title="4호 · 숫자는 뜨겁고, 시장은 식었다">4</a></li><li><a href="gongjeong-05.html" data-rd="5" title="5호 · 모든 길이 수요일로 통한다">5</a></li><li><a href="gongjeong-08.html" data-rd="8" title="8호 · 기울기는 꺾였는데, 연승은 계속된다">8</a></li><li><a href="gongjeong-09.html" data-rd="9" title="9호 · 엔비디아의 밤, 원삼면의 아침" class="cur" aria-current="page">9</a></li><li><a href="gongjeong-13.html" data-rd="13" title="13호 · 금리는 올랐고, 격차는 좁혀졌다">13</a></li><li><a href="gongjeong-18.html" data-rd="18" title="18호 · 서버가 폰의 D램까지 가져간다">18</a></li><li><a href="gongjeong-25.html" data-rd="25" title="25호 · 석 달 전의 네 질문, 12월의 답">25</a></li></ol><p class="st-next" hidden>아직 안 읽은 다음 편: <a href="#"></a></p></div><p class="refs"><a href="stories.html">이야기 전체 보기 →</a></p></div></section><!--/stories-->
 <!--related--><section class="block related" id="s-rel"><div class="wrap"><div class="sec-title">같이 읽으면 좋은 호</div><div class="rgrid"><a class="rc" href="gongjeong-07.html"><small>7호 · 2026. 8. 10.</small><b>수출의 40%가 반도체가 된 날</b></a><a class="rc" href="gongjeong-18.html"><small>18호 · 2026. 10. 26.</small><b>서버가 폰의 D램까지 가져간다</b></a><a class="rc" href="gongjeong-06.html"><small>6호 · 2026. 8. 3.</small><b>채점이 끝났다, 시험은 계속된다</b></a></div><div class="rnav"><a href="gongjeong-08.html">← 이전 호</a><a href="gongjeong-10.html">다음 호 →</a></div></div></section><!--/related-->
 <!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">읽기 도우미</div><div class="sec-desc">처음 오신 분을 위한 읽는 법과, 이번 호에서 나올 법한 질문과 용어를 모았습니다.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>읽는 법</h4><ul><li><b>핵심 3줄</b>만 읽어도 이번 주 흐름은 따라갑니다.</li><li><b>So what?</b>은 뉴스를 팹의 현실로 옮긴 해설, <b>기업 시사점</b>·<b>정책 시사점</b>은 판단에 쓸 결론입니다.</li><li><b>(보도)</b>는 2차 보도 기반, <b>(필자 해석)</b>은 공개 정보에 대한 개인 견해, <b>(필자 계산)</b>은 발표 수치로 직접 계산한 값입니다.</li><li><b>지난 호 후속</b> 배지가 붙은 카드는 앞선 호의 예고나 질문을 이어 받습니다.</li><li><b>공정 한 컷</b>은 용어 하나를 현장 비유로 푸는 코너입니다.</li></ul></div><div class="hbox"><h4><i>2</i>예상 질문</h4><details><summary>엔비디아 실적에서 중국은?</summary><p>다음 분기 가이던스 1,080억 달러에 중국 데이터센터 매출은 0으로 반영됐다. 수출통제가 회사 공식 숫자에 들어갔다.</p></details><details><summary>용인 첫 청약 결과는?</summary><p>일반 1순위는 288가구에 616명으로 2.13대 1이었지만, 특별공급은 460가구에 393명으로 미달이었다.</p></details></div><div class="hbox"><h4><i>3</i>용어 풀이</h4><dl><dt>가이던스</dt><dd>회사가 직접 내놓는 다음 분기·연간 실적 전망 범위.</dd><dt>컨센서스</dt><dd>증권사 전망치의 평균. 실적이 이보다 높으면 상회, 낮으면 하회라고 한다.</dd><dt>수출통제</dt><dd>미국 상무부(BIS) 등이 첨단 칩·장비의 특정 국가 판매를 허가제로 묶는 규제.</dd><dt>HBM</dt><dd>D램 다이 여러 장을 수직으로 쌓고 구멍(TSV)으로 이어 대역폭을 크게 늘린 메모리. AI 가속기 옆에 붙는다.</dd><dt>고정거래가</dt><dd>메모리 업체와 대형 고객이 월·분기 단위로 정하는 가격. 현물보다 늦게, 덜 움직인다.</dd><dt>장기계약</dt><dd>여러 해 동안 물량 구매를 약속하는 계약. 테이크오어페이는 안 가져가도 값을 치르는 방식이다.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">용어 사전 전체 보기 →</a></p></div><div class="hbox"><h4><i>4</i>검수 방식</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">이 호의 출처 링크 10건 · 공식 자료 표기 1곳 · (보도) 표기 4곳 · 필자 해석·계산 표기 3곳.</p><ul><li>모든 수치에 출처를 달고, 확인 못 한 값은 싣지 않고 다음 호 트래킹으로 넘깁니다.</li><li>전망은 확정 로드맵·업계 컨센서스·필자 해석으로 나눠 적습니다.</li><li>발행 전 점검 스크립트로 태그 짝, 링크, 영어판 한글 잔존, 개인 발행 경계를 검사합니다.</li><li>본 브리핑은 투자 권유가 아닙니다.</li></ul></div></div></div></section><!--/corners-->
 <section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
@@ -524,5 +541,22 @@ b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').on
 b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
 })();
 </script>
+<script id="stories-js">(function(){var K='gj-read',r=[];try{r=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+var N=+(document.documentElement.dataset.issue||0);
+function save(){try{localStorage.setItem(K,JSON.stringify(r))}catch(e){}}
+function has(n){return r.indexOf(n)>=0}
+function paint(){document.querySelectorAll('[data-rd]').forEach(function(a){if(has(+a.dataset.rd))a.classList.add('rd')});
+document.querySelectorAll('.st[data-ns]').forEach(function(st){var ns=JSON.parse(st.dataset.ns),c=ns.filter(has).length,m=st.querySelector('.cnt');
+if(m)m.textContent=m.dataset.f.replace('{r}',c).replace('{m}',ns.length);
+var nx=st.querySelector('.st-next');if(nx){var i=ns.indexOf(N),t=null;for(var k=1;k<ns.length;k++){var q=ns[(i+k)%ns.length];if(!has(q)&&q!==N){t=q;break}}
+if(t){var a=st.querySelector('[data-rd="'+t+'"]');nx.querySelector('a').href=a.getAttribute('href');nx.querySelector('a').textContent=a.title;nx.hidden=false}else nx.hidden=true}
+var go=st.querySelector('.go');if(go){var u=ns.filter(function(q){return !has(q)})[0];if(c&&u){go.href=st.querySelector('[data-rd="'+u+'"]').getAttribute('href');go.textContent=go.dataset.cont}else if(!u){go.textContent=go.dataset.done}}});
+var tot=document.querySelector('.st-total');if(tot){var ns=JSON.parse(tot.dataset.all),c=ns.filter(has).length;tot.textContent=c?tot.dataset.f.replace('{r}',c).replace('{t}',ns.length):''}}
+function mark(){if(N&&!has(N)){r.push(N);save();paint();if(window.gtag)gtag('event','issue_read',{issue:N})}}
+if(N){setTimeout(mark,40000);addEventListener('scroll',function(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.6)mark()},{passive:true})}
+document.querySelectorAll('.sharebtn').forEach(function(b){b.addEventListener('click',function(){var u=location.href.split('#')[0].split('?')[0]+'?utm_source=share&utm_medium=web&utm_campaign=issue'+(N<10?'0':'')+N,t=b.dataset.text+' — '+document.title;
+if(window.gtag)gtag('event','share',{issue:N});if(navigator.share){navigator.share({title:document.title,text:b.dataset.text,url:u}).catch(function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(t+' '+u).then(function(){b.querySelector('.ok').textContent=b.dataset.ok})}})});
+paint()})();</script>
 </body>
 </html>
