@@ -16,6 +16,10 @@ PICKS = [  # (호, 고른 이유 KO, EN)
  (25, '석 달 전에 적어 둔 네 가지 질문을 12월 IEDM 발표와 맞춰 본 호입니다.',
       'Checks four questions written down three months earlier against the December IEDM papers.'),
 ]
+FIXES = [  # (날짜, KO, EN) 발행 뒤 고친 기록. 새로 고치면 맨 위에 추가
+ ('2026.12.24', '1·3·19·25·26호 8곳 표기 보강. 근거의 성격을 밝힌 곳 3곳((회사 측 설명)·(보도)·(발표 기준)), 필자 해석임을 밝힌 곳 2곳, 뜻을 더 분명히 쓴 곳 3곳입니다. 바뀐 수치는 없습니다.',
+  'Labels clarified in 8 places across Issues 1, 3, 19, 25 and 26: 3 now state the kind of source (company statement, press report, as announced), 2 are marked as the author\'s interpretation, and 3 were reworded for clarity. No figures changed.'),
+]
 SUB = 'https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=about'
 
 def title_of(i, lang):
@@ -57,6 +61,10 @@ def build(lang):
              f'All {nsrc} sources cited in the text are collected in the <a href="sources.html">source library</a>.',
              f'Forecasts recorded in past issues, from companies, markets, brokers and this brief, are graded on the <a href="scorecard.html">scorecard</a>: of {len(DP.PRED)} recorded, {cnt["hit"]} hit, {cnt["part"]} partly, {cnt["off"]} off and {cnt["open"]} open; {len(own)} are this brief\'s own calls.']
     b += ''.join(f'<li>{r}</li>' for r in rules) + '</ul>'
+    b += '<h2>' + ('고친 기록' if ko else 'Corrections log') + '</h2>'
+    b += ('<p>발행한 뒤 고친 곳은 지우지 않고 여기에 남깁니다. 수치를 바꾸면 무엇을 왜 바꿨는지 함께 적습니다.</p><ul>' if ko else
+          '<p>Changes made after publication are logged here, not hidden. When a number changes, the log says what changed and why.</p><ul>')
+    b += ''.join(f'<li><b>{d}</b> {e(k if ko else en)}</li>' for d, k, en in FIXES) + '</ul>'
     b += ('<p class="refs">공개된 자료만 씁니다. 본 발행물은 투자 권유가 아닙니다.</p>' if ko else
           '<p class="refs">Public sources only. Not investment advice.</p>')
     b += '<h2>' + ('받아 보기' if ko else 'Follow') + '</h2>'

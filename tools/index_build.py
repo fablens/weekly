@@ -17,7 +17,7 @@ L = {
             hold='이 브리핑에서 근거를 찾지 못해 답을 보류합니다. 아래 검색 결과에서 직접 확인해 주세요.',
             basis='근거', topic='주제', period='기간', all='전체', bm_only='북마크만', bm='북마크', reset='필터 초기화',
             more='모아보기', count='{n}개 호', none='조건에 맞는 호가 없습니다.',
-            links=[('about.html', '처음 오신 분께'), ('stories.html', '이야기로 읽기'), ('process-map.html', '공정 지도'), ('distance.html', '양산까지의 거리'), ('signals.html', '쉬는 동안 나온 공정 신호'), ('calendar.html', '반도체 일정'), ('glossary.html', '용어 사전'), ('topics.html', '주제별 모아보기'), ('companies.html', '기업별 타임라인'),
+            links=[('about.html', '처음 오신 분께'), ('stories.html', '이야기로 읽기'), ('process-map.html', '공정 지도'), ('distance.html', '양산까지의 거리'), ('signals.html', '쉬는 동안 나온 공정 신호'), ('calendar.html', '반도체 일정'), ('yield-calc.html', '다이 수율 계산기'), ('glossary.html', '용어 사전'), ('topics.html', '주제별 모아보기'), ('companies.html', '기업별 타임라인'),
                    ('map.html', 'K-클러스터 지도'), ('graph.html', '주제 관계도'), ('sources.html', '원문 자료실'),
                    ('dashboard.html', '지표 대시보드'), ('scorecard.html', '예측 성적표')]),
  'en': dict(quote='Line of the week', search='Search', search_ph='e.g. HBM, Yongin, contract price, Micron', ask='Ask box',
@@ -26,7 +26,7 @@ L = {
             hold='No support found in this brief, so we withhold an answer. Please check the search results below.',
             basis='Source', topic='Topic', period='Period', all='All', bm_only='Bookmarks only', bm='Bookmark', reset='Reset filters',
             more='Collections', count='{n} issues', none='No issues match.',
-            links=[('about.html', 'New here?'), ('stories.html', 'Read by story'), ('process-map.html', 'Process map'), ('distance.html', 'Distance to volume'), ('signals.html', 'Signals from the gap weeks'), ('calendar.html', 'Chip calendar'), ('glossary.html', 'Glossary'), ('topics.html', 'By topic'), ('companies.html', 'Company timelines'),
+            links=[('about.html', 'New here?'), ('stories.html', 'Read by story'), ('process-map.html', 'Process map'), ('distance.html', 'Distance to volume'), ('signals.html', 'Signals from the gap weeks'), ('calendar.html', 'Chip calendar'), ('yield-calc.html', 'Die yield calculator'), ('glossary.html', 'Glossary'), ('topics.html', 'By topic'), ('companies.html', 'Company timelines'),
                    ('map.html', 'K-cluster map'), ('graph.html', 'Topic graph'), ('sources.html', 'Source library'),
                    ('dashboard.html', 'Metrics dashboard'), ('scorecard.html', 'Prediction scorecard')]),
 }
