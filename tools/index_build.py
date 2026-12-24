@@ -195,10 +195,11 @@ def en_index(ko):
         n = int(m.group(1)); i = by[n]; y, mo, d = i['date'].split('-')
         latest = n == D['issues'][-1]['n']
         no = f'<span class="no latest-b">Issue {n} · Latest</span>' if latest else f'<span class="no">Issue {n}</span>'
-        return (f'<a class="issue" href="gongjeong-{n:02d}.html">\n      {no}\n      <h3>{e(re.sub(r"\s+", " ", i["en"]["title"]))}</h3>\n'
-                f'      <p>{e(i["summary_en"])} Fab Note: {e(i["en"].get("fab",""))}.</p>\n'
+        attrs = m.group(2); star = (m.group(3) or '').replace('aria-label="북마크"', 'aria-label="Bookmark"')
+        return (f'<a class="issue" href="gongjeong-{n:02d}.html"{attrs}>{star}\n      {no}\n      <h3>{e(re.sub(r"\s+", " ", i["en"]["title"]))}</h3>\n'
+                f'      <p>{e(i["summary_en"])}{"" if "Fab Note" in i["summary_en"] else " Fab Note: " + e(i["en"].get("fab","")) + "."}</p>\n'
                 f'      <div class="date"><span>{MONTHS_EN[int(mo)]} {int(d)}, {y}</span><span class="read">Read →</span></div>\n    </a>')
-    s = re.sub(r'<a class="issue" href="gongjeong-(\d\d)\.html">[\s\S]*?</a>', card, s)
+    s = re.sub(r'<a class="issue" href="gongjeong-(\d\d)\.html"([^>]*)>(<span class="bmk"[^>]*>★</span>)?[\s\S]*?</a>', card, s)
     last = D['issues'][-1]
     s = re.sub(r'<a class="latest" href="gongjeong-26.html"([^>]*)aria-label="[^"]*"><span>[\s\S]*?</span></a>',
                lambda m: f'<a class="latest" href="gongjeong-{last["n"]:02d}.html"{m.group(1).replace("url(img/", "url(../img/")}aria-label="Read the latest issue"><span>Latest · Issue {last["n"]}<strong>{e(re.sub(r"<[^>]+>|\s+", " ", last["en"]["title"]))}</strong></span></a>', s)
