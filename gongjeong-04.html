@@ -227,6 +227,23 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
 @media print{.helper details{display:block}.helper details p{display:block}}
 </style>
+<style id="guess-css">
+.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
+.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
+.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
+.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.guess input[type=range]{width:100%;accent-color:#111;height:34px}
+.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.guess button.s{background:transparent;color:var(--ink)}
+.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
+.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
+.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
+.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
+.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
+.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
+@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
 html[lang=en] .printbtn{right:84px}
@@ -297,7 +314,7 @@ html[lang=en] .printbtn{right:84px}
     </div>
   </div>
 </section>
-<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">숫자로 보기</div><div class="sec-desc">이번 호 본문에 나온 숫자로만 그렸습니다. 노란 막대가 이번 호의 숫자입니다.</div><div class="fgrid"><figure class="fig"><h4>필라델피아 반도체지수, 한 주 사이</h4><div class="frow"><span>7/10 종가</span><div class="track"><span class="bar" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">12,967</span></div></div><div class="frow"><span>7/17 종가</span><div class="track"><span class="bar hl" style="left:0.00%;width:70.33%"></span><span class="val" style="right:29.67%">11,674 (▼10.0%)</span></div></div><div class="fnote">출처: 6월 고점 대비 -20%로 약세장 진입</div></figure><figure class="fig"><h4>TSMC 연간 성장 전망(달러 매출)</h4><div class="frow"><span>기존</span><div class="track"><span class="bar" style="left:0.00%;width:58.59%"></span><span class="val" style="left:58.59%">30%+</span></div></div><div class="frow"><span>7.16 실적 콜</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">40%+</span></div></div><div class="fnote">출처: TSMC 실적 콜</div></figure></div></div></section><!--/figs-->
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">숫자로 보기</div><div class="sec-desc">이번 호 본문에 나온 숫자로만 그렸습니다. 노란 막대가 이번 호의 숫자입니다.</div><!--guess--><div class="guess"><h4>먼저 맞혀 보기</h4><p class="gq">필라델피아 반도체지수, 한 주 사이</p><p class="gq2">7/17 종가 — 얼마였을까요?</p><p class="gt">막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.</p><div class="gv" aria-live="polite"></div><input type="range" min="0" max="20000" step="100" value="10000" aria-label="내 예상"><div class="gb"><button type="button" class="p">정답 보기</button><button type="button" class="s p">맞히지 않고 보기</button></div><div class="gr"><div class="gl"><span>내 예상</span><span class="gtrack"><span class="gm"></span></span></div><div class="gl"><span></span><span class="gmv"></span></div><div class="gl"><span>실제</span><span class="gtrack"><span class="ga"></span></span></div><div class="gl"><span></span><b>11,674 (▼10.0%)</b></div><p class="gmsg"></p><div class="gb"><button type="button" class="s again">다시 해 보기</button></div></div><script type="application/json">{"n": 4, "fig": 0, "lo": 11674, "hi": 11674, "max": 20000, "dec": 0, "unit": "", "pre": "", "lang": "ko", "t": {"h": "먼저 맞혀 보기", "q": "{label} — 얼마였을까요?", "hint": "막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.", "btn": "정답 보기", "skip": "맞히지 않고 보기", "mine": "내 예상", "real": "실제", "again": "다시 해 보기", "exact": "정확합니다. 본문과 같은 숫자예요.", "close": "거의 맞혔어요. 차이 {d}%.", "hi": "실제보다 {d}% 높게 보셨어요.", "lo": "실제보다 {d}% 낮게 보셨어요."}}</script></div><!--/guess--><div class="fgrid"><figure class="fig"><h4>필라델피아 반도체지수, 한 주 사이</h4><div class="frow"><span>7/10 종가</span><div class="track"><span class="bar" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">12,967</span></div></div><div class="frow"><span>7/17 종가</span><div class="track"><span class="bar hl" style="left:0.00%;width:70.33%"></span><span class="val" style="right:29.67%">11,674 (▼10.0%)</span></div></div><div class="fnote">출처: 6월 고점 대비 -20%로 약세장 진입</div></figure><figure class="fig"><h4>TSMC 연간 성장 전망(달러 매출)</h4><div class="frow"><span>기존</span><div class="track"><span class="bar" style="left:0.00%;width:58.59%"></span><span class="val" style="left:58.59%">30%+</span></div></div><div class="frow"><span>7.16 실적 콜</span><div class="track"><span class="bar hl" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">40%+</span></div></div><div class="fnote">출처: TSMC 실적 콜</div></figure></div></div></section><!--/figs-->
 <!-- ================= 01 글로벌 헤드라인 ================= -->
 <section class="block" id="s-2">
   <div class="wrap">
@@ -538,6 +555,23 @@ html[lang=en] .printbtn{right:84px}
   const gauge=document.getElementById('gauge');
   if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
 }
+</script>
+<script id="guess-js">
+(function(){var b=document.querySelector('.guess');if(!b)return;var G=JSON.parse(b.querySelector('script').textContent),T=G.t;
+var fig=document.querySelectorAll('.figs .fig')[G.fig];if(fig)fig.classList.add('gq-hide');
+var r=b.querySelector('input'),v=b.querySelector('.gv');
+function fmt(x){return G.pre+Number(x).toLocaleString(G.lang==='ko'?'ko-KR':'en-US',{minimumFractionDigits:G.dec,maximumFractionDigits:G.dec})+(G.unit?(G.lang==='ko'&&/^[가-힣]/.test(G.unit)?'':' ')+G.unit:'')}
+function show(){v.textContent=fmt(r.value)}r.addEventListener('input',show);show();
+function reveal(skip){b.classList.add('done');if(fig)fig.classList.remove('gq-hide');var g=+r.value,pc=function(x){return Math.min(100,x/G.max*100)+'%'};
+ b.querySelector('.gm').style.width=skip?'0':pc(g);b.querySelector('.gmv').textContent=skip?'—':fmt(g);
+ setTimeout(function(){b.querySelector('.ga').style.width=pc(G.hi)},30);
+ var m='';if(!skip){var a=g<G.lo?G.lo:g>G.hi?G.hi:g,d=Math.abs(g-a)/((G.lo+G.hi)/2)*100,ds=d<10?d.toFixed(1):Math.round(d);
+  m=d<0.5?T.exact:d<10?T.close.replace('{d}',ds):(g>a?T.hi:T.lo).replace('{d}',ds);
+  try{gtag('event','guess',{issue:G.n,error_pct:Math.round(d)})}catch(e){}}
+ b.querySelector('.gmsg').textContent=m;}
+b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').onclick=function(){reveal(true)};
+b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
+})();
 </script>
 </body>
 </html>

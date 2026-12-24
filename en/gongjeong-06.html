@@ -222,6 +222,23 @@ i{font-style:normal;color:var(--mut);font-size:.92em}
 .helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
 @media print{.helper details{display:block}.helper details p{display:block}}
 </style>
+<style id="guess-css">
+.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
+.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
+.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
+.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.guess input[type=range]{width:100%;accent-color:#111;height:34px}
+.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.guess button.s{background:transparent;color:var(--ink)}
+.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
+.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
+.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
+.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
+.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
+.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
+@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
 <style id="print-css">
 .printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
 html[lang=en] .printbtn{right:84px}
@@ -285,7 +302,7 @@ html[lang=en] .printbtn{right:84px}
 </div>
 </div>
 </section>
-<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><div class="fgrid"><figure class="fig"><h4>Q2 operating profit: two sides inside one company</h4><div class="frow"><span>Samsung chips (DS)</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar hl" style="left:18.52%;width:63.53%"></span><span class="val" style="right:17.95%">₩89.2T</span></div></div><div class="frow"><span>Samsung devices (DX)</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:17.95%;width:0.57%"></span><span class="val" style="right:82.05%">−₩0.8T</span></div></div><div class="frow"><span>SK hynix</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:18.52%;width:43.09%"></span><span class="val" style="left:61.61%">₩60.5T</span></div></div><div class="frow"><span>SK hynix consensus</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:18.52%;width:45.58%"></span><span class="val" style="left:64.10%">₩64T</span></div></div><div class="fnote">Source: Company results, reports</div></figure></div></div></section><!--/figs-->
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">By the numbers</div><div class="sec-desc">Drawn only from figures in this issue's text. The yellow bar is this issue's number.</div><!--guess--><div class="guess"><h4>Guess first</h4><p class="gq">Q2 operating profit: two sides inside one company</p><p class="gq2">Samsung chips (DS) — what was it?</p><p class="gt">Drag the bar to make a guess, then press “Show answer”. One chart below stays hidden until you do.</p><div class="gv" aria-live="polite"></div><input type="range" min="0" max="200" step="0.1" value="100" aria-label="Your guess"><div class="gb"><button type="button" class="p">Show answer</button><button type="button" class="s p">Just show me</button></div><div class="gr"><div class="gl"><span>Your guess</span><span class="gtrack"><span class="gm"></span></span></div><div class="gl"><span></span><span class="gmv"></span></div><div class="gl"><span>Actual</span><span class="gtrack"><span class="ga"></span></span></div><div class="gl"><span></span><b>₩89.2T</b></div><p class="gmsg"></p><div class="gb"><button type="button" class="s again">Try again</button></div></div><script type="application/json">{"n": 6, "fig": 0, "lo": 89.2, "hi": 89.2, "max": 200, "dec": 1, "unit": "T", "pre": "", "lang": "en", "t": {"h": "Guess first", "q": "{label} — what was it?", "hint": "Drag the bar to make a guess, then press “Show answer”. One chart below stays hidden until you do.", "btn": "Show answer", "skip": "Just show me", "mine": "Your guess", "real": "Actual", "again": "Try again", "exact": "Spot on — same as the text.", "close": "Very close — {d}% off.", "hi": "You guessed {d}% too high.", "lo": "You guessed {d}% too low."}}</script></div><!--/guess--><div class="fgrid"><figure class="fig"><h4>Q2 operating profit: two sides inside one company</h4><div class="frow"><span>Samsung chips (DS)</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar hl" style="left:18.52%;width:63.53%"></span><span class="val" style="right:17.95%">₩89.2T</span></div></div><div class="frow"><span>Samsung devices (DX)</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:17.95%;width:0.57%"></span><span class="val" style="right:82.05%">−₩0.8T</span></div></div><div class="frow"><span>SK hynix</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:18.52%;width:43.09%"></span><span class="val" style="left:61.61%">₩60.5T</span></div></div><div class="frow"><span>SK hynix consensus</span><div class="track"><span class="zero" style="left:18.52%"></span><span class="bar" style="left:18.52%;width:45.58%"></span><span class="val" style="left:64.10%">₩64T</span></div></div><div class="fnote">Source: Company results, reports</div></figure></div></div></section><!--/figs-->
 <!-- ================= 글로벌 헤드라인 ================= -->
 <section class="block" id="s-2">
 <div class="wrap">
@@ -485,5 +502,23 @@ html[lang=en] .printbtn{right:84px}
   if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
 }
 </script>
-<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script></body>
+<script>addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script>
+<script id="guess-js">
+(function(){var b=document.querySelector('.guess');if(!b)return;var G=JSON.parse(b.querySelector('script').textContent),T=G.t;
+var fig=document.querySelectorAll('.figs .fig')[G.fig];if(fig)fig.classList.add('gq-hide');
+var r=b.querySelector('input'),v=b.querySelector('.gv');
+function fmt(x){return G.pre+Number(x).toLocaleString(G.lang==='ko'?'ko-KR':'en-US',{minimumFractionDigits:G.dec,maximumFractionDigits:G.dec})+(G.unit?(G.lang==='ko'&&/^[가-힣]/.test(G.unit)?'':' ')+G.unit:'')}
+function show(){v.textContent=fmt(r.value)}r.addEventListener('input',show);show();
+function reveal(skip){b.classList.add('done');if(fig)fig.classList.remove('gq-hide');var g=+r.value,pc=function(x){return Math.min(100,x/G.max*100)+'%'};
+ b.querySelector('.gm').style.width=skip?'0':pc(g);b.querySelector('.gmv').textContent=skip?'—':fmt(g);
+ setTimeout(function(){b.querySelector('.ga').style.width=pc(G.hi)},30);
+ var m='';if(!skip){var a=g<G.lo?G.lo:g>G.hi?G.hi:g,d=Math.abs(g-a)/((G.lo+G.hi)/2)*100,ds=d<10?d.toFixed(1):Math.round(d);
+  m=d<0.5?T.exact:d<10?T.close.replace('{d}',ds):(g>a?T.hi:T.lo).replace('{d}',ds);
+  try{gtag('event','guess',{issue:G.n,error_pct:Math.round(d)})}catch(e){}}
+ b.querySelector('.gmsg').textContent=m;}
+b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').onclick=function(){reveal(true)};
+b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
+})();
+</script>
+</body>
 </html>
