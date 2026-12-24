@@ -30,7 +30,7 @@ def issue(n):
     enp = os.path.join(ROOT, f'en/gongjeong-{n:02d}.html')
     en = open(enp, encoding='utf-8').read() if os.path.exists(enp) else ''
     idx = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
-    card = re.search(rf'<a class="issue" href="gongjeong-{n:02d}.html">([\s\S]*?)</a>', idx)
+    card = re.search(rf'<a class="issue" href="gongjeong-{n:02d}.html"[^>]*>([\s\S]*?)</a>', idx)
     summary = grab(card.group(1), r'<p>([\s\S]*?)</p>') if card else ''
     date = grab(card.group(1), r'<div class="date"><span>([^<]*)</span>') if card else ''
     def parts(s):
