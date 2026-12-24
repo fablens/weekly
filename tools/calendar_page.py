@@ -14,10 +14,10 @@ FOMC = 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905
 EV = [
  ('2027-01-06', '2027-01-09', 'conf', 'CES 2027 (라스베이거스)', 'CES 2027 (Las Vegas)', '차세대 메모리·AI PC 발표', 'Next-gen memory and AI PC launches', '', False, []),
  ('2027-01-08', '', 'earn', '삼성전자 4분기 잠정실적', 'Samsung Electronics Q4 preliminary results', '분기 영업이익 100조 이후 첫 연말 성적(19호)', 'First year-end print after the ₩100 trillion quarter (Issue 19)', '', False, [14, 19]),
- ('2027-01-18', '', 'pol', 'BIS 원격 접근 규칙 의견 제출 기한', 'BIS remote-access rule comment deadline', '수출통제가 메모리 장부로 들어오는 길(26호)', 'How export controls reach memory books (Issue 26)', '', True, [26]),
- ('2027-01-26', '2027-01-27', 'rate', '미국 FOMC', 'US FOMC meeting', '9월 인상 이후 금리의 다음 걸음(13호)', 'The next step after the September hike (Issue 13)', FOMC, True, [10, 13]),
+ ('2027-01-18', '', 'pol', 'BIS 원격 접근 규칙 의견 제출 기한', 'BIS remote-access rule comment deadline', '수출통제가 메모리 기업 실적에 닿는 경로(26호)', "How export controls reach memory makers' earnings (Issue 26)", '', True, [26]),
+ ('2027-01-26', '2027-01-27', 'rate', '미국 FOMC', 'US FOMC meeting', '9월 금리 인상 이후 다음 결정(13호)', 'The next step after the September hike (Issue 13)', FOMC, True, [10, 13]),
  ('2027-01-27', '', 'pol', '반도체클러스터 지정 신청 마감', 'Chip cluster designation deadline', '반도체특별법 첫 지정 공모(26호)', 'First designation round under the chip act (Issue 26)', '', True, [26]),
- ('2027-02-14', '2027-02-18', 'conf', 'ISSCC 2027 (샌프란시스코)', 'ISSCC 2027 (San Francisco)', '4F²·HBM 회로 발표 — 양산까지의 거리 판정 점검', 'Memory circuit papers — checks on our distance verdicts', '', False, [25, 26]),
+ ('2027-02-14', '2027-02-18', 'conf', 'ISSCC 2027 (샌프란시스코)', 'ISSCC 2027 (San Francisco)', '4F²·HBM 회로 발표, 양산까지의 거리 판정을 다시 본다', 'Memory circuit papers, a fresh check on our distance verdicts', '', False, [25, 26]),
  ('2027-02-17', '2027-02-19', 'conf', 'SEMICON Korea 2027 (코엑스)', 'SEMICON Korea 2027 (COEX)', '국내 장비·소재사 신제품', 'New tools and materials from Korean suppliers', 'https://www.coex.co.kr/en/exhibitions/%ec%84%b8%eb%af%b8%ec%bd%98-%ec%bd%94%eb%a6%ac%ec%95%84-2027/', True, []),
  ('2027-02-21', '2027-02-25', 'conf', 'SPIE Advanced Lithography + Patterning 2027 (새너제이)', 'SPIE Advanced Lithography + Patterning 2027 (San Jose)', 'High-NA 레지스트·확률적 결함', 'High-NA resists and stochastic defects', 'https://www.laserfocusworld.com/events/event/55381192/spie-the-intl-society-for-optics-photonics-spie-advanced-lithography-patterning-2027', True, [16, 25]),
  ('2027-03-16', '2027-03-17', 'rate', '미국 FOMC', 'US FOMC meeting', '', '', FOMC, True, [13]),
@@ -28,13 +28,13 @@ EV = [
 ]
 # 매달 되풀이 (관례, 변동 가능)
 for m in range(1, 7):
-    EV += [(f'2027-{m:02d}-01', '', 'data', '월간 수출입 동향 (산업부)', 'Monthly trade data (trade ministry)', '반도체 수출 비중 절반 넘기기(수출의 절반 이야기)', 'Whether chips stay above half of exports', '', False, [24]),
-           (f'2027-{m:02d}-10', '', 'data', 'TSMC 월 매출 공시', 'TSMC monthly revenue', 'AI 수요의 달별 온도계', 'A monthly thermometer for AI demand', '', False, [21, 25]),
+    EV += [(f'2027-{m:02d}-01', '', 'data', '월간 수출입 동향 (산업부)', 'Monthly trade data (trade ministry)', '반도체가 수출의 절반을 계속 넘는지(\'수출의 절반\' 이야기)', 'Whether chips stay above half of exports', '', False, [24]),
+           (f'2027-{m:02d}-10', '', 'data', 'TSMC 월 매출 공시', 'TSMC monthly revenue', 'AI 수요를 달마다 확인하는 숫자', 'A monthly read on AI demand', '', False, [21, 25]),
            (f'2027-{m:02d}-21', '', 'data', '1~20일 수출 (관세청)', 'Exports, days 1–20 (customs)', '월말 전 첫 신호', 'The first signal before month-end', '', False, [22, 27])]
 EV.sort(key=lambda x: (x[0], x[2]))
 L = {'ko': dict(t='반도체 일정', lead='2027년 상반기에 「공정한 시선」이 지켜볼 일정입니다. 지난 호의 질문이 언제 답을 받는지 날짜로 모았습니다. 휴대폰 달력에 넣어 두면 그날 알림이 옵니다.',
                 ics='휴대폰 달력에 넣기 (.ics)', why='왜 보나', rel='관련 호', tbd='관례·보도 기준, 변동 가능', src='공지', next='다음 일정', past='지난 일정', all='전체',
-                note='확정 표시가 없는 날짜는 관례나 보도 기준이라 바뀔 수 있습니다. 매호 발행 때 갱신합니다.'),
+                note='\'공지\' 링크가 없는 날짜는 관례나 보도 기준이라 바뀔 수 있습니다. 매호 발행 때 갱신합니다.'),
      'en': dict(t='Chip calendar', lead='Dates this weekly will watch in the first half of 2027: when past questions get their answers. Add them to your phone calendar for a reminder on the day.',
                 ics='Add to your phone calendar (.ics)', why='Why it matters', rel='Issues', tbd='by custom or reports; may change', src='Notice', next='Next up', past='Past', all='All',
                 note='Dates without a source link follow custom or reports and may change. Updated with each issue.')}

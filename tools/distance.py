@@ -39,7 +39,7 @@ D = [
    'When per-layer leakage and thermal history are solved together.',
    'Multi-layer demos at IEDM 2027 (December); toolmakers launching 3D DRAM etch and deposition tools')),
  ('hna', [16, 17, 25], 'cond', 7,
-  ('High-NA EUV', '인텔은 쓰고, TSMC는 A14까지 기존 EUV로 간다는 입장이 보도됐다(16호). 장비사는 High-NA 양산을 2030년경으로 봤다(17호).',
+  ('High-NA EUV', '인텔은 High-NA를 쓰고, TSMC는 A14까지 기존 EUV로 간다는 입장이 보도됐다(16호). 장비사는 High-NA 양산을 2030년경으로 봤다(17호).',
    '한 번에 찍는 면적이 절반이라 큰 칩은 두 번 찍어 잇고, 그 경계 정렬이 새 수율 변수가 된다. 선이 가늘수록 빛 알갱이 수의 우연이 결함(확률적 결함)을 만든다.',
    '오버레이 계측과 전자빔 검사가 이어 붙인 경계와 확률적 결함을 잡아야 한다.',
    '스캐너는 한 회사뿐이다. 마스크·레지스트·검사 장비가 함께 바뀌어야 한다.',

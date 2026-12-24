@@ -10,7 +10,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:월간 수출입 동향 (산업부)
-DESCRIPTION:반도체 수출 비중 절반 넘기기(수출의 절반 이야기) · 관례·보도 기준\, 변동 가능
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -37,7 +37,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:TSMC 월 매출 공시
-DESCRIPTION:AI 수요의 달별 온도계 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -46,7 +46,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:BIS 원격 접근 규칙 의견 제출 기한
-DESCRIPTION:수출통제가 메모리 장부로 들어오는 길(26호) · 
+DESCRIPTION:수출통제가 메모리 기업 실적에 닿는 경로(26호) · 
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -64,7 +64,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
 SUMMARY:미국 FOMC
-DESCRIPTION:9월 인상 이후 금리의 다음 걸음(13호) · 
+DESCRIPTION:9월 금리 인상 이후 다음 결정(13호) · 
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -82,7 +82,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:월간 수출입 동향 (산업부)
-DESCRIPTION:반도체 수출 비중 절반 넘기기(수출의 절반 이야기) · 관례·보도 기준\, 변동 가능
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -91,7 +91,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:TSMC 월 매출 공시
-DESCRIPTION:AI 수요의 달별 온도계 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -100,7 +100,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270219
 SUMMARY:ISSCC 2027 (샌프란시스코)
-DESCRIPTION:4F²·HBM 회로 발표 — 양산까지의 거리 판정 점검 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:4F²·HBM 회로 발표\, 양산까지의 거리 판정을 다시 본다 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -136,7 +136,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:월간 수출입 동향 (산업부)
-DESCRIPTION:반도체 수출 비중 절반 넘기기(수출의 절반 이야기) · 관례·보도 기준\, 변동 가능
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -145,7 +145,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:TSMC 월 매출 공시
-DESCRIPTION:AI 수요의 달별 온도계 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -172,7 +172,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:월간 수출입 동향 (산업부)
-DESCRIPTION:반도체 수출 비중 절반 넘기기(수출의 절반 이야기) · 관례·보도 기준\, 변동 가능
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -181,7 +181,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:TSMC 월 매출 공시
-DESCRIPTION:AI 수요의 달별 온도계 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -208,7 +208,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:월간 수출입 동향 (산업부)
-DESCRIPTION:반도체 수출 비중 절반 넘기기(수출의 절반 이야기) · 관례·보도 기준\, 변동 가능
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -217,7 +217,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:TSMC 월 매출 공시
-DESCRIPTION:AI 수요의 달별 온도계 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -244,7 +244,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:월간 수출입 동향 (산업부)
-DESCRIPTION:반도체 수출 비중 절반 넘기기(수출의 절반 이야기) · 관례·보도 기준\, 변동 가능
+DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반' 이야기) · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
@@ -262,7 +262,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:TSMC 월 매출 공시
-DESCRIPTION:AI 수요의 달별 온도계 · 관례·보도 기준\, 변동 가능
+DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT

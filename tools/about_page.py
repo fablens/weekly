@@ -64,7 +64,7 @@ def build(lang):
              f'Forecasts recorded in past issues, from companies, markets, brokers and this brief, are graded on the <a href="scorecard.html">scorecard</a>: of {len(DP.PRED)} recorded, {cnt["hit"]} hit, {cnt["part"]} partly, {cnt["off"]} off and {cnt["open"]} open; {len(own)} are this brief\'s own calls.']
     b += ''.join(f'<li>{r}</li>' for r in rules) + '</ul>'
     b += '<h2>' + ('고친 기록' if ko else 'Corrections log') + '</h2>'
-    b += ('<p>발행한 뒤 고친 곳은 지우지 않고 여기에 남깁니다. 수치를 바꾸면 무엇을 왜 바꿨는지 함께 적습니다.</p><ul>' if ko else
+    b += ('<p>발행한 뒤 고친 곳은 숨기지 않고 여기에 적습니다. 수치를 바꾸면 무엇을 왜 바꿨는지 함께 적습니다.</p><ul>' if ko else
           '<p>Changes made after publication are logged here, not hidden. When a number changes, the log says what changed and why.</p><ul>')
     b += ''.join(f'<li><b>{d}</b> {e(k if ko else en)}</li>' for d, k, en in FIXES) + '</ul>'
     b += ('<p class="refs">공개된 자료만 씁니다. 본 발행물은 투자 권유가 아닙니다.</p>' if ko else
