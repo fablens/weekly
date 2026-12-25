@@ -7,6 +7,16 @@ import html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = lambda s: html.escape(str(s), quote=True)
+PAGES = [  # 검색에 함께 뜨는 사이트 도구 페이지 (slug, KO 제목, EN 제목, 찾는 말)
+ ('process-map.html', '공정 지도', 'Process map', '공정 지도 노광 식각 증착 cmp 세정 이온주입 계측 수율 패키징 hbm 하이브리드 본딩 장비 소재 결함 process map litho etch deposition metrology packaging equipment materials defect'),
+ ('distance.html', '양산까지의 거리', 'Distance to volume', '양산 판정 하이브리드 본딩 3d d램 high-na 루테늄 cfet igzo 강유전체 4f2 4f² distance volume verdict'),
+ ('signals.html', '쉬는 동안 나온 공정 신호', 'Signals from the gap weeks', '공정 신호 학회 논문 fms hot chips spie imec semicon signals paper conference'),
+ ('calendar.html', '반도체 일정', 'Chip calendar', '일정 캘린더 달력 학회 실적 fomc isscc semicon spie ectc vlsi iedm 수출 calendar schedule earnings'),
+ ('yield-calc.html', '다이 수율 계산기', 'Die yield calculator', '수율 계산기 다이 결함 밀도 웨이퍼 레티클 hbm 적층 yield calculator die defect density wafer reticle stack'),
+ ('dashboard.html', '지표 대시보드', 'Metrics dashboard', '지표 대시보드 수출 비중 tsmc 현물가 고정거래가 계약가 dashboard metrics exports spot contract price'),
+ ('scorecard.html', '예측 성적표', 'Prediction scorecard', '예측 성적표 적중 전망 컨센서스 scorecard forecast hit consensus'),
+ ('yearend-2026.html', '2026 결산 특별호', '2026 in review', '결산 특별호 2026 연말 올해 year review annual'),
+]
 D = json.load(open(os.path.join(ROOT, 'data/site.json'), encoding='utf-8'))
 MONTHS_EN = ['', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
@@ -98,9 +108,11 @@ function link(n){return (LANG==='en'?'':'')+'gongjeong-'+(n<10?'0':'')+n+'.html'
 function search(q){var ts=toks(q);if(!ts.length)return[];var r=[];D.issues.forEach(function(i){var t=norm(issueText(i)),sc=0;ts.forEach(function(w){if(t.indexOf(w)>=0)sc+=1});
  D.glossary.forEach(function(g){if(g.issues.indexOf(i.n)>=0&&ts.some(function(w){return norm(g.ko+' '+g.en).indexOf(w)>=0}))sc+=.5});if(sc>0)r.push([sc,i])});
  r.sort(function(a,b){return b[0]-a[0]||b[1].n-a[1].n});return r.slice(0,8).map(function(x){return x[1]})}
-function renderHits(el,q){var ts=toks(q),h=search(q);if(!h.length){el.innerHTML='';return 0}
- el.innerHTML=h.map(function(i){var x=i[LANG]||{};var hd=(x.heads||[]).filter(function(s){return ts.some(function(w){return norm(s).indexOf(w)>=0})})[0]||i['summary_'+LANG]||'';
- return '<a class="hit" href="'+link(i.n)+'"><b>'+(LANG==='ko'?i.n+'호 · ':'Issue '+i.n+' · ')+esc(x.title||'')+'</b><br>'+hl(hd.slice(0,140),ts)+'</a>'}).join('');return h.length}
+var PG=JSON.parse((document.getElementById('pages-l')||{}).textContent||'[]');
+function pageHits(ts){return PG.filter(function(p){var t=norm(p[1]+' '+p[2]);return ts.some(function(w){return w.length>1&&t.indexOf(w)>=0})}).slice(0,3)}
+function renderHits(el,q){var ts=toks(q),h=search(q),ph=pageHits(ts);if(!h.length&&!ph.length){el.innerHTML='';return 0}
+ el.innerHTML=ph.map(function(p){return '<a class="hit" href="'+p[0]+'"><b>'+esc(p[1])+'</b><br>'+(LANG==='ko'?'사이트 도구 페이지':'Site tool page')+'</a>'}).join('')+h.map(function(i){var x=i[LANG]||{};var hd=(x.heads||[]).filter(function(s){return ts.some(function(w){return norm(s).indexOf(w)>=0})})[0]||i['summary_'+LANG]||'';
+ return '<a class="hit" href="'+link(i.n)+'"><b>'+(LANG==='ko'?i.n+'호 · ':'Issue '+i.n+' · ')+esc(x.title||'')+'</b><br>'+hl(hd.slice(0,140),ts)+'</a>'}).join('');return h.length+ph.length}
 var sIn=document.getElementById('q-search'),sOut=document.getElementById('q-search-out');
 sIn.addEventListener('input',function(){renderHits(sOut,sIn.value)});
 var aIn=document.getElementById('q-ask'),aOut=document.getElementById('q-ask-out');
@@ -142,7 +154,8 @@ def tools_section(lang):
             f'<div class="coll"><span style="color:var(--mut);font-weight:700">{t["more"]}</span>{coll}</div>'
             f'</div></section>'
             f'<script type="application/json" id="site-data">{compact(lang)}</script>'
-            f'<script type="application/json" id="tools-l">{json.dumps(tl, ensure_ascii=False)}</script><!--/tools-->')
+            f'<script type="application/json" id="tools-l">{json.dumps(tl, ensure_ascii=False)}</script>'
+            f'<script type="application/json" id="pages-l">{json.dumps([[a, (b if lang == "ko" else c), d] for a, b, c, d in PAGES], ensure_ascii=False)}</script><!--/tools-->')
 
 def card_attrs(s, lang):
     by = {i['n']: i for i in D['issues']}

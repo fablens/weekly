@@ -17,7 +17,7 @@ EV = [
  ('2027-01-18', '', 'pol', 'BIS 원격 접근 규칙 의견 제출 기한', 'BIS remote-access rule comment deadline', '수출통제가 메모리 기업 실적에 닿는 경로(26호)', "How export controls reach memory makers' earnings (Issue 26)", '', True, [26]),
  ('2027-01-26', '2027-01-27', 'rate', '미국 FOMC', 'US FOMC meeting', '9월 금리 인상 이후 다음 결정(13호)', 'The next step after the September hike (Issue 13)', FOMC, True, [10, 13]),
  ('2027-01-27', '', 'pol', '반도체클러스터 지정 신청 마감', 'Chip cluster designation deadline', '반도체특별법 첫 지정 공모(26호)', 'First designation round under the chip act (Issue 26)', '', True, [26]),
- ('2027-02-14', '2027-02-18', 'conf', 'ISSCC 2027 (샌프란시스코)', 'ISSCC 2027 (San Francisco)', '4F²·HBM 회로 발표, 양산까지의 거리 판정을 다시 본다', 'Memory circuit papers, a fresh check on our distance verdicts', '', False, [25, 26]),
+ ('2027-02-14', '2027-02-18', 'conf', 'ISSCC 2027 (샌프란시스코)', 'ISSCC 2027 (San Francisco)', '4F²·HBM 회로 발표, 양산까지의 거리 판정을 다시 본다', 'Memory circuit papers, a fresh check on our distance verdicts', 'https://www.isscc.org/program', True, [25, 26]),
  ('2027-02-17', '2027-02-19', 'conf', 'SEMICON Korea 2027 (코엑스)', 'SEMICON Korea 2027 (COEX)', '국내 장비·소재사 신제품', 'New tools and materials from Korean suppliers', 'https://www.coex.co.kr/en/exhibitions/%ec%84%b8%eb%af%b8%ec%bd%98-%ec%bd%94%eb%a6%ac%ec%95%84-2027/', True, []),
  ('2027-02-21', '2027-02-25', 'conf', 'SPIE Advanced Lithography + Patterning 2027 (새너제이)', 'SPIE Advanced Lithography + Patterning 2027 (San Jose)', 'High-NA 레지스트·확률적 결함', 'High-NA resists and stochastic defects', 'https://www.laserfocusworld.com/events/event/55381192/spie-the-intl-society-for-optics-photonics-spie-advanced-lithography-patterning-2027', True, [16, 25]),
  ('2027-03-16', '2027-03-17', 'rate', '미국 FOMC', 'US FOMC meeting', '', '', FOMC, True, [13]),

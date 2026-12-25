@@ -6,6 +6,7 @@ collect_pages.page() 틀을 쓴다. 다시 돌려도 같은 결과.
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import collect_pages as C
+from urllib.parse import quote
 
 e = C.e
 # (id, 분야 KO, EN, 하위 KO, EN, 장비 KO, EN, 소재 KO, EN, 결함 KO, EN, 계측 KO, EN, 다룬 호)
@@ -87,6 +88,11 @@ L = {'ko': dict(t='공정 지도', lead='반도체 공정 13개 분야를 장비
 JS = """<script>(function(){var q=document.getElementById('pm-q');if(!q)return;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();document.querySelectorAll('.pm').forEach(function(c){c.hidden=v&&c.textContent.toLowerCase().indexOf(v)<0})})})();</script>"""
 CSS = """<style>.pmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:18px}.pm{border:1px solid var(--line);border-top:5px solid #ffc400;padding:16px 18px}.pm.gap{border-top-color:var(--line)}.pm h3{margin:0 0 4px;font-size:19px;color:var(--ink)}.pm .s{font-size:13px;color:var(--mut);margin:0 0 10px}.pm dl{margin:0;display:grid;grid-template-columns:88px minmax(0,1fr);gap:6px 10px;font-size:14px}.pm dt{color:var(--mut)}.pm dd{margin:0}.pm .iss{margin-top:10px;font-size:14px}.pm .iss a{display:inline-block;margin:0 6px 4px 0;padding:1px 8px;background:var(--soft);text-decoration:none;font-weight:600}#pm-q{width:100%;max-width:520px;font:inherit;padding:10px 12px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink)}</style>"""
 
+GL = {'litho': ['EUV', 'High-NA EUV', 'Multipatterning', 'Overlay'], 'etch': ['Etch'], 'dep': ['Deposition (incl. ALD)'], 'cmp': ['CMP (chemical mechanical polishing)'],
+      'metro': ['Metrology'], 'yield': ['Yield', 'Ramp-up'], 'xtor': ['Nanosheet / GAA', 'CFET', 'Backside power delivery (BSPDN)'], 'cell': ['3D DRAM', '4F² cell', 'Capacitor'],
+      'pkg': ['Advanced packaging', 'SoIC'], 'hbm': ['HBM', 'TSV', 'Base die'], 'hb': ['Hybrid bonding', 'Wafer bonding']}
+GLK = {g['en']: g['ko'] for g in C.D['glossary']} if hasattr(C, 'D') else {}
+
 def build(lang):
     ko, t = lang == 'ko', L[lang]
     j = 0 if ko else 1
@@ -98,7 +104,9 @@ def build(lang):
         b += (f'<section class="pm{"" if r[13] else " gap"}" id="pm-{r[0]}"><h3>{e(r[1 + j])}</h3><p class="s">{e(r[3 + j])}</p><dl>'
               f'<dt>{t["eq"].split(" (")[0]}</dt><dd>{e(r[5 + j])}</dd><dt>{t["mat"]}</dt><dd>{e(r[7 + j])}</dd>'
               f'<dt>{t["dft"].split("·")[0] if ko else "Defects"}</dt><dd>{e(r[9 + j])}</dd><dt>{t["met"].split("·")[0] if ko else "Metrology"}</dt><dd>{e(r[11 + j])}</dd></dl>'
-              f'<div class="iss">{t["iss"]}: {iss}</div></section>')
+              f'<div class="iss">{t["iss"]}: {iss}</div>'
+              + (('<div class="iss">' + ('용어' if ko else 'Terms') + ': ' + ' '.join(f'<a href="glossary.html#{quote(g)}">{e(GLK.get(g, g) if ko else g)}</a>' for g in GL[r[0]] if g in GLK) + '</div>') if GL.get(r[0]) else '')
+              + '</section>')
     b += f'</div><p class="refs">{e(t["note"])}</p>{JS}'
     C.write(lang, 'process-map.html', C.page(lang, 'process-map.html', t['t'], t['lead'], b, extra_head=CSS))
 

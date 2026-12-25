@@ -117,6 +117,22 @@ D = [
    'When 4F² vertical-channel cells reach volume first, and removing the capacitor comes after.',
    'Memory sessions at ISSCC 2027 (February); a company 4F² production schedule')),
 ]
+# 27호 발행(gongjeong-27.html 생성) 때 자동으로 붙는 판정. 발행 전 문장 검수 대상.
+if os.path.exists(os.path.join(C.ROOT, 'gongjeong-27.html')):
+    D.append(('conv', [13, 14, 26, 27], 'cond', 6,
+  ('HBM 라인 전환 (범용 D램 → HBM용 D램)', '새 팹 외에 기존 D램 라인 일부를 HBM용으로 바꾼다는 보도가 나왔다(27호, 회사 미확인). 클린룸을 새로 짓지 않아 빠르다.',
+   '레시피를 바꾸면 고객 재퀄(13호)과 수율 회복 기간이 든다. 적층하는 HBM은 장마다 수율이 곱해져 이 기간이 길다. 다이가 커 웨이퍼당 비트도 준다.',
+   '적층 전 다이 테스트(KGD)와 적층 후 X선·전기 검사가 전환 속도를 정한다.',
+   'TSV 식각·도금, TC 본더, 테스트 장비 수요가 늘고, 바꾼 만큼 범용 D램 웨이퍼 투입이 준다.',
+   '재퀄이 끝나고 적층 수율이 기존 라인 수준에 오를 때.',
+   '1분기 실적 콜의 HBM 비트 출하 가이던스, 국내 본더 수주 공시'),
+  ('HBM line conversion (commodity DRAM → HBM DRAM)', 'Reports say part of an existing DRAM line will switch to HBM, on top of new fabs (Issue 27; not confirmed by the company). No new cleanroom, so it is fast.',
+   'Changing recipes means customer requalification (Issue 13) and a yield-recovery period, longer for stacked HBM where yield multiplies by layer. Larger dies also mean fewer bits per wafer.',
+   'Known-good-die testing before stacking and X-ray and electrical tests after it set the pace.',
+   'Demand rises for TSV etch and plating, TC bonders and test tools; commodity DRAM wafer starts fall by as much as is converted.',
+   'When requalification ends and stack yield reaches the old line\'s level.',
+   'HBM bit shipment guidance on Q1 earnings calls; Korean bonder order filings')))
+
 L = {'ko': dict(t='양산까지의 거리', lead='지난 호에서 다룬 기술 8개를 다시 봅니다. 무엇이 깨지는지, 무엇으로 보는지, 누가 만드는지를 따라가 언제 어떤 조건이면 양산되는지 판정합니다.',
                 k=['지금', '막는 것', '보는 것', '공급망', '이러면 넘어간다', '다음에 볼 신호'], v='판정', imp='공정 영향도', ref='관련 호',
                 note='판정과 영향도는 필자 판단이고, 수치는 각 호에 실린 공개 자료입니다. 판정은 예측 성적표처럼 나중에 다시 채점합니다. 특정 기업의 현행 공정과 다를 수 있고, 투자 권유가 아닙니다.',
@@ -138,7 +154,7 @@ def build(lang):
               f'<span class="im">{t["imp"]} {d[3]}/10 · {t["ref"]} {refs}</span><dl>'
               + ''.join(f'<dt>{k}</dt><dd>{e(val)}</dd>' for k, val in zip(t['k'], x[1:])) + '</dl></section>')
     b += f'<p class="refs">{e(t["note"])}</p>'
-    C.write(lang, 'distance.html', C.page(lang, 'distance.html', t['t'], t['lead'], b, extra_head=CSS))
+    C.write(lang, 'distance.html', C.page(lang, 'distance.html', t['t'], t['lead'].replace('기술 8개', f'기술 {len(D)}개').replace('Eight technologies', 'Nine technologies' if len(D) == 9 else 'Eight technologies'), b, extra_head=CSS))
 
 def inject():
     by = {}

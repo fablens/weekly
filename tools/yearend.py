@@ -67,9 +67,9 @@ def build(lang):
             f'<h2>{t["h_score"]}</h2><p style="font-size:18px;font-weight:700;color:var(--ink)">{e(score)}</p>'
             f'<h2>{t["h_fab"]}</h2><ol class="fabl">{fabs}</ol>'
             f'<h2>{t["h_watch"]}</h2><ul class="watch">{watch}</ul>'
-            f'<div class="btnrow"><a href="{pre}data/calendar-2027.ics" download>{t["ics"]}</a><a href="dashboard.html">{t["more"]}</a><a href="scorecard.html">{t["more2"]}</a></div>'
+            f'<div class="btnrow"><a href="{pre}calendar.ics" download>{t["ics"]}</a><a href="calendar.html">{"반도체 일정 페이지" if lang == "ko" else "Chip calendar page"}</a><a href="dashboard.html">{t["more"]}</a><a href="scorecard.html">{t["more2"]}</a></div>'
             f'<p class="refs" style="margin-top:28px">{e(t["note"])}</p>')
-    write(lang, 'yearend-2026.html', page(lang, 'yearend-2026.html', t['title'], t['lead'], body, CSS))
+    write(lang, 'yearend-2026.html', page(lang, 'yearend-2026.html', t['title'], t['lead'], body, CSS).replace('img/og-site.png', 'img/og-yearend-2026.png' if lang == 'ko' else 'img/og-yearend-2026-en.png'))
 
 if __name__ == '__main__':
     import shutil
