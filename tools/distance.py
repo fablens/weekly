@@ -121,10 +121,10 @@ D = [
 if os.path.exists(os.path.join(C.ROOT, 'gongjeong-27.html')):
     D.append(('conv', [13, 14, 26, 27], 'cond', 6,
   ('HBM 라인 전환 (범용 D램 → HBM용 D램)', '새 팹 외에 기존 D램 라인 일부를 HBM용으로 바꾼다는 보도가 나왔다(27호, 회사 미확인). 클린룸을 새로 짓지 않아 빠르다.',
-   '레시피를 바꾸면 고객 재퀄(13호)과 수율 회복 기간이 든다. 적층하는 HBM은 장마다 수율이 곱해져 이 기간이 길다. 다이가 커 웨이퍼당 비트도 준다.',
+   '레시피를 바꾸면 고객 재검증(13호)과 수율이 다시 올라오는 기간이 든다. 적층하는 HBM은 장마다 수율이 곱해져 이 기간이 길다. 다이가 커 웨이퍼당 비트도 준다.',
    '적층 전 다이 테스트(KGD)와 적층 후 X선·전기 검사가 전환 속도를 정한다.',
    'TSV 식각·도금, TC 본더, 테스트 장비 수요가 늘고, 바꾼 만큼 범용 D램 웨이퍼 투입이 준다.',
-   '재퀄이 끝나고 적층 수율이 기존 라인 수준에 오를 때.',
+   '재검증이 끝나고 적층 수율이 기존 라인 수준에 오를 때.',
    '1분기 실적 콜의 HBM 비트 출하 가이던스, 국내 본더 수주 공시'),
   ('HBM line conversion (commodity DRAM → HBM DRAM)', 'Reports say part of an existing DRAM line will switch to HBM, on top of new fabs (Issue 27; not confirmed by the company). No new cleanroom, so it is fast.',
    'Changing recipes means customer requalification (Issue 13) and a yield-recovery period, longer for stacked HBM where yield multiplies by layer. Larger dies also mean fewer bits per wafer.',

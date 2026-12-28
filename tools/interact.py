@@ -8,6 +8,9 @@ import html, json, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from figs import SPEC
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def issue_count():  # 저장소에 있는 가장 큰 호 번호
+    return max(int(f[10:12]) for f in os.listdir(ROOT) if re.fullmatch(r'gongjeong-\d\d\.html', f))
 e = lambda s: html.escape(str(s), quote=True)
 
 def pick(n):
@@ -121,7 +124,7 @@ def box(d, lang):
 
 def main():
     k = 0
-    for n in range(1, 27):
+    for n in range(1, issue_count() + 1):
         for lang, p in (('ko', f'gongjeong-{n:02d}.html'), ('en', f'en/gongjeong-{n:02d}.html')):
             fp = os.path.join(ROOT, p); s = open(fp, encoding='utf-8').read()
             s = re.sub(r'<!--guess-->[\s\S]*?<!--/guess-->', '', s)

@@ -10,6 +10,9 @@ import html, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+def issue_count():  # 저장소에 있는 가장 큰 호 번호
+    return max(int(f[10:12]) for f in os.listdir(ROOT) if re.fullmatch(r'gongjeong-\d\d\.html', f))
+
 def B(ko, en, v, dko=None, den=None, hl=False):
     return dict(ko=ko, en=en, v=v, dko=dko if dko is not None else str(v),
                 den=den if den is not None else (dko if dko is not None else str(v)), hl=hl)
@@ -179,6 +182,23 @@ SPEC = {
       dict(kind='bar', ko='마이크론 매출, 전분기 대비 증가율', en="Micron revenue growth, quarter on quarter",
            unit_ko='%', rows=[B('이번 분기 전사 매출(542.3억→636.1억 달러)', 'This quarter, total revenue ($54.23B→$63.61B)', 17, '+17%'), B('다음 분기 가이던스(전사)', 'Next-quarter guidance (total)', 7, '약 +7%', 'about +7%', hl=True)],
            note_ko='마이크론 발표 · 증가율은 필자 계산(직전 분기 매출은 15호)', note_en="Micron release · growth rates are author's calculation (prior-quarter revenue from Issue 15)")],
+ 27: [dict(kind='bar', ko='D램 현물 − 고정거래가 차이', en='DRAM spot price minus contract price',
+           rows=[B('10월 말', 'End of October', 11.5, '+11.50달러', '+$11.50'), B('12월 16일', 'December 16', 1.5, '+1.50달러', '+$1.50'),
+                 B('12월 24일', 'December 24', -1.83, '-1.83달러', '−$1.83', hl=True)],
+           note_ko='트렌드포스 현물가, 고정거래가는 보도 집계 · 12월 값은 11월 고정가 51달러와 비교', note_en='TrendForce spot prices, contract prices as reported · December values are against the November contract price of $51'),
+      dict(kind='table', ko='같은 D램 다이 24장으로 만들면', en='What 24 of the same DRAM dies make',
+           head_ko=['쌓는 방식', 'HBM 개수', '하나의 용량', '적층 수율(장당 99% 가정)'], head_en=['Stack', 'HBMs', 'Capacity each', 'Stack yield (99% per layer)'],
+           rows_ko=[['12단', '2개', '48GB', '약 89%'], ['8단', '3개', '32GB', '약 92%']],
+           rows_en=[['12 layers', '2', '48GB', 'about 89%'], ['8 layers', '3', '32GB', 'about 92%']],
+           note_ko='필자 계산 · 32Gb 다이 기준, 검사로 걸러 내는 효과는 뺐다', note_en="Author's calculation · 32Gb dies, leaving out the effect of screening by test"),
+      dict(kind='bar', ko='HBM 매출 점유율, 올해와 내년 전망', en='HBM revenue share: this year and next (forecast)',
+           rows=[B('삼성전자 올해', 'Samsung this year', 34, '34%'), B('삼성전자 내년', 'Samsung next year', 40, '40%', hl=True),
+                 B('SK하이닉스 올해', 'SK hynix this year', 45, '45%'), B('SK하이닉스 내년', 'SK hynix next year', 32, '32%', hl=True)],
+           note_ko='트렌드포스(12.24)', note_en='TrendForce (12.24)'),
+      dict(kind='bar', ko='반도체 수출 일평균', en='Chip exports, daily average',
+           rows=[B('11월', 'November', 21.0, '21.0억 달러', '$2.10B'), B('12월 1~10일', 'December 1–10', 18.1, '18.1억 달러', '$1.81B'),
+                 B('12월 1~20일', 'December 1–20', 19.6, '19.6억 달러', '$1.96B', hl=True)],
+           note_ko='관세청 잠정 · 일평균은 필자 계산(달력일)', note_en="Korea Customs Service, preliminary · daily average is author's calculation (calendar days)")],
 }
 
 CSS = """<style id="figs-css">
@@ -277,7 +297,7 @@ def apply(path, n, lang):
     return True
 
 if __name__ == '__main__':
-    for n in range(1, 27):
+    for n in range(1, issue_count() + 1):
         for lang, p in (('ko', f'gongjeong-{n:02d}.html'), ('en', f'en/gongjeong-{n:02d}.html')):
             fp = os.path.join(ROOT, p)
             if os.path.exists(fp): apply(fp, n, lang)

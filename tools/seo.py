@@ -38,7 +38,7 @@ def jsonld(i, lang):
     url = BASE + ('' if lang == 'ko' else 'en/') + f'gongjeong-{n:02d}.html'
     name = '공정한 시선' if lang == 'ko' else 'Lee Changwon'
     art = {'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': re.sub(r'\s+', ' ', x['title'])[:110],
-           'datePublished': i['date'] + 'T07:00:00+09:00', 'dateModified': '2026-12-25T10:30:00+09:00', 'inLanguage': lang,
+           'datePublished': i['date'] + 'T07:00:00+09:00', 'dateModified': max('2026-12-25', i['date']) + 'T10:30:00+09:00', 'inLanguage': lang,
            'image': [BASE + f'img/og-{n:02d}.png'], 'mainEntityOfPage': url,
            'author': {'@type': 'Person', 'name': '이창원' if lang == 'ko' else 'Lee Changwon'},
            'publisher': {'@type': 'Organization', 'name': name, 'logo': {'@type': 'ImageObject', 'url': BASE + 'img/logo.png'}},
@@ -98,7 +98,7 @@ def sitemap():
         rel = os.path.relpath(p, ROOT).replace(os.sep, '/')
         if rel == '404.html': continue
         loc = BASE + ('' if rel == 'index.html' else 'en/' if rel == 'en/index.html' else rel)
-        urls.append(f'<url><loc>{loc}</loc><lastmod>2026-12-25</lastmod></url>')
+        urls.append(f'<url><loc>{loc}</loc><lastmod>2026-12-28</lastmod></url>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(urls) + '</urlset>\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /tools/\nDisallow: /en/src/\nSitemap: {BASE}sitemap.xml\n')
