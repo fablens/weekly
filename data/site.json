@@ -1066,6 +1066,7 @@
 "terms": [
 "HBM",
 "베이스 다이",
+"범용 D램",
 "현물가",
 "ADR",
 "가이던스",
@@ -2177,6 +2178,7 @@
 "HBM",
 "베이스 다이",
 "하이브리드 본딩",
+"범용 D램",
 "고정거래가",
 "현물가",
 "장기계약",
@@ -2218,6 +2220,104 @@
 "a_en": "16Gb DRAM spot at $52.50 sits only $1.50 above November's $51 contract price (it was $11.50 at end-October). Urgent buyers are gone; if spot drops below contract, long-term contracts face their real test."
 }
 ]
+},
+{
+"n": 27,
+"date": "2026-12-28",
+"date_ko": "2026. 12. 28.",
+"file": "gongjeong-27.html",
+"summary_ko": "16Gb D램 현물가가 49.17달러로 내려 11월 고정거래가보다 1.83달러 낮아졌다. SK하이닉스는 HBM4E를 8단부터 내놨고, 미국 칩 수출통제법은 대통령 서명 없이 법이 될 전망이다. 공정 한 컷: 라인 전환 — 같은 오븐으로 빵 대신 케이크를 굽는 일.",
+"summary_en": "DRAM spot prices fell below November's contract price. SK hynix launched HBM4E starting with 8 layers, and the US chip export control bill is set to become law without the president's signature. The Fab Note covers line conversion.",
+"ko": {
+"title": "시장이 계약서보다 싸졌다",
+"heads": [
+"현물이 고정가 아래로 내려갔다",
+"SK하이닉스, HBM4E를 8단부터 내놨다",
+"서명 없는 법, 본더까지 적힌 장비 목록",
+"범용 D램 라인을 HBM용으로 바꾸면 언제부터 팔 수 있나 — 조건부",
+"D램을 세우고 웨이퍼째 붙인 논문 두 편",
+"반도체 비중 49.8%, 절반까지 0.2%p",
+"삼성, HBM4E용 D램 라인 월 16만 장 보도",
+"12월 장비 발주 3,623억 원, 어디에 쓰이나",
+"4분기 이익 231.5조 원 전망, 그런데 눈높이는 내려간다",
+"라인 전환 — 같은 오븐으로 빵 대신 케이크를 굽는 일"
+],
+"three": [
+"16Gb D램 현물가 49.17달러(12/24). 11월 고정거래가 51달러보다 1.83달러 낮다. 두 달 전에는 11.50달러 높았다 (보도 집계).",
+"SK하이닉스가 HBM4E 8단 32GB의 양산을 시작했다고 발표했다. 6월에 샘플을 낸 12단보다 8단이 먼저다.",
+"미국 칩 수출통제법이 대통령 서명 없이 법이 될 전망이다. 시한은 1월 1일이다. HBM용 본더와 액침 노광 장비가 통제 대상에 적혔다 (보도)."
+],
+"quote": "계약은 그대로인데, 시장이 먼저 내려갔다",
+"fab": "라인 전환 — 같은 오븐으로 빵 대신 케이크를 굽는 일"
+},
+"en": {
+"title": "The market got cheaper than the contract",
+"heads": [
+"Spot fell below the contract price",
+"SK hynix brings out HBM4E starting with 8 layers",
+"A law without a signature, an equipment list that reaches bonders",
+"If a commodity DRAM line is converted for HBM, when can it start selling? — Conditional",
+"Two papers that stand DRAM upright and bond it wafer to wafer",
+"Chips at 49.8% of exports, 0.2pp short of half",
+"Samsung reported to plan 160,000 wafers a month of DRAM for HBM4E",
+"₩362.3 billion of equipment orders in December, and what they are for",
+"Q4 profit seen at ₩231.5 trillion, but expectations are coming down",
+"Line conversion — baking cakes in the bread oven"
+],
+"three": [
+"16Gb DRAM spot price $49.17 (12/24). That is $1.83 below November's $51 contract price. Two months ago it was $11.50 above (reported tallies).",
+"SK hynix announced it has started mass production of 8-layer, 32GB HBM4E. The 8-layer version comes ahead of the 12-layer one it sampled in June.",
+"The US chip export control bill is set to become law without the president's signature. The deadline is January 1. Bonders for HBM and immersion lithography tools are named as controlled equipment (reported)."
+],
+"quote": "The contract hasn't moved, the market came down first",
+"fab": "Line conversion — baking cakes in the bread oven"
+},
+"topics": [
+"memory",
+"price",
+"export",
+"policy",
+"research"
+],
+"terms": [
+"HBM",
+"베이스 다이",
+"TSV",
+"하이브리드 본딩",
+"범용 D램",
+"고정거래가",
+"현물가",
+"장기계약",
+"평균판매가격",
+"컨센서스",
+"필라델피아 반도체지수",
+"4F²",
+"낸드",
+"첨단 패키징",
+"식각",
+"증착",
+"CMP",
+"계측",
+"웨이퍼 본딩",
+"IEDM",
+"수율",
+"클린룸",
+"수출통제"
+],
+"faq": [
+{
+"q_ko": "현물가가 고정거래가보다 싸지면 무엇이 달라지나?",
+"a_ko": "장기계약을 맺은 구매자가 시장보다 비싸게 사게 된다. 12월 24일 16Gb 현물가는 49.17달러로 11월 고정거래가 51달러보다 1.83달러 낮다. 다만 현물은 D램 거래의 약 10%라, 12월 고정거래가가 51달러를 지키는지를 함께 봐야 한다.",
+"q_en": "What changes when spot falls below the contract price?",
+"a_en": "Buyers under long-term contracts end up paying more than the market. On December 24 the 16Gb spot price was $49.17, $1.83 below November's $51 contract price. But spot is only about 10% of DRAM trade, so the next check is whether December's contract price holds $51."
+},
+{
+"q_ko": "SK하이닉스는 왜 HBM4E를 12단이 아니라 8단부터 내놨나?",
+"a_ko": "회사는 고객 수요가 8단으로 옮겨 갔다고 설명했다. 같은 D램 다이 24장으로 12단은 2개, 8단은 3개를 만든다. 장당 성공률을 99%로 두면 적층 수율도 12단 약 89%, 8단 약 92%로 8단이 높다(필자 계산).",
+"q_en": "Why did SK hynix launch HBM4E with 8 layers before 12?",
+"a_en": "The company says customer demand shifted to 8 layers. From 24 DRAM dies you get two 12-layer stacks or three 8-layer stacks. At 99% success per layer, stack yield is also higher: about 92% for 8 layers versus 89% for 12 (author's calculation)."
+}
+]
 }
 ],
 "glossary": [
@@ -2256,7 +2356,8 @@
 23,
 24,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2277,7 +2378,8 @@
 19,
 20,
 21,
-26
+26,
+27
 ]
 },
 {
@@ -2292,7 +2394,8 @@
 "issues": [
 1,
 7,
-25
+25,
+27
 ]
 },
 {
@@ -2312,7 +2415,8 @@
 15,
 23,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2327,12 +2431,15 @@
 "topic": "memory",
 "issues": [
 8,
+13,
 14,
 15,
 17,
 18,
 21,
-24
+24,
+26,
+27
 ]
 },
 {
@@ -2363,7 +2470,8 @@
 23,
 24,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2384,7 +2492,8 @@
 17,
 20,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2410,7 +2519,8 @@
 23,
 24,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2429,7 +2539,8 @@
 15,
 18,
 22,
-24
+24,
+27
 ]
 },
 {
@@ -2477,7 +2588,8 @@
 18,
 19,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2547,7 +2659,8 @@
 7,
 8,
 13,
-26
+26,
+27
 ]
 },
 {
@@ -2764,7 +2877,8 @@
 "topic": "memory",
 "issues": [
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2858,7 +2972,8 @@
 23,
 24,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -2978,7 +3093,8 @@
 20,
 21,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -3075,7 +3191,8 @@
 12,
 14,
 17,
-25
+25,
+27
 ]
 },
 {
@@ -3093,7 +3210,8 @@
 3,
 12,
 13,
-17
+17,
+27
 ]
 },
 {
@@ -3107,7 +3225,8 @@
 "topic": "process",
 "issues": [
 1,
-5
+5,
+27
 ]
 },
 {
@@ -3124,7 +3243,8 @@
 16,
 17,
 18,
-25
+25,
+27
 ]
 },
 {
@@ -3151,7 +3271,8 @@
 "topic": "process",
 "issues": [
 1,
-23
+23,
+27
 ]
 },
 {
@@ -3197,7 +3318,8 @@
 23,
 24,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -3244,7 +3366,8 @@
 19,
 20,
 23,
-25
+25,
+27
 ]
 },
 {
@@ -3264,7 +3387,8 @@
 13,
 16,
 25,
-26
+26,
+27
 ]
 },
 {
@@ -3301,7 +3425,8 @@
 9,
 10,
 11,
-26
+26,
+27
 ]
 },
 {

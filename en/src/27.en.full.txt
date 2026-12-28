@@ -1,0 +1,219 @@
+@@ 0
+The Market Got Cheaper Than the Contract — Lee Changwon, Issue 27
+@@ 1
+Lee Changwon Issue 27, Korea's chip week through a process lens. DRAM spot prices fell below November's contract price. SK hynix launched HBM4E starting with 8 layers, and the US chip export control bill is set to become law without the president's signature. The Fab Note covers line conversion.
+@@ 2
+The Market Got Cheaper Than the Contract — Lee Changwon, Issue 27
+@@ 3
+DRAM spot is now $1.83 cheaper than the contract price. The test of long-term contracts has begun. Korea's chip week through a process engineer's eyes.
+@@ 4
+Five stacks of chips outlined in yellow on black. The two stacks on the left have 12 chips each and the three on the right have 8 each. Both sides add up to 24. (Original diagram)
+@@ 6
+Lee Changwon · Issue 27
+@@ 7
+The market got cheaper<br/>than the contract
+@@ 8
+The $1.50 premium left in Issue 26 is gone. On December 24 the 16Gb DRAM spot price was $49.17, $1.83 below November's $51 contract price. The same week, SK hynix brought out HBM4E starting with 8 layers instead of 12, and President Trump said he would not sign the chip export control bill but would not block it either. This issue reads a week when price, stack height and law all changed at once, through a process engineer's eyes.
+@@ 9
+
+<span><b>Published</b> Mon, December 28, 2026</span>
+<span><b>Signals checked</b> as of the morning of December 28, 2026</span>
+<span><b>Reading time</b> about 12 min</span>
+
+@@ 10
+<a href="#s-1">Three key lines</a><a href="#s-2">Global headlines</a><a href="#s-d">Distance to production</a><a href="#s-3">Signals from papers</a><a href="#s-4">K-Radar</a><a href="#s-5">Fab Note</a><a href="#s-6">Metrics</a><a href="#s-7">Calendar</a><a href="#s-8">In brief</a>
+@@ 13
+16Gb DRAM spot price $49.17 (12/24). That is $1.83 below November's $51 contract price. Two months ago it was $11.50 above (reported tallies).<small>32GB server module spot prices are down more than 43% from the October peak · spot is about 10% of DRAM trade</small>
+@@ 14
+SK hynix announced it has started mass production of 8-layer, 32GB HBM4E. The 8-layer version comes ahead of the 12-layer one it sampled in June.<small>1c DRAM · 12nm base die · 16Gbps or more per pin (company statement) · reports say this volume is for customer qualification</small>
+@@ 15
+The US chip export control bill is set to become law without the president's signature. The deadline is January 1. Bonders for HBM and immersion lithography tools are named as controlled equipment (reported).<small>Korean companies' existing fabs in China are exempt from the new controls, but this year's approval to bring in equipment ends December 31</small>
+@@ 18
+Spot fell below the contract price<span class="lastweek">Issues 24, 25 & 26 follow-up</span>
+@@ 19
+◆ Buyers under contract now pay more than the market
+@@ 20
+TrendForce's average spot price for DDR5 16Gb was $49.167 on December 24. That is <b>$1.83 below</b> November's $51 contract price. The December 21 tally ($50.83) was already under it (reported). The gap was +$11.50 at the end of October and +$1.50 on December 16 (Issue 26). The 32GB DDR5 server module is falling faster: from $1,565 at the end of November to $1,235 on December 21, more than 43% off its October peak. TrendForce sees buyers waiting on the sidelines for further declines. The contract outlook still points up. The base case published November 27 has commodity DRAM contract prices rising 10–15% in Q4 and 3–8% in Q1 next year, then going flat in the second half. The Q1 forecast released December 23 pointed the same way: a slower rise. On December 20 Omdia raised its forecast for next year's DRAM revenue to $1.1428 trillion (+66.8%), with average selling prices up 40.9% and shipments up 18.4% (reported).
+@@ 21
+<span class="lab">Business takeaway</span>Issue 26 said "the next ruling is the moment spot falls below contract." The December 21 tally confirmed that moment. Buyers under long-term contracts now have a reason to reopen those contracts. It is still too early to say DRAM prices as a whole have turned. Spot is about 10% of trade, and the contract price in this comparison is November's. Only when December's contract price is out can we compare the same month. Year-end inventory clearing by distributors is also in the mix (reported). Two things to watch: <b>whether December's contract price holds $51</b>, and whether contract price growth lands within the 3–8% forecast for Q1. Omdia's forecast leans on the same number. About two-thirds of its revenue growth comes from price <i>(author's calculation)</i>. If the price outlook wobbles, the trillion dollars wobbles with it. <i>(author's interpretation)</i><br/><b>▸ Supply chain</b> Little direct effect. Spot prices reflect distributor inventory, while equipment orders follow the date a cleanroom opens.
+@@ 22
+Sources: <a href="https://www.trendforce.com/price/dram/dram_spot" rel="noopener" target="_blank">TrendForce — DRAM spot prices (12.24)</a> · <a href="https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december" rel="noopener" target="_blank">TrendForce — Memory Spot Price Update (12.23)</a> · <a href="https://m.sedaily.com/article/20129469" rel="noopener" target="_blank">Seoul Economic Daily — DDR5 spot below contract (12.22)</a> · <a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" rel="noopener" target="_blank">EE Times Japan — TrendForce contract price outlook (12.1)</a> · <a href="https://www.trendforce.com/research/download/RP261223FW" rel="noopener" target="_blank">TrendForce — 1Q27 Memory Price Forecast (12.23, public summary)</a> · <a href="https://longbridge.com/en/news/309332511" rel="noopener" target="_blank">Longbridge — Omdia forecast (12.20)</a>
+@@ 23
+SK hynix brings out HBM4E starting with 8 layers<span class="lastweek">Issues 15 & 26 follow-up</span>
+@@ 24
+◆ The race to stack higher came down a step. The same DRAM now makes 1.5 times as many stacks
+@@ 25
+On December 27 SK hynix announced it had finished developing HBM4E and begun mass production of the 8-layer, 32GB product. It stacks eight 32Gb DRAM dies made on the sixth-generation 10nm-class (1c) process, with a 12nm base die (the bottom chip that manages signals) and Advanced MR-MUF (filling the space between stacked chips with a liquid protective material and curing it). Speed is 16Gbps or more per pin, and power efficiency is at least 20% better than HBM4 (company statement). The company said it moved the schedule up because customer demand shifted to 8 layers. TheElec, however, reported that this "mass production" is <b>volume for customer qualification</b> ahead of next year's accelerator launches, and differs from full commercial production. Samsung Electronics plans to mass-produce 12-layer HBM4E in the first half of next year (reported). On December 24 TrendForce projected next year's HBM revenue share at 40% for Samsung, 32% for SK hynix and 23% for Micron. This year it is 45% for SK hynix and 34% for Samsung.
+@@ 26
+<span class="lab">So what?</span>Say you have 24 DRAM dies. Stack them 12 high and you get two HBMs; stack them 8 high and you get three. Capacity per stack drops from 48GB to 32GB, but there are 1.5 times as many stacks to attach to accelerators. In a year when DRAM is short, that is why customers lower the layer count. In process terms, too, 8 layers is easier. If each layer stacks with 99% success, a 12-layer stack yields about 89% and an 8-layer stack about 92% <i>(author's calculation, leaving out the effect of screening by test)</i>. Heat also has a shorter way out. SK hynix chose to <b>arrive first with a proven process (the 12nm base die)</b>, while Samsung is going with a 4nm base die and 12 layers. Yet in TrendForce's forecast, Samsung is next year's revenue leader. Shipping first and selling the most are different tests, and the second depends on how much line capacity you can secure (see "Distance to production" below). <i>(author's interpretation)</i><br/><b>▸ Supply chain</b> ▲ Base dies and testing of finished stacks. If the same DRAM makes 1.5 times as many stacks, both are needed 1.5 times as much · The number of chips to be placed stays at 24 · ▼ Capacity per stack. <i>(author's interpretation)</i>
+@@ 27
+Sources: <a href="https://news.skhynix.co.kr/mass-production-hbm4e/" rel="noopener" target="_blank">SK hynix Newsroom — HBM4E development complete, mass production begins (12.27, primary)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67410" rel="noopener" target="_blank">TheElec — early mass production of 8-layer HBM4E (12.27)</a> · <a href="https://www.hankyung.com/article/2026122741091" rel="noopener" target="_blank">Korea Economic Daily — the HBM speed race (12.27)</a> · <a href="https://www.trendforce.com/presscenter/news/20261224-13372.html" rel="noopener" target="_blank">TrendForce — 2027 HBM revenue share forecast (12.24)</a>
+@@ 28
+A law without a signature, an equipment list that reaches bonders<span class="lastweek">Issue 26 follow-up</span>
+@@ 29
+◆ Export controls move up from agency rules to statute, and widen to back-end equipment
+@@ 30
+On December 27 (local time) President Trump said he would not sign the Export Control Modernization Act of 2026 (S.6088). Three days earlier he had said he would. He also said he would not veto it, so once the January 1 deadline passes it is set to become law without his signature. The bill cleared the Senate unanimously and the House 331 to 0. It bundles a measure for congressional oversight of advanced AI chip exports, one to stop chips being rerouted, and the MATCH Act, which would bring allies' equipment controls up to the US level. According to reports, the MATCH Act's core controlled equipment includes <b>advanced TC bonders for HBM, hybrid bonders, TSV deposition and etch tools, and immersion lithography tools</b>. Cryogenic etch and electrostatic chucks are under review. Repairs, software updates and process tuning would also need a license. The equipment list is due within 90 days of enactment, and confirmation that allies have followed within 150 days. China's commerce ministry had earlier raised the prospect of retaliation (reported).
+@@ 31
+<span class="lab">Policy takeaway</span>Issue 26 traced how rules reach memory contracts by way of AI chips. This time they reach Korean equipment makers directly. TC bonders are something Korea makes. If they go on a list set by the US, the Korean government will have to answer whether it will apply the same controls. Ninety days takes us to early April <i>(author's calculation)</i>. Before the list is final, the first job is to find out how much Korean equipment makers sell to China, and how large <b>the maintenance of tools already delivered</b> is. A tool keeps running only if parts are replaced and settings are tuned after the sale, so losing maintenance stops the fab floor sooner than losing new tool sales does. <i>(author's interpretation)</i>
+@@ 32
+<span class="lab">Business takeaway</span>Fabs already operating at enactment are exempt from the new controls if their owner is headquartered outside countries of concern (reported). Samsung's Xi'an and SK hynix's Wuxi and Dalian fall in this group. The more urgent date is December 31. That is when this year's approval for the two companies to bring US equipment into their Chinese fabs ends, and next year's decision was not confirmed as of December 25 (reported). Adding NAND layers takes new etch and deposition tools that can work deep holes. If the approval narrows, <b>the move to the next generation</b> is hit before today's output is. <i>(author's interpretation)</i><br/><b>▸ Supply chain</b> ▼ TC bonders and hybrid bonders for China, and their maintenance. ▲ No step with rising demand is confirmed yet.
+@@ 33
+Sources: <a href="https://khan.co.kr/en/article/202612280820007" rel="noopener" target="_blank">Kyunghyang Shinmun English — Trump declines to sign (12.28)</a> · <a href="https://foxbaltimore.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect" rel="noopener" target="_blank">Fox Baltimore — the bill's deadline and contents (12.27)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67119" rel="noopener" target="_blank">TheElec — controls extend to TC and hybrid bonders (12.21)</a> · <a href="https://dealsite.co.kr/articles/175213" rel="noopener" target="_blank">Dealsite — the MATCH Act and maintenance (12.23)</a> · <a href="https://www.wolyo.co.kr/news/articleView.html?idxno=322776" rel="noopener" target="_blank">Wolyo Shinmun — impact on Korean chips (12.28)</a>
+@@ 34
+"The contract hasn't moved,<br/><span>the market came down first"</span>
+@@ 35
+— Spot $49.17, contract $51
+@@ 36
+Distance to production
+@@ 37
+From this issue, we pick one technology each week and ask what is left before it becomes something you can sell.
+@@ 38
+HBM line conversion · process impact 6/10
+@@ 39
+If a commodity DRAM line is converted for HBM, when can it start selling? — Conditional
+@@ 40
+<b>What changes.</b> Samsung is reported to be converting part of an existing DRAM line at Pyeongtaek P3 for HBM4E alongside new lines (see K-Radar; not confirmed by the company).<br/><b>Why it works.</b> DRAM for HBM goes through the same DRAM front-end process. The cleanroom and most lithography, etch and deposition tools are used as they are <i>(author's explanation)</i>.<br/><b>What has to be matched.</b> The generation moves up to 1c, and the design and part of the process change to suit stacking and the holes that run through the chip (TSVs). The die is larger, so each wafer yields fewer bits.<br/><b>What breaks.</b> Stacking yield multiplies with every layer. Even at 99% per layer, 12 layers come to about 89%. Early in a conversion, customer requalification (Issue 13, "qual") and the time for yield to climb come on top.<br/><b>How you see it.</b> Tests that pick only good dies before stacking, and X-ray and electrical tests after it (Issue 11).<br/><b>Who makes it.</b> TSV etch and plating, bonders, and test tools. December's filings include HBM test equipment orders (see K-Radar).<br/><b>The money.</b> Capacity grows without a new cleanroom, so it is fast. In return, commodity DRAM wafers shrink by as much as is converted (Issue 14).
+@@ 41
+<span class="lab">Verdict · Conditional</span>Customer qualification and stacking yield, more than equipment, set the pace of a conversion. <b>The case for</b>: no new cleanroom to build, and front-end tools are reused. <b>The case against</b>: fewer bits per wafer, and time spent on requalification and yield recovery. We change this to "Close" when requalification is done and stacking yield reaches the level of existing HBM lines. The next signals are HBM bit shipment guidance in Q1 earnings and order filings by Korean equipment makers. <i>(author's judgment)</i>
+@@ 42
+<b>Process impact in this issue</b> (process change · yield risk · equipment and materials demand · Korea exposure · timing, 0–2 points each, author's judgment) — spot below contract 0·0·0·2·2 = 4 / 8-layer HBM4E 1·2·1·2·1 = 7 / export control act 0·0·2·2·1 = 5 / HBM line expansion 1·1·1·2·1 = 6 / ISSCC vertical cells 2·2·2·1·0 = 7
+@@ 44
+Stories 2–3 years ahead of the news. This week, a preview of February's ISSCC.
+@@ 45
+ISSCC 2027 · SESSION 22 · CXMT · SK hynix
+@@ 46
+Two papers that stand DRAM upright and bond it wafer to wafer<span class="lastweek">Issues 25 & 26 follow-up</span>
+@@ 47
+Two DRAM papers sit side by side in the advance program of ISSCC 2027, to be held February 14–18. Paper 22.8 is a <b>32Gb DDR5</b> (9.2Gb/s per pin) from China's CXMT. It combines a transistor whose gate wraps around a vertical channel with hybrid bonding, which joins wafers copper to copper. Paper 22.9 is a <b>16Gb DDR5</b> from SK hynix. It places the peripheral circuits above vertical-gate cells, built with wafer fusion bonding (joining oxide to oxide). Only the titles and program are public so far; performance and yield come in February.
+@@ 48
+<span class="lab">So what?</span>The IEDM papers in Issues 25 and 26 were at the device and cell stage. ISSCC is the conference where working chips are shown. I read this as vertical cells reaching <b>chip-level operation</b>. The two companies are also heading the same way: stand the cell up, make cells and peripheral circuits on separate wafers, and bond them. The aim is to protect the peripheral circuits from the high temperatures of cell processing, the same logic as wafer-bonded NAND <i>(author's explanation)</i>. There is also a link to the export control story above. The MATCH Act names hybrid bonders as controlled equipment, and CXMT's paper uses exactly that kind of bonding. How far the equipment list goes could decide when this structure reaches production. <i>(author's interpretation)</i><br/><b>▸ Supply chain</b> ▲ Wafer bonding, CMP (polishing the surface flat), alignment metrology, deep hole etch · ▼ Still at the research stage, so no step is shrinking.
+@@ 49
+<b>Paper → production timeline</b> — Neither paper gives a production schedule. We will check the presented figures in February, and revisit the site's verdict on the 4F² cell (Conditional) then.
+@@ 50
+Sources: <a href="https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf" rel="noopener" target="_blank">ISSCC 2027 Advance Program — papers 22.8 and 22.9 (primary)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67119" rel="noopener" target="_blank">TheElec — hybrid bonder controls (12.21)</a>
+@@ 53
+Chips at 49.8% of exports, 0.2pp short of half<span class="lastweek">Issues 24 & 25 follow-up</span>
+@@ 54
+Chip exports for December 1–20 were $39.28 billion, up 237.3% from a year earlier. That is 49.8% of total exports of $78.86 billion. The daily average by calendar days was $1.96 billion, up from early December ($1.81 billion) but short of November ($2.10 billion) <i>(author's calculation)</i>. Imports of chipmaking equipment rose 19.7%. Exports for the year to date stand at $1.13067 trillion (Korea Customs Service, preliminary).
+@@ 55
+<b>Policy takeaway</b> — Issue 25 said not to judge a month by ten days. At twenty days the daily average is up again, and equipment imports turned from -5.1% early in the month to growth. If the full December share due January 1 passes half, that makes two months in a row. This time, price needs watching along with value. Export value reflects contract prices first, so it will take time for the drop in spot to show up in this number. <i>(author's interpretation)</i>
+@@ 56
+Source: <a href="https://www.etoday.co.kr/news/view/2663276" rel="noopener" target="_blank">Etoday — December 1–20 trade (12.21, Korea Customs Service)</a>
+@@ 57
+Samsung reported to plan 160,000 wafers a month of DRAM for HBM4E<span class="lastweek">Issues 15 & 26 follow-up</span>
+@@ 58
+Citing industry sources, the Korea Economic Daily reported that Samsung will expand DRAM lines for HBM4E to as many as 160,000 wafers a month next year. It would add 110,000–120,000 wafers a month at Pyeongtaek P4 and P5, and convert 30,000–40,000 wafers a month of existing DRAM lines at P3. All of it is 1c DRAM. The company has not officially confirmed this.
+@@ 59
+<b>Business takeaway</b> — New lines and converted lines run on different clocks. The P3 conversion is fast because the cleanroom is already there, but commodity DRAM shrinks by the same amount. The new lines at P4 and P5 start only once the tools are in. Adding the two and reading 160,000 wafers as next year's output gets ahead of the facts. <i>(author's interpretation)</i><br/><b>▸ Supply chain</b> ▲ Front-end tools for the new lines, TSV etch and plating, die testing before stacking · ▼ Commodity DRAM wafer starts, by the converted amount.
+@@ 60
+Source: <a href="https://www.hankyung.com/article/202612212703i" rel="noopener" target="_blank">Korea Economic Daily — 160,000 wafers a month of DRAM for HBM4E (12.21)</a>
+@@ 61
+₩362.3 billion of equipment orders in December, and what they are for<span class="lastweek">Issue 25 follow-up</span>
+@@ 62
+As of December 22, Samsung and SK hynix had 14 equipment supply contracts disclosed this month, worth ₩362.3 billion. Samsung accounts for ₩190.9 billion and SK hynix for ₩171.4 billion. SK hynix's share includes ₩84.8 billion for HBM4 wafer testers and other tools and ₩60.2 billion for the first Yongin fab, and Samsung ordered ₩8.6 billion of HBM test equipment from Techwing (reported tally of filings).
+@@ 63
+<b>Business takeaway</b> — The test equipment orders stand out. In a stacked product one bad die can scrap the whole stack, so the test that picks dies before stacking is yield itself. The Yongin orders fit the February cleanroom opening covered in Issue 25. The industry expects orders for Pyeongtaek P5 in Q1 next year and tool move-in in June and July (reported). <i>(author's interpretation)</i><br/><b>▸ Supply chain</b> ▲ HBM wafer test, base facilities for new fabs · ▼ No confirmed decrease.
+@@ 64
+Source: <a href="https://www.fnnews.com/news/202612220700461201" rel="noopener" target="_blank">Financial News — ₩360 billion of chip equipment orders (12.22)</a>
+@@ 65
+Q4 profit seen at ₩231.5 trillion, but expectations are coming down<span class="lastweek">Issue 19 follow-up</span>
+@@ 66
+Samsung and SK hynix's combined Q4 operating profit is estimated at about ₩231.5 trillion (WiseReport). That is ₩40.7 trillion more than Q3's ₩190.8 trillion. The same week, IBK Securities put Samsung at ₩125.4 trillion and Hana Securities put SK hynix at ₩99 trillion, below consensus of about ₩128 trillion and ₩103.5 trillion (reported).
+@@ 67
+<b>Business takeaway</b> — Price is not the only reason for the cuts. IBK lowered its estimate for Samsung's DRAM shipment growth from 17% to 11%, and for price growth from 15% to 12%. It cut shipments more. That means PC and smartphone customers are buying less, the same cause as the spot price decline. In Samsung's preliminary results around January 8, I will look first at <b>whether shipments went out as planned</b>, before the size of the profit. <i>(author's interpretation)</i>
+@@ 68
+Source: <a href="https://www.fnnews.com/news/202612270731133263" rel="noopener" target="_blank">Financial News — Q4 outlook for Samsung and SK hynix (12.27)</a>
+@@ 71
+FAB NOTE · Issue 27
+@@ 72
+Line conversion — baking cakes in the bread oven
+@@ 73
+Building a new fab takes years, from cleanroom construction to the first wafer. That is why line conversion is the first card played when demand is urgent: part of a line that is already running is switched to another product. It is like a bakery that starts baking cakes in the oven it already has, without buying a new one. <b>The oven is the same, but the temperature, the baking time and the ways to fail are all different.</b><br/><br/>When a commodity DRAM line is switched to DRAM for HBM, most lithography, etch and deposition tools are used as they are. What changes is the recipe, some of the tools, and the TSV and stacking steps added at the end. That is why it is fast. There are three costs.<br/><br/>First, requalification. Once the recipe changes, chips from that line have to pass the customer's standards again (Issue 13). The line runs in the meantime, but little of its output can be sold.<br/><br/>Second, the time for yield to climb back. The first few cakes go in the bin. In HBM, yield multiplies with each layer, so more trays are thrown away. This is also why the 8 layers in this week's news have an edge over 12. A cake with fewer layers is less likely to topple.<br/><br/>Third, there is less bread. The die for HBM is larger, so the same wafer yields fewer bits. Commodity DRAM wafers drop by as much as the line converted, which tightens commodity supply further (Issue 14).<br/><br/>Settling on a cake recipe takes a day, but baking it evenly enough for the display case takes months. That is why, when reading line conversion news, I look at <b>"when can it start selling" along with "how many wafers are switching."</b>
+@@ 78
+▼6.3% (Issue 26: $52.50) · as of 12/24, -17.3% from $59.43 on December 1
+@@ 80
+From +$1.50 in Issue 26 to negative · 12/24 spot vs November contract $51 (reported tallies)
+@@ 82
+▼4.4% (Issue 26: 10,194) · 12/24 close (reported)
+@@ 83
+※ Week 27 of our own time series. Issue 26 said that <b>the spot−contract gap</b> falling below zero would be a leading signal for the reference point set in Issue 24 ("the month DRAM contract prices first fall"). That signal is now on. The ruling on the reference point itself comes in Issue 28, after December contract prices are released at month-end. Issue 26 said they would be reflected in Issue 27, but this issue comes out before the release, so it moves back a week.
+@@ 86
+<span class="d hot">Around 12/31</span><span>December DRAM & NAND contract prices — whether November's $51 holds. The ruling on Issue 24's reference point</span>
+@@ 87
+<span class="d hot">12/31 (Thu)</span><span>This year's approval to bring US equipment into Samsung's and SK hynix's Chinese fabs expires — whether next year's is granted, and how wide (as reported)</span>
+@@ 88
+<span class="d hot">January 1, 2027</span><span>December and annual trade data — whether chips pass half of exports for a second month. Same day, the deadline for presidential action on the US Export Control Modernization Act</span>
+@@ 89
+<span class="d">1/6 – 1/9</span><span>CES 2027 (Las Vegas) — next-generation memory and AI PC announcements</span>
+@@ 90
+<span class="d">Around January 8</span><span>Samsung Electronics Q4 preliminary results — which moved, shipments or price (as reported, subject to change)</span>
+@@ 91
+<span class="d">Around January 10</span><span>TSMC December revenue disclosure (tracking round 4, subject to change)</span>
+@@ 94
+<b>NAND</b>512Gb TLC wafer spot price $9.236, down 1.48% in a week. The drop was smaller than the previous week's 6.89% (<a href="https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december" rel="noopener" target="_blank">TrendForce 12.23</a>).
+@@ 95
+<b>Long-term contracts</b>Samsung said at a November conference that it aims to put up to 70% of its memory capacity under long-term supply agreements by 2030 (<a href="https://www.newspim.com/news/view/20261124000434" rel="noopener" target="_blank">Newspim 11.24</a>).
+@@ 96
+<b>AI servers</b>TrendForce lowered its 2027 shipment growth forecast to 28–29% and sees about 8% in 2028 (<a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-25-ko/" rel="noopener" target="_blank">VLSI.kr 12.25, reported</a>).
+@@ 97
+<b>Total market</b>WSTS forecasts the 2027 global chip market at about $2.6 trillion (+44.1%) (<a href="https://www.theonetv.kr/news/articleView.html?idxno=258486" rel="noopener" target="_blank">OBC The One 12.27, reported</a>).
+@@ 98
+<b>Fabless</b>The world's top 10 fabless companies had combined Q3 revenue of $168.57 billion, up 81% from a year earlier (<a href="https://www.trendforce.com/presscenter/news/20261218-13365.html" rel="noopener" target="_blank">TrendForce 12.18</a>).
+@@ 99
+<b>Entity list</b>The US Commerce Department added 47 entities in 12 countries to its trade restriction list. One distributor with a Korean address is among them (<a href="https://www.strtrade.com/trade-news-resources/str-trade-report/december/exports-restricted-to-47-entities" rel="noopener" target="_blank">STR Trade Report, December</a>).
+@@ 100
+<b>Trade truce</b>The US and China extended their trade truce to July 10, 2027 (<a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-25-ko/" rel="noopener" target="_blank">VLSI.kr 12.25, reported</a>).
+@@ 103
+This weekly brief is published by Lee Changwon, who has worked on the semiconductor process development floor. Rather than listing global chip news, it explains the "why" through the lens of process and materials engineering, translates it into the takeaways each of business and policy needs, and digs out signals from conferences, papers, standards and roadmaps that run ahead of the news. Figures marked (reported) or (estimate) are based on secondary reports not yet checked against original sources; "author's interpretation," "author's calculation" and "author's judgment" are personal views and calculations based on public information. Outlooks are distinguished as ① confirmed roadmap, ② industry consensus, ③ author's interpretation. SK hynix's HBM4E specifications were checked against the company's announcement, and the ISSCC papers against the conference's advance program. DRAM spot prices are TrendForce tallies and contract prices are as reported; the two compared here are from different months. The equipment list and exemptions in the US bill follow press reports, as we could not check the congressional text directly. <b>Update to Issue 26</b>: the US–China trade truce that Issue 26's calendar listed as expiring around January 10 has been extended to July 10, 2027. The supply chain lines describe the direction of demand by process step and do not recommend any particular stock. This briefing is not investment advice.
+@@ 105
+December's contract price
+@@ 106
+It will be the first contract price since spot went below. If $51 holds, contracts have held; if it falls, we reach the reference point set in Issue 24. We will also sum up 2026's annual exports and the outcome of the equipment approvals for fabs in China.
+@@ 107
+Show full source list (27)
+@@ 108
+<a href="https://www.trendforce.com/price/dram/dram_spot" rel="noopener" target="_blank">DRAM spot price table — TrendForce (12.24)</a>
+@@ 109
+<a href="https://m.sedaily.com/article/20129469" rel="noopener" target="_blank">Down 17% in two months, DDR5 spot below contract — Seoul Economic Daily (12.22)</a>
+@@ 110
+<a href="https://www.hankyung.com/article/2026122412871" rel="noopener" target="_blank">DRAM spot price down 16% this month — Korea Economic Daily (12.24)</a>
+@@ 111
+<a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" rel="noopener" target="_blank">TrendForce DRAM contract price outlook — EE Times Japan (12.1)</a>
+@@ 112
+<a href="https://www.trendforce.com/research/download/RP261223FW" rel="noopener" target="_blank">1Q27 Memory Price Forecast, public summary — TrendForce (12.23)</a>
+@@ 113
+<a href="https://news.skhynix.co.kr/mass-production-hbm4e/" rel="noopener" target="_blank">HBM4E development complete, mass production begins — SK hynix Newsroom (12.27, primary)</a>
+@@ 114
+<a href="https://www.thelec.kr/news/articleView.html?idxno=67410" rel="noopener" target="_blank">SK hynix's early mass production of 8-layer HBM4E — TheElec (12.27)</a>
+@@ 115
+<a href="https://www.hankyung.com/article/2026122741091" rel="noopener" target="_blank">SK hynix in the HBM speed race — Korea Economic Daily (12.27)</a>
+@@ 116
+<a href="https://khan.co.kr/en/article/202612280820007" rel="noopener" target="_blank">Trump: I will not sign chip export control bill — Kyunghyang Shinmun English (12.28)</a>
+@@ 117
+<a href="https://www.thelec.kr/news/articleView.html?idxno=67119" rel="noopener" target="_blank">Export controls to cover TC and hybrid bonders — TheElec (12.21)</a>
+@@ 118
+<a href="https://dealsite.co.kr/articles/175213" rel="noopener" target="_blank">Selling tools but unable to fix them? The US MATCH Act — Dealsite (12.23)</a>
+@@ 119
+<a href="https://www.wolyo.co.kr/news/articleView.html?idxno=322776" rel="noopener" target="_blank">China chip control act set to take effect, and its impact on Korea — Wolyo Shinmun (12.28)</a>
+@@ 120
+<a href="https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf" rel="noopener" target="_blank">ISSCC 2027 Advance Program — IEEE ISSCC (primary)</a>
+@@ 121
+<a href="https://www.etoday.co.kr/news/view/2663276" rel="noopener" target="_blank">Mid-December exports at $78.9 billion — Etoday (12.21)</a>
+@@ 122
+<a href="https://www.hankyung.com/article/202612212703i" rel="noopener" target="_blank">Samsung to expand HBM4E DRAM to 160,000 wafers a month next year — Korea Economic Daily (12.21)</a>
+@@ 123
+<a href="https://www.fnnews.com/news/202612220700461201" rel="noopener" target="_blank">Samsung and SK order ₩360 billion of chip equipment — Financial News (12.22)</a>
+@@ 124
+<a href="https://www.fnnews.com/news/202612270731133263" rel="noopener" target="_blank">Q4 outlook for Samsung and SK hynix — Financial News (12.27)</a>
+@@ 125
+<a href="https://www.newspim.com/news/view/20261124000434" rel="noopener" target="_blank">Samsung to put 70% of memory under long-term contracts — Newspim (11.24)</a>
+@@ 126
+<a href="https://www.theonetv.kr/news/articleView.html?idxno=258486" rel="noopener" target="_blank">WSTS sees chips growing 44% next year — OBC The One (12.27)</a>
+@@ 127
+<a href="https://www.strtrade.com/trade-news-resources/str-trade-report/december/exports-restricted-to-47-entities" rel="noopener" target="_blank">Exports restricted to 47 entities — STR Trade Report (December)</a>
+@@ 128
+
+<span>Lee Changwon · Issue 27</span>
+<span>Published by Lee Changwon · Subscribe at manufacturinginsight.substack.com</span>
+<span>Published December 28, 2026 · Signals checked as of the morning of December 28, 2026</span>

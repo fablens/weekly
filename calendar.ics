@@ -5,7 +5,16 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:공정한 시선 반도체 일정
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
-UID:gj-20270101-0@fablens.github.io
+UID:gj-20261231-0@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:삼성전자·SK하이닉스 중국 공장 미국 장비 반입 승인 만료
+DESCRIPTION:내년분 승인 여부와 범위(27호) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270101-1@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -14,7 +23,16 @@ DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반'
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270106-1@fablens.github.io
+UID:gj-20270101-2@fablens.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:미국 수출통제 현대화법(S.6088) 대통령 처리 시한
+DESCRIPTION:서명 없이 법이 되는지\, 90일 안에 나올 장비 목록(27호) · 관례·보도 기준\, 변동 가능
+URL:https://fablens.github.io/weekly/calendar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:gj-20270106-3@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
@@ -23,7 +41,7 @@ DESCRIPTION:차세대 메모리·AI PC 발표 · 관례·보도 기준\, 변동 
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270108-2@fablens.github.io
+UID:gj-20270108-4@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -32,7 +50,7 @@ DESCRIPTION:분기 영업이익 100조 이후 첫 연말 성적(19호) · 관례
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270110-3@fablens.github.io
+UID:gj-20270110-5@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -41,7 +59,7 @@ DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270118-4@fablens.github.io
+UID:gj-20270118-6@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -50,7 +68,7 @@ DESCRIPTION:수출통제가 메모리 기업 실적에 닿는 경로(26호) ·
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270121-5@fablens.github.io
+UID:gj-20270121-7@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -59,7 +77,7 @@ DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270126-6@fablens.github.io
+UID:gj-20270126-8@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
@@ -68,7 +86,7 @@ DESCRIPTION:9월 금리 인상 이후 다음 결정(13호) ·
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270127-7@fablens.github.io
+UID:gj-20270127-9@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
@@ -77,7 +95,7 @@ DESCRIPTION:반도체특별법 첫 지정 공모(26호) ·
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270201-8@fablens.github.io
+UID:gj-20270201-10@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -86,7 +104,7 @@ DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반'
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270210-9@fablens.github.io
+UID:gj-20270210-11@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -95,7 +113,7 @@ DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270214-10@fablens.github.io
+UID:gj-20270214-12@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270219
@@ -104,7 +122,7 @@ DESCRIPTION:4F²·HBM 회로 발표\, 양산까지의 거리 판정을 다시 �
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270217-11@fablens.github.io
+UID:gj-20270217-13@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
@@ -113,7 +131,7 @@ DESCRIPTION:국내 장비·소재사 신제품 ·
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270221-12@fablens.github.io
+UID:gj-20270221-14@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270226
@@ -122,7 +140,7 @@ DESCRIPTION:High-NA 레지스트·확률적 결함 ·
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270221-13@fablens.github.io
+UID:gj-20270221-15@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
@@ -131,7 +149,7 @@ DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270301-14@fablens.github.io
+UID:gj-20270301-16@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
@@ -140,7 +158,7 @@ DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반'
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270310-15@fablens.github.io
+UID:gj-20270310-17@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
@@ -149,7 +167,7 @@ DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270316-16@fablens.github.io
+UID:gj-20270316-18@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
@@ -158,7 +176,7 @@ DESCRIPTION:
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270321-17@fablens.github.io
+UID:gj-20270321-19@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
@@ -167,7 +185,7 @@ DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270401-18@fablens.github.io
+UID:gj-20270401-20@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
@@ -176,7 +194,7 @@ DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반'
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270410-19@fablens.github.io
+UID:gj-20270410-21@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
@@ -185,7 +203,7 @@ DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270421-20@fablens.github.io
+UID:gj-20270421-22@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
@@ -194,7 +212,7 @@ DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270427-21@fablens.github.io
+UID:gj-20270427-23@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270429
@@ -203,7 +221,7 @@ DESCRIPTION:
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270501-22@fablens.github.io
+UID:gj-20270501-24@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
@@ -212,7 +230,7 @@ DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반'
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270510-23@fablens.github.io
+UID:gj-20270510-25@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
@@ -221,7 +239,7 @@ DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270521-24@fablens.github.io
+UID:gj-20270521-26@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
@@ -230,7 +248,7 @@ DESCRIPTION:월말 전 첫 신호 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270601-25@fablens.github.io
+UID:gj-20270601-27@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
@@ -239,7 +257,7 @@ DESCRIPTION:하이브리드 본딩 다이-웨이퍼 수율 ·
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270601-26@fablens.github.io
+UID:gj-20270601-28@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
@@ -248,7 +266,7 @@ DESCRIPTION:반도체가 수출의 절반을 계속 넘는지('수출의 절반'
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270608-27@fablens.github.io
+UID:gj-20270608-29@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270610
@@ -257,7 +275,7 @@ DESCRIPTION:
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270610-28@fablens.github.io
+UID:gj-20270610-30@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
@@ -266,7 +284,7 @@ DESCRIPTION:AI 수요를 달마다 확인하는 숫자 · 관례·보도 기준\
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270620-29@fablens.github.io
+UID:gj-20270620-31@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
@@ -275,7 +293,7 @@ DESCRIPTION:CFET·강유전체·3D D램 · 관례·보도 기준\, 변동 가능
 URL:https://fablens.github.io/weekly/calendar.html
 END:VEVENT
 BEGIN:VEVENT
-UID:gj-20270621-30@fablens.github.io
+UID:gj-20270621-32@fablens.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622

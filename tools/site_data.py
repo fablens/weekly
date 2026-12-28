@@ -7,6 +7,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from corners_data import GLOSSARY, FAQ
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def issue_count():  # 저장소에 있는 가장 큰 호 번호
+    return max(int(f[10:12]) for f in os.listdir(ROOT) if re.fullmatch(r'gongjeong-\d\d\.html', f))
 clean = lambda x: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
 
 TOPICS = [  # (키, 한국어, 영어, 본문 헤드라인에서 찾을 말)
@@ -47,7 +50,7 @@ def issue(n):
     hl = ' '.join(k['heads'] + k['three'] + [k['title']])
     topics = [t[0] for t in TOPICS if re.search(t[3], hl)]
     bodyk = clean(re.sub(r'<(script|style|svg|head)[\s\S]*?</\1>', '', re.sub(r'<!--(figs|corners)-->[\s\S]*?<!--/\1-->', '', ko)))
-    terms = [g[0] for g in GLOSSARY if any(a in bodyk for a in g[1])]
+    terms = [g[0] for g in GLOSSARY if any(re.search(r'(?<!\d)' + re.escape(a), bodyk) for a in g[1])]
     m = re.search(r'(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})', date)
     iso = f'{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}' if m else ''
     en_sum = ''
@@ -60,7 +63,7 @@ def issue(n):
                 faq=[dict(q_ko=a, a_ko=b, q_en=c, a_en=d) for a, b, c, d in FAQ.get(n, [])])
 
 def build():
-    issues = [issue(n) for n in range(1, 27)]
+    issues = [issue(n) for n in range(1, issue_count() + 1)]
     gl = [dict(ko=g[0], alias=g[1], en=g[2], d_ko=g[3], d_en=g[4], topic=g[5],
                issues=[i['n'] for i in issues if g[0] in i['terms']]) for g in GLOSSARY]
     data = dict(topics=[dict(key=t[0], ko=t[1], en=t[2]) for t in TOPICS], issues=issues, glossary=gl)

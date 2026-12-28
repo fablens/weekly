@@ -219,7 +219,7 @@ def en_index(ko):
                 f'      <div class="date"><span>{MONTHS_EN[int(mo)]} {int(d)}, {y}</span><span class="read">Read →</span></div>\n    </a>')
     s = re.sub(r'<a class="issue" href="gongjeong-(\d\d)\.html"([^>]*)>(<span class="bmk"[^>]*>★</span>)?[\s\S]*?</a>', card, s)
     last = D['issues'][-1]
-    s = re.sub(r'<a class="latest" href="gongjeong-26.html"([^>]*)aria-label="[^"]*"><span>[\s\S]*?</span></a>',
+    s = re.sub(r'<a class="latest" href="gongjeong-\d\d.html"([^>]*)aria-label="[^"]*"><span>[\s\S]*?</span></a>',
                lambda m: f'<a class="latest" href="gongjeong-{last["n"]:02d}.html"{m.group(1).replace("url(img/", "url(../img/")}aria-label="Read the latest issue"><span>Latest · Issue {last["n"]}<strong>{e(re.sub(r"<[^>]+>|\s+", " ", last["en"]["title"]))}</strong></span></a>', s)
     # 언어 버튼
     s = re.sub(r'\n?<a class="langsw"[^>]*>[^<]*</a>', '', s)

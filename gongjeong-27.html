@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ko" data-issue="27">
+<head>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CJ2MYKK22Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CJ2MYKK22Q');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>시장이 계약서보다 싸졌다 — 공정한 시선 27호</title>
+<meta name="description" content="工程의 눈으로 읽는 반도체 위클리 27호. D램 현물가가 11월 고정거래가 아래로 내려갔다. SK하이닉스는 HBM4E를 8단부터 내놨고, 미국 칩 수출통제법은 대통령 서명 없이 법이 될 전망이다. 공정 한 컷은 라인 전환.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="시장이 계약서보다 싸졌다 — 공정한 시선 27호">
+<meta property="og:description" content="D램 현물이 고정가보다 1.83달러 싸졌다. 장기계약의 시험이 시작됐다. 工程의 눈으로 읽는 반도체 위클리.">
+<meta property="og:image" content="https://fablens.github.io/weekly/img/og-27.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://fablens.github.io/weekly/gongjeong-27.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fablens.github.io/weekly/img/og-27.png">
+<!--icons--><link rel="icon" type="image/svg+xml" href="img/logo.svg"><link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><!--/icons-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Inter+Tight:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --y:#ffc400;--yk:#111111;
+  --bg:light-dark(#ffffff,#141310);--ink:light-dark(#141414,#f1eee6);--body:light-dark(#2b2b2b,#d9d5ca);
+  --mut:light-dark(#5f5f5f,#a8a497);--line:light-dark(#e2e2e2,#34322b);--soft:light-dark(#fff6d6,#2a2510);
+  --panel:light-dark(#f5f5f3,#1d1c17);--policy:light-dark(#1f5f45,#7fd1aa);--policy-soft:light-dark(#eaf4ef,#15261e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.75 'IBM Plex Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b,strong{color:var(--ink)}
+#gauge{position:fixed;top:0;left:0;height:4px;width:0;background:var(--y);z-index:20}
+
+/* hero: yellow field + picture */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--y);color:var(--yk);min-height:min(78vh,640px)}
+.hero .ht{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .kicker{font-weight:700;font-size:15px;margin-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 20px;font-weight:700;color:var(--yk)}
+.hero .deck{font-size:17px;line-height:1.7;margin:0;max-width:44ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:28px;padding-top:16px;border-top:1px solid rgba(0,0,0,.25);font-size:14px}
+.hero .meta b{color:var(--yk)}
+.hero .hart{background-size:cover;background-position:center;min-height:300px}
+
+/* section links */
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+nav.scroll a{flex:none;font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:99px;border:1px solid var(--line);color:var(--ink)}
+nav.scroll a:hover{background:var(--y);border-color:var(--y);color:var(--yk)}
+nav.scroll a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media (max-width:900px){nav.scroll{position:static}}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+section.block{padding:clamp(40px,6vw,72px) 0 0}
+.sec-title{font-size:clamp(26px,3.4vw,34px);font-weight:700;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.sec-desc{font-size:15px;color:var(--mut);margin-bottom:28px}
+
+/* key three lines: three big columns */
+.three{padding:0!important;border-bottom:1px solid var(--line)}
+.three .wrap{max-width:none;padding:0}
+.three .sec-title,.three .sec-desc{display:none}
+.three-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.three-item{padding:28px max(2.5vw,16px);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.three-item:last-child{border-right:0}
+.three-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--yk);font-weight:700;font-size:16px}
+.three-txt{font-size:16px;color:var(--ink);line-height:1.65}
+.three-txt small{display:block;font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.55}
+
+/* headline cards: no boxes, rule between */
+.card{padding:28px 0;border-top:1px solid var(--line)}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3,.krow h3,.paper h3{font-size:clamp(21px,2.4vw,26px);line-height:1.35;color:var(--ink);margin:0 0 10px;font-weight:700}
+.card .takeaway{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-left:14px;border-left:4px solid var(--y)}
+.facts,.paper p,.krow p{margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.callout{padding:18px 20px;font-size:16px;line-height:1.75;background:var(--soft);color:var(--body)}
+.callout .lab{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.callout.policy{background:var(--policy-soft)}
+.callout.policy .lab{color:var(--policy)}
+.lastweek{display:inline-block;font-size:12.5px;font-weight:700;color:var(--yk);background:var(--y);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:4px}
+.src{font-size:13.5px;color:var(--mut);margin-top:14px;line-height:1.6}
+.src a{color:var(--mut);text-underline-offset:2px}
+i{font-style:normal;color:var(--mut);font-size:.92em}
+
+/* pull quote: full yellow band */
+.pull{background:var(--y);color:var(--yk);margin-top:clamp(40px,6vw,72px);padding:clamp(36px,6vw,64px) max(5vw,16px);max-width:none!important}
+.pull blockquote{margin:0 auto;max-width:1120px;font-size:clamp(28px,4.4vw,46px);line-height:1.2;font-weight:700}
+.pull blockquote span{display:inline}
+.pull .who{max-width:1120px;margin:14px auto 0;font-size:15px}
+
+/* papers */
+.paper{padding:28px 0;border-top:1px solid var(--line)}
+.paper:first-of-type{border-top:0;padding-top:0}
+.pno{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.tl{margin-top:14px;padding:14px 18px;background:var(--panel);font-size:15px}
+
+/* k-radar: two columns on desktop */
+.krows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.krow{padding-top:18px;border-top:4px solid var(--ink)}
+.krow.biz{border-top-color:var(--y)}
+.krow .imp{font-size:15.5px;background:var(--panel);padding:16px 18px;margin-top:4px}
+.krow .imp b:first-child{display:block;margin-bottom:4px}
+
+/* fab note: black panel */
+.fabnote{background:#111;color:#e8e5dc;padding:0 0 32px;overflow:hidden}
+.fabnote .fn-img{width:100%;max-height:520px;object-fit:cover;margin:0 0 28px}
+.fabnote>*:not(img){margin-left:clamp(20px,4vw,48px);margin-right:clamp(20px,4vw,48px)}
+.fn-lab{font-size:14px;font-weight:700;color:var(--y);margin-bottom:6px}
+.fabnote h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:#fff;margin-top:0}
+.fabnote p{max-width:68ch;font-size:17px}
+.fabnote b{color:var(--y)}
+.fabnote i{color:#a9a597}
+.fn-tail{font-size:13.5px;color:#9d998c;margin-top:18px}
+
+/* metrics: big figures with yellow rule */
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.metric{border-top:6px solid var(--y);padding-top:14px}
+.m-lab{font-size:15px;font-weight:600;color:var(--ink)}
+.m-val{font-family:'Inter Tight','IBM Plex Sans KR',sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,60px);line-height:1.05;color:var(--ink);margin:6px 0}
+.m-sub{font-size:14px;color:var(--mut);line-height:1.55}
+.mbar{height:12px;background:var(--line);margin:10px 0 4px}
+.mbar i{display:block;height:100%;background:var(--y)}
+.metric-note{font-size:14px;color:var(--mut);margin-top:22px;line-height:1.7}
+
+/* calendar */
+.cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
+.cal .d{font-weight:700;color:var(--ink)}
+.cal .d.hot{background:var(--y);color:var(--yk);padding:0 8px;align-self:start}
+
+/* ticker */
+.ticker{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:clamp(24px,4vw,48px)}
+.ticker li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ticker li b{display:block;font-size:13.5px;color:var(--mut)}
+
+/* colophon */
+.colophon{margin-top:clamp(48px,7vw,88px);background:#111;color:#cfcabd;padding:clamp(36px,5vw,64px) 0 32px;font-size:15px}
+.colophon h4{color:var(--y);font-size:15px;margin:0 0 10px}
+.colophon b{color:#fff}
+.next{background:var(--y);color:var(--yk);padding:22px 24px;margin:28px 0}
+.next .nx-lab{font-size:13.5px;font-weight:700}
+.next .nx-title{font-size:24px;font-weight:700;margin:4px 0 6px}
+.next p{margin:0}
+.srcbox summary{cursor:pointer;font-weight:700;color:#fff;padding:10px 0}
+.srcbox ul{padding-left:18px;font-size:14px}
+.srcbox a{color:#cfcabd}
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid #333;margin-top:24px;padding-top:16px;font-size:13.5px;color:#9d998c}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .hero .hart{min-height:240px;order:-1}
+  .three-list,.metrics{grid-template-columns:minmax(0,1fr)}
+  .three-item{border-right:0;border-bottom:1px solid var(--line)}
+  .card-grid,.krows,.cal{grid-template-columns:minmax(0,1fr)}
+  .cal li{grid-template-columns:7em minmax(0,1fr)}
+}
+
+/* legacy aliases used inside older issues' markup */
+:root{--accent:light-dark(#9a6a00,#ffc400);--accent-soft:var(--soft);--paper:var(--bg);--muted:var(--mut);--blue:light-dark(#2d5f8b,#8fb8e0);--navy:light-dark(#222,#ddd);--navy-deep:#111;--policy-line:light-dark(#bcd9c9,#2f4a3b)}
+.sec-head{display:block;margin-bottom:6px}.sec-head .sec-title{display:block;margin:0}.sec-num{display:none}
+.three .sec-head{display:none}
+.card .tag{display:block;font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.card .tag .lastweek{margin-left:6px}
+.radar-band{background:none}.radar-band .wrap{padding-bottom:0!important}.radar-head{display:block;margin-bottom:24px!important}.scope,.scrollcue,.kicker .dot{display:none}
+.paper-card{border-left:0}
+.fig{margin:24px 0 6px}.fig svg{width:100%;height:auto;display:block}.figcap{font-size:13.5px;color:var(--mut);margin-top:10px;text-align:center}.fig text{font-family:inherit}
+.timeline{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px 0;margin:22px 0 6px}
+.tl-node{flex:1;min-width:110px;text-align:center;padding:0 4px}
+.tl-node::before{content:'';display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);margin:0 auto 8px}
+.tl-node.now::before{background:var(--y);border-color:var(--y)}
+.tl-node .yr{font-size:13px;font-weight:700;color:var(--mut)}.tl-node .lb{font-size:14.5px;font-weight:700;color:var(--ink)}.tl-node .st{font-size:13px;color:var(--mut)}
+.tl-bar{height:2px;background:var(--line);flex:.6;min-width:20px;margin-top:7px}
+.score{border-top:4px solid var(--ink)}
+.score-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.verdict{font-size:13.5px;font-weight:700;text-align:center;padding:6px 4px;align-self:start}
+.verdict.hit{background:var(--y);color:var(--yk)}.verdict.miss{background:#111;color:#fff}.verdict.half{background:var(--soft);color:var(--ink)}.verdict.hold{background:var(--panel);color:var(--mut)}
+.score-q{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.score-a{font-size:15.5px}
+.pick{padding:18px 0}.pick+.pick{border-top:1px solid var(--line)}.pick h4{font-size:17px;color:var(--ink);margin:0 0 6px}.pick .who{font-size:13.5px;font-weight:700;color:var(--mut)}
+.takeaway.green{border-left-color:var(--policy)}
+.reveal{opacity:1!important;transform:none!important}
+
+</style>
+<style id="logo-css">.kicker .lg{display:inline-block;width:34px;height:34px;vertical-align:-11px;margin-right:10px;border-radius:50%}</style>
+<style id="langsw-css">.langsw{position:fixed;top:12px;right:12px;z-index:50;background:#111;color:#ffc400!important;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;text-decoration:none;border:1px solid #ffc400}@media print{.langsw{display:none}}</style><script id="langsw-js">addEventListener("DOMContentLoaded",()=>{const a=document.querySelector(".langsw");if(!a)return;const base=a.getAttribute("href").split("#")[0];const secs=[...document.querySelectorAll("section[id]")];const upd=()=>{let cur="";for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s.id;}a.setAttribute("href",base+(cur?"#"+cur:""));};addEventListener("scroll",upd,{passive:true});upd();});</script><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-27.html">
+<style id="figs-css">
+.figs .fig{margin:0 0 26px;padding:18px 20px;border:1px solid var(--line);background:var(--bg)}
+.figs .fig h4{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 12px}
+.figs .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.figs .frow{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:var(--body)}
+.figs .track{position:relative;height:22px;background:var(--panel)}
+.figs .bar{position:absolute;top:0;bottom:0;background:var(--line)}
+.figs .bar.hl{background:#ffc400}
+.figs .val{position:absolute;top:1px;font:600 13px/20px 'Inter Tight',sans-serif;color:var(--ink);white-space:nowrap;padding:0 6px}
+.figs .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.figs .half{position:absolute;top:-4px;bottom:-4px;left:50%;border-left:2px dashed var(--ink);opacity:.55}
+.figs table{width:100%;border-collapse:collapse;font-size:14px;color:var(--body)}
+.figs th{text-align:left;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding:6px 8px}
+.figs td{border-bottom:1px solid var(--line);padding:7px 8px}
+.figs .fnote{font-size:12px;color:var(--mut);margin-top:10px}
+@media print{.figs .bar.hl{background:#ffc400!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="guess-css">
+.guess{margin:0 0 26px;padding:22px 22px 18px;background:var(--soft,#fff8d6);border-left:6px solid #ffc400}
+.guess h4{font-size:15px;letter-spacing:.04em;color:var(--mut);margin:0 0 6px}
+.guess .gq{font-size:20px;font-weight:700;color:var(--ink);margin:0 0 4px}.guess .gq2{font-size:17px;font-weight:600;color:var(--body);margin:0 0 8px}.guess .gc{font-size:15px;color:var(--ink);margin:0 0 6px}.guess .gt{font-size:13px;color:var(--mut);margin:0 0 16px}
+.guess .gv{font:800 40px/1.1 'Inter Tight','IBM Plex Sans KR',sans-serif;color:var(--ink);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.guess input[type=range]{width:100%;accent-color:#111;height:34px}
+.guess .gb{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.guess button{font:700 15px/1 inherit;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.guess button.s{background:transparent;color:var(--ink)}
+.guess .gr{display:none;margin-top:14px}.guess.done .gr{display:block}.guess.done .gb .p{display:none}
+.guess .gtrack{position:relative;height:26px;background:var(--panel);margin:8px 0}
+.guess .gm,.guess .ga{position:absolute;top:0;bottom:0;left:0}.guess .gm{background:var(--line);opacity:.9}.guess .ga{background:#ffc400;transition:width .6s ease}
+.guess .gl{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--body)}
+.guess .gmsg{font-size:17px;font-weight:700;color:var(--ink);margin-top:8px}
+.figs td.flip{cursor:pointer;position:relative}.figs td.flip:not(.open){color:transparent;background:repeating-linear-gradient(45deg,var(--panel),var(--panel) 6px,var(--soft,#fff8d6) 6px,var(--soft,#fff8d6) 12px)}
+.figs td.flip:not(.open)::after{content:'?';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink);font-weight:800}
+.figs td.flip.open{background:#fff3b0;color:#111;transition:background .4s}
+@media print{.figs td.flip{color:inherit!important;background:none!important}.figs td.flip::after{content:none!important}}
+.figs .fig.gq-hide>*:not(h4){filter:blur(7px);pointer-events:none;user-select:none}
+@media print{.guess{display:none}.figs .fig.gq-hide>*{filter:none!important}}
+</style>
+<style id="corners-css">
+.helper .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.helper .hbox{border:1px solid var(--line);padding:18px 20px;background:var(--bg)}
+.helper .hbox h4{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.helper .hbox h4 i{font-style:normal;background:#ffc400;color:#111;font-size:12px;padding:1px 7px}
+.helper dl{margin:0}.helper dt{font-weight:700;color:var(--ink);font-size:14.5px;margin-top:10px}
+.helper dd{margin:3px 0 0;font-size:14px;color:var(--body);line-height:1.6}
+.helper details{border-top:1px solid var(--line);padding:9px 0}.helper details:first-of-type{border-top:0}
+.helper summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:14.5px;list-style:none}
+.helper summary::before{content:'Q ';color:var(--accent)}
+.helper details p{margin:6px 0 0;font-size:14px;color:var(--body);line-height:1.65}
+.helper ul{margin:0;padding-left:18px;font-size:14px;color:var(--body);line-height:1.7}
+.helper .tag{display:inline-block;font-size:12px;padding:0 6px;border:1px solid var(--line);margin-right:4px}
+@media print{.helper details{display:block}.helper details p{display:block}}
+</style>
+<style id="related-css">
+.related .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.related .rc{display:block;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--body);background:var(--bg)}
+.related .rc:hover{border-color:var(--ink)}.related .rc small{display:block;font-size:12px;color:var(--mut);margin-bottom:6px}
+.related .rc b{display:block;font-size:17px;color:var(--ink);line-height:1.4}
+.related .rnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:700}
+.related .rnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid #ffc400}
+@media print{.related{display:none}}
+</style>
+<style id="stories-css">
+.stories .st{border-top:1px solid var(--line);padding:16px 0}.stories .st:first-of-type{border-top:0}
+.stories .st h4{margin:0;font-size:18px;color:var(--ink)}.stories .st h4 a{color:inherit;text-decoration:none;border-bottom:2px solid #ffc400}
+.stories .st .meta{font-size:13px;color:var(--mut);margin:2px 0 10px}
+.st-dots{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.st-dots a{display:inline-block;min-width:44px;padding:5px 8px;font-size:13px;font-weight:600;text-align:center;border:1px solid var(--line);color:var(--body);text-decoration:none;background:var(--bg)}
+.st-dots a.rd{background:light-dark(#f1efe8,#26241e);color:var(--mut)}
+.st-dots a.rd::after{content:' ✓'}
+.st-dots a.cur{background:#ffc400;color:#111;border-color:#111}
+.stories .lbl{font-size:12px;color:var(--mut);margin:0 0 4px}.st-next{margin:10px 0 0;font-size:15px}.st-next[hidden]{display:none}.st-next a{font-weight:700;color:var(--ink)}
+.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{margin-top:14px;font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.sharebtn .ok{font-weight:400;margin-left:6px}
+@media print{.stories,.st-top{margin:0 0 18px;padding:10px 14px;border-left:4px solid #ffc400;background:var(--panel);font-size:15px}.st-top a{font-weight:700;color:var(--ink)}
+.sharebtn{display:none}}
+</style>
+<style id="print-css">
+.printbtn{position:fixed;top:12px;right:64px;z-index:50;background:#fff;color:#111;font:700 13px/1 "Inter Tight","IBM Plex Sans KR",sans-serif;padding:9px 12px;border:1px solid #111;cursor:pointer}
+html[lang=en] .printbtn{right:84px}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+ :root{color-scheme:light!important}
+ .printbtn,.langsw,nav,.sub-cta,.tools,#s-help .hbox:first-child{display:none!important}
+ .hero{min-height:0!important;grid-template-columns:1fr!important;background:#ffc400!important}
+ .hero img,.hero .hero-img,.hero figure{max-height:60mm;object-fit:cover}
+ .block{padding-top:8mm!important}
+ .sec-title{font-size:16pt!important}
+ article.card,.paper,.metric,.callout,.krow,.fig,.hbox,.three-item,.pull,.cal li{break-inside:avoid;page-break-inside:avoid}
+ h2,h3,.sec-title{break-after:avoid;page-break-after:avoid}
+ .card-grid{display:block!important}
+ .fabnote{background:#fff!important;color:#111!important;border:2px solid #111}
+ .fabnote h3,.fabnote *{color:#111!important}
+ .fabnote .fn-img{max-height:70mm}
+ a{color:#111!important;text-decoration:none}
+ details.srcbox>*{display:block!important}
+ details.srcbox a::after{content:" (" attr(href) ")";font-size:7.5pt;color:#555;word-break:break-all}
+ .colophon{break-before:page}
+ .reveal{opacity:1!important;transform:none!important}
+ .three-item{padding:3mm 0!important}
+ .figs .fgrid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4mm!important}
+ .figs .fig{padding:3mm!important;margin:0!important}
+ .figs .frow{grid-template-columns:38% 1fr!important;font-size:8.5pt!important}
+ .hero{display:block!important}
+}
+</style>
+<script id="print-js">addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));</script>
+<!--seo--><link rel="canonical" href="https://fablens.github.io/weekly/gongjeong-27.html"><link rel="alternate" hreflang="ko" href="https://fablens.github.io/weekly/gongjeong-27.html"><link rel="alternate" hreflang="en" href="https://fablens.github.io/weekly/en/gongjeong-27.html"><link rel="alternate" type="application/rss+xml" title="RSS" href="https://fablens.github.io/weekly/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "시장이 계약서보다 싸졌다", "datePublished": "2026-12-28T07:00:00+09:00", "dateModified": "2026-12-28T10:30:00+09:00", "inLanguage": "ko", "image": ["https://fablens.github.io/weekly/img/og-27.png"], "mainEntityOfPage": "https://fablens.github.io/weekly/gongjeong-27.html", "author": {"@type": "Person", "name": "이창원"}, "publisher": {"@type": "Organization", "name": "공정한 시선", "logo": {"@type": "ImageObject", "url": "https://fablens.github.io/weekly/img/logo.png"}}, "isPartOf": {"@type": "Periodical", "name": "공정한 시선"}, "issueNumber": "27"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "현물가가 고정거래가보다 싸지면 무엇이 달라지나?", "acceptedAnswer": {"@type": "Answer", "text": "장기계약을 맺은 구매자가 시장보다 비싸게 사게 된다. 12월 24일 16Gb 현물가는 49.17달러로 11월 고정거래가 51달러보다 1.83달러 낮다. 다만 현물은 D램 거래의 약 10%라, 12월 고정거래가가 51달러를 지키는지를 함께 봐야 한다."}}, {"@type": "Question", "name": "SK하이닉스는 왜 HBM4E를 12단이 아니라 8단부터 내놨나?", "acceptedAnswer": {"@type": "Answer", "text": "회사는 고객 수요가 8단으로 옮겨 갔다고 설명했다. 같은 D램 다이 24장으로 12단은 2개, 8단은 3개를 만든다. 장당 성공률을 99%로 두면 적층 수율도 12단 약 89%, 8단 약 92%로 8단이 높다(필자 계산)."}}]}</script><!--/seo-->
+</head>
+<body>
+<button type="button" class="printbtn" onclick="window.print()" aria-label="인쇄·PDF 저장">인쇄·PDF 저장</button><a class="langsw" href="en/gongjeong-27.html" lang="en" hreflang="en">EN</a>
+
+
+<div id="gauge"></div>
+
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+  <div class="ht">
+    <div class="kicker"><img class="lg" src="img/logo.svg" alt="" width="34" height="34">공정한 시선 · 반도체 위클리 27호</div>
+    <h1>시장이<br>계약서보다 싸졌다</h1>
+    <p class="deck">26호에서 1.50달러 남았던 웃돈이 사라졌다. 12월 24일 16Gb D램 현물가는 49.17달러로 11월 고정거래가 51달러보다 1.83달러 낮다. 같은 주 SK하이닉스는 HBM4E를 12단보다 8단부터 내놨고, 트럼프 대통령은 칩 수출통제 법안에 서명하지 않겠다면서도 막지는 않겠다고 했다. 이번 호는 값, 단수, 법이 한꺼번에 바뀐 한 주를 공정의 눈으로 읽는다.</p>
+    <div class="meta">
+      <span><b>발행</b> 2026. 12. 28.(월)</span>
+      <span><b>글로벌 신호 확인</b> 2026년 12월 28일 오전 자</span>
+      <span><b>읽는 시간</b> 약 12분</span>
+    </div>
+  </div>
+  <div class="hart" role="img" aria-label="검은 바탕에 노란 테두리의 칩 더미 다섯 개. 왼쪽 두 더미는 12장, 오른쪽 세 더미는 8장씩 쌓여 있다. 모두 합치면 양쪽 다 24장이다. (직접 그린 도안)" style="background-image:url(img/p-270027002700.jpg);background-image:image-set(url(img/p-270027002700.webp) type("image/webp"),url(img/p-270027002700.jpg) type("image/jpeg"))"></div>
+</header>
+
+<nav class="scroll" aria-label="코너 바로가기"><a href="#s-1">핵심 3줄</a><a href="#s-2">글로벌 헤드라인</a><a href="#s-d">양산까지의 거리</a><a href="#s-3">논문에서 온 신호</a><a href="#s-4">K-레이더</a><a href="#s-5">공정 한 컷</a><a href="#s-6">지표</a><a href="#s-7">캘린더</a><a href="#s-8">한 줄 동향</a></nav>
+
+<!-- ================= 핵심 3줄 ================= -->
+<section class="block three" id="s-1">
+  <div class="wrap"><!--sttop--><p class="st-top">이 호는 「수출의 절반」 이야기의 9번째 편입니다. <a href="gongjeong-07.html">처음부터 보기</a> · <a href="#s-story">줄기 전체</a></p><!--/sttop-->
+    <div class="sec-title">이번 주 핵심 3줄</div>
+    <div class="sec-desc">여기까지만 읽어도 이번 주는 따라갑니다.</div>
+    <div class="three-list">
+    <div class="three-item reveal"><div class="three-num">1</div><div class="three-txt">16Gb D램 현물가 49.17달러(12/24). 11월 고정거래가 51달러보다 1.83달러 낮다. 두 달 전에는 11.50달러 높았다 (보도 집계).<small>32GB 서버 모듈 현물은 10월 고점에서 43% 넘게 내렸다 · 현물은 D램 거래의 약 10%</small></div></div>
+    <div class="three-item reveal"><div class="three-num">2</div><div class="three-txt">SK하이닉스가 HBM4E 8단 32GB의 양산을 시작했다고 발표했다. 6월에 샘플을 낸 12단보다 8단이 먼저다.<small>1c D램 · 12나노 베이스 다이 · 핀당 16Gbps 이상 (회사 발표) · 이번 물량은 고객 검증용이라는 보도</small></div></div>
+    <div class="three-item reveal"><div class="three-num">3</div><div class="three-txt">미국 칩 수출통제법이 대통령 서명 없이 법이 될 전망이다. 시한은 1월 1일이다. HBM용 본더와 액침 노광 장비가 통제 대상에 적혔다 (보도).<small>한국 기업의 기존 중국 공장은 새 통제에서 빠지지만, 올해 장비 반입 승인은 12월 31일 끝난다</small></div></div>
+    </div>
+  </div>
+</section>
+<!--figs--><section class="block figs" id="s-fig"><div class="wrap"><div class="sec-title">숫자로 보기</div><div class="sec-desc">이번 호 본문에 나온 숫자로만 그렸습니다. 노란 막대가 이번 호의 숫자입니다.</div><!--guess--><div class="guess"><h4>먼저 맞혀 보기</h4><p class="gq">HBM 매출 점유율, 올해와 내년 전망</p><p class="gq2">삼성전자 내년 — 얼마였을까요?</p><p class="gc">실마리 — 삼성전자 올해 34%, SK하이닉스 올해 45%, SK하이닉스 내년 32%</p><p class="gt">막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.</p><div class="gv" aria-live="polite"></div><input type="range" min="0" max="70" step="1" value="0" aria-label="내 예상"><div class="gb"><button type="button" class="p">정답 보기</button><button type="button" class="s p">맞히지 않고 보기</button></div><div class="gr"><div class="gl"><span>내 예상</span><span class="gtrack"><span class="gm"></span></span></div><div class="gl"><span></span><span class="gmv"></span></div><div class="gl"><span>실제</span><span class="gtrack"><span class="ga"></span></span></div><div class="gl"><span></span><b>40%</b></div><p class="gmsg"></p><div class="gb"><button type="button" class="s again">다시 해 보기</button></div></div><script type="application/json">{"n": 27, "fig": 2, "lo": 40, "hi": 40, "max": 70, "dec": 0, "unit": "%", "pre": "", "lang": "ko", "t": {"h": "먼저 맞혀 보기", "q": "{label} — 얼마였을까요?", "clue": "실마리 — {c}", "hint": "막대를 끌어 예상한 뒤 ‘정답 보기’를 누르세요. 아래 그림 하나는 답을 보기 전까지 가려 둡니다.", "btn": "정답 보기", "skip": "맞히지 않고 보기", "mine": "내 예상", "real": "실제", "again": "다시 해 보기", "exact": "정확합니다. 본문과 같은 숫자예요.", "close": "거의 맞혔어요. 차이 {d}%.", "hi": "실제보다 {d}% 높게 보셨어요.", "lo": "실제보다 {d}% 낮게 보셨어요."}}</script></div><!--/guess--><div class="fgrid"><figure class="fig"><h4>D램 현물 − 고정거래가 차이</h4><div class="frow"><span>10월 말</span><div class="track"><span class="zero" style="left:26.75%"></span><span class="bar" style="left:26.75%;width:55.30%"></span><span class="val" style="right:17.95%">+11.50달러</span></div></div><div class="frow"><span>12월 16일</span><div class="track"><span class="zero" style="left:26.75%"></span><span class="bar" style="left:26.75%;width:7.21%"></span><span class="val" style="left:33.96%">+1.50달러</span></div></div><div class="frow"><span>12월 24일</span><div class="track"><span class="zero" style="left:26.75%"></span><span class="bar hl" style="left:17.95%;width:8.80%"></span><span class="val" style="right:82.05%">-1.83달러</span></div></div><div class="fnote">출처: 트렌드포스 현물가, 고정거래가는 보도 집계 · 12월 값은 11월 고정가 51달러와 비교</div></figure><figure class="fig"><h4>같은 D램 다이 24장으로 만들면</h4><table><thead><tr><th>쌓는 방식</th><th>HBM 개수</th><th>하나의 용량</th><th>적층 수율(장당 99% 가정)</th></tr></thead><tbody><tr><td>12단</td><td>2개</td><td>48GB</td><td>약 89%</td></tr><tr><td>8단</td><td>3개</td><td>32GB</td><td>약 92%</td></tr></tbody></table><div class="fnote">출처: 필자 계산 · 32Gb 다이 기준, 검사로 걸러 내는 효과는 뺐다</div></figure><figure class="fig"><h4>HBM 매출 점유율, 올해와 내년 전망</h4><div class="frow"><span>삼성전자 올해</span><div class="track"><span class="bar" style="left:0.00%;width:59.03%"></span><span class="val" style="left:59.03%">34%</span></div></div><div class="frow"><span>삼성전자 내년</span><div class="track"><span class="bar hl" style="left:0.00%;width:69.44%"></span><span class="val" style="right:30.56%">40%</span></div></div><div class="frow"><span>SK하이닉스 올해</span><div class="track"><span class="bar" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">45%</span></div></div><div class="frow"><span>SK하이닉스 내년</span><div class="track"><span class="bar hl" style="left:0.00%;width:55.56%"></span><span class="val" style="left:55.56%">32%</span></div></div><div class="fnote">출처: 트렌드포스(12.24)</div></figure><figure class="fig"><h4>반도체 수출 일평균</h4><div class="frow"><span>11월</span><div class="track"><span class="bar" style="left:0.00%;width:78.12%"></span><span class="val" style="right:21.88%">21.0억 달러</span></div></div><div class="frow"><span>12월 1~10일</span><div class="track"><span class="bar" style="left:0.00%;width:67.34%"></span><span class="val" style="right:32.66%">18.1억 달러</span></div></div><div class="frow"><span>12월 1~20일</span><div class="track"><span class="bar hl" style="left:0.00%;width:72.92%"></span><span class="val" style="right:27.08%">19.6억 달러</span></div></div><div class="fnote">출처: 관세청 잠정 · 일평균은 필자 계산(달력일)</div></figure></div></div></section><!--/figs-->
+<!-- ================= 글로벌 헤드라인 ================= -->
+<section class="block" id="s-2">
+  <div class="wrap">
+    <div class="sec-title">글로벌 헤드라인</div>
+    <div class="sec-desc">사실은 짧게, 해석은 깊게.</div>
+
+    <article class="card reveal">
+      <h3>현물이 고정가 아래로 내려갔다<span class="lastweek">24·25·26호 후속</span></h3>
+      <div class="takeaway">◆ 이제 계약을 맺은 쪽이 시장보다 비싸게 산다</div>
+      <div class="card-grid"><p class="facts">트렌드포스가 집계한 DDR5 16Gb 평균 현물가는 12월 24일 49.167달러다. 11월 고정거래가 51달러보다 <b>1.83달러 낮다</b>. 21일 집계(50.83달러)에서 이미 고정가 아래였다(보도). 이 차이는 10월 말 +11.50달러, 12월 16일 +1.50달러였다(26호). 서버용 32GB DDR5 모듈은 더 가파르다. 11월 말 1,565달러에서 12월 21일 1,235달러로 내려 10월 고점보다 43% 넘게 낮다. 트렌드포스는 구매자들이 추가 하락을 기다리며 관망한다고 봤다. 계약 쪽 전망은 아직 오름세다. 범용 D램 계약가는 4분기 +10~15%, 내년 1분기 +3~8%로 폭이 줄고 하반기에는 보합이라는 것이 11월 27일 기본 시나리오다. 12월 23일 낸 1분기 전망에서도 상승 둔화라는 방향은 같았다. 옴디아는 12월 20일 내년 D램 매출을 1조1,428억 달러(+66.8%)로 올려 잡았다. 평균판매가격 +40.9%, 출하 +18.4%다(보도).</p>
+      <div class="callout biz"><span class="lab">기업 시사점</span>26호에서 "다음 판정은 현물이 고정가 아래로 내려가는 순간"이라고 썼다. 12월 21일 집계에서 그 순간이 확인됐다. 장기계약을 맺은 구매자가 계약서를 다시 펴 볼 이유가 생겼다. 그렇다고 D램 값 전체가 꺾였다고 말하기는 이르다. 현물은 거래의 약 10%이고, 지금 비교한 고정가는 11월 값이다. 12월 고정가가 나와야 같은 달끼리 견줄 수 있다. 연말 결산을 앞둔 유통업체의 재고 처분도 섞여 있다(보도). 볼 것은 두 가지다. <b>12월 고정가가 51달러를 지키는지</b>, 그리고 계약가 상승률이 1분기 +3~8% 안에 드는지다. 옴디아 전망도 같은 숫자에 기대고 있다. 매출 증가분의 3분의 2가량이 가격에서 나온다 <i>(필자 계산)</i>. 가격 전망이 흔들리면 1조 달러도 같이 흔들린다. <i>(필자 해석)</i><br><b>▸ 공급망</b> 직접 영향은 작다. 현물가는 유통 재고의 움직임이고, 장비 발주는 클린룸이 열리는 시점을 따라간다.</div></div>
+      <div class="src">출처: <a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">TrendForce — DRAM 현물가(12.24)</a> · <a href="https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december" target="_blank" rel="noopener">TrendForce — Memory Spot Price Update(12.23)</a> · <a href="https://m.sedaily.com/article/20129469" target="_blank" rel="noopener">서울경제 — 고정가 밑도는 DDR5 현물가(12.22)</a> · <a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" target="_blank" rel="noopener">EE Times Japan — 트렌드포스 계약가 전망(12.1)</a> · <a href="https://www.trendforce.com/research/download/RP261223FW" target="_blank" rel="noopener">TrendForce — 1Q27 Memory Price Forecast(12.23, 공개 요약)</a> · <a href="https://longbridge.com/en/news/309332511" target="_blank" rel="noopener">Longbridge — 옴디아 전망(12.20)</a></div>
+    </article>
+
+    <article class="card reveal">
+      <h3>SK하이닉스, HBM4E를 8단부터 내놨다<span class="lastweek">15·26호 후속</span></h3>
+      <div class="takeaway">◆ 높이 쌓기 경쟁이 한 칸 내려왔다. 같은 D램으로 스택을 1.5배 만든다</div>
+      <div class="card-grid"><p class="facts">SK하이닉스는 12월 27일 HBM4E 개발을 마치고 8단 32GB 제품의 양산에 들어갔다고 발표했다. 10나노급 6세대(1c) 공정의 32Gb D램 8장을 쌓고, 12나노 베이스 다이(맨 아래에서 신호를 정리하는 칩)와 어드밴스드 MR-MUF(쌓은 칩 사이에 액상 보호재를 채워 굳히는 방식)를 썼다. 속도는 핀당 16Gbps 이상, 전력 효율은 HBM4보다 20% 이상 좋다(회사 발표). 회사는 고객 수요가 8단으로 옮겨 가 일정을 당겼다고 설명했다. 다만 디일렉은 이번 '양산'이 내년 가속기 출시를 앞둔 <b>고객 검증용 물량</b>이며 본격 상업 양산과는 다르다고 전했다. 삼성전자는 내년 상반기 12단 HBM4E를 대량 생산할 계획이다(보도). 트렌드포스는 12월 24일 내년 HBM 매출 점유율을 삼성전자 40%, SK하이닉스 32%, 마이크론 23%로 전망했다. 올해는 SK하이닉스 45%, 삼성전자 34%다.</p>
+      <div class="callout biz"><span class="lab">So what?</span>D램 다이 24장이 있다고 하자. 12단으로 쌓으면 HBM이 두 개, 8단으로 쌓으면 세 개 나온다. 스택 하나의 용량은 48GB에서 32GB로 줄지만 가속기에 붙일 개수는 1.5배가 된다. D램이 모자란 해에 고객이 단수를 낮추는 이유다. 공정으로 봐도 8단이 쉽다. 한 장을 쌓을 때 성공률이 99%라면 12단의 적층 수율은 약 89%, 8단은 약 92%다 <i>(필자 계산, 검사로 걸러 내는 효과는 뺐다)</i>. 열이 빠져나갈 길도 짧다. SK하이닉스의 선택은 <b>검증된 공정(12나노 베이스 다이)으로 먼저 도착하기</b>이고, 삼성은 4나노 베이스 다이와 12단으로 간다. 그런데 트렌드포스 전망에서 내년 매출 1위는 삼성이다. 먼저 내는 것과 많이 파는 것은 다른 시험이고, 뒤쪽은 라인을 얼마나 확보하느냐가 정한다(아래 '양산까지의 거리'). <i>(필자 해석)</i><br><b>▸ 공급망</b> ▲ 베이스 다이와 완성 스택 검사. 같은 D램으로 스택이 1.5배가 되면 이 둘도 1.5배 필요하다 · 칩을 쌓는 횟수는 24장으로 같다 · ▼ 스택당 용량. <i>(필자 해석)</i></div></div>
+      <div class="src">출처: <a href="https://news.skhynix.co.kr/mass-production-hbm4e/" target="_blank" rel="noopener">SK하이닉스 뉴스룸 — HBM4E 개발 완료·양산 개시(12.27, 1차)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67410" target="_blank" rel="noopener">디일렉 — 8단 HBM4E 조기 양산(12.27)</a> · <a href="https://www.hankyung.com/article/2026122741091" target="_blank" rel="noopener">한국경제 — HBM 속도전(12.27)</a> · <a href="https://www.trendforce.com/presscenter/news/20261224-13372.html" target="_blank" rel="noopener">TrendForce — 2027년 HBM 매출 점유율 전망(12.24)</a></div>
+    </article>
+
+    <article class="card reveal">
+      <h3>서명 없는 법, 본더까지 적힌 장비 목록<span class="lastweek">26호 후속</span></h3>
+      <div class="takeaway">◆ 수출통제가 행정규칙에서 법률로 올라가고, 후공정 장비로 넓어진다</div>
+      <div class="card-grid"><p class="facts">트럼프 대통령은 12월 27일(현지시간) '2026년 수출통제 현대화법'(S.6088)에 서명하지 않겠다고 밝혔다. 사흘 전에는 서명하겠다고 했다. 거부권도 쓰지 않겠다고 해, 시한인 1월 1일이 지나면 서명 없이 법이 될 전망이다. 법안은 상원을 만장일치로, 하원을 331 대 0으로 통과했다. 첨단 AI 칩 수출을 의회가 감독하는 법, 칩의 우회 수출을 막는 법, 동맹국의 장비 통제를 미국 수준에 맞추는 매치법(MATCH Act)이 묶여 있다. 보도에 따르면 매치법의 핵심 규제 장비에는 <b>HBM용 첨단 TC 본더, 하이브리드 본더, TSV 증착·식각 장비, 액침 노광 장비</b>가 들어간다. 극저온 식각과 정전척은 검토 대상이다. 수리와 소프트웨어 갱신, 공정 조건 조정에도 허가가 필요해진다. 법 제정 뒤 90일 안에 장비 목록이, 150일 안에 동맹국 이행 확인이 나온다. 중국 상무부는 앞서 보복을 거론했다(보도).</p>
+      <div class="callout policy"><span class="lab">정책 시사점</span>26호에서는 규제가 AI 칩을 거쳐 메모리 계약서에 닿는 길을 봤다. 이번에는 한국 장비사에 바로 닿는다. TC 본더는 한국이 만드는 장비다. 미국이 정한 목록에 올라가면 한국 정부도 같은 통제를 할지 답해야 한다. 90일이면 4월 초다 <i>(필자 계산)</i>. 목록이 확정되기 전에 국내 장비사의 중국 판매와 <b>이미 납품한 장비의 유지보수</b> 규모부터 파악해 둘 일이다. 장비는 판 뒤에도 부품을 갈고 조건을 맞춰야 돌아가므로, 유지보수가 막히면 새 장비를 못 파는 것보다 먼저 현장이 멈춘다. <i>(필자 해석)</i></div></div>
+      <div class="callout biz"><span class="lab">기업 시사점</span>우려국 밖에 본사를 둔 기업이 법 제정 때 이미 운영하던 공장은 새 통제에서 빠진다(보도). 삼성전자 시안과 SK하이닉스 우시·다롄이 여기에 든다. 더 급한 날짜는 12월 31일이다. 두 회사가 중국 공장에 미국 장비를 들여오는 올해분 승인이 이날 끝나고, 내년분 결과는 12월 25일 기준 확인되지 않았다(보도). 낸드는 층수를 올릴 때 깊은 구멍을 뚫는 식각과 증착 장비가 새로 필요하다. 승인 범위가 좁아지면 지금 물량보다 <b>다음 세대 전환</b>이 먼저 걸린다. <i>(필자 해석)</i><br><b>▸ 공급망</b> ▼ 중국향 TC 본더·하이브리드 본더와 그 유지보수. ▲ 늘어나는 단계는 아직 확인되지 않았다.</div>
+      <div class="src">출처: <a href="https://khan.co.kr/en/article/202612280820007" target="_blank" rel="noopener">경향신문 영문판 — 트럼프 서명 거부(12.28)</a> · <a href="https://foxbaltimore.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect" target="_blank" rel="noopener">Fox Baltimore — 법안 시한과 내용(12.27)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67119" target="_blank" rel="noopener">디일렉 — TC본더·하이브리드 본더까지 통제(12.21)</a> · <a href="https://dealsite.co.kr/articles/175213" target="_blank" rel="noopener">딜사이트 — 매치법과 유지보수(12.23)</a> · <a href="https://www.wolyo.co.kr/news/articleView.html?idxno=322776" target="_blank" rel="noopener">월요신문 — K반도체 영향(12.28)</a></div>
+    </article>
+  </div>
+</section>
+
+<div class="pull wrap reveal">
+  <blockquote>"계약은 그대로인데,<br><span>시장이 먼저 내려갔다"</span></blockquote>
+  <div class="who">— 현물 49.17달러, 고정가 51달러</div><!--share--><button type="button" class="sharebtn" data-text="&quot;계약은 그대로인데, 시장이 먼저 내려갔다&quot;" data-ok="링크를 복사했어요">이번 주 한마디 공유하기<span class="ok" aria-live="polite"></span></button><!--/share-->
+</div>
+
+<!-- ================= 양산까지의 거리 ================= -->
+<section class="block" id="s-d">
+  <div class="wrap">
+    <div class="sec-title">양산까지의 거리</div>
+    <div class="sec-desc">이번 호부터 매주 기술 하나를 골라, 팔 수 있는 물건이 되기까지 무엇이 남았는지 따집니다.</div>
+    <article class="paper reveal">
+      <div class="pno">HBM 라인 전환 · 공정 영향도 6/10</div>
+      <h3>범용 D램 라인을 HBM용으로 바꾸면 언제부터 팔 수 있나 — 조건부</h3>
+      <p><b>무엇이 달라지나.</b> 삼성전자가 새 라인과 함께 평택 P3의 기존 D램 라인 일부를 HBM4E용으로 바꾼다는 보도다(K-레이더 참조, 회사 미확인).<br><b>왜 되나.</b> HBM용 D램도 같은 D램 전공정을 탄다. 클린룸과 노광·식각·증착 장비 대부분을 그대로 쓴다 <i>(필자 설명)</i>.<br><b>무엇을 맞춰야 하나.</b> 세대를 1c로 올리고, 칩을 관통하는 구멍(TSV)과 적층에 맞게 설계와 공정 일부를 바꾼다. 다이가 커서 웨이퍼 한 장에서 나오는 비트는 준다.<br><b>무엇이 깨지나.</b> 적층 수율은 장마다 곱해진다. 장당 99%라도 12단이면 약 89%다. 전환 초기에는 고객 재검증(13호 '퀄')과 수율이 올라오는 기간이 더해진다.<br><b>무엇으로 보나.</b> 쌓기 전에 좋은 다이만 고르는 검사와, 쌓은 뒤의 X선·전기 검사다(11호).<br><b>누가 만드나.</b> TSV 식각·도금, 본더, 검사 장비다. 12월 공시에는 HBM 검사장비 발주가 있다(K-레이더 참조).<br><b>돈은.</b> 새 클린룸 없이 캐파를 늘리니 빠르다. 대신 바꾼 만큼 범용 D램 웨이퍼가 줄어든다(14호).</p>
+      <div class="callout biz"><span class="lab">판정 · 조건부</span>전환 속도는 장비보다 고객 검증과 적층 수율이 정한다. <b>찬성 근거</b>는 클린룸을 새로 짓지 않는다는 점과 전공정 장비를 다시 쓴다는 점이다. <b>반대 근거</b>는 웨이퍼당 비트가 줄고, 재검증과 수율 회복에 시간이 든다는 점이다. 재검증이 끝나고 적층 수율이 기존 HBM 라인 수준에 오르면 '가깝다'로 바꾼다. 다음에 볼 신호는 1분기 실적 발표의 HBM 비트 출하 전망과 국내 장비사 수주 공시다. <i>(필자 판단)</i></div>
+      <div class="tl"><b>이번 호 공정 영향도</b> (공정 변화 · 수율 위험 · 장비·소재 수요 · 한국 노출 · 시점, 각 0~2점, 필자 판단) — 현물 역전 0·0·0·2·2 = 4 / HBM4E 8단 1·2·1·2·1 = 7 / 수출통제법 0·0·2·2·1 = 5 / HBM용 라인 확충 1·1·1·2·1 = 6 / ISSCC 수직 셀 2·2·2·1·0 = 7</div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= 논문에서 온 신호 ================= -->
+<section class="block" id="s-3">
+  <div class="wrap">
+    <div class="sec-title">논문에서 온 신호</div>
+    <div class="sec-desc">뉴스보다 2~3년 빠른 이야기. 이번 주는 2월 ISSCC 예고편.</div>
+    <article class="paper reveal">
+      <div class="pno">ISSCC 2027 · SESSION 22 · CXMT · SK하이닉스</div>
+      <h3>D램을 세우고 웨이퍼째 붙인 논문 두 편<span class="lastweek">25·26호 후속</span></h3>
+      <p>내년 2월 14~18일 열리는 ISSCC 2027의 사전 프로그램에 D램 논문 두 편이 나란히 실렸다. 논문 22.8은 중국 CXMT의 <b>32Gb DDR5</b>(핀당 9.2Gb/s)다. 게이트가 수직 채널을 둘러싸는 트랜지스터에 웨이퍼끼리 구리로 맞붙이는 하이브리드 본딩을 결합했다. 논문 22.9는 SK하이닉스의 <b>16Gb DDR5</b>다. 수직 게이트 셀 위에 주변 회로를 올린 구조를 웨이퍼 퓨전 본딩(산화막끼리 붙이는 방식)으로 만들었다. 아직 제목과 프로그램만 공개됐고 성능과 수율은 2월에 나온다.</p>
+      <div class="callout biz"><span class="lab">So what?</span>25·26호에서 본 IEDM 논문은 소자와 셀 단계였다. ISSCC는 회로가 돌아가는 칩을 보여 주는 학회다. 수직 셀이 <b>칩 단위 동작</b>까지 왔다는 뜻으로 읽는다. 두 회사는 방향도 같다. 셀을 세우고, 셀과 주변 회로를 다른 웨이퍼에서 만들어 붙인다. 셀을 만들 때의 높은 온도에서 주변 회로를 지키려는 것으로, 웨이퍼를 붙여 만드는 낸드와 같은 논리다 <i>(필자 설명)</i>. 앞의 수출통제 기사와 겹쳐 읽을 대목도 있다. 매치법은 하이브리드 본더를 통제 장비로 적었는데, CXMT의 논문이 바로 그 본딩을 쓴다. 장비 목록이 어디까지 적히느냐가 이 구조의 양산 시점을 좌우할 수 있다. <i>(필자 해석)</i><br><b>▸ 공급망</b> ▲ 웨이퍼 본딩, CMP(표면을 평평하게 가는 공정), 정렬 계측, 깊은 구멍 식각 · ▼ 아직 연구 단계라 줄어드는 단계는 없다.</div>
+      <div class="tl"><b>논문 → 양산 타임라인</b> — 두 논문 모두 양산 일정은 없다. 발표 수치는 2월에 대조하고, 사이트의 '4F² 셀' 판정(조건부)도 그때 다시 매긴다.</div>
+      <div class="src">출처: <a href="https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf" target="_blank" rel="noopener">ISSCC 2027 Advance Program — 논문 22.8·22.9(1차)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67119" target="_blank" rel="noopener">디일렉 — 하이브리드 본더 통제(12.21)</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= K-레이더 ================= -->
+<section class="block" id="s-4">
+  <div class="wrap">
+    <div class="sec-title">K-레이더</div>
+    <div class="sec-desc">한국 생태계의 이번 주 신호들.</div>
+    <div class="krows">
+    <div class="krow reveal">
+      <h3>반도체 비중 49.8%, 절반까지 0.2%p<span class="lastweek">24·25호 후속</span></h3>
+      <p>12월 1~20일 반도체 수출은 392.8억 달러로 1년 전보다 237.3% 늘었다. 전체 수출 788.6억 달러의 49.8%다. 달력일로 나눈 일평균은 19.6억 달러로 12월 초순(18.1억)보다 올랐고 11월(21.0억)에는 못 미친다 <i>(필자 계산)</i>. 반도체 제조장비 수입은 19.7% 늘었다. 올해 누적 수출은 1조1,306.7억 달러다(관세청 잠정).</p>
+      <div class="imp"><b>정책 시사점</b> — 25호에서 열흘치로 한 달을 말하지 말자고 했다. 스무날치에서는 일평균이 다시 올라왔고, 장비 수입도 초순 -5.1%에서 증가로 돌아섰다. 1월 1일 나올 12월 전체 비중이 절반을 넘으면 두 달 연속이다. 이번에는 금액과 함께 가격도 봐야 한다. 수출액에는 계약가가 먼저 반영되므로, 현물 하락이 이 숫자에 나타나기까지는 시간이 걸린다. <i>(필자 해석)</i></div>
+      <div class="src">출처: <a href="https://www.etoday.co.kr/news/view/2663276" target="_blank" rel="noopener">이투데이 — 12월 1~20일 수출입(12.21, 관세청)</a></div>
+    </div>
+
+    <div class="krow biz reveal">
+      <h3>삼성, HBM4E용 D램 라인 월 16만 장 보도<span class="lastweek">15·26호 후속</span></h3>
+      <p>한국경제는 업계를 인용해 삼성전자가 내년 HBM4E용 D램 라인을 최대 월 16만 장으로 늘린다고 보도했다. 평택 P4·P5에 월 11만~12만 장을 새로 깔고, P3의 기존 D램 라인 월 3만~4만 장을 바꾼다. 모두 1c D램이다. 회사의 공식 확인은 없다.</p>
+      <div class="imp"><b>기업 시사점</b> — 새 라인과 전환 라인은 시계가 다르다. P3 전환분은 클린룸이 이미 있어 빠르지만 범용 D램이 그만큼 빠진다. P4·P5 신설분은 장비가 들어와야 시작된다. 두 숫자를 더한 16만 장을 내년 출하량으로 읽으면 앞서 나간 셈이다. <i>(필자 해석)</i><br><b>▸ 공급망</b> ▲ 신설분의 전공정 장비, TSV 식각·도금, 적층 전 다이 검사 · ▼ 전환분만큼 범용 D램 웨이퍼 투입.</div>
+      <div class="src">출처: <a href="https://www.hankyung.com/article/202612212703i" target="_blank" rel="noopener">한국경제 — HBM4E용 D램 월 16만장 확충(12.21)</a></div>
+    </div>
+
+    <div class="krow biz reveal">
+      <h3>12월 장비 발주 3,623억 원, 어디에 쓰이나<span class="lastweek">25호 후속</span></h3>
+      <p>삼성전자와 SK하이닉스가 12월 들어 낸 장비 공급계약 공시는 22일 기준 14건, 3,623억 원이다. 삼성 1,909억 원, SK하이닉스 1,714억 원이다. SK하이닉스 몫에는 HBM4 웨이퍼 검사장비 등 848억 원과 용인 1기 팹용 602억 원이 들어 있고, 삼성은 테크윙에 HBM 검사장비 86억 원어치를 맡겼다(공시 집계 보도).</p>
+      <div class="imp"><b>기업 시사점</b> — 검사장비 발주가 눈에 띈다. 여러 장을 쌓는 제품은 불량 다이 하나가 스택 전체를 버리게 하므로, 쌓기 전에 고르는 검사가 곧 수율이다. 용인 발주는 25호에서 본 2월 클린룸 개방 일정과 맞물린다. 평택 P5용 발주는 내년 1분기, 장비 반입은 6~7월로 업계는 본다(보도). <i>(필자 해석)</i><br><b>▸ 공급망</b> ▲ HBM 웨이퍼 검사, 신규 팹 기반 설비 · ▼ 확인된 감소 없음.</div>
+      <div class="src">출처: <a href="https://www.fnnews.com/news/202612220700461201" target="_blank" rel="noopener">파이낸셜뉴스 — 반도체 장비 3600억 발주(12.22)</a></div>
+    </div>
+
+    <div class="krow biz reveal">
+      <h3>4분기 이익 231.5조 원 전망, 그런데 눈높이는 내려간다<span class="lastweek">19호 후속</span></h3>
+      <p>삼성전자와 SK하이닉스의 4분기 영업이익 합계는 약 231.5조 원으로 추산된다(와이즈리포트). 3분기 190.8조 원보다 40.7조 원 많다. 같은 주 IBK투자증권은 삼성 전망을 125.4조 원으로, 하나증권은 SK하이닉스 전망을 99조 원으로 제시했다. 각각 컨센서스 약 128조 원과 103.5조 원보다 낮다(보도).</p>
+      <div class="imp"><b>기업 시사점</b> — 낮춘 이유가 가격만은 아니다. IBK는 삼성의 D램 출하 증가율을 17%에서 11%로, 가격 상승률을 15%에서 12%로 내렸다. 출하를 더 크게 깎았다. PC와 스마트폰 고객이 덜 사 가고 있다는 뜻으로, 현물가 하락과 같은 원인이다. 1월 8일경 삼성 잠정실적에서는 이익의 크기보다 <b>출하량이 계획대로 나갔는지</b>를 먼저 본다. <i>(필자 해석)</i></div>
+      <div class="src">출처: <a href="https://www.fnnews.com/news/202612270731133263" target="_blank" rel="noopener">파이낸셜뉴스 — 삼성전자·SK하이닉스 4분기 전망(12.27)</a></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 공정 한 컷 ================= -->
+<section class="block" id="s-5">
+  <div class="wrap">
+    <div class="sec-title">공정 한 컷</div>
+    <div class="sec-desc">전직 팹 엔지니어의 시선으로, 매호 용어 하나를 현장의 언어로 풉니다.</div>
+
+    <div class="fabnote reveal">
+      
+      <div class="fn-lab">FAB NOTE · 27호</div>
+      <h3>라인 전환 — 같은 오븐으로 빵 대신 케이크를 굽는 일</h3>
+      <p>팹을 새로 지으면 클린룸 공사부터 첫 웨이퍼까지 몇 년이 걸린다. 수요가 급할 때 먼저 꺼내는 카드가 라인 전환인 이유다. 이미 돌아가는 라인의 일부를 다른 제품용으로 바꾼다. 빵집이 오븐을 새로 들이지 않고 그 오븐으로 케이크를 굽기 시작하는 것과 같다. <b>오븐은 그대로지만 온도, 굽는 시간, 실패하는 이유가 다 다르다.</b><br><br>범용 D램 라인을 HBM용 D램으로 돌릴 때도 노광·식각·증착 장비는 대부분 그대로 쓴다. 바뀌는 것은 레시피와 일부 장비, 그리고 뒤에 붙는 TSV·적층 공정이다. 그래서 빠르다. 대신 치르는 값이 셋 있다.<br><br>첫째, 재검증이다. 레시피를 바꾸면 그 라인의 칩이 고객 기준을 다시 통과해야 한다(13호). 그동안 라인은 돌아도 팔 수 있는 물량은 적다.<br><br>둘째, 수율이 다시 올라오는 기간이다. 처음 굽는 케이크는 몇 판을 버린다. 쌓아 올리는 HBM은 장마다 수율이 곱해지니 버리는 판이 더 많다. 이번 주 뉴스의 8단이 12단보다 유리한 이유도 여기에 있다. 층이 낮은 케이크가 덜 무너진다.<br><br>셋째, 빵이 덜 나온다. HBM용 다이는 커서 같은 웨이퍼에서 나오는 비트가 적다. 바꾼 라인만큼 범용 D램 웨이퍼가 빠지니 범용 공급은 더 마른다(14호).<br><br>케이크 레시피를 정하는 데는 하루면 되지만, 진열대에 올릴 만큼 고르게 굽기까지는 몇 달이 걸린다. 라인 전환 뉴스를 볼 때 <b>'몇 장을 바꾸나'와 함께 '언제부터 팔 수 있나'</b>를 보는 이유다.</p>
+      <div class="fn-tail">— 이 코너는 필자의 공정 경험에 기반한 개념 해설로, 특정 기업·기관의 현행 공정 세부와 다를 수 있습니다.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 이번 주 지표 ================= -->
+<section class="block" id="s-6">
+  <div class="wrap">
+    <div class="sec-title">이번 주 지표</div>
+    <div class="sec-desc">시장의 온도를 숫자 세 개로.</div>
+    <div class="metrics reveal">
+      <div class="metric">
+        <div class="m-lab">16Gb D램 현물가</div>
+        <div class="m-val down">$49.17</div>
+        <div class="m-sub">▼6.3% (26호 $52.50) · 12/24 기준, 12월 1일 $59.43 대비 -17.3%</div>
+      </div>
+      <div class="metric">
+        <div class="m-lab">현물 − 고정거래가 차이</div>
+        <div class="m-val down">-$1.83</div>
+        <div class="m-sub">26호 +$1.50에서 마이너스로 · 12/24 현물 vs 11월 고정가 $51 (보도 집계)</div>
+      </div>
+      <div class="metric">
+        <div class="m-lab">필라델피아 반도체지수</div>
+        <div class="m-val down">9,743</div>
+        <div class="m-sub">▼4.4% (26호 10,194) · 12/24 종가 (보도)</div>
+      </div>
+    </div>
+    <div class="metric-note">※ 자체 시계열 27주차. 26호에서 <b>현물−고정 차이</b>가 0 아래로 내려가면 24호 기준점("D램 고정거래가가 처음 내리는 달")의 선행 신호로 보겠다고 했습니다. 그 신호가 켜졌습니다. 기준점 판정 자체는 12월 고정거래가가 월말에 나온 뒤 28호에서 합니다. 26호에서 27호에 반영하겠다고 예고했지만 발행일이 발표보다 빨라 미룹니다.</div>
+  </div>
+</section>
+
+<!-- ================= 캘린더 ================= -->
+<section class="block" id="s-7">
+  <div class="wrap">
+    <div class="sec-title">이번 주 캘린더</div>
+    <div class="sec-desc">다음 호에서 다루게 될 일정들.</div>
+    <ul class="cal reveal">
+      <li><span class="d hot">12/31 전후</span><span>12월 D램·낸드 고정거래가 — 11월 51달러를 지키는지. 24호 기준점의 판정</span></li>
+      <li><span class="d hot">12/31 (목)</span><span>삼성전자·SK하이닉스 중국 공장의 올해분 미국 장비 반입 승인 만료 — 내년분 승인 여부와 범위 (보도 기준)</span></li>
+      <li><span class="d hot">2027년 1월 1일</span><span>12월·연간 수출입 동향 — 반도체 비중이 두 달 연속 절반을 넘는지. 같은 날 미국 수출통제 현대화법의 대통령 처리 시한</span></li>
+      <li><span class="d">1/6 ~ 1/9</span><span>CES 2027(라스베이거스) — 차세대 메모리·AI PC 발표</span></li>
+      <li><span class="d">1월 8일경</span><span>삼성전자 4분기 잠정실적 — 출하량과 가격 중 무엇이 움직였는지 (보도 기준, 변동 가능)</span></li>
+      <li><span class="d">1월 10일경</span><span>TSMC 12월 매출 공시(트래킹 4회차, 변동 가능)</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 한 줄 동향 ================= -->
+<section class="block" id="s-8">
+  <div class="wrap">
+    <div class="sec-title">한 줄 동향</div>
+    <div class="sec-desc">나머지 신호들, 한 줄씩만.</div>
+    <ul class="ticker reveal">
+      <li><b>낸드</b>512Gb TLC 웨이퍼 현물가 9.236달러, 한 주 새 1.48% 하락. 직전 주 6.89%보다 폭이 줄었다 (<a href="https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december" target="_blank" rel="noopener">트렌드포스 12.23</a>).</li>
+      <li><b>장기계약</b>삼성전자, 2030년까지 메모리 생산능력의 최대 70%를 장기공급계약으로 채운다는 목표를 11월 콘퍼런스에서 밝혔다 (<a href="https://www.newspim.com/news/view/20261124000434" target="_blank" rel="noopener">뉴스핌 11.24</a>).</li>
+      <li><b>AI 서버</b>트렌드포스, 2027년 출하 증가율을 28~29%로 낮추고 2028년은 약 8%로 전망 (<a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-25-ko/" target="_blank" rel="noopener">VLSI.kr 12.25, 보도</a>).</li>
+      <li><b>전체 시장</b>WSTS, 2027년 세계 반도체 시장을 약 2조6,000억 달러(+44.1%)로 전망 (<a href="https://www.theonetv.kr/news/articleView.html?idxno=258486" target="_blank" rel="noopener">OBC 더원방송 12.27, 보도</a>).</li>
+      <li><b>팹리스</b>세계 상위 10개 팹리스의 3분기 매출 합계 1,685.7억 달러, 1년 전보다 81% 증가 (<a href="https://www.trendforce.com/presscenter/news/20261218-13365.html" target="_blank" rel="noopener">트렌드포스 12.18</a>).</li>
+      <li><b>거래제한</b>미국 상무부, 12개국 47곳을 거래제한 명단에 추가. 한국 주소의 유통 기업 한 곳이 들어갔다 (<a href="https://www.strtrade.com/trade-news-resources/str-trade-report/december/exports-restricted-to-47-entities" target="_blank" rel="noopener">STR Trade Report 12월</a>).</li>
+      <li><b>무역 휴전</b>미국과 중국이 무역 휴전을 2027년 7월 10일까지 연장했다 (<a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-25-ko/" target="_blank" rel="noopener">VLSI.kr 12.25, 보도</a>).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 구독 -->
+<!--dist--><div class="wrap" style="margin-top:28px"><div style="border-left:6px solid #ffc400;background:var(--soft,#fff8d6);padding:14px 18px"><b>이 호의 기술, 양산까지 얼마나 남았나</b><br><a href="distance.html#d-conv">HBM 라인 전환 (범용 D램 → HBM용 D램) — 조건부</a></div></div><!--/dist--><!--stories--><section class="block stories" id="s-story"><div class="wrap"><div class="sec-title">이 호가 들어 있는 이야기</div><div class="st" data-ns="[7, 11, 15, 19, 21, 22, 24, 25, 27]"><h4><a href="stories.html#half">수출의 절반</a></h4><div class="meta">9번째 / 전체 9편 · <span class="cnt" data-f="{r}/{m}편 읽음"></span></div><div class="lbl">실린 호</div><ol class="st-dots"><li><a href="gongjeong-07.html" data-rd="7" title="7호 · 수출의 40%가 반도체가 된 날">7</a></li><li><a href="gongjeong-11.html" data-rd="11" title="11호 · 반도체, 수출의 절반이 되어간다">11</a></li><li><a href="gongjeong-15.html" data-rd="15" title="15호 · 절반까지, 0.14%p">15</a></li><li><a href="gongjeong-19.html" data-rd="19" title="19호 · 삼성전자의 99%">19</a></li><li><a href="gongjeong-21.html" data-rd="21" title="21호 · 웨이퍼는 늘었다">21</a></li><li><a href="gongjeong-22.html" data-rd="22" title="22호 · 반도체를 빼면 8위">22</a></li><li><a href="gongjeong-24.html" data-rd="24" title="24호 · 절반을 넘은 달, 낸드는 꺾였다">24</a></li><li><a href="gongjeong-25.html" data-rd="25" title="25호 · 석 달 전의 네 질문, 12월의 답">25</a></li><li><a href="gongjeong-27.html" data-rd="27" title="27호 · 시장이 계약서보다 싸졌다" class="cur" aria-current="page">27</a></li></ol><p class="st-next" hidden data-next="아직 안 읽은 다음 편" data-last="이 이야기의 최신 편입니다." data-missed="놓친 편"><span class="lab"></span><a href="#"></a></p></div><div class="st" data-ns="[2, 8, 17, 21, 24, 26, 27]"><h4><a href="stories.html#price">메모리 가격의 기울기</a></h4><div class="meta">7번째 / 전체 7편 · <span class="cnt" data-f="{r}/{m}편 읽음"></span></div><div class="lbl">실린 호</div><ol class="st-dots"><li><a href="gongjeong-02.html" data-rd="2" title="2호 · 가격은 오르고, 지도는 넓어진다">2</a></li><li><a href="gongjeong-08.html" data-rd="8" title="8호 · 기울기는 꺾였는데, 연승은 계속된다">8</a></li><li><a href="gongjeong-17.html" data-rd="17" title="17호 · 2나노가 먹은 마진">17</a></li><li><a href="gongjeong-21.html" data-rd="21" title="21호 · 웨이퍼는 늘었다">21</a></li><li><a href="gongjeong-24.html" data-rd="24" title="24호 · 절반을 넘은 달, 낸드는 꺾였다">24</a></li><li><a href="gongjeong-26.html" data-rd="26" title="26호 · 다 팔린 내년, 좁혀진 1.5달러">26</a></li><li><a href="gongjeong-27.html" data-rd="27" title="27호 · 시장이 계약서보다 싸졌다" class="cur" aria-current="page">27</a></li></ol><p class="st-next" hidden data-next="아직 안 읽은 다음 편" data-last="이 이야기의 최신 편입니다." data-missed="놓친 편"><span class="lab"></span><a href="#"></a></p></div><div class="st" data-ns="[8, 12, 13, 20, 23, 25, 26, 27]"><h4><a href="stories.html#stage">12월의 무대, D램을 눕히는 길</a></h4><div class="meta">8번째 / 전체 8편 · <span class="cnt" data-f="{r}/{m}편 읽음"></span></div><div class="lbl">실린 호</div><ol class="st-dots"><li><a href="gongjeong-08.html" data-rd="8" title="8호 · 기울기는 꺾였는데, 연승은 계속된다">8</a></li><li><a href="gongjeong-12.html" data-rd="12" title="12호 · 1,390조의 주문서, 12월의 무대">12</a></li><li><a href="gongjeong-13.html" data-rd="13" title="13호 · 금리는 올랐고, 격차는 좁혀졌다">13</a></li><li><a href="gongjeong-20.html" data-rd="20" title="20호 · 파운드리가 메모리를 넘본다">20</a></li><li><a href="gongjeong-23.html" data-rd="23" title="23호 · 52주를 기다리는 과잉생산">23</a></li><li><a href="gongjeong-25.html" data-rd="25" title="25호 · 석 달 전의 네 질문, 12월의 답">25</a></li><li><a href="gongjeong-26.html" data-rd="26" title="26호 · 다 팔린 내년, 좁혀진 1.5달러">26</a></li><li><a href="gongjeong-27.html" data-rd="27" title="27호 · 시장이 계약서보다 싸졌다" class="cur" aria-current="page">27</a></li></ol><p class="st-next" hidden data-next="아직 안 읽은 다음 편" data-last="이 이야기의 최신 편입니다." data-missed="놓친 편"><span class="lab"></span><a href="#"></a></p></div><p class="refs"><a href="stories.html">이야기 전체 보기 →</a></p></div></section><!--/stories-->
+<!--related--><section class="block related" id="s-rel"><div class="wrap"><div class="sec-title">같이 읽으면 좋은 호</div><div class="rgrid"><a class="rc" href="gongjeong-25.html"><small>25호 · 2026. 12. 14.</small><b>석 달 전의 네 질문, 12월의 답</b></a><a class="rc" href="gongjeong-01.html"><small>1호 · 2026. 7. 3.</small><b>돈은 용인으로, 부가가치는 후공정으로</b></a><a class="rc" href="gongjeong-13.html"><small>13호 · 2026. 9. 21.</small><b>금리는 올랐고, 격차는 좁혀졌다</b></a></div><div class="rnav"><a href="gongjeong-26.html">← 이전 호</a></div></div></section><!--/related-->
+<!--corners--><section class="block helper" id="s-help"><div class="wrap"><div class="sec-title">읽기 도우미</div><div class="sec-desc">처음 오신 분을 위한 읽는 법과, 이번 호에서 나올 법한 질문과 용어를 모았습니다.</div><div class="hgrid"><div class="hbox"><h4><i>1</i>읽는 법</h4><ul><li><b>핵심 3줄</b>만 읽어도 이번 주 흐름은 따라갑니다.</li><li><b>So what?</b>은 뉴스를 팹의 현실로 옮긴 해설, <b>기업 시사점</b>·<b>정책 시사점</b>은 판단에 쓸 결론입니다.</li><li><b>(보도)</b>는 2차 보도 기반, <b>(필자 해석)</b>은 공개 정보에 대한 개인 견해, <b>(필자 계산)</b>은 발표 수치로 직접 계산한 값입니다.</li><li><b>지난 호 후속</b> 배지가 붙은 카드는 앞선 호의 예고나 질문을 이어 받습니다.</li><li><b>공정 한 컷</b>은 용어 하나를 현장 비유로 푸는 코너입니다.</li></ul></div><div class="hbox"><h4><i>2</i>예상 질문</h4><details><summary>현물가가 고정거래가보다 싸지면 무엇이 달라지나?</summary><p>장기계약을 맺은 구매자가 시장보다 비싸게 사게 된다. 12월 24일 16Gb 현물가는 49.17달러로 11월 고정거래가 51달러보다 1.83달러 낮다. 다만 현물은 D램 거래의 약 10%라, 12월 고정거래가가 51달러를 지키는지를 함께 봐야 한다.</p></details><details><summary>SK하이닉스는 왜 HBM4E를 12단이 아니라 8단부터 내놨나?</summary><p>회사는 고객 수요가 8단으로 옮겨 갔다고 설명했다. 같은 D램 다이 24장으로 12단은 2개, 8단은 3개를 만든다. 장당 성공률을 99%로 두면 적층 수율도 12단 약 89%, 8단 약 92%로 8단이 높다(필자 계산).</p></details></div><div class="hbox"><h4><i>3</i>용어 풀이</h4><dl><dt>현물가</dt><dd>유통 시장에서 그때그때 거래되는 가격. 전체 거래의 일부지만 방향을 먼저 보여 준다.</dd><dt>고정거래가</dt><dd>메모리 업체와 대형 고객이 월·분기 단위로 정하는 가격. 현물보다 늦게, 덜 움직인다.</dd><dt>HBM</dt><dd>D램 다이 여러 장을 수직으로 쌓고 구멍(TSV)으로 이어 대역폭을 크게 늘린 메모리. AI 가속기 옆에 붙는다.</dd><dt>수출통제</dt><dd>미국 상무부(BIS) 등이 첨단 칩·장비의 특정 국가 판매를 허가제로 묶는 규제.</dd><dt>베이스 다이</dt><dd>HBM 맨 아래에서 신호를 정리하는 로직 칩. HBM4부터 파운드리 로직 공정으로 넘어갔다.</dd><dt>범용 D램</dt><dd>PC·서버·모바일에 두루 쓰는 표준 D램(DDR4·DDR5·LPDDR). HBM과 같은 라인에서 웨이퍼를 나눠 쓴다.</dd></dl><p style="margin:12px 0 0;font-size:13px"><a href="glossary.html">용어 사전 전체 보기 →</a></p></div><div class="hbox"><h4><i>4</i>검수 방식</h4><p style="margin:0 0 8px;font-size:14px;color:var(--ink)">이 호의 출처 링크 27건 · 공식 자료 표기 6곳 · (보도) 표기 16곳 · 필자 해석·계산 표기 17곳.</p><ul><li>모든 수치에 출처를 달고, 확인 못 한 값은 싣지 않고 다음 호 트래킹으로 넘깁니다.</li><li>전망은 확정 로드맵·업계 컨센서스·필자 해석으로 나눠 적습니다.</li><li>발행 전에 모든 링크와 출처 표기를 다시 확인합니다.</li><li>본 브리핑은 투자 권유가 아닙니다.</li></ul></div></div></div></section><!--/corners-->
+<section class="sub-cta" style="background:#ffc400;color:#111;padding:36px 0">
+  <div class="wrap" style="max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+    <div><b style="font-size:20px">매주 월요일, 메일로 받아보기</b><br><span style="font-size:15px">공정한 시선 새 호가 나오면 보내드립니다.</span></div>
+    <a href="https://manufacturinginsight.substack.com/subscribe?utm_source=site&amp;utm_medium=issue&amp;utm_campaign=issue27" target="_blank" rel="noopener" style="background:#111;color:#ffc400;font-weight:700;text-decoration:none;padding:12px 22px">무료로 구독하기</a>
+  </div>
+</section>
+
+<!-- ================= 콜로폰 ================= -->
+<footer class="colophon">
+  <div class="wrap">
+    <h4>ABOUT THIS BRIEF</h4>
+    <p>「공정한 시선」은 반도체 공정 개발 현장을 거친 필자가 발행하는 주간 브리핑입니다. 글로벌 반도체 뉴스를 나열하는 대신 공정·소재의 눈(工程)으로 '왜'를 해설하고, 기업의 판단과 정책의 판단에 각각 필요한 시사점으로 번역하며(公正), 학회·논문·표준·로드맵에서 뉴스보다 앞선 신호를 발굴합니다. (보도)·(추정) 표기 수치는 2차 보도 기반으로 원 자료 확인 전이며, '필자 해석'·'필자 계산'·'필자 판단'은 공개 정보에 대한 개인 견해와 계산입니다. 전망은 ①확정 로드맵 ②업계 컨센서스 ③필자 해석으로 구분해 표기합니다. SK하이닉스 HBM4E 사양은 회사 발표로, ISSCC 논문은 학회 사전 프로그램으로 확인했습니다. D램 현물가는 트렌드포스 집계, 고정거래가는 보도 기준이며 서로 다른 달의 값을 비교했습니다. 미국 법안의 장비 목록과 예외 조항은 의회 원문을 직접 대조하지 못해 보도를 따랐습니다. <b>26호 보완</b>: 26호 캘린더에 1월 10일경으로 적은 미중 무역 휴전 만료는 2027년 7월 10일로 연장됐습니다. 공급망 한 줄은 공정 단계의 수요 방향을 적은 것이며 특정 종목 추천이 아닙니다. 본 브리핑은 투자 권유가 아닙니다.</p>
+
+    <div class="next">
+      <div class="nx-lab">NEXT ISSUE — 다음 주 예고</div>
+      <div class="nx-title">12월의 고정거래가</div>
+      <p>현물이 먼저 내려간 뒤 처음 나오는 고정거래가입니다. 51달러를 지키면 계약이 버틴 것이고, 내려가면 24호에서 정한 기준점에 닿습니다. 2026년 연간 수출과 중국 공장 장비 승인 결과도 함께 정리합니다.</p>
+    </div>
+
+
+    <details class="srcbox">
+      <summary>전체 출처 목록 펼치기 (27건)</summary>
+      <ul>
+        <li><a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">DRAM 현물가 표 — TrendForce(12.24)</a></li>
+        <li><a href="https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december" target="_blank" rel="noopener">Memory Spot Price Update — TrendForce(12.23)</a></li>
+        <li><a href="https://m.sedaily.com/article/20129469" target="_blank" rel="noopener">두달새 17% 뚝, 고정가 밑도는 DDR5 현물가 — 서울경제(12.22)</a></li>
+        <li><a href="https://www.hankyung.com/article/2026122412871" target="_blank" rel="noopener">D램 현물가 이달 16% 뚝 — 한국경제(12.24)</a></li>
+        <li><a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" target="_blank" rel="noopener">트렌드포스 D램 계약가 전망 — EE Times Japan(12.1)</a></li>
+        <li><a href="https://www.trendforce.com/research/download/RP261223FW" target="_blank" rel="noopener">1Q27 Memory Price Forecast 공개 요약 — TrendForce(12.23)</a></li>
+        <li><a href="https://longbridge.com/en/news/309332511" target="_blank" rel="noopener">Omdia 2027 DRAM outlook — Longbridge(12.20)</a></li>
+        <li><a href="https://news.skhynix.co.kr/mass-production-hbm4e/" target="_blank" rel="noopener">HBM4E 개발 완료·양산 개시 — SK하이닉스 뉴스룸(12.27, 1차)</a></li>
+        <li><a href="https://www.thelec.kr/news/articleView.html?idxno=67410" target="_blank" rel="noopener">SK하이닉스 8단 HBM4E 조기 양산 — 디일렉(12.27)</a></li>
+        <li><a href="https://www.hankyung.com/article/2026122741091" target="_blank" rel="noopener">HBM 속도전 하이닉스 — 한국경제(12.27)</a></li>
+        <li><a href="https://www.trendforce.com/presscenter/news/20261224-13372.html" target="_blank" rel="noopener">Samsung Poised to Reclaim HBM Revenue Leadership in 2027 — TrendForce(12.24)</a></li>
+        <li><a href="https://khan.co.kr/en/article/202612280820007" target="_blank" rel="noopener">Trump: I will not sign chip export control bill — 경향신문 영문판(12.28)</a></li>
+        <li><a href="https://foxbaltimore.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect" target="_blank" rel="noopener">Trump abandons pledge to sign chip bill — Fox Baltimore(12.27)</a></li>
+        <li><a href="https://www.thelec.kr/news/articleView.html?idxno=67119" target="_blank" rel="noopener">TC본더에 하이브리드 본더까지 수출통제 추진 — 디일렉(12.21)</a></li>
+        <li><a href="https://dealsite.co.kr/articles/175213" target="_blank" rel="noopener">장비 팔고도 수리 못하나, 美 매치법 — 딜사이트(12.23)</a></li>
+        <li><a href="https://www.wolyo.co.kr/news/articleView.html?idxno=322776" target="_blank" rel="noopener">대중 칩통제법 발효 전망, K반도체 영향은 — 월요신문(12.28)</a></li>
+        <li><a href="https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf" target="_blank" rel="noopener">ISSCC 2027 Advance Program — IEEE ISSCC(1차)</a></li>
+        <li><a href="https://www.etoday.co.kr/news/view/2663276" target="_blank" rel="noopener">12월 중순 수출 789억달러 — 이투데이(12.21)</a></li>
+        <li><a href="https://www.hankyung.com/article/202612212703i" target="_blank" rel="noopener">삼성, 내년 HBM4E용 D램 월 16만장 확충 — 한국경제(12.21)</a></li>
+        <li><a href="https://www.fnnews.com/news/202612220700461201" target="_blank" rel="noopener">삼성·SK, 반도체 장비 3600억 발주 — 파이낸셜뉴스(12.22)</a></li>
+        <li><a href="https://www.fnnews.com/news/202612270731133263" target="_blank" rel="noopener">삼성전자·SK하이닉스 4분기 전망 — 파이낸셜뉴스(12.27)</a></li>
+        <li><a href="https://www.newspim.com/news/view/20261124000434" target="_blank" rel="noopener">삼성전자, 메모리 70% 장기계약으로 — 뉴스핌(11.24)</a></li>
+        <li><a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-25-ko/" target="_blank" rel="noopener">Daily Silicon 2026-12-25 — VLSI.kr</a></li>
+        <li><a href="https://www.theonetv.kr/news/articleView.html?idxno=258486" target="_blank" rel="noopener">WSTS 내년 반도체 44% 성장 — OBC 더원방송(12.27)</a></li>
+        <li><a href="https://www.trendforce.com/presscenter/news/20261218-13365.html" target="_blank" rel="noopener">3Q26 Top 10 IC Design Houses — TrendForce(12.18)</a></li>
+        <li><a href="https://www.strtrade.com/trade-news-resources/str-trade-report/december/exports-restricted-to-47-entities" target="_blank" rel="noopener">Exports restricted to 47 entities — STR Trade Report(12월)</a></li>
+        <li><a href="https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio" target="_blank" rel="noopener">CES 2027 Returns January 6-9 — audioXpress</a></li>
+      </ul>
+    </details>
+
+    <div class="foot">
+      <span>공정한 시선 27호</span>
+      <span>발행인 이창원 · 구독 manufacturinginsight.substack.com</span>
+      <span>발행 2026. 12. 28. · 글로벌 신호 확인 2026년 12월 28일 오전 자</span>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+{
+  const gauge=document.getElementById('gauge');
+  if(gauge) addEventListener('scroll',()=>{const h=document.documentElement;gauge.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100).toFixed(2)+'%';},{passive:true});
+}
+</script>
+<script id="guess-js">
+(function(){var fb=document.querySelector('.flipbox');if(fb){var tb=document.querySelectorAll('.figs .fig')[+fb.dataset.fig];if(!tb)return;var cs=[].map.call(tb.querySelectorAll('tbody tr'),function(r){return r.lastElementChild});
+ cs.forEach(function(c){c.classList.add('flip');c.tabIndex=0;c.setAttribute('role','button');function o(){if(!c.classList.contains('open')){c.classList.add('open');try{gtag('event','flip',{issue:+fb.dataset.n})}catch(e){}}}c.onclick=o;c.onkeydown=function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();o()}}});
+ fb.querySelector('.fall').onclick=function(){cs.forEach(function(c){c.classList.add('open')})};return}
+var b=document.querySelector('.guess');if(!b)return;var G=JSON.parse(b.querySelector('script').textContent),T=G.t;
+var fig=document.querySelectorAll('.figs .fig')[G.fig];if(fig)fig.classList.add('gq-hide');
+var r=b.querySelector('input'),v=b.querySelector('.gv');
+function fmt(x){return G.pre+Number(x).toLocaleString(G.lang==='ko'?'ko-KR':'en-US',{minimumFractionDigits:G.dec,maximumFractionDigits:G.dec})+(G.unit?(G.lang==='ko'&&/^[가-힣]/.test(G.unit)?'':' ')+G.unit:'')}
+function show(){v.textContent=fmt(r.value)}r.addEventListener('input',show);show();
+function reveal(skip){b.classList.add('done');if(fig)fig.classList.remove('gq-hide');var g=+r.value,pc=function(x){return Math.min(100,x/G.max*100)+'%'};
+ b.querySelector('.gm').style.width=skip?'0':pc(g);b.querySelector('.gmv').textContent=skip?'—':fmt(g);
+ setTimeout(function(){b.querySelector('.ga').style.width=pc(G.hi)},30);
+ var m='';if(!skip){var a=g<G.lo?G.lo:g>G.hi?G.hi:g,d=Math.abs(g-a)/((G.lo+G.hi)/2)*100,ds=d<10?d.toFixed(1):Math.round(d);
+  m=d<0.5?T.exact:d<10?T.close.replace('{d}',ds):(g>a?T.hi:T.lo).replace('{d}',ds);
+  try{gtag('event','guess',{issue:G.n,error_pct:Math.round(d)})}catch(e){}}
+ b.querySelector('.gmsg').textContent=m;}
+b.querySelector('.p').onclick=function(){reveal(false)};b.querySelector('.s').onclick=function(){reveal(true)};
+b.querySelector('.again').onclick=function(){b.classList.remove('done');if(fig)fig.classList.add('gq-hide');b.querySelector('.ga').style.width='0'};
+})();
+</script>
+<script id="stories-js">(function(){var K='gj-read',r=[];try{r=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+var N=+(document.documentElement.dataset.issue||0);
+function save(){try{localStorage.setItem(K,JSON.stringify(r))}catch(e){}}
+function has(n){return r.indexOf(n)>=0}
+function paint(){document.querySelectorAll('[data-rd]').forEach(function(a){if(has(+a.dataset.rd))a.classList.add('rd')});
+document.querySelectorAll('.st[data-ns]').forEach(function(st){var ns=JSON.parse(st.dataset.ns),rd=function(q){return has(q)||q===N},c=ns.filter(rd).length,m=st.querySelector('.cnt');
+if(m){m.textContent=c?m.dataset.f.replace('{r}',c).replace('{m}',ns.length):'';var sp=m.previousSibling;if(sp&&sp.nodeType===3&&!c)sp.textContent=sp.textContent.replace(/ · $/,'')}
+var nx=st.querySelector('.st-next');if(nx){var i=ns.indexOf(N),f=null,b=null;for(var k=i+1;k<ns.length;k++){if(!rd(ns[k])){f=ns[k];break}}for(var k2=0;k2<i;k2++){if(!rd(ns[k2])){b=ns[k2];break}}
+var L=nx.querySelector('.lab'),a=nx.querySelector('a');if(f){L.textContent=nx.dataset.next+': ';a.href=st.querySelector('[data-rd="'+f+'"]').getAttribute('href');a.textContent=st.querySelector('[data-rd="'+f+'"]').title;nx.hidden=false}
+else if(i===ns.length-1){L.textContent=nx.dataset.last+(b?' '+nx.dataset.missed+': ':'');if(b){a.href=st.querySelector('[data-rd="'+b+'"]').getAttribute('href');a.textContent=st.querySelector('[data-rd="'+b+'"]').title}else a.textContent='';nx.hidden=false}
+else if(b){L.textContent=nx.dataset.missed+': ';a.href=st.querySelector('[data-rd="'+b+'"]').getAttribute('href');a.textContent=st.querySelector('[data-rd="'+b+'"]').title;nx.hidden=false}else nx.hidden=true}
+var go=st.querySelector('.go');if(go){var u=ns.filter(function(q){return !has(q)})[0];if(c&&u){go.href=st.querySelector('[data-rd="'+u+'"]').getAttribute('href');go.textContent=go.dataset.cont}else if(!u){go.textContent=go.dataset.done}}});
+var tot=document.querySelector('.st-total');if(tot){var ns=JSON.parse(tot.dataset.all),c=ns.filter(has).length;tot.textContent=c?tot.dataset.f.replace('{r}',c).replace('{t}',ns.length):''}}
+function mark(){if(N&&!has(N)){r.push(N);save();paint();if(window.gtag)gtag('event','issue_read',{issue:N})}}
+if(N){setTimeout(mark,40000);addEventListener('scroll',function(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.6)mark()},{passive:true})}
+document.querySelectorAll('.sharebtn').forEach(function(b){b.addEventListener('click',function(){var u=location.href.split('#')[0].split('?')[0]+'?utm_source=share&utm_medium=web&utm_campaign=issue'+(N<10?'0':'')+N,t=b.dataset.text+' — '+document.title;
+if(window.gtag)gtag('event','share',{issue:N});if(navigator.share){navigator.share({title:document.title,text:b.dataset.text,url:u}).catch(function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(t+' '+u).then(function(){b.querySelector('.ok').textContent=b.dataset.ok})}})});
+paint()})();</script>
+</body>
+</html>

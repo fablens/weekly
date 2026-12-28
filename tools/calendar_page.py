@@ -12,6 +12,8 @@ K = {'data': ('수출·지표', 'Data'), 'earn': ('실적', 'Earnings'), 'conf':
 FOMC = 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20250905a.htm'
 # (시작, 끝, 종류, KO, EN, 왜 보나 KO, EN, 출처 url 또는 '', 확정 여부, 관련 호)
 EV = [
+ ('2026-12-31', '', 'pol', '삼성전자·SK하이닉스 중국 공장 미국 장비 반입 승인 만료', "US equipment approval for Samsung's and SK hynix's China fabs expires", '내년분 승인 여부와 범위(27호)', 'Whether next year is approved, and how wide (Issue 27)', '', False, [27]),
+ ('2027-01-01', '', 'pol', '미국 수출통제 현대화법(S.6088) 대통령 처리 시한', 'Deadline for presidential action on the US Export Control Modernization Act (S.6088)', '서명 없이 법이 되는지, 90일 안에 나올 장비 목록(27호)', 'Whether it becomes law unsigned; equipment list due within 90 days (Issue 27)', '', False, [27]),
  ('2027-01-06', '2027-01-09', 'conf', 'CES 2027 (라스베이거스)', 'CES 2027 (Las Vegas)', '차세대 메모리·AI PC 발표', 'Next-gen memory and AI PC launches', '', False, []),
  ('2027-01-08', '', 'earn', '삼성전자 4분기 잠정실적', 'Samsung Electronics Q4 preliminary results', '분기 영업이익 100조 이후 첫 연말 성적(19호)', 'First year-end print after the ₩100 trillion quarter (Issue 19)', '', False, [14, 19]),
  ('2027-01-18', '', 'pol', 'BIS 원격 접근 규칙 의견 제출 기한', 'BIS remote-access rule comment deadline', '수출통제가 메모리 기업 실적에 닿는 경로(26호)', "How export controls reach memory makers' earnings (Issue 26)", '', True, [26]),

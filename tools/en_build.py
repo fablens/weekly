@@ -140,6 +140,7 @@ def main():
     html = str(soup)
     # 경로 보정: en/ 아래로 내려가므로 상대 경로 앞에 ../
     html = re.sub(r'(src|href)="(?!https?:|data:|#|mailto:|\.\./|/)([^"]+)"', lambda m: f'{m.group(1)}="../{m.group(2)}"', html)
+    html = html.replace('url(img/', 'url(../img/')
     html = html.replace('content="https://fablens.github.io/weekly/gongjeong-', 'content="https://fablens.github.io/weekly/en/gongjeong-')
     left = HAN.findall(re.sub(r"<(script|style)[^>]*>.*?</\1>|<!--.*?-->|<a class=\"langsw\".*?</a>", "", html, flags=re.S))
     open(f"{ROOT}/en/gongjeong-{n}.html", "w", encoding="utf8").write(html)

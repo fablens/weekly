@@ -20,13 +20,13 @@ SERIES = [
       pts=[('8월', 'Aug', 5148.1, 21), ('9월', 'Sep', 5118.6, 21), ('10월', 'Oct', 5868.9, 21), ('11월', 'Nov', 5619, 25)]),
  dict(key='gap', ko='현물 − 고정거래가 차이', en='Spot − contract gap', unit_ko='달러', unit_en='$',
       note_ko='DDR5 16Gb 현물가에서 같은 시점 고정거래가를 뺀 값 · 보도 집계', note_en='DDR5 16Gb spot minus the contract price at the time · reported tallies',
-      pts=[('10월 말', 'end-Oct', 11.5, 26), ('12/16', '12/16', 1.5, 26)]),
+      pts=[('10월 말', 'end-Oct', 11.5, 26), ('12/16', '12/16', 1.5, 26), ('12/24', '12/24', -1.83, 27)]),
  dict(key='spot', ko='DDR5 16Gb 현물가', en='DDR5 16Gb spot price', unit_ko='달러', unit_en='$',
       note_ko='보도 집계 · 집계기관별 차이 있음', note_en='Reported tallies · vary by tracker',
-      pts=[('10/13', '10/13', 59.9, 17), ('11월 말', 'end-Nov', 60, 26), ('12/11', '12/11', 55.0, 25), ('12/16', '12/16', 52.5, 26)]),
+      pts=[('10/13', '10/13', 59.9, 17), ('11월 말', 'end-Nov', 60, 26), ('12/11', '12/11', 55.0, 25), ('12/16', '12/16', 52.5, 26), ('12/24', '12/24', 49.17, 27)]),
 ]
 CONTRACT = [  # 분기 D램 계약가 상승률 범위
- ('2분기 D램', 'DRAM Q2', 58, 63, 8), ('3분기 D램', 'DRAM Q3', 13, 18, 8), ('4분기 범용 D램', 'Commodity DRAM Q4', 10, 15, 21), ('4분기 HBM 포함', 'All DRAM incl. HBM Q4', 15, 20, 21)]
+ ('2분기 D램', 'DRAM Q2', 58, 63, 8), ('3분기 D램', 'DRAM Q3', 13, 18, 8), ('4분기 범용 D램', 'Commodity DRAM Q4', 10, 15, 21), ('4분기 HBM 포함', 'All DRAM incl. HBM Q4', 15, 20, 21), ('내년 1분기 범용 D램', 'Commodity DRAM Q1 2027', 3, 8, 27)]
 
 def fmt(v):
     return f'{v:,.2f}'.rstrip('0').rstrip('.') if isinstance(v, float) else f'{v:,}'
@@ -61,7 +61,7 @@ def dashboard(lang):
         last, prev = s['pts'][-1], s['pts'][-2]
         d = last[2] - prev[2]
         arrow = '▲' if d > 0 else '▼' if d < 0 else '–'
-        dtxt = (f'{arrow}{abs(d):.2f}%p' if unit == '%' else f'{arrow}{abs(d) / prev[2] * 100:.1f}%')
+        dtxt = (f'{arrow}{abs(d):.2f}%p' if unit == '%' else f'{arrow}{abs(d):.2f}' if last[2] < 0 or prev[2] < 0 else f'{arrow}{abs(d) / prev[2] * 100:.1f}%')
         dtxt += ('<span style="display:block;font-size:12px;font-weight:400">' + (f'{e(last[0])} 값 · {e(prev[0])}({fmt(prev[2])}) 대비' if lang == 'ko' else f'{e(last[1])} value · vs {e(prev[1])} ({fmt(prev[2])})') + '</span>')
         refs = ' '.join(ilink(n, lang) for n in sorted({p[3] for p in s['pts']}))
         cards += (f'<div class="box"><div style="font-weight:700;color:var(--ink)">{e(s[lang])} <span style="font-weight:400;color:var(--mut);font-size:13px">({e(unit)})</span></div>'
@@ -73,7 +73,7 @@ def dashboard(lang):
                  f'<span>{e(c[0] if lang == "ko" else c[1])} · {ilink(c[4], lang)}</span><div style="position:relative;height:22px;background:var(--panel)">'
                  f'<span style="position:absolute;top:0;bottom:0;left:{c[2] / 80 * 100:.1f}%;width:{(c[3] - c[2]) / 80 * 100:.1f}%;background:#ffc400"></span>'
                  f'<span style="position:absolute;left:{c[3] / 80 * 100 + 1:.1f}%;font-weight:700;font-size:13px;line-height:22px">+{c[2]}~{c[3]}%</span></div></div>')
-    body = (f'<p class="refs">{"기준: 26호(2026. 12. 21.)까지 본문에 실린 공개 수치. 새 호가 나오면 갱신합니다." if lang == "ko" else "As of Issue 26 (Dec 21, 2026): public figures printed in past issues. Updated with each new issue."}</p>'
+    body = (f'<p class="refs">{"기준: 27호(2026. 12. 28.)까지 본문에 실린 공개 수치. 새 호가 나오면 갱신합니다." if lang == "ko" else "As of Issue 27 (Dec 28, 2026): public figures printed in past issues. Updated with each new issue."}</p>'
             f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px">{cards}</div>'
             f'<h2>{"분기 D램 계약가 상승률" if lang == "ko" else "Quarterly DRAM contract price growth"}</h2><div class="box">{rows}<div class="refs">{"트렌드포스 전망 범위" if lang == "ko" else "TrendForce outlook ranges"}</div></div>'
             f'<p style="margin-top:28px"><a href="cycle.html"><b>{"사이클 계기판(시범) →" if lang == "ko" else "Cycle gauge (pilot) →"}</b></a> · <a href="scorecard.html"><b>{"예측 성적표 →" if lang == "ko" else "Prediction scorecard →"}</b></a></p>')
@@ -91,18 +91,18 @@ def dashboard(lang):
 
 # 사이클 계기판: 공개 신호 다섯 개를 규칙대로 -1/0/+1로 매긴다
 SIGNALS = [
- dict(ko='계약가 기울기', en='Contract price slope', score=0, n=21,
+ dict(ko='계약가 기울기', en='Contract price slope', score=0, n=27,
       rule_ko='분기 계약가 상승률이 전 분기보다 크면 +1, 오르지만 작아지면 0, 내리면 -1', rule_en='+1 if quarterly contract growth accelerates, 0 if it rises but slows, −1 if it falls',
-      now_ko='범용 D램 3분기 +13~18% → 4분기 +10~15% (상승 둔화)', now_en='Commodity DRAM Q3 +13–18% → Q4 +10–15% (slowing rise)'),
- dict(ko='현물−고정 차이', en='Spot − contract gap', score=0, n=26,
+      now_ko='범용 D램 4분기 +10~15% → 내년 1분기 +3~8% 전망 (상승 둔화)', now_en='Commodity DRAM Q4 +10–15% → Q1 2027 forecast +3–8% (slowing rise)'),
+ dict(ko='현물−고정 차이', en='Spot − contract gap', score=-1, n=27,
       rule_ko='현물이 고정가보다 3달러 넘게 높으면 +1, 0~3달러면 0, 고정가 아래면 -1', rule_en='+1 if spot is more than $3 above contract, 0 if $0–3, −1 if below contract',
-      now_ko='12/16 현물 52.50달러 − 11월 고정가 51달러 = 1.50달러', now_en='12/16 spot $52.50 − November contract $51 = $1.50'),
+      now_ko='12/24 현물 49.17달러 − 11월 고정가 51달러 = -1.83달러', now_en='12/24 spot $49.17 − November contract $51 = −$1.83'),
  dict(ko='낸드 고정가 방향', en='NAND contract price direction', score=-1, n=24,
       rule_ko='최근 달 고정가가 오르면 +1, 같으면 0, 내리면 -1', rule_en='+1 if the latest monthly contract price rose, 0 if flat, −1 if it fell',
       now_ko='128Gb MLC 11월 -8.0% (23개월 만의 첫 하락)', now_en='128Gb MLC November −8.0% (first drop in 23 months)'),
- dict(ko='반도체 수출 일평균', en='Daily average chip exports', score=-1, n=25,
+ dict(ko='반도체 수출 일평균', en='Daily average chip exports', score=-1, n=27,
       rule_ko='최근 집계 일평균이 직전 달보다 높으면 +1, 비슷하면(±3%) 0, 낮으면 -1', rule_en='+1 if the latest daily average beats the prior month, 0 if within ±3%, −1 if lower',
-      now_ko='12월 1~10일 18.1억 달러 vs 11월 21.0억 달러', now_en='Dec 1–10 $1.81B vs November $2.10B'),
+      now_ko='12월 1~20일 19.6억 달러 vs 11월 21.0억 달러', now_en='Dec 1–20 $1.96B vs November $2.10B'),
  dict(ko='수요 가시성', en='Demand visibility', score=1, n=26,
       rule_ko='다음 해 물량이 계약으로 묶였다는 회사 발표가 있으면 +1, 계약 축소 확인이면 -1, 그 밖은 0', rule_en='+1 if a company states next year\'s volume is contracted, −1 if contract cuts are confirmed, else 0',
       now_ko='마이크론 "2027년 HBM 완판", 장기계약 29건 (계약 축소 보도는 당사자 미확인)', now_en='Micron: "2027 HBM sold out," 29 long-term contracts (contract-cut reports unconfirmed)'),
@@ -137,7 +137,7 @@ def cycle(lang):
     zl = '·'.join(f'{z[2] if lang == "ko" else z[3]} {z[0]:+d}~{z[1]:+d}' if z[0] != z[1] else f'{z[2] if lang == "ko" else z[3]} 0' for z in ZONES)
     body = (f'<div class="grid2"><div class="box" style="text-align:center">{gauge_svg(total, lang)}'
             f'<div style="font-size:22px;font-weight:700;color:var(--ink)">{e(zone[2] if lang == "ko" else zone[3])}</div>'
-            f'<div class="refs">{"26호(2026. 12. 21.) 기준" if lang == "ko" else "As of Issue 26 (Dec 21, 2026)"}</div></div>'
+            f'<div class="refs">{"27호(2026. 12. 28.) 기준" if lang == "ko" else "As of Issue 27 (Dec 28, 2026)"}</div></div>'
             f'<div><p>{"메모리 사이클의 방향을 공개 신호 다섯 개로 읽는 시범 계기판입니다. 각 신호를 아래 규칙대로 -1·0·+1로 매겨 더합니다(합계 -5~+5)." if lang == "ko" else "A pilot gauge reading the memory cycle from five public signals. Each is scored −1, 0 or +1 by the rule below and summed (−5 to +5)."}</p>'
             f'<p class="refs">{e(zl)}</p>'
             f'<p class="refs">{"예측이 아니라 지금 신호의 요약입니다. 가중치 없이 같은 무게로 더하며, 규칙과 값은 모두 공개합니다. 투자 권유가 아닙니다." if lang == "ko" else "A summary of current signals, not a forecast. Signals are equally weighted; all rules and values are disclosed. Not investment advice."}</p></div></div>'
@@ -161,7 +161,7 @@ PRED = [
  (21, '회사', 'Company', 'TSMC 4분기 가이던스(11·12월 월평균 5,381억~5,699억 대만달러 필요)', 'TSMC Q4 guidance (needs NT$538.1–569.9B monthly in Nov–Dec)', 25, '11월 5,619억 — 구간 안, 12월 확인 남음', 'November NT$561.9B — in range; December pending', 'open'),
  (18, '리서치', 'Research', '내년 HBM 평균판매가 +89%', 'Next-year HBM ASP +89%', 24, '+122%로 상향 — 실제 값은 2027년에 판정', 'Raised to +122% — actual judged in 2027', 'open'),
  (25, '이 브리핑', 'This brief', 'IEDM Session 11 수치(2차 출처)가 발표와 맞을지', 'Whether Session 11 figures (secondary sources) match the talks', 26, 'SK하이닉스 수치 일치, 삼성은 수치 미공개', 'SK hynix figures matched; Samsung gave none', 'part'),
- (24, '이 브리핑', 'This brief', '기준점: D램 고정거래가가 처음 내리는 달', 'Benchmark: the first month DRAM contract prices fall', 26, '12월 고정가 발표 대기(27호)', 'Awaiting December contract prices (Issue 27)', 'open'),
+ (24, '이 브리핑', 'This brief', '기준점: D램 고정거래가가 처음 내리는 달', 'Benchmark: the first month DRAM contract prices fall', 27, '현물은 고정가 아래로 내려감. 12월 고정가 발표 뒤 28호에서 판정', 'Spot has fallen below contract; to be judged in Issue 28 once December contract prices are out', 'open'),
 ]
 VERD = {'hit': ('적중', 'Hit', '#ffc400'), 'part': ('부분 적중', 'Partly', '#ffe58a'), 'off': ('벗어남', 'Off', '#c9c9c9'), 'open': ('진행 중', 'Open', 'transparent')}
 RULE = ('판정 기준: 수치 전망(가이던스·컨센서스)은 결과가 ±3% 안이면 적중, 밖이면 벗어남으로 두고 상회·하회를 적습니다. 달성 여부를 묻는 전망은 달성하면 적중입니다. 확률 전망은 확률이 높던 쪽이 일어났는지로 봅니다. 일부만 확인되면 부분 적중입니다.',

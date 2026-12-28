@@ -8,6 +8,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from corners_data import GLOSSARY, FAQ
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def issue_count():  # 저장소에 있는 가장 큰 호 번호
+    return max(int(f[10:12]) for f in os.listdir(ROOT) if re.fullmatch(r'gongjeong-\d\d\.html', f))
 e = lambda s: html.escape(str(s), quote=False)
 
 CSS = """<style id="corners-css">
@@ -63,7 +66,8 @@ def body_text(s):
 def terms_for(text_ko):
     found = []
     for g in GLOSSARY:
-        pos = [text_ko.find(a) for a in g[1] if text_ko.find(a) >= 0]
+        # '12나노'에서 '2나노'를 찾지 않도록 앞자리 숫자를 막는다
+        pos = [m.start() for a in g[1] for m in [re.search(r'(?<!\d)' + re.escape(a), text_ko)] if m]
         if pos: found.append((min(pos), g))
     found.sort(key=lambda x: x[0])
     return [g for _, g in found[:6]]
@@ -73,9 +77,9 @@ def counts(s, lang):
     src = len(set(re.findall(r'href="(https?://[^"]+)"', srcbox.group(0)))) if srcbox else 0
     t = body_text(s)
     if lang == 'ko':
-        prim = t.count('(공식') + t.count('공식,'); rep = t.count('(보도'); interp = t.count('필자 해석') + t.count('필자 계산') + t.count('필자 추정') + t.count('필자 어림')
+        prim = t.count('(공식') + t.count('공식,') + len(re.findall(r'\((?:회사 발표|[^()공]*1차)\)', t)); rep = t.count('(보도'); interp = t.count('필자 해석') + t.count('필자 계산') + t.count('필자 추정') + t.count('필자 어림')
     else:
-        prim = t.count('(official') + t.count('official,'); rep = t.count('(reported') + t.count('as reported'); interp = len(re.findall(r"[Aa]uthor's (interpretation|calculation|estimate|rough estimate)", t))
+        prim = t.count('(official') + t.count('official,') + len(re.findall(r'\((?:company statement|(?:(?!official)[^()])*primary)\)', t)); rep = t.count('(reported') + t.count('as reported'); interp = len(re.findall(r"[Aa]uthor's (interpretation|calculation|estimate|rough estimate)", t))
     return dict(src=src, prim=prim, rep=rep, interp=interp)
 
 def block(n, lang, s, terms):
@@ -97,7 +101,7 @@ def block(n, lang, s, terms):
             + '</div></div></section><!--/corners-->')
 
 def run():
-    for n in range(1, 27):
+    for n in range(1, issue_count() + 1):
         ko = os.path.join(ROOT, f'gongjeong-{n:02d}.html'); en = os.path.join(ROOT, f'en/gongjeong-{n:02d}.html')
         sko = open(ko, encoding='utf-8').read()
         terms = terms_for(body_text(sko))
