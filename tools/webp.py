@@ -16,6 +16,7 @@ pat = re.compile(r'background-image:url\(((?:\.\./)?img/p-[0-9a-f]{12})\.jpg\)')
 for p in glob.glob(os.path.join(ROOT, '*.html')) + glob.glob(os.path.join(ROOT, 'en/*.html')):
     s = open(p, encoding='utf-8').read()
     s0 = s; s = old.sub('', s)
-    s2 = pat.sub(lambda m: f'background-image:url({m.group(1)}.jpg);background-image:image-set(url({m.group(1)}.webp) type("image/webp"),url({m.group(1)}.jpg) type("image/jpeg"))', s)
+    # The enclosing HTML style attribute uses double quotes.
+    s2 = pat.sub(lambda m: f"background-image:url({m.group(1)}.jpg);background-image:image-set(url({m.group(1)}.webp) type('image/webp'),url({m.group(1)}.jpg) type('image/jpeg'))", s)
     if s2 != s0: open(p, 'w', encoding='utf-8').write(s2)
 print(f'webp saved {saved // 1024} KB total')
