@@ -122,16 +122,23 @@ except Exception as e:
 # 9 screenshots
 if '--no-shots' not in sys.argv:
     js = r'''
-const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const pages=JSON.parse(process.argv[2]);const out=[];
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');(async()=>{
+const root=process.cwd(),mime={'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp','.png':'image/png','.json':'application/json'};
+const server=http.createServer((req,res)=>{let f;try{f=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://local').pathname))}catch{res.writeHead(400);return res.end()}
+if(!f.startsWith(root+path.sep)||!fs.existsSync(f)||!fs.statSync(f).isFile()){res.writeHead(404);return res.end()}
+res.setHeader('Content-Type',mime[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(res)});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
+const installed=process.env.CHROMIUM_PATH||(fs.existsSync('/usr/bin/chromium')?'/usr/bin/chromium':undefined);
+const b=await chromium.launch({executablePath:installed,headless:true,args:['--no-sandbox']});const pages=JSON.parse(process.argv[1]);const out=[];
 for(const vp of [{width:1280,height:900},{width:390,height:844}]){const c=await b.newContext({viewport:vp});
 await c.route(/googletagmanager|fonts\.g|google-analytics/,r=>r.abort());
 for(const p of pages){const pg=await c.newPage();const errs=[];pg.on('pageerror',e=>errs.push(String(e)));
-try{await pg.goto('file://'+process.cwd()+'/'+p,{waitUntil:'load',timeout:20000});
+try{await pg.goto(origin+'/'+p,{waitUntil:'load',timeout:20000});
 const w=await pg.evaluate(()=>document.documentElement.scrollWidth);if(w>vp.width+2)errs.push('h-overflow '+w);}catch(e){errs.push(String(e))}
 if(errs.length)out.push([p,vp.width,errs.slice(0,2)]);await pg.close();}await c.close();}
-console.log(JSON.stringify(out));await b.close();})();'''
-    open('/tmp/shots.js', 'w').write(js)
-    r = subprocess.run(['node', '/tmp/shots.js', json.dumps(PAGES)], capture_output=True, text=True, timeout=900, env={**os.environ, 'NODE_PATH': subprocess.run(['npm','root','-g'],capture_output=True,text=True).stdout.strip()})
+console.log(JSON.stringify(out));await b.close();await new Promise(r=>server.close(r));})().catch(e=>{console.error(e);process.exit(1)});'''
+    node_path = os.environ.get('NODE_PATH') or subprocess.run(['npm','root','-g'],capture_output=True,text=True).stdout.strip()
+    r = subprocess.run(['node', '-e', js, json.dumps(PAGES)], capture_output=True, text=True, timeout=900, env={**os.environ, 'NODE_PATH': node_path})
     try:
         for p, w, e in json.loads(r.stdout.strip().splitlines()[-1]): bad(9, p, f'{w}px: {e}')
     except Exception: bad(9, 'playwright', (r.stderr or r.stdout)[-300:])
