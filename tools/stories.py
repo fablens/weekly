@@ -171,7 +171,7 @@ def patch_index(lang):
     mh = re.search(r'<div class="meta">[^<]*</div>', s)
     if mh: s = s[:mh.end()] + cta + s[mh.end():]
     lab = '지난 호 보기' if lang == 'ko' else None
-    m = re.search(r'<section class="block">\s*<div class="wrap">\s*<div class="sec-title">[^<]*</div>\s*<div class="list">', s)
+    m = re.search(r'<section class="block"[^>]*>\s*<div class="wrap">\s*<div class="sec-title">[^<]*</div>\s*<div class="list">', s)
     if not m: print('no list anchor', p); return
     allns = sorted(I)
     blk = (f'<!--stories--><section class="block stories" id="stories"><div class="wrap"><div class="sec-title">{t["idx"]}</div>'
